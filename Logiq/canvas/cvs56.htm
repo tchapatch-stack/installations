@@ -1,0 +1,224 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=ProgId content=Word.Document>
+<link rel=File-List href="img/filelist.xml">
+<link rel=Edit-Time-Data href="img/editdata.mso">
+<link rel=themeData href="img/themedata.thmx">
+<link rel=colorSchemeMapping href="img/colorschememapping.xml">
+
+
+<style type="text/css">
+.auto-style2 {
+	border-collapse: collapse;
+	border: 2px solid #000080;
+}
+.auto-style3 {
+	color: #0066CC;
+}
+.auto-style4 {
+	color: #FF3333;
+}
+.auto-style5 {
+	color: #800080;
+}
+.auto-style7 {
+	color: #008000;
+}
+.auto-style8 {
+	color: #FF00FF;
+}
+.auto-style15 {
+	text-align: center;
+}
+
+			.code dt
+			{
+				color:#B9BDB6;
+			}
+
+			.blue
+			{
+				color:#4FA1CF;
+			}
+		
+			.code dd
+			{
+				color:#B9BDB6;
+			}
+			
+			.auto-style16 {
+	color: #800000;
+}
+			
+			</style>
+
+
+</head>
+
+<body lang=FR-CH style='tab-interval:35.45pt' bgcolor='#F9F9F9'>
+
+		<span style='mso-spacerun:yes'>
+
+<table class="auto-style2" style="width: 80%" align="center">
+	<tr>
+		<td style="width: 60%; height: 40%;"><span style='mso-spacerun:yes'>
+
+
+		<span class="auto-style3">&lt;canvas</span> <span class="auto-style4">id</span> =<span class="auto-style5">&quot;canv56&quot;</span>
+		<span class="auto-style4">width</span> =<span class="auto-style5">&quot;300&quot;</span>
+		<span class="auto-style4">height</span> =<span class="auto-style5"> 
+		&quot;150&quot;</span><span class="auto-style3">&gt;</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+votre navigateur n'accepte pas Canvas  <br>
+		<span class="auto-style3">&lt;/canvas&gt;</span><br>
+		<span class="auto-style3">&lt;script&gt;<br>
+
+		<strong>&nbsp;</strong></span><strong>var</strong> canv56 =<span class="auto-style3">
+		<span class="auto-style7">document.getElementById(</span><span class="auto-style8">'canv56'</span>);<br></span>
+		<strong>&nbsp;var</strong> context56 =<span class="auto-style3"> <span class="auto-style7">canv56.getContext(</span><span class="auto-style8">'2d'</span><span class="auto-style7">);</span><br>
+		</span><span class="auto-style7"> 
+
+		<span style='mso-spacerun:yes'>
+
+		<span class="auto-style3"> <span class="auto-style16"><br>// mise en 
+		place de la fonction window.requestAnimFrame () selon le modèle 
+		ci-dessus)</span></span></span></span><dt>
+		<dt>var diametreBalle<span class="auto-style7"> =
+		</span>
+		<span class="auto-style8"> 15</span><span class="auto-style7">;
+		</span>
+		</dt>
+		<dt>var posX<span class="auto-style7"> = </span> 
+		<span class="auto-style8"> 10 + diametreBalle/2</span><span class="auto-style7">; </span> </dt>
+		<dt>var posY<span class="auto-style7"> = </span> 
+		<span class="auto-style8"> 5 + diametreBalle/2</span><span class="auto-style7">; </span> </dt>
+		<dt>var vitesseX<span class="auto-style7"> =
+		</span>
+		<span class="auto-style8"> 3</span><span class="auto-style7">;
+		</span>
+		</dt>
+		<dt>var vitesseY<span class="auto-style7"> =</span><span class="auto-style8"> 
+		3</span>;<br class="auto-style7">
+		</dt>
+		<dt><font class="auto-style7">function</font><span class="auto-style7"> animate(){ 
+		</span> </dt>
+		<dd><span class="auto-style7">context56.clearRect(</span><span class="auto-style8">0, 
+		0, canv56.width, canv56.height</span><span class="auto-style7">);</span><font color="green">
+
+		<span style='mso-spacerun:yes'>
+
+		<span class="auto-style16">//efface tout</span><span class="auto-style7">
+		</span> 
+
+
+</span>
+
+		</font> </dd>
+		<dd class="auto-style7">context56.beginPath(); </dd>
+		<dd class="auto-style7">context56.arc(<span class="auto-style8">posX, posY, diametreBalle/2,
+		0, Math.PI*2</span>);
+
+		<span style='mso-spacerun:yes'>
+
+		<span class="auto-style16">//Dessin de la balle</span><span class="auto-style7">
+		</span> 
+
+
+</span>
+
+		</dd>
+		<dd><span class="auto-style7">context56.fill();</span></dd>
+		<dd><span class="auto-style16">//Vérification pour savoir si la balle à touché 
+		un bord</span><span class="auto-style7"> </span> </dd>
+		<dd><font class="auto-style7">if</font><span class="auto-style7">(</span><span class="auto-style8">posX+diametreBalle/2 
+		&gt;= canv56.width || posX &lt;= 0+diametreBalle/2</span><span class="auto-style7">){<div style="margin-left: 40px;">
+			<dd>vitesseX *=</span><span class="auto-style8"> -1</span><span class="auto-style7">;</span></dd>
+		</div>
+		</dd>
+		<dd } </dd>
+		<font color="red">
+		<dd><font class="auto-style7">if</font><span class="auto-style7">(</span></font><span class="auto-style8">posY+diametreBalle/2 &gt;= canv56.height || 
+		posY &lt;= 0+diametreBalle/2</span><font color="red"><span class="auto-style7">){
+			 vitesseY *= </span>
+		</font><span class="auto-style8">-1</span><font color="red"><span class="auto-style7">;</span></dd>
+		</div>
+		</dd>
+		<dd>}<span class="auto-style7"></dd>
+		<dd>posX += </span>
+		</font><span class="auto-style8"> vitesseX</span><font color="red"><span class="auto-style7">;
+
+		<span style='mso-spacerun:yes'>
+
+		<span class="auto-style16">//Modification de la position X puis Y</span>
+
+
+</span> </dd>
+		<dd>posY += </span>
+		</font><span class="auto-style8"> vitesseY</span><font color="red"><span class="auto-style7">;</span></font></dd>
+		<dd><font color="red"><span class="auto-style16">//Calcul du temps pour afficher 60images/seconde</span><span class="auto-style7"> </dd>
+		<dd>window.requestAnimFrame(</span><font color="red"><font class="auto-style8">function</font><span class="auto-style7">() { 
+		animate() }); </dd>
+		<dt>} </dt>
+		<dt>animate(); </span> </dt>
+		</font>
+		</font>
+		<dt><span class="auto-style7">&nbsp; </span><span class="auto-style3">&lt;/script&gt;</span></span></td>
+		<td class="auto-style15" >
+
+		<span style='mso-spacerun:yes'>
+		<br>&nbsp;
+		<canvas id ="canv56" width ="300" height = "150">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<script>
+var canv56 = document.getElementById('canv56');
+var context56 = canv56.getContext('2d');
+window.requestAnimFrame = (function(){
+   return window.requestAnimationFrame || // La forme standardisée
+   window.webkitRequestAnimationFrame || // Pour Chrome et Safari
+   window.mozRequestAnimationFrame || //Pour Firefox 
+   window.oRequestAnimationFrame  || // Pour Opera 
+   window.msRequestAnimationFrame || // Pour Internet Explorer
+   function(callback){ // Dans le cas où le navigateur n'est pas un des précédents.
+     window.setTimeout(callback, 1000 / 60); 
+   };
+})();  
+var diametreBalle = 15;
+var posX = 10 + diametreBalle/2;
+var posY = 5 + diametreBalle/2;
+var vitesseX = 3;
+var vitesseY = 3;
+function animate(){
+  context56.clearRect(0, 0, canv56.width, canv56.height);//Dessin de la balle
+  context56.beginPath();
+  context56.arc(posX, posY, diametreBalle/2, 0, Math.PI*2);
+  context56.fill();
+  //Vérification pour savoir si la balle à touché un bord 
+   if(posX+diametreBalle/2 >= canv56.width || posX <= 0+diametreBalle/2){
+      vitesseX *= -1;
+    }  
+    if(posY+diametreBalle/2 >= canv56.height || posY <= 0+diametreBalle/2){
+       vitesseY *= -1;
+   }
+   //Modification de la position
+   posX += vitesseX;
+   posY += vitesseY;
+   //Calcul du temps pour afficher 60images/seconde
+   window.requestAnimFrame(function() { 
+      animate() 
+   });
+ };
+ animate(); 
+      </script>
+</td>
+	</tr>
+</table>
+
+
+</span>
+
+</body>
+
+</html>

@@ -1,0 +1,115 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=ProgId content=Word.Document>
+<link rel=File-List href="img/filelist.xml">
+<link rel=Edit-Time-Data href="img/editdata.mso">
+<link rel=themeData href="img/themedata.thmx">
+<link rel=colorSchemeMapping href="img/colorschememapping.xml">
+
+
+<style type="text/css">
+.auto-style2 {
+	border-collapse: collapse;
+	border: 2px solid #000080;
+}
+.auto-style3 {
+	color: #0066CC;
+}
+.auto-style4 {
+	color: #FF3333;
+}
+.auto-style5 {
+	color: #800080;
+}
+.auto-style7 {
+	color: #008000;
+}
+.auto-style8 {
+	color: #FF00FF;
+}
+.auto-style14 {
+	color: #800000;
+}
+.auto-style15 {
+	text-align: center;
+}
+</style>
+
+
+</head>
+
+<body lang=FR-CH style='tab-interval:35.45pt' bgcolor='#F9F9F9'>
+
+		<span style='mso-spacerun:yes'>
+
+<table class="auto-style2" style="width: 80%" align="center">
+	<tr>
+		<td style="width: 475px; height: 95px;"><span style='mso-spacerun:yes'>
+
+
+		<span class="auto-style3">&lt;canvas</span> <span class="auto-style4">id</span> =<span class="auto-style5">&quot;cvs50&quot;</span>
+		<span class="auto-style4">width</span> =<span class="auto-style5">&quot;282&quot;</span>
+		<span class="auto-style4">height</span> =<span class="auto-style5"> 
+		&quot;384&quot;</span><span class="auto-style3">&gt;</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+votre navigateur n'accepte pas Canvas  <br>
+		<span class="auto-style3">&lt;/canvas&gt;</span><br>
+		<span class="auto-style3">&lt;script&gt;<br>
+
+		<strong>&nbsp;</strong></span><strong>var</strong> canv1 =<span class="auto-style3">
+		<span class="auto-style7">document.getElementById(</span><span class="auto-style8">'cvs50'</span>);<br></span>
+		<strong>&nbsp;var</strong> context1 =<span class="auto-style3"> <span class="auto-style7">canv1.getContext(</span><span class="auto-style8">'2d'</span><span class="auto-style7">);</span><br>&nbsp;</span><strong>var</strong><span class="auto-style3"> </span>image1 = <span class="auto-style3">
+		<span class="auto-style7">new Image(</span>);</span><br>&nbsp;<span class="auto-style7">image1.src 
+		= </span><span class="auto-style5">'img/lyon.jpg</span><span class="auto-style7">'; </span>
+		<span class="auto-style14">//adresse de l'image</span><span class="auto-style7"><br>&nbsp;image1.onload =<span class="auto-style5"> function () {<br>&nbsp;&nbsp; </span>
+		context1.drawImage(</span><span class="auto-style5">this</span><span class="auto-style7"><span class="auto-style5"><span class="auto-style8">,0,0);</span><br>
+		&nbsp;&nbsp;</span></span>&nbsp;<span style='mso-spacerun:yes'><strong>var</strong> imageD<span class="auto-style7"><span class="auto-style5"> = </span>
+		context1.getImageData(</span><span class="auto-style8">0,0,282,192</span><span class="auto-style7">);<br> </span>
+		<strong>&nbsp; var</strong><span class="auto-style7"> </span>mapP<span class="auto-style7"> = 
+		imageD.data;<br>&nbsp;&nbsp; for (</span> var<span class="auto-style7"> </span>
+		<span class="auto-style8"> i=0; i &lt; mapP.length; i +=4</span><span class="auto-style7">) {<br>
+		&nbsp;&nbsp;&nbsp;&nbsp; mapP[</span><span class="auto-style8">i</span><span class="auto-style7">] 
+		*=</span><span class="auto-style8">1.3</span><span class="auto-style7">;<br>
+		&nbsp;&nbsp;&nbsp;&nbsp; mapP[</span><span class="auto-style8">i+1</span><span class="auto-style7">] 
+		/=</span><span class="auto-style8">1.2</span><span class="auto-style7">;<br>
+		&nbsp;&nbsp;&nbsp;&nbsp; mapP[</span><span class="auto-style8">i+2</span><span class="auto-style7">] 
+		/=</span><span class="auto-style8">1.2</span><span class="auto-style7">;<br>&nbsp; }; </span><span class="auto-style14">// fin for</span><span class="auto-style7"><br>&nbsp; 
+		context1.putImageData(</span><span class="auto-style8">imageD,0,193</span><span class="auto-style7">);<span class="auto-style5"><br>&nbsp;</span></span></span><span class="auto-style7"><span class="auto-style5"> 
+		};
+
+		<span class="auto-style14">// fin fonction</span></span><br>&nbsp;&nbsp; </span><span class="auto-style3">&lt;/script&gt;</span></span></td>
+		<td class="auto-style15" >
+
+		<span style='mso-spacerun:yes'>image source puis ..coucher de soleil<br>
+		<br>&nbsp;
+		<canvas id ="cvs50" width ="282" height = "384">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<script>
+ var canv1 = document.getElementById('cvs50');
+ var context1 = canv1.getContext('2d');
+ var image1 = new Image();
+ image1.src = 'img/lyon.jpg'; //adresse de l'image
+ image1.onload = function () {
+   context1.drawImage(this,0,0);
+  var imageD = context1.getImageData(0,0,282,192);
+  var mapP=imageD.data;
+   for ( var i=0; i<mapP.length; i+=4) {
+     mapP[i] *=1.3;
+     mapP[i+1] /=1.2;
+     mapP[i+2] /=1.2;
+  }; // fin for
+  context1.putImageData(imageD,0,193);
+  }; // fin fonction
+   </script></td>
+	</tr>
+</table>
+
+
+</span>
+
+</body>
+
+</html>

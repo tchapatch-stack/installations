@@ -1,0 +1,130 @@
+<html>
+
+<head><script language="JavaScript">
+
+function voirIK(form)
+{
+form.LM.value = form.U1.value * form.AL.value*form.UC.value/(1.75*form.In.value*2);// rho*2l/a + 
+form.LM3.value = form.U13.value * form.AL3.value*form.UC3.value/(3.0275*form.In3.value);
+form.LM6.value = form.U14.value * form.AL5.value/(0.8524*form.In5.value);
+form.LM5.value=form.LM6.value*1.5;
+}
+function voirIK4(form) {
+angle= Math.acos(form.phi4.value); 
+form.UC43.value = 100*form.In4.value*form.LM4.value*((form.rho4.value * Math.cos(angle)/form.AL4.value) + (form.XL4.value*Math.sin(angle)/1000))/form.UL4.value;
+form.UC41.value = form.UC43.value * 2;
+}
+
+</script>
+
+<base target="principal">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+<title>longueur max de la canalisation</title>
+</head>
+
+<body>
+
+<form name="C1">
+  <h4>Longueur maximum de canalisation&nbsp; cr�ant une certaine chute de tension:</h4>
+  <div align="center"><center><table border="1" cellpadding="2">
+    <tr>
+      <th><font color="#0000FF">en monophas� :</font></th>
+      <th><font color="#FF0000">en triphas� :</font></th>
+    </tr>
+    <tr>
+      <td><font color="#0000FF"><em>U</em><sub>alim</sub> :<input type="text" name="U1" size="5"
+      value="230" onfocus="this.select()" onchange="voirIK(this.form)"> [V] &nbsp;&nbsp;&nbsp;
+      chute de tension max <input type="text" name="UC" size="4" value="4"
+      onfocus="this.select()" onchange="voirIK(this.form)">[%]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+      &nbsp; <em>A</em><sub>ligne</sub> <input type="text" name="AL" size="4" value="1.5"
+      onfocus="this.select()" onchange="voirIK(this.form)">[mm<sup>2</sup>]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I
+      =<input type="text" name="In" size="3" value="16" onfocus="this.select()"
+      onchange="voirIK(this.form)">[A]<br>
+      <strong>longueur maximum &nbsp; <input type="text" name="LM" size="4" value="24.6">[m]&nbsp;
+      </strong>&nbsp;(de la canalisation)</font></td>
+      <td><font color="#FF0000">U<sub>alim</sub> :3*<input type="text" name="U13" size="5"
+      value="400" onfocus="this.select()" onchange="voirIK(this.form)"> [V] &nbsp;&nbsp;&nbsp;
+      chute de tension max.&nbsp;&nbsp; <input type="text" name="UC3" size="4" value="4"
+      onfocus="this.select()" onchange="voirIK(this.form)">[%]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+      &nbsp; <em>A</em><sub>ligne</sub> <input type="text" name="AL3" size="4" value="1.5"
+      onfocus="this.select()" onchange="voirIK(this.form)">[mm<sup>2</sup>]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I
+      = <input type="text" name="In3" size="3" value="16" onfocus="this.select()"
+      onchange="voirIK(this.form)">[A]<br>
+      <strong>longueur maximum &nbsp; <input type="text" name="LM3" size="4" value="49.54">[m]&nbsp;
+      &nbsp;</strong></font></td>
+    </tr>
+  </table>
+  </center></div><h4>Longueur maximum de la canalisation&nbsp;unipolaire en parrall�le face
+  � une surintensit� � couper en 5 secondes<font color="#0000FF"><br>
+  </font></h4>
+  <div align="center"><center><table border="1" cellpadding="2" width="757">
+    <tr>
+      <th width="254"><font color="#400040">unipolaire </font></th>
+      <td checked="false" rowspan="2" width="487">Dans ce calcul il est tenu compte d'une chute
+      de tension de 20 % en cas de court-circuit et d'une augmentation de la r�sistance (fil
+      cuivre, isolation PVC) dans le m�me cas.<br>
+      On supose le circuit �quilibr� donc une diminution de la section du conducteur N ou PEN<p>si
+      A<sub>N</sub>+A<sub>PE</sub>&nbsp; &gt; ou = &nbsp; A<sub>L1</sub>&nbsp; alors la longueur
+      est de &nbsp; <font color="#400040"><strong><input type="text" name="LM5" size="4"
+      value="390">[m]&nbsp;</strong></font></td>
+    </tr>
+    <tr>
+      <td width="254"><font color="#400040"><em>U</em><sub>alim</sub> :<input type="text"
+      name="U14" size="5" value="400" onfocus="this.select()" onchange="voirIK(this.form)"> [V]
+      &nbsp;&nbsp;&nbsp; chute de tension&nbsp; 4,5 [%]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+      &nbsp; <em>A</em><sub>ligne</sub> <input type="text" name="AL5" size="4" value="35"
+      onfocus="this.select()" onchange="voirIK(this.form)">[mm<sup>2</sup>]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I
+      =<input type="text" name="In5" size="3" value="63" onfocus="this.select()"
+      onchange="voirIK(this.form)">[A]<br>
+      <strong>longueur maximum &nbsp; <input type="text" name="LM6" size="4" value="260">[m]&nbsp;
+      </strong>&nbsp;</font></td>
+    </tr>
+  </table>
+  </center></div><p><font color="#FF0000"><br>
+  </font></p>
+  <h4>Calcul de la chute de tension en fonction de la longueur de la ligne, du courant et de
+  l'angle de d�phasage :</h4>
+  <div align="center"><center><table border="1" cellpadding="2" width="686">
+    <tr>
+      <th width="402">caract�ristique de la ligne :</th>
+      <th width="268"><font color="#0000FF">en monophas�&nbsp; et </font><font color="#FF0000">en
+      triphas� :</font></th>
+    </tr>
+    <tr>
+      <td width="402"><font color="#0000FF"><em>U</em><sub>alim</sub> : <input type="text"
+      name="UL4" size="5" value="230" onfocus="this.select()" onchange="voirIK4(this.form)"> [V]
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; <em>A</em><sub>ligne</sub>
+      <input type="text" name="AL4" size="4" value="1.5" onfocus="this.select()"
+      onchange="voirIK4(this.form)">[mm<sup>2</sup>]&nbsp;&nbsp;&nbsp;&nbsp;
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I = <input type="text"
+      name="In4" size="4" value="16" onfocus="this.select()" onchange="voirIK4(this.form)">[A]<br>
+      longueur maximum de la canalisation <input type="text" name="LM4" size="4" value="24"
+      onfocus="this.select()" onchange="voirIK4(this.form)">[m],
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; cos phi <input type="text"
+      name="phi4" size="4" value="0.8" onfocus="this.select()" onchange="voirIK4(this.form)">
+      [-]<br>
+      r�sistivit�: <input type="text" name="rho4" size="6" value="0.023"
+      onfocus="this.select()" onchange="voirIK4(this.form)"> [</font><font color="#0000FF"
+      face="Symbol">W</font><font color="#0000FF">mm<sup>2</sup>/m]
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; r�actance lin�ique <input type="text" name="XL4" size="5"
+      value="0.08" onfocus="this.select()" onchange="voirIK4(this.form)">[mohms/m]<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font></td>
+      <td width="268"><font color="#0000FF">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>chute de
+      tension max <input type="text" name="UC41" size="4" value="4.11">[%]&nbsp;&nbsp;&nbsp;&nbsp;</strong></font><p><font
+      color="#FF0000">&nbsp;&nbsp;<strong>&nbsp; chute de tension max.&nbsp;&nbsp; <input
+      type="text" name="UC43" size="4" value="2.06">[%]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</strong></font></td>
+    </tr>
+  </table>
+  </center></div><p><em>Vous pouvez modifier la tension, les param�tres de gauche. la
+  r�sistivit� par d�faut est celle du cuivre en charge, En cas de doute ne pas modifier
+  ces valeurs. Lors de l'emploi de conducteur en aluminium,il faut mettre une r�sistaivit�
+  de 0,037 [<font color="#000000">ohmsmm<sup>2</sup>/m</font>] . La
+  valeur de la chute de tension triphas�e concerne des circuits �quilibr�, en cas de fort
+  d�s�quilibre on prend la valeur monophas�e . La tension d'alimentation est la tension
+  mesur�e entre phase et neutre.</em></p>
+</form>
+
+<p>&nbsp;</p>
+</body>
+</html>

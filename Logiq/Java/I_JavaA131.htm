@@ -1,0 +1,3003 @@
+<html>
+
+<head>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 12.0">
+<meta NAME="description"
+CONTENT="description du langage Java-applet 1.3.1 avec exemples, 
+cours Java pour t&#142;l&#142;maticiens">
+<meta NAME="Keywords" CONTENT="description,langage, Java - applet ">
+<title>Java 1.3.1</title>
+<link rel="stylesheet" Type="Text/css" href="../../Electr/Code11s.css">
+</head>
+
+<body background="../../Divers/Fond/Java.gif" TEXT="black" LINK="blue" VLINK="blue"
+ALINK="blue">
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="100%"><p align="center"><big><strong><a NAME="TITRE"></a>Applet Java 1.3.1</strong></big>
+    </td>
+    
+  </tr>
+</table>
+</center></div>
+<p>Une applet est un appel depuis un document HTML � au moins une classe Java qui elle
+m�me fera appel � d'autres classes Applet de la bibliot�que fournie.</p>
+
+<p>Une classe doit �tre �crite avec un traitement de texte (document.java) puis
+compil�e - Mac : tirer le fichier sur l'ic�ne du compilateur; PC : ex�cuter la commande
+<i>javac document.java </i>depuis le r�pertoir contenant Javac . Le document compil�
+portera le m�me nom que le fichier source mais avec l'extension <b>.CLASS</b>.Pour cr�er
+des classes, il faut avoir un compilateur, alors que les bibloth�ques sont fournies avec
+les navigateurs.</p>
+
+<p>note : seuls les navigateurs re�ents comprennent Java 1.3</p>
+
+<p>Le but de ce document n'est pas de d�finir toutes les classes Java et toutes les
+possibilit� de Java ( menu, traitement de fichiers, etc.) mais de donner quelques bases
+pour d�marrer <i>&quot;en douceur&quot;</i>.</p>
+
+<blockquote>
+  <table BORDER="0" CELLPADDING="1" WIDTH="681">
+    <tr>
+      <td width="385"><ul>
+        <li><a HREF="#INTRO">Introduction</a> </li>
+      </ul>
+      <blockquote>
+        <ul type="circle">
+          <li>les <a href="#Constructeurs">constructeurs</a></li>
+          <li>les <a href="#op�rateurs">op�rateurs</a></li>
+          <li>les <a href="#instructions">instructions</a></li>
+          <li>les <a href="#objets">objets</a></li>
+        </ul>
+      </blockquote>
+      <p>les <a href="#couleurF">fonds</a><ul>
+        <li><a HREF="#VARA">les variables</a> </li>
+        <li><a href="#conversion">conversion</a> de type</li>
+      </ul>
+      <h5>textes:</h5>
+      <ul>
+        <li><a HREF="#TEXTE">inscrire du texte</a> ( dessiner du texte) <ul>
+            <li><a HREF="#FONT">fontes</a> </li>
+            <li><a HREF="#COUL">couleur</a> </li>
+          </ul>
+        </li>
+      </ul>
+      <p>&nbsp;<ul>
+        <li><a HREF="#PARAM">passage de param�tres</a> </li>
+        <li><a HREF="#COMMENT">commentaires</a> </li>
+        <li>rafra�chissement (<a href="I_reaffichage.htm">exemple</a>)</li>
+      </ul>
+      </td>
+      <td width="288"><h4>dessins</h4>
+      <ul>
+        <li><a HREF="#LIGN">dessine des lignes :</a> </li>
+        <li>dessine une <a href="#polylin">suite</a> de lignes</li>
+      </ul>
+      <p>&nbsp;<ul>
+        <li>formes: <ul>
+            <li><a HREF="#RECT">rectangle</a> </li>
+            <li><a href="#RECTplein">rectangle</a> plein</li>
+            <li><a HREF="#RECTR">rectangle</a> � coins arrondis </li>
+            <li><a href="#RECTarronplein">rectangle</a> � coins arrondis plein</li>
+            <li><a href="#DRECTV">rectangle</a> en relief </li>
+            <li><a HREF="#DRECT">rectangle</a> plein en relief </li>
+            <li><a href="#Effac">efface</a> une zone</li>
+            <li><a href="#Deplac">d�placer</a> une zone<p>&nbsp;</p>
+            </li>
+          </ul>
+        </li>
+        <li><a HREF="#COUR">dessine des polygones (courbes - sinus)</a> </li>
+        <li>dessine des<a href="#Polyplein"> polygones plein</a></li>
+        <li><a HREF="#OVAL">divers</a> - oval, arc -(exemples) </li>
+      </ul>
+      <ul>
+        <li><a HREF="#RAFR">rafra�chissement</a> du graphique </li>
+      </ul>
+      </td>
+    </tr>
+    <tr>
+      <td width="385"><h4>�lements&nbsp; de conr�le</h4>
+      <ul>
+        <li><a HREF="#LABE">Etiquettes</a> - texte sur une ligne - (Label) </li>
+        <li><a HREF="#CHAM">Champs texte</a> - un rectangle pour entrer un texte - (TextField) </li>
+        <li><a HREF="#ZONE1">zone de texte</a> - idem champ texte mais sur plusieurs lignes -
+          (TextArea) </li>
+        <li><a HREF="#CASE">cases � cocher</a> - bouton radio - (Checkbox) </li>
+        <li><a HREF="#BOUT">boutons d'option</a> - bouton radio mais un seul actif par groupe -
+          (CheckboxGroup) </li>
+        <li><a HREF="#LISTD">Listes d�roulantes</a> - choix d'une option parmis plusieurs dont une
+          seule est visible &quot;au repos&quot; (Choice) </li>
+        <li><a HREF="#ZLIST">zones de listes</a> -choix d'options parmis plusieurs dont plusieurs
+          sont visibles &quot;au repos&quot; (List) </li>
+        <li><a HREF="#BOUTC">Boutons de commande</a> - (Button) </li>
+      </ul>
+      </td>
+      <td width="288">&nbsp;<h4>Souris</h4>
+      <ul>
+        <li><a HREF="#souris">enfoncement du bouton de la souris</a> </li>
+        <li><a HREF="#SOUR2">rel�chement de la souris</a> </li>
+        <li><a HREF="#SOUR3">entr�e dans la zone graphique</a> </li>
+        <li><a HREF="#SOUR4">Sortie de la zone graphique</a> </li>
+        <li><a HREF="#SOUR5">d�placement de la souris</a> </li>
+        <li><a HREF="#SOUR6">d�placement avec bouton de gauche enfonc�</a> </li>
+      </ul>
+      </td>
+    </tr>
+    <tr>
+      <td width="385"><h4>Application dans une fen�tre</h4>
+      <ul>
+        <li><a HREF="#AINTRO">introduction</a> </li>
+        <li><a HREF="#GESTION">gestion de la fen�tre</a> </li>
+        <li><a HREF="#MENU">menu</a> - affichage </li>
+        <li><a HREF="#GMENU">menu</a> - gestion des commandes </li>
+      </ul>
+      </td>
+      <td width="288">&nbsp; </td>
+    </tr>
+  </table>
+</blockquote>
+
+<p align="center">Voir un exemple avec boutons et gestion de la souris : le 
+<a
+href="I_demineur.html">d�mineur</a></p>
+<b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div>
+
+<p>Introduction :</b> </p>
+
+<p>Pour cr�er une Applet, il faut un �diteur de texte (m�me rudimentaire). Il faut une
+compilateur et un peu de patience.</p>
+
+<p>Le document initial doit avoir l'extention <font COLOR="#AF0000">.java </font></p>
+
+<p><font COLOR="#000000">Pour le compiler :</font></p>
+
+<blockquote>
+  <p><font COLOR="#000000">Sur mac: tirer l'ic�ne du document xxx.java sur celle du
+  compilateur est c'est d�j� fini.</font></p>
+  <p>&nbsp;</p>
+  <p><font COLOR="#000000">Pour Windows: faire appel aux commande dos, trouver le fichier
+  dans lequel se trouve le compilateur</font></p>
+  <p><font COLOR="#000000">(par exemple : </font><font COLOR="#00AF00">c:\Javadoc\jdk1.3.1\</font><span
+  class="code">bin</span><font COLOR="#000000"> )</font></p>
+  <p><font COLOR="#000000">depuis cet endroit, s'il vous reste du temps, envoyer la commande
+  suivant (il est pr�f�rable de mettre le document </font><font COLOR="#AF0000">.java</font><font
+  COLOR="#000000"> dans le bin, sinon il faut entrer son adresse compl�te et prier - puis
+  eventuellement quand m�me mettre le document dans le bin...)</font></p>
+  <p><span class="code">javac</span><font COLOR="#000000"> </font><font COLOR="#00AF00">nom_doc</font><font
+  COLOR="#AF0000">.</font><span class="code">java</span> </p>
+  <p>&nbsp;</p>
+</blockquote>
+
+<p><font COLOR="#000000">Apr�s cette op�ration, il y deux possibilit�s:</font></p>
+
+<blockquote>
+  <p><font COLOR="#000000">a) Il y a quelque(s) erreur(s) de programmations (cas le plus
+  fr�quent) : corriger les premi�res erreurs (inutile de vouloir toutes les rechercher) et
+  recommencer la tentative de compilation.</font></p>
+  <p><font COLOR="#000000">b) Il arrive parfois que le compilateur vous informe que tout
+  c'est bien pass� ( ce qui veut dire qu'il n'y pas d'erreur de syntaxe, mais pas que votre
+  programme est juste ...). Dans ce cas vous trouverez un nouveau document </font><font
+  COLOR="#00AF00">nom_doc</font><font COLOR="#AF0000">.</font><span class="code">class</span>
+  </p>
+  <p><em>note : pour actualiser une Applet dans un navigateur (sur PC) presser les touches :
+  &quot;Alt&quot; et &quot;F5&quot; en m�me temps.</em></p>
+</blockquote>
+
+<p><font COLOR="#000000">C'est ce fichier qui sera utile pour l'execution de votre
+programme. Mais ne jeter pas le </font><font COLOR="#AF0000">.</font><span class="code">java</span><font
+COLOR="#000000"> trop vite, car il se peut que vous vouliez une fois faire une
+modification de votre programme.</font></p>
+
+<p>&nbsp;</p>
+
+<p><font COLOR="#000000">Les fichiers que vous cr�ez vont obligatoirement faire appel �
+d'autres classes d�j� existante (fournie avec Java). Donc votre document doit avoir ce
+type de codes:</font></p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="83%"><span class="code">import java.applet.Applet; <br>
+    import java.awt.*; </span><font COLOR="#000000">// contient les m�thodes graphiqes</font><br>
+    <span class="code">import </span><span class="var">D_autres</span><span class="code">.class;
+    // </span><font COLOR="#000000">si besoin est...</font><p><span class="code">public class </span><span
+    class="var">NOM_JUSTE</span><span class="code"> extends java.applet.Applet //</span><font
+    COLOR="#000000"> il faut ce qu'il faut</font><br>
+    <span class="code">{<br>
+    fonctions et instructions<br>
+    }</span></td>
+    <td width="17%"><p align="right"><font COLOR="#AF0000">&nbsp;&nbsp; </font>
+	<a
+    href="I_exemple.html#en">voir un exemple</a></td>
+  </tr>
+  <tr>
+    <td width="83%"><strong>variante 2 :</strong><p><span class="code">import java.applet.*;<br>
+    import java.awt.*; </span><font COLOR="#000000">// contient les m�thodes graphiqes</font><br>
+    <span class="code">import </span><span class="var">D_autres</span><span class="code">.class;
+    // </span><font COLOR="#000000">si besoin est...</font></p>
+    <blockquote>
+      <p><span class="code">public class </span><span class="var">NOM_JUSTE</span><span
+      class="code"> extends Applet //</span><font COLOR="#000000"> plus simple</font><br>
+      <span class="code">{<br>
+      fonctions et instructions<br>
+      }&nbsp;&nbsp;</span></p>
+    </blockquote>
+    </td>
+    <td width="17%"></td>
+  </tr>
+</table>
+</center></div>
+
+<p><font COLOR="#000000">L'appel de l'Appet dans le document HTML est quelque chose comme
+:</font></p>
+
+<blockquote>
+  <p><span class="htm">&lt;APPLET CODE=&quot;</span><span class="var">NOM_JUSTE.class</span><span
+  class="htm">&quot; WIDTH=&quot;</span><span class="var">200</span><span class="htm">&quot;
+  HEIGHT=&quot;</span><span class="var">300</span><span class="htm">&quot;&gt; </span><br>
+  <span class="var">autoriser java sur votre navigateur </span><br>
+  <span class="htm">&lt;/APPLET&gt;</span></p>
+</blockquote>
+
+<p><font SIZE="2" COLOR="#000000">note :&nbsp;&nbsp;&nbsp; widht donne la largeur en
+pixels reserv�e pour l'affichage de l'Applet<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; height
+donne la hauteur en pixels reserv�e pour l'affichage de l'Applet</font></p>
+
+<blockquote>
+  <p><font SIZE="2" COLOR="#000000">si l'Applet ne se trouve pas dans le m�me dossier /
+  r�pertoire que le document HTML, on doit fournir son adresse avec <span class="evid">CODEBASE</span>
+  =&quot;ici&quot;</font></p>
+  <p><font SIZE="2" COLOR="#000000">le texte entre les deux tags sera affich� si l'applet
+  ne le peut pas..</font></p>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<p><font COLOR="#000000">Les classes auront la structure suivante:</font></p>
+
+<p><span class="code">public class </span><span class="var">D_autre </span><span
+class="code">{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; fonctions et instructions<br>
+}</span></p>
+<b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4 ALIGN="left">Les <a name="op�rateurs">op�rateurs</a> :</h4>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <th VALIGN="top" COLSPAN="3"><p ALIGN="CENTER"><b>op�rateurs arithm�tiques</b> </th>
+    <th COLSPAN="2"><p ALIGN="CENTER"><b>op�rateurs logiques</b> </th>
+    <th COLSPAN="2"><p ALIGN="CENTER"><b>op�rateurs d'incr�mentation</b> </th>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">a=a+b </td>
+    <td><p ALIGN="CENTER">+= </td>
+    <td><p ALIGN="CENTER">a+=b </td>
+    <td><p ALIGN="CENTER">| </td>
+    <td><p ALIGN="CENTER">non </td>
+    <td ROWSPAN="2"><p ALIGN="CENTER">a++ </td>
+    <td ROWSPAN="2"><p ALIGN="CENTER">postincr�mentation</p>
+    <p ALIGN="CENTER">R = a* ++E </td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">a=a-b </td>
+    <td><p ALIGN="CENTER">-= </td>
+    <td><p ALIGN="CENTER">a-=b </td>
+    <td><p ALIGN="CENTER">&lt; </td>
+    <td><p ALIGN="CENTER">plus petit que... </td>
+  </tr>
+  <tr>
+    <td><p align="center">a=a*b </td>
+    <td><p ALIGN="CENTER">*= </td>
+    <td><p align="center">a*=b</td>
+    <td><p ALIGN="CENTER">&gt; </td>
+    <td><p ALIGN="CENTER">plus grand que </td>
+    <td ROWSPAN="2"><p ALIGN="CENTER">++a </td>
+    <td ROWSPAN="2"><p ALIGN="CENTER">pr�incr�mentation</p>
+    <p ALIGN="CENTER">R = a* E-- </td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">a=a/b </td>
+    <td><p ALIGN="CENTER">/= </td>
+    <td><p ALIGN="CENTER">a/=b </td>
+    <td><p ALIGN="CENTER">&gt;= </td>
+    <td><p ALIGN="CENTER">plus grd ou �gal </td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">reste de la division </td>
+    <td><p ALIGN="CENTER">%= </td>
+    <td><p ALIGN="CENTER">a%=b </td>
+    <td><p ALIGN="CENTER">&lt;= </td>
+    <td><p ALIGN="CENTER">plus ptt ou �gal </td>
+    <td><p ALIGN="CENTER">a-- </td>
+    <td><p ALIGN="CENTER">post d�cr�ment. </td>
+  </tr>
+  <tr>
+    <td ROWSPAN="4"><p ALIGN="CENTER">affectation conditionnelle </td>
+    <td ROWSPAN="4"><p ALIGN="CENTER">?= </td>
+    <td ROWSPAN="4"><p ALIGN="CENTER">a=(c&lt;d)?e:f </p>
+    <p ALIGN="CENTER">a= e si c&lt;d </p>
+    <p ALIGN="CENTER">sinon a=f </td>
+    <td><p ALIGN="CENTER">!= </td>
+    <td><p ALIGN="CENTER">diff�rent </td>
+    <td><p ALIGN="CENTER">--a </td>
+    <td><p ALIGN="CENTER">pr�d�cr�ment. </td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">== </td>
+    <td><p ALIGN="CENTER">identique </td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">&amp;&amp; </td>
+    <td><p ALIGN="CENTER">ET </td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">|| </td>
+    <td><p ALIGN="CENTER">OU </td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+</table>
+<b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4 ALIGN="left">Les <a name="instructions">instructions</a> :</h4>
+
+<table BORDER="3" CELLPADDING="1" WIDTH="755">
+  <tr>
+    <th width="183"><p ALIGN="CENTER">instruction if</th>
+    <th width="339"><p ALIGN="CENTER">instruction&nbsp; for</th>
+    <th width="339">instruction&nbsp; Switch</th>
+    <th width="215"><p ALIGN="CENTER">instruction while </th>
+  </tr>
+  <tr>
+    <td width="183"><font color="#FF0000">if (</font><font color="#008000">condition<b>==</b>remplie</font><font
+    color="#FF0000">)&nbsp;&nbsp; {</font><br>
+    <font color="#FF0000">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font><font
+    color="#008000">instruction_1 ;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; instruction_2</font><font
+    color="#FF0000"> ; <br>
+    }<br>
+    else&nbsp;&nbsp; {&nbsp; // </font><font color="#000000">sinon (facultatif</font>)<br>
+    <font color="#008000">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; instruction_3 ;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; instruction_4 ; </font><br>
+    <font color="#FF0000">}</font><p>&nbsp;</p>
+    <p>note : attention dans la condition il s'agit d'un op�rateur logique donc ==</td>
+    <td width="339"><font color="#FF0000">for (</font><font color="#008000">x=2;x&lt;=7;x++</font><font
+    color="#FF0000"> )&nbsp;&nbsp;&nbsp; {</font>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br>
+    <font color="#FF0000">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font><font
+    color="#008000">instruction_1 ;</font><br>
+    <font color="#FF0000">}</font><p><font color="#FF0000">for (</font><font color="#008000">var
+    in objet</font><font color="#FF0000">)</font>&nbsp; <font color="#FF0000">{</font><br>
+    <font color="#000000">/* acc�de s�quenciellement � toutes les propri�t�s d'un objet*/</font><br>
+    <font color="#000000">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font><font
+    color="#008000">instruction_1 ;</font><br>
+    <font color="#FF0000">}</font></p>
+    <p><font color="#FF0000">//for (;;) </font><font color="#000000">=&gt; boucle infinie </font></p>
+    <p><font color="#FF0000">continue</font> // interdit l'ex�cution <br>
+    <font color="#FF0000">break</font> // sort de la boucle</p>
+    <p><font color="#FF0000">for (</font><font color="#008000">I=0;I&lt;10;I++</font> <font
+    color="#FF0000">)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if (</font> <font color="#008000">I= =2</font>)
+    // saute l'inst. si I=2 <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <font color="#FF0000">continue;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if </font><font color="#008000">(I==5</font>)//
+    sort de la boucle <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <font color="#FF0000">break;</font><br>
+    <font color="#FF0000">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font><font
+    color="#008000">fonction_1();</font><br>
+    <font color="#FF0000">}</font></td>
+    <td width="339"><font color="#FF0000">Switch (variable_enti�re) {<br>
+    &nbsp;&nbsp;&nbsp; case 1':
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </font><font color="#000000">// si variable==1</font><font color="#FF0000"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; instruction_1 ;<br>
+    </font><font color="#008000">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font><font
+    color="#FF0000">break;</font><p><font color="#FF0000">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; case
+    2:</font>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // si variable==2<br>
+    <font color="#FF0000">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font><font
+    color="#008000">instruction_2;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font><font color="#FF0000">break;</font></p>
+    <p><font color="#FF0000">&nbsp;&nbsp;&nbsp;&nbsp; default:</font>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // si pas trouv�<br>
+    <font color="#FF0000">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font><font
+    color="#008000">instruction_2;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font><font color="#FF0000">break;</font></p>
+    <p><span class="code">}</span></p>
+    <p>// suite du programme</td>
+    <td width="215"><font color="#FF0000">while (</font><font color="#008000">test == false</font>
+    <font color="#FF0000">)&nbsp;&nbsp; {</font><br>
+    <font color="#FF0000">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font><font
+    color="#008000">instruction_1</font><font color="#FF0000"> ;<br>
+    }</font><p>// <font color="#FF0000">while</font> (1) =&gt; boucle infine</p>
+    <p>&nbsp;</p>
+    <p>ou </p>
+    <p><span class="code">do </span><font color="#FF0000">{</font>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br>
+    <font color="#FF0000">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font><font color="#008000">instruction_1
+    ;</font><br>
+    <font color="#FF0000">}<br>
+    while (I &lt; 10); </font></p>
+    <p>&nbsp;</td>
+  </tr>
+  <tr>
+    <td width="183" align="center">&nbsp;</td>
+    <td width="339" align="center"><a href="I_variable_t.html#boucle">exemple</a></td>
+    <td width="339" align="center"><a href="I_boucles3.htm">exemple</a></td>
+    <td width="215" align="center"><a href="I_boucles.htm">exemples</a> (1 ou 
+	<a
+    href="I_boucles2.htm">2</a>)</td>
+  </tr>
+</table>
+
+<p><b>l'instruction <font color="#FF0000">return</font> </b>permet de renvoyer une valeur
+depuis une fonction</p>
+
+<blockquote>
+  <p>....</p>
+  <p><font color="#FF0000"><b>function</b></font><font color="#008000"> circonference
+  (rayon)</font>&nbsp; <font color="#FF0000">{</font>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // fonction appell�e <br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <font color="#008000">rayon *= 6,28 ;</font><br>
+  <font color="#008000">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  </font><font color="#FF0000"><b>return</b></font><font color="#008000"> rayon//</font> <i>rayon
+  contient la valeur de la circonf�rence</i><br>
+  <font color="#FF0000">}</font></p>
+  <p>....// dans une autre fonction<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <font color="#008000">X = 17,5;<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  circonference</font> (X); // appel<font color="#000000"> la fonction circonf�rence et
+  passe la valeur de X comme rayon</font></p>
+  <p>&nbsp;</p>
+  <b><div align="center"><center><table border="0" width="100%">
+    <tr>
+      <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+      alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+      <td width="73%"><p align="center">&nbsp;</p>
+      <hr>
+      </td>
+      <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+      alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+    </tr>
+  </table>
+  </center></div></b>
+</blockquote>
+
+<h4 ALIGN="left">Les <a name="objets">objets</a> :</h4>
+
+<blockquote>
+  <p>Java est un langage orient� objet ( instructions � points) qui comprend une
+  importante biblioth�que de &quot;classes&quot; (sous-programmes) qui permet d'avoir
+  relativement peu d'instruction � conna�tre.</p>
+  <p>Chaque objet poss�de une ou plusieurs propri�t� (ou m�thode). Pour cr�er un objet,
+  il faut utiliser l'op�rateur<b> <font color="#FF0000">New</font>.</b></p>
+  <p>&nbsp;</p>
+</blockquote>
+
+<p><b>par exemple:</b> Une liste de personnes comprend autan d'objets &quot;personne&quot;
+qu'il y a d'employ�s:</p>
+
+<blockquote>
+  <table BORDER="1" CELLPADDING="1" WIDTH="100%">
+    <tr>
+      <td><b><font color="#FF0000">function</font> </b><font color="#008000">personne (nom,
+      prenom,AVS,salaire)&nbsp; </font><font color="#FF0000"><b>{</b> <blockquote>
+        <p><b>this.</b><font color="#008000">nom=nom <br>
+        <b>this.</b>prenom=nom <br>
+        <b>this.</b>AVS=AVS <br>
+        <b>this</b>.salaire=salaire </font></p>
+      </blockquote>
+      <p><b>}</b> </font></td>
+      <td><font color="#000000"><i>Cette fonction affecte 4 propri�t�s � un type d'objet
+      &quot;personne&quot;</i> </font></td>
+    </tr>
+  </table>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td><font color="#008000">secr�taire = </font><font color="#FF0000"><b>new</b></font> <font
+    color="#008000">personne (&quot;Anne&quot;,&quot;Pahud&quot;,153465,4230) </font></td>
+    <td><font color="#000000"><i>ceci cr�e un objet secr�taire du type personne et affecte
+    automatiquement les valeurs des propri�t�s.</i> </font></td>
+  </tr>
+</table>
+
+<p><font color="#008000">secr�taire</font><font color="#FF0000">.nom.value</font>//<i> <font
+color="#000000">renvoie la valeur &quot;anne&quot;.&nbsp;&nbsp; </font></i>voir un 
+<a
+href="I_Code1.htm">exemple</a></p>
+<b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><a name="Constructeurs">Constructeurs</a></h4>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="759">
+  <tr>
+    <td width="399">d�finition d'une classe avec ou sans passage de param�tres <p>(construction
+    d'un objet &quot;courant&quot; avec surcharge du constructeur)</td>
+    <td width="348"><p ALIGN="CENTER">commentaires : </td>
+  </tr>
+  <tr>
+    <td width="399"><span class="code">public class </span><span class="var">Courant </span><span
+    class="code">{<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; double </span><span class="var">var1</span><span
+    class="code">;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; double </span><span class="var">var2</span><span
+    class="code">;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; public </span><span class="var">Courant </span><span
+    class="code">() {</span><br>
+    <span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </span>attribution des valeurs par d�faut<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span class="code">}<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; public </span><span class="var">Courant</span><span
+    class="code">(</span>double<span class="code"> </span><span class="var">t</span><span
+    class="code">, </span>double<span class="var"> i</span><span class="code">)&nbsp; {</span><br>
+    <span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </span><span class="var"><b>var1</b> =<b> t</b></span><span class="code">;</span><br>
+    <span class="var"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    var2</b> = <b>i</b></span><span class="code">; <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; static public <b>double</b> </span><span class="var">CalculI</span><span
+    class="code">() {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    return </span><span class="var"><b>tension</b> / <b>impedance</b></span><span class="code">;
+    <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    } </span></td>
+    <td width="348">nom de la classe + marque le d�but de la classe<br>
+    <font color="#000000">d�clare une variable double : var1<br>
+    d�clare une variable double : var2<br>
+    d�fini une fonction sans param�tre : Courant()<br>
+    instruction d'affectation de valeurs par d�faut<br>
+    ferme la fonction Courant()</font> <br>
+    <font color="#000000">d�fini une fonction avec param�tre -double: Courant(t,i)<br>
+    initiale la valeur de la variable var1&nbsp; � la valeur de t<br>
+    <br>
+    ferme la fonction Courant(t,i)<br>
+    d�fini la fonction de calcul : CalculI()</font><br>
+    <font color="#000000">calcul la valeur � retourner<br>
+    ferme la fonction CalculI()</font> <br>
+    <font color="#000000">ferme la classe Courant</font> </td>
+  </tr>
+</table>
+
+<p>Le programme appellant serait :</p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="88%"><span class="code">import java.applet.Applet; <br>
+    import java.awt.*;<br>
+    import </span><span class="var"><b>Courant</b></span><span class="code">; </span><p><span
+    class="code">public class </span><span class="var">Pour_voir</span><span class="code">
+    extends java.applet.Applet<font COLOR="#AF0000"> </font></span><font color="#000000">// il
+    faut ce qu'il faut ..</font></p>
+    <blockquote>
+      <p><span class="code">{</span><br>
+      <font COLOR="#00AF00"><b>Courant</b> Circuit1</font><font COLOR="#AF0000"> </font><span
+      class="code">= new </span><b><font COLOR="#00AF00">Courant </font></b><span class="code">();
+      // </span><font COLOR="#000000">d�finit un objet Courant (sans param�tre) de la classe
+      Courant</font><br>
+      <font COLOR="#00AF00">double reponse1</font><span class="code">= </span><b><font
+      COLOR="#00AF00">Circuit1</font></b><font COLOR="#AF0000">.</font><b><font COLOR="#00AF00">CalculI</font></b><span
+      class="code">(); // </span><font COLOR="#000000">re�oit en retour la valeur 230/23 soit
+      reponse1 contient le double 10</font><br>
+      <font COLOR="#00AF00"><b>Courant</b> Circuit2</font><font COLOR="#AF0000"> </font><span
+      class="code">= new </span><font COLOR="#00AF00"><b>Courant </b></font><span class="code">(</span><font
+      COLOR="#00AF00">111</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">37</font><span
+      class="code">); // </span><font COLOR="#000000">d�finit un objet Courant (avec
+      param�tre) de la classe Courant</font><br>
+      <font COLOR="#00AF00">double reponse2</font><font COLOR="#AF0000"> </font><span
+      class="code">= </span><font COLOR="#00AF00"><b>Circuit2</b></font><font COLOR="#AF0000">.</font><b><font
+      COLOR="#00AF00">CalculI</font></b><span class="code">(); // </span><font COLOR="#000000">re�oit
+      en retour la valeur 111/37 soit reponse2 contient le double 3</font><br>
+      <span class="code">}</span></p>
+    </blockquote>
+    </td>
+    <td width="12%"><p align="right">voir un <a href="I_Code1.htm">exemple</a></td>
+  </tr>
+</table>
+</center></div><b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><font COLOR="#000000"><a NAME="VARG"></a><span class="gra"><a name="couleurF">couleur</a>
+de fond:</span><i></h4>
+</i></font><div align="center"><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="86%"><font COLOR="#000000">pour modifier la couleur de fond:</font><p><span
+    class="code">&nbsp;&nbsp; setBackground(Color.</span><span class="var">white</span><span
+    class="code">)</span></p>
+    <p><span class="code">pour placer une image :</span></p>
+    <p>&nbsp;&nbsp; <span class="code">Image</span><span class="var"> i</span><span
+    class="code">;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>image en fond</p>
+    <p><span class="var">&nbsp;&nbsp;&nbsp; i</span><span class="code"> =
+    getImage(getCodeBase(),&quot;</span><span class="var">cetteimage.gi</span><span
+    class="code">f&quot;);</span></p>
+    <p><span class="code">&nbsp;&nbsp;&nbsp; g.drawImage(</span><span class="var">i,0,0,this</span><span
+    class="code">);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    //</span> l'image � la taille r�elle</td>
+    <td width="14%"><p align="right">&nbsp;</p>
+    <p align="right"><a href="I_Fond1.htm">voir un exemple</a></td>
+  </tr>
+</table>
+</center></div><b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h3 align="left">Les <a name="VARA">variables</a> : </h3>
+
+<p align="left">Les variables seront d�clar�es diff�remment si elle sont employ�es
+dans une Applet ou un script. Le nom d'une variable doit toujours commencer par une lettre
+(toutefois il peut contenir des chiffres, des $ ou des _ dans la site de son nom, </p>
+
+<p align="left">ex. <span class="var">c_est_mon_nom_24</span><font COLOR="#00AF00"> </font>est
+juste ma<font COLOR="#000000">is pas</font><span class="var"> c'est mon nom</span>).</p>
+
+<p>Voici quelques types de variables :</p>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td>nombres </td>
+    <td>type </td>
+    <td>cod� </td>
+    <td>plage </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td ROWSPAN="2">entiers *</td>
+    <td><span class="code"><b>byte</b> </span></td>
+    <td>8 bits </td>
+    <td>de -128 � 127 </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><span class="code"><b>short</b> </span></td>
+    <td>16 bits </td>
+    <td>de -32768 � 32767 </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>entiers </td>
+    <td><span class="code"><b>int</b> </span></td>
+    <td>32 bits </td>
+    <td>de -2<sup>31</sup> � 2<sup>31</sup>-1 </td>
+    <td><span class="code"><b>int</b></span><span class="var"> nombre_hexa = 0x6AF2 </span></td>
+  </tr>
+  <tr>
+    <td>entiers </td>
+    <td><span class="code"><b>long</b> </span></td>
+    <td>64 bits </td>
+    <td>de -2<sup>63</sup> � 2<sup>63</sup>-1 </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>r�els </td>
+    <td><span class="code"><b>float</b> </span></td>
+    <td>simple pr�cision (32 bits) </td>
+    <td>de -1,40239846 . 10<sup>-45</sup> � 3,4......10<sup>38</sup> </td>
+    <td><span class="code"><b>float</b></span><span class="var"> f = 234,67</span><span
+    class="code"><b>f</b></span><span class="var">; </span></td>
+  </tr>
+  <tr>
+    <td>entiers </td>
+    <td><span class="code"><b>double</b> </span></td>
+    <td>double pr�cision (64 bits) </td>
+    <td>de -4,9... . 10<sup>-324</sup><p>� 1,7......10<sup>308</sup> </td>
+    <td><span class="code"><b>double</b></span><span class="var"> var=135.678</span><span
+    class="code"><b>d</b></span><span class="var">; </span></td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+    <td><span class="code"><b>bool�ens</b> </span></td>
+    <td>1 bit </td>
+    <td>true = 0, false &gt;0 </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>caract�re </td>
+    <td><span class="code"><b>char</b> </span></td>
+    <td>16 bits Unicode </td>
+    <td>un seul caract�re </td>
+    <td><span class="code"><b>char</b></span><span class="var"> var1='i'; </span></td>
+  </tr>
+  <tr>
+    <td>cha�ne de caract�res </td>
+    <td>objet<span class="code"> <b>String</b> </span></td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td><span class="code"><b>String</b></span><span class="var"> var2=&quot;oui&quot;; </span></td>
+  </tr>
+  <tr>
+    <td>tableau </td>
+    <td>type<span class="code"> </span>nom_va <span class="code"><b>[ ]</b> <br>
+    </span>type<span class="code"> </span>nom_va <span class="code"><b>[ ]</b> <strong>[ ]</strong></span></td>
+    <td>1 dimension <br>
+    2 dimensions</td>
+    <td>caract. ou nombre </td>
+    <td><b><span class="code">int</span></b><span class="var"> variable3 </span><span
+    class="code"><b>[ ]</b> </span><span class="var">; </span></td>
+  </tr>
+</table>
+
+<h5 ALIGN="left">exemples :</h5>
+
+<p ALIGN="left"><span class="code">int</span> <span class="var">ceci_contient_un_entier</span>;<span
+class="code"><br>
+String </span><span class="var">Ceci_est_ une_chaine</span><span class="code">;<br>
+</span><span class="var">ceci_contient_un_entier</span><span class="code"> = 123;<br>
+</span><span class="var">Ceci_est_ une_chaine</span><span class="code"> =
+Integer.toString(</span><span class="var">ceci_contient_un_entier</span><span class="code">,10);</span></p>
+
+<p ALIGN="left"><span class="code">int </span><span class="var">montableau</span><span
+class="code"> [ ] ; //</span>tableau d'une dimension contenant des valeurs
+&quot;enti�res&quot;<span class="code">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>&nbsp; (voir <a href="I_variable_t.html">exemples</a>)<span class="code"><br>
+String </span><span class="var">montableau</span><span class="code"> [ ] [ ]; </span><font
+size="2" color="#000000"><span class="var">//tableau � 2 dimensions contenant des valeurs
+&quot;cha�ne&quot;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+(voir </span></font><font size="2"><a href="I_variable_t.html#al�at">exemples</a></font><font
+size="2" color="#000000"><span class="var">)</span></font></p>
+
+<h4 align="left"><font COLOR="#000000" size="3"><a name="conversion">conversion</a> de
+type :</font><small> </small></h4>
+
+<p align="left"><span class="code"><strong>eval ()</strong>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // </span><font
+COLOR="#000000">conversion num�rique d'une cha�ne - </font><font COLOR="#00AF00">resultat
+= </font><font color="#FF0000"><b>eval</b> </font><font COLOR="#00AF00">(&quot;125.7&quot;)</font></p>
+
+<p align="left"><span class="code"><strong>parseInt()&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong>//
+</span><font COLOR="#000000">conversion en un entier d'une cha�ne en utilisant une base -
+</font><font COLOR="#00AF00">resultat_2 = </font><font color="#FF0000"><b>parseInt</b></font><font
+COLOR="#00AF00"> (&quot;125&quot;,8)</font></p>
+
+<p align="left"><span class="code"><strong>parseFloat()</strong>&nbsp;&nbsp;&nbsp; // </span><font
+COLOR="#000000">conversion en un r�el d'une cha�ne - </font><font COLOR="#00AF00">resultat_3
+= </font><font color="#FF0000"><b>parseFloat</b></font><font COLOR="#00AF00">
+(&quot;125.7&quot;)</font></p>
+
+<p align="left">exemple de convertion d'une cha�ne en un objet double : <br>
+<span class="var">objetDouble</span><font COLOR="#AF0000"> <font COLOR="#AF0000">=</font></font><font
+color="#FF0000"> <font>Double.valueOf(</font></font><font color="#00FF00">variable_cha�ne</font><font
+color="#FF0000">).doubleValue()</font>;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+(<a href="I_variable_t.html#double">exemple</a>)</p>
+
+<p align="left">exemple de convertion d'une cha�ne en un objet entier : <br>
+<span class="var">objetEntier</span><font COLOR="#AF0000"> <font COLOR="#AF0000">=</font></font><font
+color="#FF0000"> <font>Interger.parseInt(</font></font><font color="#00FF00">variabl_cha�ne</font><font
+color="#FF0000">,10)</font>;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+(<a href="I_Pass_parafra.htm">exemple</a>) // 10 exprime la base</p>
+
+<p align="left">exemple de convertion d'un entier en une cha�ne : <br>
+<span class="var">nouvelcha�ne</span><font COLOR="#AF0000"> <font COLOR="#AF0000">=</font></font><font
+color="#FF0000"> <font>Integer.toString(</font></font><font color="#00FF00">variable_int,10)</font>;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (<a href="I_Pass_parafra.htm">exemple</a>)//
+10 exprime la base</p>
+
+<p align="left">exemple de convertion d'un double en une cha�ne : <br>
+<span class="var">nouvelcha�ne</span><font COLOR="#AF0000"> <font COLOR="#AF0000">=</font></font><font
+color="#FF0000"> <font>Double.toString(</font></font><font color="#00FF00">variable_double</font><font
+color="#FF0000">)</font>;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (<a href="I_variable_t.html#al�at">exemple</a>)
+ou&nbsp; (<a href="I_variable_t.html#double">exemple</a>)</p>
+
+<p align="left"><b>Dur�e de vie :</b> la dur�e de vie d'une variable est celle de la
+partie de programme dans laquelle elle est d�clar�e :</p>
+
+<table BORDER="0" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td width="4">1) </td>
+    <td>si elle est d�clar�e dans une classe : elle contient la m�me valeur (si inchang�e
+    par le programme) durant toute l'utilisation de cette classe. </td>
+  </tr>
+  <tr>
+    <td>2) </td>
+    <td>si elle est d�clar�e dans une fonction : elle contient la m�me valeur (si
+    inchang�e par une instruction) durant toute l'utilisation de cette fonction. </td>
+  </tr>
+  <tr>
+    <td>3) </td>
+    <td>si elle est d�clar�e dans une boucle : elle contient la m�me valeur (si inchang�e
+    par une instruction) durant toute l'utilisation de cette boucle ( par exemple un compteur
+    n'a pas besoin d'�tre d�fini dans la fonction). </td>
+  </tr>
+  <tr>
+    <td>4) </td>
+    <td>si elle est d�clar�e dans une ligne d'instruction : elle contient la m�me valeur
+    (si inchang�e par l' instruction) durant toute l'utilisation de cette ligne ( dans ce
+    cas, il s'agit surtout d'une erreur de programmation). </td>
+  </tr>
+</table>
+</div>
+
+<p>Donc des variables diff�rentes de nom identique peuvent coexister sans probl�me dans
+une m�me classe ou une m�me fonction.</p>
+
+<p><b>D�clarations des variables: </b>pour d�clarer une variable, il faut indiquer son
+type avant son nom (il existe quelques exeptions, mais il reste plus clair de quand m�me
+les d�clarer par leur type)</p>
+
+<p>exemples:</p>
+
+<blockquote>
+  <p><span class="code">type </span><span class="var">nom_variable</span><span class="code">
+  = </span><span class="var">valeur</span><span class="code"><br>
+  long </span><span class="var">nombre_long_en_octal</span><span class="code"> = </span><span
+  class="var">0634</span><span class="code">;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; //<i> </span>nombre
+  entier exprim� en octal </i><span class="code"><br>
+  double </span><span class="var">Nombre64bits</span><span class="code"> = </span><span
+  class="var">34.6788</span><span class="code">; <br>
+  float </span><span class="var">nombre32bits</span><span class="code"> =</span><span
+  class="var">123.56</span><span class="code">f; //</span> <i>Si l'on ne repr�cise pas
+  qu'il est float il y aura une erreur car Java suppose que le nombre avec virgule est en
+  double</i><span class="code"><br>
+  for (int </span><span class="var">compteur</span><span class="code"> = </span><span
+  class="var">0</span><span class="code">; </span><span class="var">compteur</span><span
+  class="code"> &lt;</span><span class="var">10</span><span class="code">; </span><span
+  class="var">compteur</span><span class="code">++)<i>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; //</span> compteur n'existe
+  que dans cette boucle</i><span class="code"><br>
+  char </span><span class="var">caract</span><span class="code"> ;
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  //</span> <i>d�finit une variable contenant un caract�re sans affectation de valeur</i><span
+  class="code"><br>
+  char </span><span class="var">retour</span><span class="code"> =' </span><span class="var">\r</span><span
+  class="code">';
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  //</span> <i>d�finit une variable contenant un caract�re avec affectation d'un code</i><span
+  class="code"><br>
+  char </span><span class="var">tabulation</span><span class="code">&nbsp; =' \</span><span
+  class="var">u0009</span><span class="code">';
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  /</span>/<i>d�finit un caract�re Unicode (avec JDK 1.3)</i><span class="code"><br>
+  int </span><span class="var">valeur1</span><span class="code">,</span><span class="var">valeur2</span><span
+  class="code">; <br>
+  string </span><span class="var">Tableauchaine</span><span class="code"> [ ];
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  //</span> <i>tableau de cha�nes</i>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  (<a href="I_variable_t.html">exemples</a> des variables<span class="code">) tableau)<br>
+  double&nbsp; </span><span class="var">tableau1et2</span><span class="code"> [ ] [ ];
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  // </span><i>les [] peuvent �tre plac�s avant ou apr�s le nom de la variable
+  &nbsp;&nbsp;&nbsp;&nbsp; </i>(<a href="I_variable_t.html#boucle">exemples</a> variables � 2
+  dimensions )</p>
+  <p align="right"><i>voir les <a href="../Javads.htm#conversion">conversions de type</a>s</i></p>
+</blockquote>
+<b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<p>&nbsp;<b><i><font COLOR="#000000"></p>
+</font></i>
+
+<h4>Les textes :</b> </h4>
+
+<p>Dans les Applet les textes sont des dessins de lettres. Nous avons besoin de la
+m�thode<b> drawString()</b>:</p>
+
+<p ALIGN="CENTER"><span class="clas"><b>g</b>.drawString(&quot;texte&quot;ou string
+chaine,int X,int Y);</span></p>
+
+<p>exemple :</p>
+
+<blockquote>
+  <p><span class="code">import java.awt.*;</span></p>
+  <p><span class="code">public class </span><span class="var">VOIRTEXTE</span><span
+  class="code"> extends java.applet.Applet&nbsp; {<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  public void paint (Graphics </span><span class="var"><b>g</b></span><span class="code">)&nbsp;
+  {</span></p>
+  <blockquote>
+    <blockquote>
+      <p><span class="var"><b>g</b></span><span class="code">.drawString(&quot;</span><span
+      class="var">ouf, �a marche</span><span class="code">&quot;,</span><span class="var">10</span><span
+      class="code">,</span><span class="var">20</span><span class="code">); // </span>affiche le
+      &quot;texte&quot; � 10 du bord G et � 20 du haut<span class="code"><br>
+      }</span></p>
+    </blockquote>
+    <p><span class="code">}</span></p>
+  </blockquote>
+</blockquote>
+<b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><a NAME="FONT"></a>Gestion des <b>Fontes</b></h4>
+
+<p>constructeur (m�thode de la classe java.awt.Font) de l'objet Font:</p>
+
+<p><span class="clas">public <b>Font</b> (String nom, Font.style, int taille)</span></p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="86%"><font SIZE="2">note : style =&gt; .BOLD, .ITALIC, . PLAIN</font> <blockquote>
+      <p><i><span class="code">F<b>ont </b>police12 = <b>new Font </b>(&quot;</span><span
+      class="var">Helvetica</span><span class="code">&quot;, Font.</span><span class="var">BOLD</span><span
+      class="code">, </span><span class="var">36</span><span class="code">); //</span>
+      initialise une fonte appell� Police12</i></p>
+      <p><i><span class="code"><b>g.setFont </b>(</span><span class="var">police12</span><span
+      class="code">);</i> <i>// </span>affecte la fonte police12 � la m�thode drawString()</i></p>
+    </blockquote>
+    </td>
+    <td width="14%"><p align="right"><a href="I_exemple.html#police"><i>voir un exemple</i></a></td>
+  </tr>
+</table>
+</center></div>
+
+<blockquote>
+  <b><div align="center"><center><table border="0" width="100%">
+    <tr>
+      <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+      alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+      <td width="73%"><p align="center">&nbsp;</p>
+      <hr>
+      </td>
+      <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+      alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+    </tr>
+  </table>
+  </center></div></b>
+</blockquote>
+
+<h4><a NAME="COUL"></a>Gestion des <b>Couleurs d'affichage</b></h4>
+
+<p>constructeur (m�thode de la classe java.awt.Color) de l'objet Color</p>
+
+<p><span class="clas">public <b>Color</b> (int r, int g, int b) // </span>(valeur de 1 �
+256 pour le rouge, vert, bleu)</p>
+
+<p><span class="clas">public <b>Color</b> (float r, float g, float b) // </span>(valeur de
+0.0 � 1.0 pour le rouge, vert, bleu)</p>
+
+<p><span class="clas">public <b>Color</b> (int rgb)&nbsp; /<font color="#000000">/ le
+premier octet contient la valeur de la composante du bleu, le second le vert et le
+troisi�me le rouge</font></span></p>
+
+<p><span class="clas">public <b>Color</b> (sting nom_couleur) <font color="#000000">&nbsp;
+// par exemple : black, blue, cyan, darkGray, gray, lightGray, green, magenta, orange,
+pink, red, white, yellow</font></span></p>
+
+<p>exemples :</p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="88%"><blockquote>
+      <p><span class="code">import java.awt.*;<br>
+      import java.applet.*;<br>
+      public class </span><span class="var">choixcouleur</span><span class="code"> extends
+      Applet&nbsp;&nbsp;&nbsp; {</span></p>
+      <blockquote>
+        <p><span class="code">public void paint (Graphics </span><span class="var"><b>g</b></span><span
+        class="code">)&nbsp;&nbsp; {</span></p>
+        <blockquote>
+          <p><b><span class="var">g</span><span class="code">.</b>setFont (new Font<b> </b>(&quot;</span><span
+          class="var">Courier</span><span class="code">&quot;, Font.ITALIC, </span><span class="var">10</span><span
+          class="code">));</span><font COLOR="#00AF00"> </font>&nbsp;&nbsp;&nbsp;&nbsp; // choix de
+          la police<br>
+          <span class="var"><b>g</b></span><span class="code">.setColor (Color.blue);
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+          // </span>couleur d'affichage bleu<span class="code"><br>
+          </span><span class="var"><b>g</b></span><span class="code">.drawString(&quot;�a �crit en
+          bleu&quot;,</span><span class="var">20</span><span class="code">,</span><span class="var">50</span><span
+          class="code">);&nbsp; //</span> affiche le &quot;texte&quot; � 20 du bord G et � 50 du
+          haut<span class="code"><br>
+          </span><span class="var"><b>g</b></span><span class="code">.setColor (new Color(</span><span
+          class="var">0</span><span class="code">,</span><span class="var">0</span><span
+          class="code">,</span><span class="var">255</span><span class="code">);
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+          // </span>couleur d'affichage bleu<span class="code"><br>
+          </span><span class="var"><b>g</b></span><span class="code">.drawString(&quot;</span><span
+          class="var">�a �crit aussi en bleu</span><span class="code">&quot;,</span><span
+          class="var">20</span><span class="code">,</span><span class="var">50</span><span
+          class="code">); </span></p>
+        </blockquote>
+        <p><span class="code">}</span></p>
+      </blockquote>
+    </blockquote>
+    <blockquote>
+      <p><span class="code">}</span></p>
+    </blockquote>
+    </td>
+    <td width="12%"><p align="right"><a href="I_exemple.html#couleur"><i>voir un exemple</i></a></td>
+  </tr>
+</table>
+</center></div>
+
+<p><font SIZE="2" COLOR="#000000">note : cette commande est aussi valable pour des lignes</font></p>
+<b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><b><i><font COLOR="#000000"><a NAME="PARAM"></a></font></i>Passage de param�tres</b></h4>
+
+<p>&nbsp;</p>
+
+<p>Avec Java on peut passer des param�tres depuis la document HTML � l'Applet Java.</p>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td><p ALIGN="CENTER">document HTML </td>
+    <td><p ALIGN="CENTER">r�cup�ration sur l'Applet </td>
+  </tr>
+  <tr>
+    <td><span class="htm">&lt;APPLET CODE =&quot;nom.class&quot; WIDHT=&quot;100&quot;
+    HEIGHT=&quot;100&quot;&gt; </span><p><span class="htm">&lt;PARAM NAME=</span><span
+    class="var">nom1</span><span class="htm"> VALUE=&quot;</span><span class="var">bonjour</span><span
+    class="htm">&quot;&gt; </span></p>
+    <p><span class="htm">&lt;PARAM NAME=</span><span class="var">nom2</span><span class="htm">
+    VALUE=&quot;</span><span class="var">400</span><span class="htm">&quot;&gt;</span></p>
+    <p><font COLOR="#000000">navigateur incompatible</font></p>
+    <p><span class="htm">&lt;/APPLET&gt; </span></p>
+    <p><i><a href="I_exemple.html#param�tre">voir un exemple</a> simple ou complexe 
+	<a
+    href="I_Pass_parafra.htm">( avec nombres)</a></i></td>
+    <td><span class="code">String </span><span class="var">param1</span><span class="code">; </span><p><span
+    class="code">int </span><span class="var">param2</span><span class="code">; </span></p>
+    <p><span class="code">public void init()</span></p>
+    <p><span class="code">{</span></p>
+    <blockquote>
+      <p><span class="code">param1 = getParameter(&quot;</span><strong><span class="var">nom1</span></strong><span
+      class="code">&quot;); </span></p>
+      <p><span class="code">param2 = getParameter(&quot;</span><strong><span class="var">nom2</span></strong><span
+      class="code">&quot;); // </span>cha�ne de caract�res</p>
+    </blockquote>
+    <p><span class="code">} </span></td>
+  </tr>
+</table>
+<i>
+
+<p>note: il est possible de mettre les param dans le m�me tag que celui qui appelle
+l'Applet.</i> </p>
+<b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><b><i><font COLOR="#000000"><a NAME="COMMENT"></a></font></i>Les commentaires :</b></h4>
+
+<p>Il est possible et m�me indispensable de documenter les classes que vous cr�ez. Pour
+cela il y a plusieurs mani�res diff�rentes: 
+
+<ul>
+  <li><font COLOR="#00AF00">instruction </font><font COLOR="#AF0000">//</font> <i>commentaire
+    sur une ligne</i> </li>
+</ul>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td><ul>
+      <li><font COLOR="#AF0000">/* </font><i>commentaire sur</i> <br>
+        <i>plusieurs lignes </i><font COLOR="#AF0000">*/</font> </li>
+    </ul>
+    </td>
+    <td><ul>
+      <li><font COLOR="#00AF00">d�but de l'instruction</font><font COLOR="#AF0000">/* </font><i>commentaire
+        </i><font COLOR="#AF0000">*/ </font><font COLOR="#00AF00">fin de l'instruction</font> </li>
+    </ul>
+    </td>
+  </tr>
+</table>
+<b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h3>Les graphiques</h3>
+
+<h4><a NAME="LIGN"></a>tra�age d'une ligne :</h4>
+
+<p>m�thodes de la classe java.awt.Graphics<font COLOR="#AF0000"> :</font><span
+class="clas"> Public absttract void <b>drawLine</b> (int x1, int y1, int x2, int y2)</span></p>
+
+<p>exemples d'instuctions dans une fonction :</p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="88%"><blockquote>
+      <p><span class="code">public void paint (Graphics g)&nbsp; {<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; int </span><span class="var">plus</span><span class="code">
+      = </span><span class="var">2</span><span class="code">;</span><br>
+      <span class="var">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; g</span><span class="code">.setColor
+      (Color.</span><span class="var">red</span><span class="code">);</span><font
+      COLOR="#00AF00"> </font>// couleur d'affichage rouge<br>
+      <span class="var"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; g</b>.</span><span class="code">drawLine(10,10,</span><span
+      class="var">10+plus,10+plus</span><font COLOR="#AF0000">); </font><font color="#000000">//trace
+      une ligne du point (10 de G et 10 du H) au point (12,12)<br>
+      <span class="code">}</span></font></p>
+    </blockquote>
+    </td>
+    <td width="12%"><p align="right"><a href="I_exemple.html#traits"><i>voir un exemple</i></a></td>
+  </tr>
+</table>
+</center></div><b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><a name="polylin">tra�age</a> d'une suite de ligne:</h4>
+
+<p>m�thode de la classe java.awt.Graphics</p>
+
+<p><span class="clas">public absttract void <strong>drawPolyline</strong> (int xpoints[],
+int ypoints[], int nombre_de_point)</span></p>
+
+<p><font SIZE="2">note : mettre d'abord les coordonn�e (x,y) dans des tableaux</font></p>
+
+<blockquote>
+  <p><b><span class="var">g</span><span class="code">.drawPolyline </b>(</span><span
+  class="var">tableau_x</span><span class="code">, </span><span class="var">tableau_y,10</span><span
+  class="code">); <i>// </span>trace 10 traits qui ont chacun comme origine la fin du
+  pr�c�dent.</i></p>
+</blockquote>
+
+<p align="right"><a href="I_poly.htm">voir un exemple</a></p>
+
+<h4>tra�age d'un rectangle</h4>
+
+<p>m�thodes de la classe java.awt.Graphics<font COLOR="#AF0000"> : </font><font
+color="#0000FF">Public absttract void <b>drawRect</b> (int x1, int y1, int largeur, int
+hauteur)</font></p>
+
+<p>exemples d'instuctions dans une fonction :</p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="87%"><blockquote>
+      <p><span class="code">int </span><span class="var">base</span><span class="code"> = </span><span
+      class="var">10</span><span class="code">;</span><br>
+      <span class="var">g</span><span class="code">.setColor (Color.</span><span class="var">yellow</span><span
+      class="code">)</span><font COLOR="#00AF00">; </font>// couleur d'affichage jaune<br>
+      <span class="var"><b>g</b></span><span class="code">.drawRect(</span><span class="var">base,base,base*3,base*3</span><span
+      class="code">); </span><font COLOR="#000000">//trace un carr� de 20/20 dont le coin sup.
+      G est � (10,10)</font></p>
+    </blockquote>
+    </td>
+    <td width="13%"><p align="right"><a href="I_formes.htm">voir un exemple</a></td>
+  </tr>
+</table>
+</center></div>
+
+<h4><a NAME="RECTplein">tra�age d'un rectangle plein</a></h4>
+
+<p>m�thodes de la classe java.awt.Graphics<font COLOR="#AF0000"> : </font><font
+color="#0000FF">Public absttract void <b>fillRect</b> (int x1, int y1, int largeur, int
+hauteur)</font></p>
+
+<p>exemples d'instuctions dans une fonction :</p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="85%"><blockquote>
+      <p><span class="code">int </span><span class="var">base</span><span class="code"> = </span><span
+      class="var">10</span><span class="code">;</span><br>
+      <span class="var">g</span><span class="code">.setColor (Color.</span><span class="var">yellow</span><span
+      class="code">)</span><font COLOR="#00AF00">; </font>// couleur d'affichage jaune<br>
+      <span class="var"><b>g</b></span><span class="code">.fillRect(</span><span class="var">base,base,base*3,base*3</span><span
+      class="code">); </span><font COLOR="#000000">//trace un carr� de 20/20 dont le coin sup.
+      G est � (10,10)</font></p>
+    </blockquote>
+    </td>
+    <td width="15%"><p align="right"><a href="I_formes.htm">voir un exemple</a></td>
+  </tr>
+</table>
+</center></div>
+
+<h4><a NAME="RECTR"></a>tra�age d'un rectangle � coins arondis</h4>
+
+<p>m�thodes de la classe java.awt.Graphics<font COLOR="#AF0000"> </font></p>
+
+<p><span class="clas">Public absttract void <b>drawRoundRect</b> (int x1, int y1, int
+largeur, int hauteur, int diamelipshori, int diamelipseverti)</span></p>
+
+<p>exemple d'instuction dans une fonction :</p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="83%"><blockquote>
+      <p><span class="var"><b>g</b></span><span class="code">.drawRoundRect(</span><span
+      class="var">0,0,27,80,5,5</span><span class="code">); </span></p>
+    </blockquote>
+    </td>
+    <td width="17%"><p align="right"><a href="I_formes.htm">voir un exemple</a></td>
+  </tr>
+</table>
+</center></div>
+
+<h4><a name="RECTarronplein">tra�age d'un rectangle plein � coins arondis</a></h4>
+
+<p>m�thodes de la classe java.awt.Graphics<font COLOR="#AF0000"> </font></p>
+
+<p><span class="clas">Public absttract void <b>drawRoundRect</b> (int x1, int y1, int
+largeur, int hauteur, int diamelipshori, int diamelipseverti)</span></p>
+
+<p>exemple d'instuction dans une fonction :</p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="87%"><blockquote>
+      <p><span class="var">g</span><span class="code">.setColor (Color.</span><span class="var">blue</span><span
+      class="code">)</span><font COLOR="#00AF00">; </font>// couleur d'affichage bleu<br>
+      <span class="var">g</span><span class="code">.fillRoundRect(</span><span class="var">0,0,27,80,5,5</span><span
+      class="code">); </span></p>
+    </blockquote>
+    </td>
+    <td width="13%"><p align="right"><a href="I_formes.htm">voir un exemple</a></td>
+  </tr>
+</table>
+</center></div>
+
+<h4><a NAME="DRECTV">tra�age d'un rectangle en relief </a></h4>
+
+<p>m�thodes de la classe java.awt.Graphics<font COLOR="#AF0000"> </font></p>
+
+<p><span class="clas">Public absttract void <b>3DRect</b> (int x1, int y1, int largeur,
+int hauteur, boolean relev�)</span></p>
+
+<p>exemples d'instuctions dans une fonction :</p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="85%"><blockquote>
+      <p><span class="code">boolean </span><span class="var">presse</span><span class="code"> =
+      false; </span><br>
+      <span class="var"><b>g</b></span><span class="code">.draw3DRect(10,90,50,40, </span><span
+      class="var"><b>presse</b></span><span class="code">);/</span><font COLOR="#000000">/ trace
+      un bouton enfon��</font></p>
+    </blockquote>
+    </td>
+    <td width="15%"><p align="right"><a href="I_formes.htm">voir un exemple</a></td>
+  </tr>
+</table>
+</center></div>
+
+<h4><a NAME="DRECT"></a>tra�age d'un rectangle plein en relief </h4>
+
+<p>m�thodes de la classe java.awt.Graphics<font COLOR="#AF0000"> </font></p>
+
+<p><span class="clas">Public absttract void <b>fill3DRect</b> (int x1, int y1, int
+largeur, int hauteur, boolean relev�)</span></p>
+
+<p>exemples d'instuctions dans une fonction :</p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%"><blockquote>
+      <p><span class="var"><b>g</b></span><span class="code">.setColor (Color.</span><span
+      class="var">pink</span><span class="code">); /</span><font COLOR="#000000">/couleur de
+      remplissage</font><br>
+      <span class="var"><b>g</b>.</span><span class="code">fill3DRect(</span><span class="var">10,90,50,40,
+      <strong>true</strong></span><span class="code">); //</span><font COLOR="#000000"> trace un
+      bouton relev�</font></p>
+    </blockquote>
+    </td>
+    <td width="50%"><p align="right"><a href="I_formes.htm">voir un exemple</a></td>
+  </tr>
+</table>
+</center></div><b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><a name="Effac">Effacer une zone</a></h4>
+
+<p>m�thodes de la classe java.awt.Graphics<font COLOR="#AF0000"> </font></p>
+
+<p><span class="clas">Public absttract void <b>clearRect</b> (int x1, int y1, int largeur,
+int hauteur)</span></p>
+
+<p>exemples d'instuctions dans une fonction :</p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="87%"><blockquote>
+      <p align="left"><span class="var"><b>g</b>.</span><span class="code">clearRect(</span><span
+      class="var">10,90,50,40</span><span class="code">); //</span><font COLOR="#000000"> trace
+      un bouton relev�</font></p>
+    </blockquote>
+    </td>
+    <td width="13%"><p align="right"><a href="I_formes.htm">voir un exemple</a></td>
+  </tr>
+</table>
+</center></div>
+
+<h4><a name="Deplac">D�placer une zone</a></h4>
+
+<p>m�thodes de la classe java.awt.Graphics<font COLOR="#AF0000"> </font></p>
+
+<p><span class="clas">Public absttract void <b>copyArea</b> (int x1, int y1, int largeur,
+int hauteur, int nouveau_X, int nouveau_Y)</span></p>
+
+<p>exemples d'instuctions dans une fonction :</p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="85%"><blockquote>
+      <p><span class="var"><b>g</b>.</span><span class="code">copyArea(</span><span class="var">10,90,50,40,
+      100, 120</span><span class="code">); //</span><font COLOR="#000000"> trace un bouton
+      relev�</font></p>
+    </blockquote>
+    </td>
+    <td width="15%"><p align="right"><a href="I_formes.htm">voir un exemple</a></td>
+  </tr>
+</table>
+</center></div><b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><a NAME="COUR"></a>Tra�age de Polygone ou de courbe variable</h4>
+
+<p>m�thode de la classe java.awt.Graphics</p>
+
+<p><span class="clas">public absttract void <b>drawPolygon</b> (int xpoints[], int
+ypoints[], int nombre_de_point)</span></p>
+
+<p><font SIZE="2">note : mettre d'abord les coordonn�e (x,y) dans des tableaux</font></p>
+
+<blockquote>
+  <p><b><span class="var">g</span><span class="code">.drawPolygon </b>(</span><span
+  class="var">tableau_x</span><span class="code">, </span><span class="var">tableau_y,100</span><span
+  class="code">); <i>// </span>trace un trait qui relie les 100 points contenu dans les
+  tableaux X et Y et retour au 1er point...</i></p>
+</blockquote>
+
+<p><span class="clas">public void <b>drawPolygon</b> (Polygon objet_polygone)</span></p>
+
+<p align="right"><a href="I_poly.htm"><span class="clas">voir un exemple</span></a></p>
+
+<h4><a NAME="COUR"></a><a name="Polyplein">Tra�age</a> de Polygone plein</h4>
+
+<p>m�thode de la classe java.awt.Graphics</p>
+
+<p><span class="clas">public absttract void <strong>fillPolygon</strong> (int xpoints[],
+int ypoints[], int nombre_de_point)</span></p>
+
+<p><font SIZE="2">note : mettre d'abord les coordonn�e (x,y) dans des tableaux</font></p>
+
+<blockquote>
+  <p><b><span class="var">g</span><span class="code">.fillPolygon </b>(</span><span
+  class="var">tableau_x</span><span class="code">, </span><span class="var">tableau_y,10</span><span
+  class="code">); <i>// </span>trace un trait qui relie les 10 points contenu dans les
+  tableaux X et Y et retour au 1er point...</i></p>
+</blockquote>
+
+<p align="right"><a href="I_poly.htm">voir un exemple</a></p>
+<b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><a name="OVAL">tra�age</a> d'un arc</h4>
+
+<p>exemple d'instuction dans une fonction :</p>
+
+<p><span class="var"><b>g</b></span><span class="code">.drawArc (</span><span class="var">val_int_x,val_int_y,
+int_largeur, int_hauteur, int_debut_angle, int_angle_en_plus</span><span class="code">);/<font
+COLOR="#000000">/</span>angle en degr�</font></p>
+
+<h4>tra�age d'un arc de cercle plein</h4>
+
+<p>exemple d'instuction dans une fonction :</p>
+
+<p><span class="var">g</span><span class="code">.setColor(Color.</span><span class="var">magenta</span><span
+class="code">); </span><br>
+<span class="var"><b>g</b></span><span class="code">.fillArc (</span><span class="var">val_int_x</span><span
+class="code">,</span><span class="var">val_int_y</span><span class="code">, </span><span
+class="var">int_largeur</span><span class="code">, </span><span class="var">int_hauteur</span><span
+class="code">, </span><span class="var">int_debut_angle</span><span class="code">, </span><span
+class="var">int_angle_en_plus</span><span class="code">); //</span><font COLOR="#000000">angle
+en degr�</font></p>
+
+<h4>tra�age d'un oval</h4>
+
+<p>exemple d'instuction dans une fonction :</p>
+
+<p><span class="var"><b>g</b></span><span class="code">.drawOval (</span><span class="var">int_sup_GaucheX</span><span
+class="code">,</span><span class="var">int_sup_GaucheY</span><span class="code">, </span><span
+class="var">int_largeur</span><span class="code">, </span><span class="var">int_hauteur</span><span
+class="code">, ); //</span><font COLOR="#000000">trace l'oval dans le rectangle ainsi
+d�fini</font></p>
+
+<h4>tra�age d'un oval plein</h4>
+
+<p>exemple d'instuction dans une fonction :</p>
+
+<p><span class="var">g</span><span class="code">.setColor(Color.</span><span class="var">cyan</span><span
+class="code">); </span><br>
+<span class="var">g</span><span class="code">.fillOval (</span><span class="var">int_sup_GaucheX</span><span
+class="code">,</span><span class="var">int_sup_GaucheY</span><span class="code">, </span><span
+class="var">int_largeur</span><span class="code">, </span><span class="var">int_hauteur</span><span
+class="code">, ); //</span><font COLOR="#000000"> trace l'oval dans le rectangle ainsi
+d�fini</font></p>
+<b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div>
+
+<h4>rafra�chissement du gaphique</b></h4>
+
+<p>Pour faire op�ration, il faut faire un nouvel appel � la fonction <span class="code">paint()</span>
+avec un appel<span class="code"> repaint():</span></p>
+
+<h5>exemple:</h5>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%"><span class="code">import java.awt.*;<b> </b>//</span><font
+    COLOR="#000000"> contient les m�thodes graphiqes<br>
+    <span class="code">import java.applet.*;</span></font><p><span class="code">public class </span><span
+    class="var">affiche</span><span class="code"> extends Applet&nbsp;&nbsp;&nbsp; {</span></p>
+    <blockquote>
+      <p>fonctions et instructions</p>
+      <p><span class="code">public void XYZ() {</span><br>
+      &nbsp;&nbsp; <span class="code"></span>instructions<span class="code">...<br>
+      &nbsp;&nbsp; <strong>repaint();</strong><br>
+      }</span></p>
+      <p><span class="code">public void paint (graphics </span><span class="var">g</span><span
+      class="code">) {<br>
+      &nbsp;&nbsp; </span><span class="var">g</span><span class="code">. drawSting(</span><span
+      class="var">blut</span><span class="code">, </span><span class="var">nouvel_x</span><span
+      class="code">, </span><span class="var">nouvel_y</span><span class="code">); </span><br>
+      &nbsp;&nbsp; <span class="code"></span>instructions<span class="code">...<br>
+      }</span></p>
+    </blockquote>
+    <p><span class="code">&nbsp;}</span></td>
+    <td width="50%"><p align="right"><a href="I_souris.htm">&nbsp; voir un exemple</a></td>
+  </tr>
+</table>
+</center></div><b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4>Gestion de la <a name="souris">souris</a></h4>
+
+<h5>bouton de gauche de la<b> souris enfonc�</b></h5>
+
+<p>constructeur <font color="#AF0000">:</font><span class="clas"> public abstract void <b>mousePressed</b>
+(MouseEvent evt) </span><font COLOR="#000000">Interface : MouseListener</font></p>
+
+<h5><font COLOR="#000000">exemple :</font></h5>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="87%"><span class="code">import java.awt.*;<br>
+    import java.awt.event.*;&nbsp;&nbsp; /* </span>ou<br>
+    import java.awt.event.MouseListener; <br>
+    import java.awt.event.MouseEvent; <span class="code">*/</span><p><span class="code">Public
+    class </span><span class="var">testsouris</span><span class="code"> extends
+    java.applet.Applet implements MouseListener&nbsp;&nbsp;&nbsp; {</span></p>
+    <blockquote>
+      <p><font COLOR="#000000">initialisations et instructions</font></p>
+      <blockquote>
+        <p><span class="code">public void <b>mousePressed</b> (MouseEvent evt)// </span>activ�
+        par l'appui sur le bouton de la souris&nbsp;&nbsp;&nbsp; <font color="#AF0000">{</font><br>
+        <span class="var">&nbsp;&nbsp; AbscisseX</span><span class="code">=evt.getX();//</span><font
+        COLOR="#000000">m�morise le point x dans une variable AbscisseX</font><br>
+        <span class="var">&nbsp;&nbsp; OrdonneeY</span><span class="code">=evt.getY(); /</span><font
+        color="#AF0000">/</font><font COLOR="#000000">m�morise le point y dans une variable
+        OrdonneeY<br>
+        &nbsp;&nbsp; instructions...</font><br>
+        <span class="code">}</span></p>
+      </blockquote>
+      <p>suite... et fin<br>
+      <span class="code">}</span></p>
+    </blockquote>
+    </td>
+    <td width="13%"><p align="right"><a href="I_souris.htm">&nbsp; voir un exemple</a></td>
+  </tr>
+</table>
+</center></div>
+
+<h5><a NAME="SOUR2"></a>bouton de gauche de la<b> souris rel�ch�</b></h5>
+
+<p>constructeur <font color="#AF0000">: </font><span class="clas">public abstract void <b>mouseReleased</b>
+(MouseEvent evt)</span><font color="#0080FF"> </font><font COLOR="#000000">Interface :
+MouseListener</font></p>
+
+<h5><font COLOR="#000000">exemple :</font></h5>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="597"><span class="code">import java.awt.*;<br>
+    import java.awt.event.*;</span><p><span class="code">Public class </span><span class="var">testsouris</span><span
+    class="code"> extends java.applet.Applet implements MouseListener&nbsp;&nbsp;&nbsp; {</span></p>
+    <blockquote>
+      <p><font COLOR="#000000">initialisations et instructions</font></p>
+      <blockquote>
+        <p><span class="code">public void <b>mouseReleased</b> (MouseEvent evt)// </span>activ�
+        par le l�ch� du&nbsp; bouton de la souris&nbsp;&nbsp;&nbsp; <font color="#AF0000">{</font><br>
+        <span class="var">&nbsp;&nbsp; AbscisseX</span><span class="code">=evt.getX();//</span><font
+        COLOR="#000000">m�morise le point x dans une variable AbscisseX</font><br>
+        <span class="var">&nbsp;&nbsp; OrdonneeY</span><span class="code">=evt.getY(); /</span><font
+        color="#AF0000">/</font><font COLOR="#000000">m�morise le point y dans une variable
+        OrdonneeY<br>
+        &nbsp;&nbsp; instructions...</font><br>
+        <span class="code">}</span></p>
+      </blockquote>
+      <p>suite... et fin<br>
+      <span class="code">}</span></p>
+    </blockquote>
+    </td>
+    <td width="93"><p align="right"><a href="I_souris.htm">&nbsp; voir un exemple</a></td>
+  </tr>
+</table>
+</center></div>
+
+<h5><a NAME="SOUR3"></a>la <b>souris entre </b>dans la zone graphique </h5>
+
+<p>constructeur <font color="#AF0000">:</font><span class="clas"> public abstract void <b>mouseEntered</b>
+(MouseEvent evt) </span><font COLOR="#000000">Interface : MouseListener</font></p>
+
+<h5><font COLOR="#000000">exemple :</font></h5>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="87%"><span class="code">import java.awt.*;<br>
+    import java.awt.event.MouseListener; <br>
+    import java.awt.event.MouseEvent; </span><p><span class="code">Public class </span><span
+    class="var">testsouris</span><span class="code"> extends java.applet.Applet implements
+    MouseListener&nbsp;&nbsp;&nbsp; {</span></p>
+    <blockquote>
+      <p><font COLOR="#000000">initialisations et instructions</font></p>
+      <blockquote>
+        <p align="left"><span class="code">public void <b>mouseEntered</b> (MouseEvent evt)// </span>activ�
+        par l'entr�e de la souris dans la zone graphique&nbsp;&nbsp;&nbsp; <font COLOR="#000000"><br>
+        &nbsp;&nbsp; instructions...</font><br>
+        <span class="code">}</span></p>
+      </blockquote>
+      <p>suite... et fin<br>
+      <span class="code">}</span></p>
+    </blockquote>
+    </td>
+    <td width="13%"><p align="right"><a href="I_souris.htm">&nbsp; voir un exemp</a>le</td>
+  </tr>
+</table>
+</center></div>
+
+<p><font SIZE="2" COLOR="#000000">note: il est conseill� de la d�clarer pour
+impl�meneter compl�tement l'interface MouseListener, m�me si cette fonction n'a aucune
+instruction. [public void mouseEntered (MouseEvent evt) {}]</font> </p>
+
+<p>&nbsp;</p>
+
+<h5><a NAME="SOUR4"></a>la <b>souris sort </b>de la zone graphique </h5>
+
+<p>constructeur <font COLOR="#AF0000">: </font><span class="clas">public abstract void <b>mouseExited</b>
+(MouseEvent evt)</span><font COLOR="#AF0000"> </font><font COLOR="#000000">Interface :
+MouseListener</font></p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="85%">exemple :<p><span class="code">mport java.awt.*;<br>
+    import java.awt.event.*;</span></p>
+    <p><span class="code">Public class </span><span class="var">testsouris</span><span
+    class="code"> extends java.applet.Applet implements <strong>MouseListener</strong>&nbsp;&nbsp;&nbsp;
+    {</span></p>
+    <blockquote>
+      <p><font COLOR="#000000">initialisations et instructions</font></p>
+      <blockquote>
+        <p align="left"><span class="code">public void <b>mouseExited</b>(MouseEvent evt)// </span>activ�
+        par la sortie&nbsp; de la souris de la zone graphique&nbsp;&nbsp;&nbsp; <font
+        COLOR="#000000"><br>
+        &nbsp;&nbsp; instructions...</font><br>
+        <span class="code">}</span></p>
+      </blockquote>
+      <p>suite... et fin<br>
+      <span class="code">}</span></p>
+    </blockquote>
+    </td>
+    <td width="15%"><p align="right"><a href="I_souris.htm">&nbsp; voir un exemple</a></td>
+  </tr>
+</table>
+</center></div>
+
+<p><font SIZE="2" COLOR="#000000">note: il est conseill� de la d�clarer pour
+impl�menter compl�tement l'interface MouseListener, m�me si cette fonction n'a aucune
+instruction. [public void mouseEnxited (MouseEvent evt) {}]</font> </p>
+
+<h5><a NAME="SOUR5"></a>la <b>souris se d�place</b></h5>
+
+<p>constructeur <font COLOR="#AF0000">:</font><font color="#0080FF"> </font><span
+class="clas">public abstract void <b>mouseMoved</b> (MouseEvent evt) </span><font
+COLOR="#000000">Interface : MouseMotionListener</font></p>
+<div align="center"><center>
+
+<table border="0" width="761">
+  <tr>
+    <td width="668">exemple :<p><span class="code">import java.awt.*;<br>
+    import java.awt.event.*;</span></p>
+    <p><span class="code">Public class </span><span class="var">testsouris</span><span
+    class="code"> extends java.applet.Applet implements MouseListener&nbsp;&nbsp;&nbsp; {</span></p>
+    <blockquote>
+      <p><font COLOR="#000000">initialisations et instructions</font></p>
+      <blockquote>
+        <p align="left"><span class="code">public void <b>mouseMoved</b> (MouseEvent evt)// </span>activ�
+        par le d�placement&nbsp; de la souris (sans presser)<font COLOR="#000000"><br>
+        &nbsp;&nbsp; instructions...</font><br>
+        <span class="code">}</span></p>
+      </blockquote>
+      <p>suite... et fin<br>
+      <span class="code">}</span></p>
+    </blockquote>
+    </td>
+    <td width="85"><p align="right"><a href="I_souris.htm">&nbsp; voir un exemple</a></td>
+  </tr>
+</table>
+</center></div>
+
+<p><font SIZE="2" COLOR="#000000">note: il est conseill� de la d�clarer pour
+impl�menter compl�tement l'interface MouseMotionListener, m�me si cette fonction n'a
+aucune instruction<br>
+[ public void mouseMoved (MouseEvent evt) {}]</font></p>
+
+<blockquote>
+  <p>&nbsp;</p>
+</blockquote>
+
+<p><a NAME="SOUR6"></a>la <b>souris se d�place bouton enfonc�</b></p>
+
+<p>constructeur <font COLOR="#AF0000">: </font><span class="clas">public abstract void <b>mouseDragged</b>
+(MouseEvent evt)</span><font color="#0080FF"> </font><font COLOR="#000000">Interface :
+MouseMotionListener</font></p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="87%"><h5>exemple :</h5>
+    <p><span class="code">import java.awt.*;<br>
+    import java.awt.event.*;</span></p>
+    <p><span class="code">Public class </span><span class="var">testsouris</span><span
+    class="code"> extends java.applet.Applet implements MouseListener&nbsp;&nbsp;&nbsp; {</span></p>
+    <blockquote>
+      <p><font COLOR="#000000">initialisations et instructions</font></p>
+      <blockquote>
+        <p align="left"><span class="code">public void <b>mouseDragged</b> (MouseEvent evt)
+        &nbsp;&nbsp; </span>&nbsp; {<span class="code"> // </span>activ� par le d�cplacement de
+        la souris bouton enfonc�<br>
+        <span class="var">abscisseX</span><span class="code"> [</span><span class="var">compteur</span><span
+        class="code">]= evt.getX();<br>
+        </span><span class="var">abscisseY</span><span class="code">[</span><span class="var">compteur</span><span
+        class="code">]= evt.getY();<br>
+        </span><span class="var">compteur</span><span class="code">++;</span><br>
+        <font COLOR="#000000">instructions...</font><br>
+        <span class="code">}</span></p>
+      </blockquote>
+      <p align="left">suite... et fin<br>
+      <span class="code">}</span></p>
+    </blockquote>
+    </td>
+    <td width="13%"></td>
+  </tr>
+</table>
+</center></div><b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><a NAME="LABE"></a>constructeurs ( classe java.awt.Label) de l'objet <b>Label</b></h4>
+
+<p><span class="clas">public <b>Label</b> ( )<br>
+public <b>Label</b> (String cha�ne _�_afficher)<br>
+public <b>Label</b> ( String cha�ne _�_afficher, int align)</span></p>
+
+<p><font SIZE="2">note : align =&gt; Label.LEFT, Label.CENTER, Label.Right</font></p>
+
+<h5>m�thode de la classe <b>Label</b> :</h5>
+
+<p><span class="var">Label</span><span class="code">.<b>setAlignment </b>()</span> -&gt;
+(int) d�finit la valeur de l'alignement : 0=LEFT, 1= CENTER, 2=RIGHT<br>
+<span class="var">Label</span><span class="code">.<b>getAlignment</b> ()</span> -&gt;
+(int) renvoie la valeur de l'alignement : 0=LEFT, 1= CENTER, 2=RIGHT<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple :</font><span class="code"> </span><span class="var">variable</span><span
+class="code"> = </span><span class="var">Texte1</span><span class="code">.<b>getAlignment();</b>
+</span><br>
+<span class="var">Label</span><span class="code">.<b>setText </b>()</span> -&gt; (String)
+d�finit le texte de l'�tiquette<br>
+<span class="var">Label</span><span class="code">.<b>getText</b> ()</span> -&gt; (String)
+renvoie le texte de l'�tiquette<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple :</font><span class="var"> Cha�ne$</span><span class="code">
+= </span><span class="var">Texte1</span><span class="code">.<b>getText(); </b>/ /</span><font
+COLOR="#000000">renvoi le texte contenu dans l'�tiquette 'Texte1'</font></p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%"><span class="code"><b>Label </b></span><span class="var">texte1</span><span
+    class="code"> = <b>new Label </b>(&quot;</span><span class="var">ceci est un texte �crit
+    sur une ligne</span><span class="code">&quot;);</span><p><span class="code">public void
+    init()&nbsp;&nbsp; {<br>
+    <b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; add</b> (</span><span
+    class="var">texte1</span><span class="code">);<br>
+    } </span></td>
+    <td width="50%"><p align="right">voir un <a href="I_liste.htm">exemple</a> d'utilisation
+    avec Choice<br>
+    voir <a href="I_textf.htm">exemple</a> d'utilisation avec&nbsp; TextField<br>
+    voir <a href="I_textf.htm#mise2">exemple</a> de positionnement</td>
+  </tr>
+</table>
+</center></div><b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><a NAME="CHAM"></a>constructeurs ( classe java.awt.TextField) de l'objet <b>TextField </b>(Champ
+texte)</h4>
+
+<blockquote>
+  <p><span class="clas">public <b>TextField</b> ()<br>
+  public <b>TextField</b> (int nombre_de caract�res)<br>
+  public <b>TextField</b> ( String cha�ne _�_afficher)<br>
+  public <b>TextField</b> (String cha�ne _�_afficher, int nombre_de caract�res,&nbsp; )</span></p>
+</blockquote>
+
+<h5>m�thodes de la classe <b>TextField</b> :</h5>
+
+<p><span class="var">TextField</span><span class="code">.<b>echoCharIsSet</b>();</span>
+-&gt; (boolean) true si le texte est cach� sinon false<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple : </font><span class="var">variable_booleen</span><span
+class="code"> = </span><span class="var">TextField</span><span class="code">.<b>echoCharIsSet</b>();
+</span><br>
+<span class="var">TextField</span><span class="code">.<b>getColumns</b>(); </span>-&gt;
+(int) renvoie le nombre de caract�re du champ<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple : </font><span class="var">variable_int</span><span
+class="code"> =</span><span class="var">TextField</span><span class="code">.<b>getColumns</b>();
+</span><br>
+<span class="var">TextField</span><span class="code">.<b>setColumns</b>(); </span>-&gt;
+(int) impose le nombre de caract�re du champ<br>
+<span class="var">TextField</span><span class="code">.<b>getMinimumSize </b>() </span>-&gt;
+(objet Dimension) renvoie la taille minimale pour le texte du champ<br>
+<span class="var">TextField</span><span class="code">.<b>getMinimumSize </b>(</span><span
+class="var">int</span><span class="code">) </span>-&gt; (objet Dimension) renvoie la
+taille minimale pour le le nombre de caract�res indiqu� du champ<br>
+<span class="var">TextField</span><span class="code">.<b>getPreferredSize </b>()</span>
+-&gt; (objet Dimension) renvoie la taille optimale pour le texte du champ<br>
+<span class="var">TextField</span><span class="code">.<b>getPreferredSize </b>(</span><span
+class="var">int</span><span class="code">)</span> <br>
+<span class="var">TextField</span><span class="code">.<b>getEchoChar </b>()</span> -&gt;
+(char) renvoie le caract�re de masquage<br>
+<span class="var">TextField</span><span class="code">.<b>setEchoChar </b>(</span><span
+class="var">char caract�re_de_masquage</span><span class="code">)</span> -&gt;
+(char)d�fini le caract�re de masquage<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple : </font><span class="var">TextField</span><span
+class="code">.<b>setEchoChar </b>('</span><span class="var">*</span><span class="code">');
+</span><br>
+<span class="var">TextField</span><font COLOR="#00AF88">.</font><span class="code"><b>paramString
+</b>()</span> -&gt; (String) renvoie le texte du champ<br>
+<span class="var">TextField</span><font COLOR="#00AF88">.</font><span class="code">.<b>getText()</b></span>
+-&gt; (String) renvoie le texte du champ<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple : </font><font color="#FF0000">if (</font><span class="var">TextField</span><span
+class="code">.<b>getText().equals</b>(&quot;</span><span class="var">blut</span><span
+class="code">&quot;)); </span><br>
+<span class="var">TextField</span><span class="code">.<b>setText </b>(</span><font
+COLOR="#00AF88">)</font> -&gt; (String) modifie le texte du champ</p>
+
+<p><span class="var">TextField</span><span class="code">.<b>addActionListener </b>(ActionListener)
+</span>-&gt; met en place la gestioin des �v�nements li�s � ce contr�le<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+exemple :&nbsp;&nbsp; <span class="var">TextField</span><span class="code">.<b>addActionListener
+</b>(this)<br>
+</span><span class="var">TextField</span><span class="code">.<b>removeItemListener </b>(ItemListener)
+</span>-&gt; suspend&nbsp; la gestioin des �v�nements li�s � ce contr�le</p>
+<div align="center"><center>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+  <tr>
+    <td width="73%"><h5><font COLOR="#000000">exemple :</font></h5>
+    <blockquote>
+      <p><span class="code"><b>TextField </b></span><span class="var">Champ1</span><span
+      class="code"> = <b>new TextField </b>(&quot;</span><span class="var">ceci est un texte
+      contenu dans un champ</span><span class="code">&quot;,</span><span class="var">10</span><span
+      class="code">);</span></p>
+      <p><span class="code">public void init()&nbsp; {<br>
+      <b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; add</b> (</span><span class="var">Champ1</span><span
+      class="code">);<br>
+      } </span></p>
+    </blockquote>
+    </td>
+    <td width="27%"><p align="right">voir <a href="I_textf.htm">exemples</a></td>
+  </tr>
+</table>
+</center></div><b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><a NAME="ZONE1"></a>constructeurs ( classe java.awt.TextFArea) de l'objet <b>TextArea </b>(Zone
+de texte)</h4>
+
+<p><span class="clas">public <b>TextArea</b> (int nombre_de_ligne, int nombre_de_colonnes)</span></p>
+
+<p><span class="clas">public <b>TextArea</b> ( String cha�ne _�_afficher)</span></p>
+
+<p><span class="clas">public <b>TextArea</b> (String cha�ne _�_afficher, int
+nombre_de_ligne, int nombre_de_colonnes)</span></p>
+
+<h5>m�thode de la classe <b>TextArea</b> :</h5>
+
+<p><span class="var">Zone1</span><span class="code">.<b>getRows </b>() </span>-&gt; (int)
+renvoie le nombre de ligne de la zone<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple : </font><span class="var">variable_enti�re</span><span
+class="code"> = </span><span class="var">Zone1</span><span class="code">.<b>getRows </b>();</span><br>
+<span class="var">Zone1</span><span class="code">.<b>getColumns </b>() </span>-&gt; (int)
+renvoie le nombre de colonnes de la zone<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple : </font><span class="var">variable_int</span><span
+class="code"> = </span><span class="var">Zone1</span><span class="code">.<b>getColumns</b>();
+</span><br>
+<span class="var">Zone1</span><span class="code">.<b>insert </b>(String cha�ne, int
+position)</span> -&gt; insert la 'cha�ne' dans la zone � 'position'<br>
+<span class="var">Zone1</span><span class="code">.<b>getMinimumSize </b>()</span> -&gt;
+(objet Dimension) renvoie la taille optimale pour le texte de la zone<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple : </font><span class="var">variable_String</span><span
+class="code"> = <b>Integger</b>.<b>toString</b>(</span><span class="var">Zone1</span><span
+class="code">.<b>getMinimumSize</b>().<b>height</b>,</span><span class="var">10</span><span
+class="code">); </span><br>
+<span class="var">Zone1</span><span class="code">.<b>getPreferredSize </b>() </span>-&gt;
+(objet Dimension) renvoie la taille optimale pour le texte du champ<br>
+<span class="var">Zone1</span><span class="code">.<b>paramString </b>() </span>-&gt;
+(String) renvoie la valeur de la zone text<br>
+<span class="var">Zone1</span><span class="code">.<b>getText </b>()</span> -&gt; (String)
+renvoie le texte du champ<br>
+<span class="var">Zone1</span><span class="code">.<b>replaceRange </b>(String cha�ne, int
+d�part, int fin) </span>-&gt; (String) modifie le texte du champ par 'cha�ne' de
+'d�but' � 'fin'</p>
+<div align="center"><center>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+  <tr>
+    <td width="76%"><h5><font COLOR="#000000">exemple : </font></h5>
+    <blockquote>
+      <p><span class="code"><b>TextArea </b></span><span class="var">Zone1</span><span
+      class="code"> = <b>new TextArea </b>(&quot;</span><span class="var">ceci est un texte
+      contenu dans Zone1</span><span class="code">&quot;, </span><span class="var">4</span><span
+      class="code">, </span><span class="var">30</span><span class="code"> );<br>
+      public void init()&nbsp; {<br>
+      <b>&nbsp;&nbsp;&nbsp; add</b> (</span><span class="var">Zone1</span><span class="code">);&nbsp;&nbsp;&nbsp;&nbsp;<br>
+      } </span></p>
+    </blockquote>
+    </td>
+    <td width="24%"><p align="right">voir <a href="I_textA.htm">exemple</a></td>
+  </tr>
+</table>
+</center></div><b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><a NAME="ZONE1"></a><a name="CASE">constructeurs</a> ( classe java.awt.Checkbox) de
+l'objet <b>Checkbox </b>(Case � cocher)</h4>
+
+<p><span class="clas">public <b>Checkbox</b> ()<br>
+public <b>Checkbox</b> (String texte _�_afficher, Checkboxgroup nom_du_groupe, Boolean
+etat)<br>
+public <b>Checkbox</b> (String texte _�_afficher,, Boolean etat, Checkboxgroup
+nom_du_groupe)<br>
+public <b>Checkbox</b> ( String texte _�_afficher)<br>
+public <b>Checkbox</b> ( String texte _�_afficher, Boolean �tat)</span></p>
+
+<p><font SIZE="2">note : �tat =&gt;true = coch�, false = d�coch�</font></p>
+
+<p>&nbsp;</p>
+
+<h5>m�thodes de la classe <b>Checkbox</b> :</h5>
+
+<p><span class="var">variante</span><span class="code">.<b>setLabel </b>(String
+�tiquette) </span>-&gt; (String) d�fini l'�tiquette de la case � cocher<br>
+<span class="var">variante</span><span class="code">.<b>getLabel </b>()</span> -&gt;
+(String) renvoie l'�tiquette de la case � cocher<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple : </font><span class="var">variable_Cha�ne</span><span
+class="code"> = </span><span class="var">variante</span><span class="code">.<b>getLabel ()</b>;
+</span><font COLOR="#000000">// retourne '1er texte � choix'</font><br>
+<span class="var">variante</span><span class="code">.<b>getSelected Object </b>()</span>
+-&gt; (String) impose le texte s�lectionn�<br>
+<span class="var">variante</span><span class="code">.<b>setSelected Object </b>()</span>
+-&gt; (String) donne le texte s�lectionn�<br>
+<span class="var">variante</span><span class="code">.<b>setState </b>(boolean �tat) </span>-&gt;
+(boolean) d�fini l'�tat true (coch�) ou false (d�coch�)<br>
+<span class="var">variante</span><span class="code">.<b>getState </b>()</span> -&gt;
+(boolean) renvoie l'�tat true (coch�) ou false (d�coch�) <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple : </font><span class="var">variable_boolean</span><span
+class="code"> = </span><span class="var">variante</span><span class="code">.<b>getState</b>();
+<br>
+</span><span class="var">variante</span><span class="code">.<b>addItemListener </b>(ItemListener)
+</span>-&gt; met en place la gestioin des �v�nements li�s � ce contr�le<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+exemple :&nbsp;&nbsp; .<span class="var">variante</span><span class="code">.<b>addItemListener
+</b>(this)</span><br>
+<span class="var">variante</span><span class="code">.<b>removeItemListener </b>(ItemListener)
+</span>-&gt; suspend&nbsp; la gestioin des �v�nements li�s � ce contr�le<br>
+<span class="var">variante</span><span class="code">.<b>processEvent </b>(AWTEvent) </span>-&gt;
+reroute un �v�nement<br>
+<span class="var">variante</span><span class="code">.<b>processItemEvent </b>(ItemEvent) </span>-&gt;
+reroute un �v�nement<br>
+<span class="var">variante</span><span class="code">.<b>setCheckboxGroup </b>(CheckboxGroupe)
+</span>-&gt; impose l'appartenance � un&nbsp; groupe <br>
+<span class="var">variante</span><span class="code">.<b>getCheckboxGroup </b>(CheckboxGroupe)
+</span>-&gt; donne&nbsp; l'appartenance � un&nbsp; groupe </p>
+
+<h5>�v�nements cases � cocher </h5>
+<div align="center"><center>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+  <tr>
+    <td width="85%"><font COLOR="#000000">exemple : </font><p><span class="code">import
+    java.applet.Applet;<br>
+    import java.awt.*;<br>
+    import java.awt.event.*;<br>
+    public class </span><span class="var">reblut</span><span class="code"> extends Applet
+    implements ItemListener&nbsp;&nbsp;&nbsp; {</span></p>
+    <blockquote>
+      <p><span class="code">Label </span><span class="var">texte1</span><span class="code"> =
+      new Label (&quot;</span><span class="var">voulez-vous ce bouton</span><span class="code">&quot;);<br>
+      Label </span><span class="var">texte2</span><span class="code"> = new Label (&quot;</span><span
+      class="var">ou peut-�tre cbouton</span><span class="code">&quot;);<br>
+      Checkbox </span><span class="var">variante1</span><span class="code"> = new Checkbox
+      (&quot;</span><span class="var">1er texte � choix</span><span class="code">&quot;);<br>
+      Checkbox </span><span class="var">variante2</span><span class="code"> = new Checkbox
+      (&quot;</span><span class="var">2�me texte � choix</span><span class="code">&quot;);<br>
+      public void init()&nbsp;&nbsp; {</span></p>
+      <blockquote>
+        <p><span class="code">add (</span><span class="var">texte1</span><span class="code">); <br>
+        add (</span><span class="var">variante1</span><span class="code">); <br>
+        add(</span><span class="var">texte2</span><span class="code">); <br>
+        add (</span><span class="var">variante2</span><span class="code">); <br>
+        </span><span class="var">variante1</span><span class="code">.addItemListener(this); &nbsp;
+        //</span>cette m�thode capture les �v�nements de la case<span class="code"> </span>�
+        cocher<span class="code"><br>
+        </span><span class="var">variante2</span><span class="code">.addItemListener(this); </span></p>
+      </blockquote>
+      <p><span class="code">}<br>
+      public void itemStateChanged(ItemEvent </span><span class="var">e</span><span class="code">)
+      &nbsp; {&nbsp; // </span>activ�e � chaque changement d'une case � cocher</p>
+      <blockquote>
+        <p>traitement<span class="code">;} </span></p>
+      </blockquote>
+    </blockquote>
+    <p>suite et fin <span class="code"><br>
+    }</span></td>
+    <td width="15%"><p align="right">voir <a href="I_Checkbox.htm">exemples</a></td>
+  </tr>
+</table>
+</center></div><b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><a NAME="BOUT"></a>constructeurs ( classe java.awt.CheckboxGroup) de l'objet <b>CheckboxGroup
+</b>(Case � cocher)</h4>
+
+<p><span class="clas">public <b>CheckboxGroup</b> ()</span></p>
+
+<h5>m�thodes de la classe <b>Checkbox</b> :</h5>
+
+<p><font color="#00AF00">groupe1</font><span class="code">.<b>getCurrent </b>() </span>-&gt;
+donne la case coch�e<br>
+<font color="#00AF00">groupe1</font><span class="code">.<b>setCurrent </b>(Checkbox nom) </span>-&gt;
+impose la case coch�e<br>
+<font color="#00AF00">groupe1</font><span class="code">.<b>setSelectedCheckbox </b>(Checkbox
+nom) </span>-&gt; (objet) s�lectionne un objet du groupe<br>
+<font color="#00AF00">groupe1</font><span class="code">.<b>getSelectedCheckbox </b>() -</span>&gt;
+(String) renvoie l'objet s�lectionn�<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple :</font><span class="code"> </span><span class="var">variable_Cha�ne</span><span
+class="code"> = </span><span class="var">groupe1</span><span class="code">.<b>getSelectedCheckbox</b>().<b>getLabel</b>()</span><font
+color="#00AF00"> </font><font COLOR="#000000">// retourne le texte s�lectionn� dans
+groupe1</font><br>
+<span class="code">String.<b>toString </b>() </span>-&gt; renvoie une cha�ne qui
+repr�sente les valeurs du groupe d'option. </p>
+
+<h5>exemple : �v�nements groupes de cases � cocher </h5>
+<div align="center"><center>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+  <tr>
+    <td width="81%"><span class="code">import java.applet.Applet;<br>
+    import java.awt.*;<br>
+    import java.awt.event.*;<br>
+    public class </span><span class="var">reblut</span><span class="code"> extends Applet
+    implements ItemListener&nbsp;&nbsp;&nbsp; {</span><blockquote>
+      <p><span class="code">Label </span><span class="var">texte1</span><span class="code"> =
+      new Label (&quot;</span><span class="var">voulez-vous cette case</span><span class="code">&quot;);<br>
+      Label </span><span class="var">texte2</span><span class="code"> = new Label (&quot;</span><span
+      class="var">ou peut-�tre celle-ci</span><span class="code">&quot;);<br>
+      CheckboxGroup </span><span class="var">groupe1</span><span class="code"> = new
+      CheckboxGroup (); <br>
+      Checkbox </span><span class="var">variante1</span><span class="code"> = new Checkbox
+      (&quot;</span><span class="var">1er texte � choix</span><span class="code">&quot;, </span><span
+      class="var">groupe1</span><span class="code">, false); <br>
+      Checkbox </span><span class="var">variante2</span><span class="code"> = new Checkbox
+      (&quot;</span><span class="var">2eme texte � choix</span><span class="code">&quot;, </span><span
+      class="var">groupe1</span><span class="code">, true); </span></p>
+      <p><span class="code">public void init()&nbsp;&nbsp; {</span></p>
+      <blockquote>
+        <p><span class="code">add (</span><span class="var">texte1</span><span class="code">); <br>
+        add (</span><span class="var">variante1</span><span class="code">); <br>
+        add(</span><span class="var">texte2</span><span class="code">); <br>
+        add (</span><span class="var">variante2</span><span class="code">); <br>
+        </span><span class="var">variante1</span><span class="code">.addItemListener(this);
+        &nbsp;&nbsp; //</span>cette m�thode capture les �v�nements de la case � cocher<span
+        class="code"><br>
+        </span><span class="var">variante2</span><span class="code">.addItemListener(this); </span></p>
+      </blockquote>
+      <p><span class="code">}<br>
+      public void itemStateChanged(ItemEvent </span><span class="var">evt</span><span
+      class="code">)&nbsp;&nbsp;&nbsp; {&nbsp;&nbsp; // </span>activ�e � chaque changement
+      d'une case � cocher<span class="code"><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>traitement<span
+      class="code">;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; } </span></p>
+    </blockquote>
+    <p>suite et fin<br>
+    <span class="code">}</span></td>
+    <td width="19%"><p align="right">voir <a href="I_Checkg.htm">exemples</a></td>
+  </tr>
+</table>
+</center></div><b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><a name="LISTD">constructeurs</a> ( classe java.awt.Choice) de l'objet <b>Choice </b>(Liste
+d�roulante)</h4>
+
+<p><span class="clas">public <b>Choice</b> ()<br>
+public <strong>Choice</strong> (String)</span></p>
+
+<h5>m�thode de la classe <b>Choice</b> :</h5>
+
+<p><span class="var">Choice</span><span class="code">.<b>addItem </b>(String)</span> -&gt;
+ajoute une entr�e dans la liste<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple : </font><span class="var">Liste1</span><span class="code">.addItem
+(&quot;</span><font COLOR="#00AF00">mon premier choix</font><span class="code">&quot;);</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+: </font><span class="var">Liste1</span><span class="code">.addItem (&quot;</span><font
+COLOR="#00AF00">mon second choix</font><span class="code">&quot;);</span><br>
+<span class="var">Choice</span><span class="code">.<b>getItemCount</b>()</span> -&gt;
+(int) renvoie le nombre d'entr�e de la liste<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple : </font><span class="var">variable_Enti�re</span><span
+class="code">=</span><font COLOR="#00AF00"> </font><span class="var">Liste1</span><span
+class="code">.CountItems();</span><br>
+<span class="var">Choice</span><span class="code">.<b>getItem </b>(int </span><span
+class="var">num�ro_de_ligne-1</span><span class="code">)</span> -&gt; (String) renvoie la
+cha�ne de la ligne (commance � 0)<br>
+<span class="var">Choice</span><span class="code">.<b>getSelectedItem </b>()</span> -&gt;
+(String) renvoie la cha�ne s�lectionn�e.<br>
+<span class="var">Choice</span><span class="code">.<b>getSelectedIndex </b>()</span> -&gt;
+(int) renvoie le num�ro de la ligne -1 s�lectionn�e.<br>
+<span class="var">Choice</span><span class="code">.<b>select </b>( int </span><span
+class="var">num�ro_de_ligne-1</span><span class="code"> ) </span>-&gt; S�lectionne la
+ligne +1<br>
+<span class="var">Choice</span><span class="code">.<b>select </b>(String </span><span
+class="var">cha�ne</span><span class="code">) </span>-&gt; S�lectionne la ligne&nbsp; .<br>
+<span class="var">Choice</span><span class="code">.<b>remove </b>( int </span><span
+class="var">num�ro_de_ligne-1</span><span class="code"> ) </span>-&gt; Supprime une ligne<br>
+<span class="var">Choice</span><span class="code">.<b>removeAll </b>( ) </span>-&gt;
+supprime tous le schoix<br>
+<span class="var">Choice</span><span class="code">.<b>insert </b>(String </span><span
+class="var">nouveau</span><span class="code">,&nbsp; int </span><span class="var">num�ro_de_ligne-1</span><span
+class="code"> ) </span>-&gt; insert&nbsp; la ligne +1 .<br>
+<span class="var">Choice</span><span class="code">.<b>addItemListener </b>(ItemListener) </span>-&gt;
+met en place la gestioin des �v�nements li�s � ce contr�le<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+exemple :&nbsp;&nbsp; .<span class="var">Choice</span><span class="code">.<b>addItemListener
+</b>(this)<br>
+</span><span class="var">Choice</span><span class="code">.<b>removeItemListener </b>(ItemListener)
+</span>-&gt; suspend&nbsp; la gestioin des �v�nements li�s � ce contr�le<br>
+<span class="var">Choice</span><span class="code">.<b>eventEnabled </b>(AWTEvent) </span>-&gt;
+(boolean) v�rifie&nbsp; l'activation d'un&nbsp; �v�nement<br>
+<span class="var">Choice</span><span class="code">.<b>processEvent </b>(AWTEvent) </span>-&gt;
+reroute un �v�nement<br>
+<span class="var">Choice</span><span class="code">.<b>processItemEvent </b>(ItemEvent) </span>-&gt;
+reroute un �v�nement<br>
+</p>
+
+<h5><a NAME="ECHOI"></a>�v�nement Liste d�roulante (Choice)</h5>
+<div align="center"><center>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+  <tr>
+    <td width="77%">&nbsp;<p><font COLOR="#000000">exemple : </font></p>
+    <p><span class="code">import java.applet.Applet;<br>
+    import java.awt.*;<br>
+    import java.awt.event.*;<br>
+    public class</span><font COLOR="#AF0000"> </font><span class="var">reblut</span><font
+    COLOR="#AF0000"> </font><span class="code">extends Applet implements ItemListener
+    &nbsp;&nbsp;&nbsp;&nbsp; {</span></p>
+    <blockquote>
+      <p><span class="code">Label</span><font COLOR="#00AF00"> </font><span class="var">texte1</span><span
+      class="code"> = new Label (&quot;</span><span class="var">voulez-vous cette ceci</span><span
+      class="code">&quot;);<br>
+      Choice </span><span class="var">choix</span><span class="code"> = new Choice ();<br>
+      public void init()&nbsp;&nbsp;&nbsp; {</span></p>
+      <blockquote>
+        <p><span class="code">add (</span><span class="var">texte1</span><span class="code">); <br>
+        add (</span><span class="var">choix</span><span class="code">); <br>
+        choix.addItem(&quot;</span><span class="var">choix 1</span><span class="code">&quot;);<br>
+        choix.addItem(&quot;</span><span class="var">choix 2</span><span class="code">&quot;);<br>
+        choix.addItemListener(this);
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        //</span><font COLOR="#000000">cette m�thode capture les �v�nements de la liste</font></p>
+      </blockquote>
+      <p><span class="code">}<br>
+      public void itemStateChanged(ItemEvent evt)&nbsp; {
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // </span><font COLOR="#000000">activ�e
+      � chaque changement de la liste</font></p>
+      <blockquote>
+        <p><span class="code">String </span><span class="var">choisi</span><span class="code"> =
+        evt.Item();<br>
+        </span><font COLOR="#000000">suite;</font></p>
+      </blockquote>
+      <p><span class="code">}</span><font COLOR="#AF0000"> </font><br>
+      <font COLOR="#000000">suite et fin</font></p>
+    </blockquote>
+    <p><span class="code">}</span></td>
+    <td width="23%"><p align="right"><a href="I_liste.htm">voir un exemple</a></td>
+  </tr>
+</table>
+</center></div><b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><a name="ZLIST">constructeurs</a> ( classe java.awt.List) de l'objet <b>Liste </b>(Liste
+d�roulante)</h4>
+
+<p><span class="clas">public <b>List</b> ()<br>
+public <b>List</b> (int nombre_de_ligne_visible)<br>
+public <b>List</b> (boolean selection_multiple)<br>
+public <b>List</b> (int nombre_de_ligne_visible, boolean selection_multiple)</span></p>
+
+<p><font SIZE="2" COLOR="#000000">note : boolean selection_multiple =&gt; true = plusieurs
+s�lections possible, false = une seule s�lection</font></p>
+
+<h5>m�thodes de la classe <b>List</b> :</h5>
+
+<p><span class="var">Liste1</span><span class="code">.<b>addItem </b>(String texte)</span>
+-&gt; ajoute une entr�e dans la liste<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple : </font><span class="var">Liste1</span><span class="code">.<b>addItem</b>
+(&quot;</span><span class="var">mon premier choix</span><span class="code">&quot;);</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#00AF00">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</font><span class="var">Liste1</span><span class="code">.<b>addItem</b> (&quot;</span><span
+class="var">mon second choix</span><span class="code">&quot;);</span><br>
+<span class="var">Liste1</span><span class="code">.<b>addItem </b>(String , int)</span>
+-&gt; ajoute une entr�e dans la liste � une ligne donn�e<br>
+<span class="var">Liste1</span><span class="code">.<b>CountItems </b>()</span> -&gt; (int)
+renvoie le nombre d'entr�e de la liste<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple : </font><span class="var">variable_Enti�re</span><span
+class="code"> =</span><span class="var">Liste1</span><span class="code">.<b>CountItems</b>();
+</span><br>
+<span class="var">Liste1</span><span class="code">.<b>allowsMultipleSelections </b>() </span>-&gt;
+(boolean) renvoie true si la s�lection multiple est possible<br>
+<span class="var">Liste1</span><span class="code">.<b>clear </b>()</span> -&gt;supprime
+les entr�es d�finies dans la zone de liste<br>
+<span class="var">Liste1</span><span class="code">.<b>delItem </b>(int position) </span>-&gt;
+supprime l'entr�e position num�ro 'position'<br>
+<span class="var">Liste1</span><span class="code">.<b>delItems </b>(int de, int �) </span>-&gt;
+supprime les entr�es de position num�ro 'de' � position num�ro '�'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+exemple :<span class="code"> </span><span class="var">Liste1</span><span class="code">.<b>delItems</b>(</span><span
+class="var">2,5</span><span class="code">); </span><br>
+<span class="var">Liste1</span><span class="code">.<b>getItem </b>(int position) </span>-&gt;
+(String) renvoie l'option de la ligne position<br>
+<span class="var">Liste1</span><span class="code">.<b>getItem </b>( ) </span>-&gt; &nbsp;
+(String []) renvoi un tableau String des options<br>
+<span class="var">Liste1</span><span class="code">.<b>getItemCount </b>() </span>-&gt;
+(int) renvoie le nombre d'option<br>
+<span class="var">Liste1</span><span class="code">.<b>deselect </b>(int position)</span>
+-&gt;d�s�lectionne l'entr�e � la position num�ro 'position'<br>
+<span class="var">Liste1</span><span class="code">.<b>getMinimumSize </b>() </span>-&gt;
+(dimension) propose une taille minimum<span class="var"><br>
+Liste1</span><span class="code">.<b>getMinimsSize </b>(int) </span>-&gt; (dimension) donne
+la taille minimum<br>
+<span class="var">Liste1</span><span class="code">.<b>getPreferredSize </b>() </span>-&gt;
+(dimension) propose une taille<br>
+<span class="var">Liste1</span><span class="code">.<b>getRows </b>()</span> -&gt; (int)
+renvoie le nombre d'entr�es de la liste<br>
+<span class="var">Liste1</span><span class="code">.<b>getSelectedIndexes </b>( )</span>
+-&gt; (int []) renvoie les valeur des positions des options s�lectionn�es<br>
+<span class="var">Liste1</span><span class="code">.<b>getSelectedIndex </b>( )</span>
+-&gt; (int) renvoie la valeur de la position de l'entr�e s�lectionn�e <br>
+<span class="var">Liste1</span><span class="code">.<b>getSelectedItem </b>( )</span> -&gt;
+(String) renvoie la cha�ne de l'entr�e s�lectionn�e<br>
+<span class="var">Liste1</span><span class="code">.<b>getSelectedItems </b>( )</span>
+-&gt; (String []) renvoie dans un tableau les cha�nes des entr�es s�lectionn�e<br>
+<span class="var">Liste1</span><span class="code">.<b>setMultipleSelections </b>(boolean
+multple ) </span>-&gt; autorise la s�lection multiple si 'multiple' vaut true<br>
+<span class="var">Liste1</span><span class="code">.<b>setMultipleMode </b>(boolean multple
+) </span>-&gt; autorise la s�lection multiple si 'multiple' vaut true<br>
+<span class="var">Liste1</span><span class="code">.<b>isMultipleMode </b>()</span> -&gt;
+(boolean) renvoie true si la selection multiple est possible<br>
+<span class="var">Liste1</span><span class="code">.<b>isIndexSelected </b>(int )</span>
+-&gt; (boolean) renvoie true si l'index est s�lectionn�<br>
+<span class="var">Liste1</span><span class="code">.<b>isSelected </b>(int position )</span>
+-&gt; (boolean) renvoie true si l'entr�e de la 'position' est s�lectionn�e<br>
+<span class="var">Liste1</span><span class="code">.<b>Select </b>(int position )</span>
+-&gt; s�lectionne l'entr�e 'position'<br>
+<span class="var">Liste1</span><span class="code">.<b>makeVisible </b>(int)</span> -&gt;
+rend visible cette option<br>
+<span class="var">Liste1</span><span class="code">.<b>remove </b>(int) </span>-&gt;
+supprime l'option d�sign�e<br>
+<span class="var">Liste1</span><span class="code">.<b>remove </b>(String) </span>-&gt;
+supprime l'option d�sign�e<br>
+<span class="var">Liste1</span><span class="code">.<b>removeAll </b>() </span>-&gt;
+supprime toutes les options de la liste<br>
+<span class="var">Liste1</span><span class="code">.<b>replaceItem </b>(String) </span>-&gt;
+remplace une otpion<br>
+<span class="var">Liste1</span><span class="code">.<b>addActionListener </b>(
+ActionListener ) </span>-&gt; prise en charge des �v�nements<br>
+<span class="var">Liste1</span><span class="code">.<b>removeActionListener </b>(ActionListener)
+</span>-&gt; annule la prise en charge des �v�nements<br>
+<span class="var">Liste1</span><span class="code">.<b>addItemListener </b>( ItemListener )
+</span>-&gt; prise en charge des �v�nements<br>
+<span class="var">Liste1</span><span class="code">.<b>removeItemListener </b>(ItemListener)
+</span>-&gt; annule la prise en charge des �v�nements<br>
+<span class="var">Liste1</span><span class="code">.<b>eventEnabled </b>(AWTEvent) </span>-&gt;
+contr�le l'activation d'un �v�nements<br>
+<span class="var">Liste1</span><span class="code">.<b>processActionEvent </b>(ActionEvent)
+</span>-&gt; reroute l'ActionEvent<br>
+<span class="var">Liste1</span><span class="code">.<b>processEvent </b>(Event) </span>-&gt;
+reroute l'Event<br>
+<span class="var">Liste1</span><span class="code">.<b>processItemEvent </b>(itemEvent) </span>-&gt;
+reroute l'ActionEvent<br>
+</p>
+
+<h4><a NAME="ELISTD"></a>exemple d'�v�nements Liste d�roulante</h4>
+<div align="center"><center>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+  <tr>
+    <td width="76%"><span class="code">import java.applet.Applet;<br>
+    import java.awt.*;<br>
+    import java.awt.event.*;</span><p><span class="code">public class </span><span class="var">reblut</span><span
+    class="code"> extends Applet implements <b>ActionListener&nbsp;&nbsp;&nbsp; </b>{</span></p>
+    <blockquote>
+      <p><span class="code">Label </span><span class="var">texte1</span><span class="code"> =
+      new Label (&quot;</span><span class="var">voulez-vous cette ceci</span><span class="code">&quot;);<br>
+      <strong>List </span><span class="var">Liste</span><span class="code"> = new List</strong>
+      (</span><span class="var">2,true</span><span class="code">); <br>
+      public void init()&nbsp;&nbsp; {</span></p>
+      <blockquote>
+        <p><span class="code">add (</span><span class="var">texte1</span><span class="code">); <br>
+        add (</span><span class="var">Liste</span><span class="code">); <br>
+        </span><span class="var">Liste</span><span class="code">.<strong>addItem</strong>(&quot;</span><span
+        class="var">choix 1</span><span class="code">&quot;);<br>
+        </span><span class="var">Liste</span><span class="code">.addItem(&quot;</span><span
+        class="var">choix 2</span><span class="code">&quot;);<br>
+        </span><span class="var">Liste</span><span class="code">.<strong>addActionListener</strong>(this);
+        <br>
+        </span></p>
+      </blockquote>
+      <p><span class="code">}<br>
+      public void actionPerformed(ActionEvent evt)&nbsp;&nbsp;&nbsp; { </span></p>
+      <blockquote>
+        <p><span class="code">String </span><span class="var">choisi</span><span class="code"> = </span><span
+        class="var">Liste</span><span class="code"><strong>.getSelectedItems();</strong> <br>
+        </span>suite<span class="code">;</span></p>
+      </blockquote>
+      <p><span class="code">}<br>
+      </span>suite et fin</p>
+    </blockquote>
+    <p><span class="code">}</span></td>
+    <td width="24%"><p align="right">voir <a href="I_liste2.htm">exemples</a></td>
+  </tr>
+</table>
+</center></div><b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<p><a NAME="BOUT"></a><a name="BOUTC">constructeurs</a> ( classe java.awt.Button) de
+l'objet <b>Button </b>(Bouton)</p>
+
+<p><span class="clas">public <b>Button()<br>
+</b>public <b>Button</b> (String Nom_de_l'�tiquette_dans_le_bouton)</span></p>
+
+<blockquote>
+  <p>&nbsp;</p>
+</blockquote>
+
+<p>m�thode de la classe <b>Button</b> :</p>
+
+<p><span class="var">Bouton</span><span class="code">.<b>setLabel </b>(</span><span
+class="var">String nom_de_l'�tiquette</span><span class="code">) </span>-&gt; (String)
+modifie la cha�ne dans le bouton<br>
+<span class="var">Bouton</span><span class="code">.<b>getLabel </b>()</span> -&gt;
+(String) renvoie la cha�ne du bouton<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#000000">exemple </font><span class="var">: variable_Cha�ne</span><font
+COLOR="#AF0000"> = </font><span class="var">groupe1</span><span class="code">.<b>getCurrent</b>().<b>getLabel</b>()</span><font
+COLOR="#00AF00"> </font><font COLOR="#000000">// retourne le texte s�lectionn� dans
+groupe1</font><br>
+<span class="var">Bouton</span><span class="code">.<b>toString </b>()</span> -&gt; renvoie
+une cha�ne qui repr�sente les valeurs du groupe d'option. <br>
+<span class="var">Bouton</span><span class="code">.<b>addActionListener </b>(ActionListener)</span>
+-&gt; active la gestion des �venements<br>
+<span class="var">Bouton</span><span class="code">.<b>removeActionListener </b>(ActionListener)</span>
+-&gt; supprime la gestion des �venements<br>
+<span class="var">Bouton</span><span class="code">.<b>eventEnabled </b>(AWTEvent)</span>
+-&gt; (boolean) indique si un �v�nement est permis<br>
+<span class="var">Bouton</span><span class="code">.<b>getActionCommand </b>()</span> -&gt;
+(String) renvoie une cha�ne qui repr�sente le nom de la commande. <br>
+<span class="var">Bouton</span><span class="code">.<b>setActionCommand </b>(String)</span>
+-&gt; (String) d�finit&nbsp; une cha�ne qui repr�sente le nom de la commande<br>
+<span class="var">Bouton</span><span class="code">.<b>processActionEvent </b>(ActionEvent)</span>
+-&gt; reroute un �venement<br>
+<span class="var">Bouton</span><span class="code">.<b>processEvent </b>(AWTEvent)</span>
+-&gt; reroute un �venement</p>
+
+<h4><a NAME="EBOUTC"></a>�v�nement bouton de commande </h4>
+
+<p><font COLOR="#000000">exemple : </font></p>
+<div align="center"><center>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+  <tr>
+    <td width="50%"><span class="code"><font COLOR="#ff0000">i</font>mport java.awt.*;<br>
+    import java.awt.event.*;<br>
+    public class </span><span class="var">Bouton </span><span class="code">extends Applet
+    implements <strong>ActionListener</strong>&nbsp;&nbsp; {</span><blockquote>
+      <p><span class="code">Button </span><span class="var">bouton1</span><span class="code"> =
+      new Button (&quot;</span><span class="var">texte1</span><span class="code">&quot;); <br>
+      Button </span><span class="var">bouton2</span><span class="code"> = new Button (&quot;</span><span
+      class="var">non</span><span class="code">&quot;); <br>
+      public void init()&nbsp; {</span></p>
+    </blockquote>
+    <blockquote>
+      <blockquote>
+        <p><span class="code">add (</span><span class="var">bouton1</span><span class="code">); <br>
+        add (</span><span class="var">bouton2</span><span class="code">);<br>
+        </span><span class="var">bouton1</span><span class="code">.addActionListener(this); </span><span
+        class="var">bouton1</span><span class="code">.setActionCommand(&quot;</span><span
+        class="var">texte1</span><span class="code">&quot;); </span><span class="var">bouton2</span><span
+        class="code">.addActionListener(this); </span><span class="var">bouton2</span><span
+        class="code">.setActionCommand(&quot;</span><span class="var">non</span><span class="code">&quot;);
+        </span></p>
+      </blockquote>
+      <p><span class="code">}<br>
+      public void <strong>actionPerformed(ActionEvent evt</strong>)&nbsp;&nbsp;&nbsp; { <br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if
+      (evt.getActionCommand().equals(&quot;</span><span class="var">texte1</span><span
+      class="code">&quot;))</span><br>
+      <span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      </span>//traitemen<span class="code">t<br>
+      }<br>
+      //</span> suite programme</p>
+    </blockquote>
+    <p><span class="code">}</span></td>
+    <td width="50%"><p align="right">voir <a href="I_boutons.htm">exemple</a>s</td>
+  </tr>
+</table>
+</center></div>
+
+<h3><a NAME="AINTRO"></a>Introduction aux applications dans des fen�tres:</h3>
+
+<p>Pour utiliser Java non pas dans le navigateur, mais dans une fen�tre qui resemble aux
+habituelles que l'on trouve dans les mondes Windows, Solaris ou m�me dans le paradis
+Macintosh, il faut utiliser une classe d�riv�e de la classe Frame (java.awt.frame).</p>
+
+<p>donc vous aurez les codes suivant � entrer :</p>
+
+<p><span class="code">import java.applet.Applet;<br>
+import java.awt.*;<br>
+import java.awt.event.*;<br>
+public class </span><span class="var">Fen11</span><span class="code"> <b>extends Frame
+implement WindowListener</b>&nbsp;&nbsp;&nbsp; {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // </span>constructeur<span class="code"> </span></p>
+
+<blockquote>
+  <p><span class="code">// </span>voir gestion de la fen�tre<span class="code"><br>
+  public static void main (String args[ ]) {
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  // </span>proc�dure principale </p>
+  <blockquote>
+    <p><span class="var">Fen11</span><span class="code"> Fenster=new </span><span class="var">Fen11</span><span
+    class="code">();
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>fen�tre sans titre - Untitled<span class="code"><br>
+    Fenster.show();
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>affiche l'objet fen�tre <span class="code"><br>
+    Fenster.addWindowListener(Fenster); <br>
+    ...</span></p>
+  </blockquote>
+  <p><span class="code">}</span></p>
+</blockquote>
+
+<p><span class="code">}</span></p>
+
+<h3><a NAME="GESTION"></a>Gestion de la fen�tre</h3>
+
+<p>&nbsp;</p>
+
+<p><span class="code">public class </span><span class="var">Fen11</span><span class="code">
+<b>extends Frame implements WindowListener</b>&nbsp;&nbsp;&nbsp; {&nbsp;&nbsp; // </span>constructeur<span
+class="code"> </span></p>
+
+<blockquote>
+  <p><span class="code">public </span><span class="var">Fen11</span><span class="code"> ()
+  &nbsp;&nbsp; {</span></p>
+  <blockquote>
+    <p><span class="code">setSize(</span><span class="var">240,300</span><span class="code">);</span></p>
+  </blockquote>
+  <p><span class="code">} <br>
+  public void windowClosing (WindowEvent event)&nbsp; {&nbsp;&nbsp;&nbsp; // </span>gestion
+  de l'�venement<b> case de fermeture</b></p>
+  <blockquote>
+    <p><span class="code">dispose();
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    //</span> ferme la fen�tre</p>
+  </blockquote>
+  <p><span class="code">}<br>
+  public void windowClosed (WindowEvent event) {<br>
+  }<br>
+  public void windowDeiconifield (WindowEvent event) {<br>
+  }<br>
+  public void windowActivated (WindowEvent event) {<br>
+  }<br>
+  public void windowDeactivated (WindowEvent event) {<br>
+  }<br>
+  public void windowOpoened (WindowEvent event) {<br>
+  }</span></p>
+</blockquote>
+
+<p><span class="code">}</span></p>
+
+<p>m�thode de la classe <b>Frame</b> :</p>
+
+<p><font COLOR="#00AF88">Frame.<b>dispose </b>()</font> -&gt; lib�re les resources
+utilis�e par l'oblet frame<br>
+<font COLOR="#00AF88">Frame.<b>getIconImage </b>()</font> -&gt; renvoie une image
+(l'ic�ne de l'application)<br>
+<font COLOR="#00AF88">Frame.<b>setIconImage </b>(Image image_icone)</font> -&gt; definit
+l'ic�ne de l'application<br>
+<font COLOR="#00AF88">Frame.<b>getTitle </b>()</font> -&gt; renvoie le titre (dans la
+barre de titre)<br>
+<font COLOR="#00AF88">Frame.<b>setTitle </b>()</font> -&gt; d�finit le titre (dans la
+barre de titre)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#00AF00">Fenster</font><font COLOR="#AF0000">.<b>setTitle</b> (&quot;</font><font
+COLOR="#00AF00">super blabla</font><font COLOR="#AF0000">&quot;);</font><br>
+<font COLOR="#00AF88">Frame.<b>isResizable </b>()</font> -&gt; renvoie true si la fen�tre
+peut �tre redimensionn�e<br>
+<font COLOR="#00AF88">Frame.<b>setResizable </b>(boolean redim)</font> -&gt;
+redimensionnable si redim=true<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font COLOR="#00AF00">Fenster</font><font COLOR="#AF0000">.<b>setResizable</b> (</font><font
+COLOR="#00AF00">false</font><font COLOR="#AF0000">);</font> <br>
+<font COLOR="#00AF88">Frame.<b>Component.setCursor </b>(Image image_curseur)</font> -&gt;
+definit l'apparence du curseur<br>
+<font COLOR="#00AF88">Frame.<b>setIconImage </b>(Image image_icone)</font> -&gt; definit
+l'ic�ne de l'application</p>
+<b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+
+<h4><a NAME="MENU"></a>ajouter des menus c'est facile ! </h4>
+
+<p>Ce sera plus simple avec un exemple.</p>
+
+<p><font COLOR="#AF0000">import java.awt.*;<br>
+import java.awt.event.*;<br>
+import java.awt.event.MouseListener;</font> <br>
+<font COLOR="#AF0000">import java.awt.event.MouseEvent;</font> <br>
+<font COLOR="#AF0000">import java.awt.event.ActionListener;</font> <br>
+<font COLOR="#AF0000">import java.awt.event.ActionEvent;</font> <br>
+<font COLOR="#AF0000">public class </font><font COLOR="#00AF00">Menu_Frame</font><font
+COLOR="#AF0000"> extends java.applet.Applet&nbsp;&nbsp;&nbsp;&nbsp; {</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">public </font><font COLOR="#00AF00">void init ()&nbsp; {</font></p>
+  <blockquote>
+    <p><font COLOR="#AF0000">Frame </font><font COLOR="#00AF00">fenster</font><font
+    COLOR="#AF0000"> = new </font><b><font COLOR="#00AF00">Menu_fenster</font></b><font
+    COLOR="#AF0000"> ();</font><br>
+    <font COLOR="#00AF00">fenster</font><font COLOR="#AF0000">.show();</font> <br>
+    <font COLOR="#AF0000">}</font></p>
+  </blockquote>
+</blockquote>
+
+<blockquote>
+  <p><font COLOR="#AF0000">}<br>
+  class </font><b><font COLOR="#00AF00">Menu_fenster</font></b><font COLOR="#AF0000">
+  extends Frame implements ActionListener, MouseListener, MouseMotionListener
+  &nbsp;&nbsp;&nbsp; {</font></p>
+</blockquote>
+
+<blockquote>
+  <blockquote>
+    <p><font COLOR="#AF0000">int </font><font COLOR="#00AF00">couleur</font><font
+    COLOR="#AF0000">;</font> <br>
+    <font COLOR="#AF0000">checkboxMenuItem </font><font COLOR="#00AF00">C1</font><font
+    COLOR="#AF0000">;/</font><font COLOR="#000000">/ 1�re comande du menu couleur</font><br>
+    <font COLOR="#AF0000">checkboxMenuItem </font><font COLOR="#00AF00">C2</font><font
+    COLOR="#AF0000">;</font> <br>
+    <font COLOR="#AF0000">public </font><b><font COLOR="#00AF00">Menu_fenster</font></b><font
+    COLOR="#AF0000"> ()&nbsp; {</font></p>
+  </blockquote>
+</blockquote>
+
+<blockquote>
+  <blockquote>
+    <blockquote>
+      <p><font COLOR="#AF0000">set Title(&quot;</font><font COLOR="#00AF00">titre de la fen�tre</font><font
+      COLOR="#AF0000">&quot;);<br>
+      MenuBar </font><font COLOR="#00AF00">barre1</font><font COLOR="#AF0000"> = new Menubar();<br>
+      Menu </font><font COLOR="#00AF00">menFich</font><font COLOR="#AF0000"> = new Menu
+      (&quot;&amp;</font><font COLOR="#00AF00">Fichier</font><font COLOR="#AF0000">&quot;); //</font><font
+      COLOR="#000000"> d�fini un titre de menu :Fichier</font><br>
+      <font COLOR="#AF0000">Menu </font><font COLOR="#00AF00">menCou</font><font COLOR="#AF0000">
+      = new Menu(&quot;&amp;</font><font COLOR="#00AF00">Couleur</font><font COLOR="#AF0000">&quot;);
+      // </font><font COLOR="#000000">d�fini un titre de menu : Couleur</font><br>
+      <font COLOR="#00AF00">barre1</font><font COLOR="#AF0000">.add (</font><font
+      COLOR="#00AF00">menFich</font><font COLOR="#AF0000">);
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      // </font><font COLOR="#000000">met le titre dans la barre</font><br>
+      <font COLOR="#00AF00">barre1</font><font COLOR="#AF0000">.add (</font><font
+      COLOR="#00AF00">menCou</font><font COLOR="#AF0000">);
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      //</font><font COLOR="#000000">met le titre dans la barre</font><br>
+      <font COLOR="#AF0000">MenuItem </font><font COLOR="#00AF00">F1</font><font COLOR="#AF0000">
+      = new MenuItem (&quot;&amp;</font><font COLOR="#00AF00">Quitter</font><font
+      COLOR="#AF0000">&quot;) //</font><font COLOR="#000000"> d�finit une commande </font><br>
+      <font COLOR="#00AF00">C1</font><font COLOR="#AF0000"> = new checkboxMenuItem (&quot;&amp;</font><font
+      COLOR="#00AF00">Noir</font><font COLOR="#AF0000">&quot;)
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; //</font><font COLOR="#000000"> d�finit une
+      commande </font><br>
+      <font COLOR="#00AF00">C2</font><font COLOR="#AF0000"> = new checkboxMenuItem (&quot;&amp;</font><font
+      COLOR="#00AF00">Rouge</font><font COLOR="#AF0000">&quot;)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; //</font><font
+      COLOR="#000000"> d�finit une commande </font><br>
+      <font COLOR="#00AF00">menFich</font><font COLOR="#AF0000">.add (</font><font
+      COLOR="#00AF00">F1</font><font COLOR="#AF0000">);
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      //</font><font COLOR="#000000"> met la commande dans le menu</font> <br>
+      <font COLOR="#00AF00">F1</font><font COLOR="#AF0000">.addActionListener (</font><font
+      COLOR="#00AF00">this</font><font COLOR="#AF0000">);</font> <br>
+      <font COLOR="#00AF00">F1</font><font COLOR="#AF0000">.setActionCommand (</font><font
+      COLOR="#00AF00">&quot;&amp;Quitter</font><font COLOR="#AF0000">);</font> <br>
+      <font COLOR="#00AF00">menFich</font><font COLOR="#AF0000">.add (</font><font
+      COLOR="#00AF00">C1</font><font COLOR="#AF0000">);
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      //</font><font COLOR="#000000"> met la commande dans le menu</font> <br>
+      <font COLOR="#00AF00">C1</font><font COLOR="#AF0000">.addActionListener (</font><font
+      COLOR="#00AF00">this</font><font COLOR="#AF0000">);</font> <br>
+      <font COLOR="#00AF00">C1</font><font COLOR="#AF0000">.setActionCommand (</font><font
+      COLOR="#00AF00">&quot;&amp;Noir</font><font COLOR="#AF0000">);</font> <br>
+      <font COLOR="#00AF00">menuCou</font><font COLOR="#AF0000">.add (</font><font
+      COLOR="#00AF00">C2</font><font COLOR="#AF0000">);
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      //</font><font COLOR="#000000"> met la commande dans le menu</font> <br>
+      <font COLOR="#00AF00">C2</font><font COLOR="#AF0000">.addActionListener (</font><font
+      COLOR="#00AF00">this</font><font COLOR="#AF0000">);</font> <br>
+      <font COLOR="#00AF00">C2</font><font COLOR="#AF0000">.setActionCommand (</font><font
+      COLOR="#00AF00">&quot;&amp;Rouge</font><font COLOR="#AF0000">);</font> <br>
+      <font COLOR="#AF0000">setMenuBar (</font><font COLOR="#00AF00">barre1</font><font
+      COLOR="#AF0000">); <br>
+      addMouseListener (</font><font COLOR="#00AF00">this</font><font COLOR="#AF0000">);</font> <br>
+      <font COLOR="#AF0000">addMouseMotionListener(</font><font COLOR="#00AF00">this</font><font
+      COLOR="#AF0000">);</font> <br>
+      <font COLOR="#AF0000">resize(</font><font COLOR="#00AF00">250,300</font><font
+      COLOR="#AF0000">);</font> <br>
+      <font COLOR="#00AF00">C1</font><font COLOR="#AF0000">.setState (</font><font
+      COLOR="#00AF00">true</font><font COLOR="#AF0000">);
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      //</font><font COLOR="#000000"> couleur noir par d�faut</font> </p>
+    </blockquote>
+  </blockquote>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<p><font COLOR="#AF0000">}</font></p>
+
+<h3><a NAME="GMENU"></a>Gerer les commandes pass�es par un menu</h3>
+
+<p>Ce sera plus simple avec un exemple en rapport avec l'exemple pr�c�dent:</p>
+
+<p><span class="code">import java.awt.*;<br>
+import java.awt.event.*;<br>
+import java.awt.event.MouseListener <br>
+import java.awt.event.MouseEvent; <br>
+import java.awt.event.ActionListener; <br>
+import java.awt.event.ActionEvent; <br>
+public class </span><span class="var">Fenetre</span><span class="code"> extends Frame
+implements WindowListener,ActionListener,MouseListener,MouseMotionListener
+&nbsp;&nbsp;&nbsp; {</span></p>
+
+<blockquote>
+  <blockquote>
+    <p><span class="code">// </span>d�but comme ci-dessus ....</p>
+  </blockquote>
+  <p><span class="code">public void actionPerformed (ActionEvent </span><span class="var">evt</span><span
+  class="code">)&nbsp; {
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  // </span>�v�nement li�s au menu</p>
+  <blockquote>
+    <p><span class="code">if (evt.getActionCommand().equals(&quot;</span><span class="var">&amp;Quitter</span><span
+    class="code">&quot;)) </span></p>
+    <blockquote>
+      <p><span class="code">dispose ();</span></p>
+    </blockquote>
+    <p><span class="code">if (evt.getActionCommand().equals(&quot;</span><span class="var">&amp;Noir</span><span
+    class="code">&quot;))&nbsp;&nbsp; {</span></p>
+    <blockquote>
+      <p><span class="var">couleur</span><span class="code"> = </span><span class="var">1</span><span
+      class="code">; <br>
+      </span><span class="var">C1</span><span class="code">.setState(</span><span class="var">true</span><span
+      class="code">); <br>
+      </span><span class="var">C2</span><span class="code">.setState(</span><span class="var">false</span><span
+      class="code">); <br>
+      }</span></p>
+    </blockquote>
+    <p><span class="code">if (evt.getActionCommand().equals(&quot;&amp;Rouge&quot;))
+    &nbsp;&nbsp; {</span></p>
+    <blockquote>
+      <p><span class="var">couleur</span><span class="code"> = </span><span class="var">2</span><span
+      class="code">; <br>
+      </span><span class="var">C2</span><span class="code">.setState(</span><span class="var">true</span><span
+      class="code">); <br>
+      </span><span class="var">C1</span><span class="code">.setState(</span><span class="var">false</span><span
+      class="code">); <br>
+      }</span></p>
+    </blockquote>
+  </blockquote>
+  <p><span class="code">}</span></p>
+</blockquote>
+
+<p><span class="code">}</span></p>
+
+<p>&nbsp;</p>
+<b><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="17%"><a href="I_Java_index.htm"><img src="titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="73%"><p align="center">&nbsp;</p>
+    <hr>
+    </td>
+    <td width="10%"><a href="../../I_index.htm"><img src="dsdem.gif"
+    alt="dsdem.gif (1088 octets)" align="right" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div></b>
+</body>
+</html>

@@ -1,0 +1,358 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur le monophasé</title>
+<meta NAME="description" CONTENT=" tout savoir sur le monophasé   ">
+<meta NAME="Keywords" CONTENT="MAGNETISME, triphasé, étoile, triangle, puissance, energie,
+ champ tournant">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20060711">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<script LANGUAGE="JavaScript">
+
+var rep;
+
+function erreur(form)	/*Cette fonction repere les erreurs*/
+	{
+		if((form.source.value>="a")||(form.source.value>="A"))
+		{
+		alert("Entrez uniquement des valeurs numériques, svp.");
+		form.source.value=form.source.defaultValue;
+		}		
+	}
+
+	function tension(form)
+	{
+	
+	saisie=document.resultat.source.value;
+
+	if  (document.resultat.test[0].checked)
+		rep=saisie*Math.sqrt(2);
+	arrondi(form);
+
+	if  (document.resultat.test[1].checked)
+		rep=saisie/Math.sqrt(2);	
+	arrondi(form);
+		
+	if  (document.resultat.test[2].checked)
+		rep=(saisie*Math.sqrt(2)*0.637);
+	arrondi(form);
+
+	if  (document.resultat.test[3].checked)
+		rep=(saisie*Math.sqrt(2))+(rep=saisie*Math.sqrt(2));
+	arrondi(form);
+
+	}
+	
+function arrondi(form)
+	{
+		document.resultat.reponse.value=Math.round(rep) + " V";
+		if((rep>=0.001)&&(rep<0.01))
+		{
+		document.resultat.reponse.value=(Math.round(rep*1000000))/1000 + " mV";
+		}
+		if((rep>=0.01)&&(rep<0.1))
+		{
+		document.resultat.reponse.value=(Math.round(rep*100000))/100 + " mV";
+		}
+		if((rep>=0.1)&&(rep<1))
+		{
+		document.resultat.reponse.value=(Math.round(rep*10000))/10000 + " V";
+		}
+		if((rep>=1)&&(rep<10))
+		{
+		document.resultat.reponse.value=(Math.round(rep*1000))/1000 + " V";
+		}
+		if((rep>=10)&&(rep<100))
+		{
+		document.resultat.reponse.value=(Math.round(rep*100))/100 + " V";
+		}
+		if((rep>=100)&&(rep<1000))
+		{
+		document.resultat.reponse.value=(Math.round(rep*10))/10 + " V";
+		}
+		if((rep>=1000)&&(rep<10000))
+		{
+		document.resultat.reponse.value=Math.round(rep)/1000 + " kV";
+		}
+		if((rep>=10000)&&(rep<100000))
+		{
+		document.resultat.reponse.value=(Math.round(rep*0.1))/100 + " kV";
+		}
+		if((rep>=100000)&&(rep<1000000))
+		{
+		document.resultat.reponse.value=(Math.round(rep*0.01))/10 + " kV";
+		}
+
+	}
+
+</script>
+</head>
+
+<body><IFRAME src="titre_electro.htm"," name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../Divers/tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">monophasé </td>
+          </tr>
+          <tr>
+            <td class="tbl2">&nbsp;<p>&nbsp;<ul>
+              <li><a href="Ett.htm#OHM" target="_parent">Loi
+                d'Ohm </a>- théorie</li>
+              <li>couplage <a href="Pont.htm#titre" target="_parent">en pont</a></li>
+              <li>circuit <a href="Ett.htm#RL" target="_parent">RL</a> &nbsp;/ <a href="Ett.htm#RC" target="_parent">RC</a>
+                &nbsp; .....</li>
+            </ul>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p>résolutions :</p>
+            <p><a href="Ett.htm#OHM" target="_parent">&nbsp;<ul>
+              <li>Loi d'Ohm</li>
+              </a>
+            </ul>
+            <ul>
+              <li><a href="RLCfra.htm" target="_parent">Calcul de circuits RL, RC, RLC</a> </li>
+            </ul>
+            <ul>
+              <li><a href="Eln.htm#NORTO" target="_parent">Norton</a> &nbsp;&nbsp;&nbsp; - <a href="Pont.htm#pontnorton" target="_parent">calcul d'un couplage</a> en pont</li>
+            </ul>
+            <ul>
+              <li><a href="Eln.htm#SUPER" target="_parent">Superposition</a></li>
+            </ul>
+            <p>&nbsp;</p>
+            <p>&nbsp;<ul>
+              <li><a href="Ett.htm#TITRE" target="_parent">monophasé et continu</a></li>
+            </ul>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p>couplages triphasés :<ul>
+              <li><a href="Etoile.htm" target="_parent">couplage <big>Y</big></a></li>
+              <li><a href="triangle.htm" target="_parent">couplage <big><font face="Symbol">D</font></big></a></li>
+            </ul>
+            <hr width="80%" color="#0000FF">
+            <ul>
+              <li><a href="../Divers/Formu.htm" target="_parent">Formules</a><br>
+                <br>
+              </li>
+            </ul>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">thèmes associés</td>
+          </tr>
+          <tr>
+            <td class="tbl2" width="10%"><p class="corps"><a href="Uift.htm" target="_parent">représentation
+            vectorielle et temporelle</a> de <em>U</em> et <em>I</em> en monophasés</p>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <ul>
+              <li><a href="corpus_electro.htm#bases" target="_parent">bases</a> </li>
+              <li><a href="corpus_electro.htm#composants" target="_parent">composants</a> </li>
+              <li><a href="corpus_electro.htm#théorie" target="_parent">théorie</a> </li>
+              <li><a href="corpus_electro.htm#résolution" target="_parent">résolution</a> </li>
+            </ul>
+            <p>&nbsp;</p>
+            <p><a href="#siggeny" target="_parent">électronique</a> (pages de Y. S. - également sur
+            le <a href="../cours/boutique.htm" target="_parent">CD</a>)</p>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p>&nbsp;<ul>
+              <li><a href="../Divers/Questions/Crrs.htm" target="_parent">Exercices</a> &nbsp;</li>
+            </ul>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">liens sur le web</td>
+          </tr>
+          <tr>
+            <td class="tbl2" onmouseover="this.className = 'tbl2';" onmouseout="this.className = 'tbl2';" width="10%"><ul>
+              <li><a href="http://subaru2.univ-lemans.fr/enseignements/physique/02/electri/menuelec.html" target="_blank">physique électrique</a> </li>
+            </ul>
+            <p>&nbsp;<ul>
+              <li>l'<a onmouseover="window.status = 'vous quitterez les supers rubriques de dS_de_M'" href="http://etronics.free.fr/dossiers/index.htm" target="_blank">électronique vu par un
+                autre</a>(numérique / analogique) </li>
+            </ul>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </div><hr width="50%" color="#0000FF" size="1">
+    </div><!--webbot bot="HTMLMarkup" TAG="XBOT1" endspan-- StartSpan -->
+<IFRAME src="../Divers/menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1800" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot BOT="HTMLMarkup" endspan -->
+<p>&nbsp;. </p>
+    <hr width="50%" color="#0000FF" size="1">
+    <p align="center"><a target="_parent" href="Corpus_electro.htm"><img src="titre.gif" width="40" height="40" alt="titre.gif (1044 octets)"></a></td>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">CALCUL DES
+            VALEURS DE TENSION</p>
+            <div align="center"><center><table>
+<tbody>
+            </table>
+            </center></div></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <p><br>
+            <script language="JavaScript">
+
+var rep;
+
+function erreur(form)	/*Cette fonction repere les erreurs*/
+	{
+		if((form.source.value>="a")||(form.source.value>="A"))
+		{
+		alert("Entrez uniquement des valeurs numériques, svp.");
+		form.source.value=form.source.defaultValue;
+		}		
+	}
+
+	function tension(form)
+	{
+	
+	saisie=document.resultat.source.value;
+
+	if  (document.resultat.test[0].checked)
+		rep=saisie*Math.sqrt(2);
+	arrondi(form);
+
+	if  (document.resultat.test[1].checked)
+		rep=saisie/Math.sqrt(2);	
+	arrondi(form);
+		
+	if  (document.resultat.test[2].checked)
+		rep=(saisie*Math.sqrt(2)*0.637);
+	arrondi(form);
+
+	if  (document.resultat.test[3].checked)
+		rep=(saisie*Math.sqrt(2))+(rep=saisie*Math.sqrt(2));
+	arrondi(form);
+
+	}
+	
+function arrondi(form)
+	{
+		document.resultat.reponse.value=Math.round(rep) + " V";
+		if((rep>=0.001)&&(rep<0.01))
+		{
+		document.resultat.reponse.value=(Math.round(rep*1000000))/1000 + " mV";
+		}
+		if((rep>=0.01)&&(rep<0.1))
+		{
+		document.resultat.reponse.value=(Math.round(rep*100000))/100 + " mV";
+		}
+		if((rep>=0.1)&&(rep<1))
+		{
+		document.resultat.reponse.value=(Math.round(rep*10000))/10000 + " V";
+		}
+		if((rep>=1)&&(rep<10))
+		{
+		document.resultat.reponse.value=(Math.round(rep*1000))/1000 + " V";
+		}
+		if((rep>=10)&&(rep<100))
+		{
+		document.resultat.reponse.value=(Math.round(rep*100))/100 + " V";
+		}
+		if((rep>=100)&&(rep<1000))
+		{
+		document.resultat.reponse.value=(Math.round(rep*10))/10 + " V";
+		}
+		if((rep>=1000)&&(rep<10000))
+		{
+		document.resultat.reponse.value=Math.round(rep)/1000 + " kV";
+		}
+		if((rep>=10000)&&(rep<100000))
+		{
+		document.resultat.reponse.value=(Math.round(rep*0.1))/100 + " kV";
+		}
+		if((rep>=100000)&&(rep<1000000))
+		{
+		document.resultat.reponse.value=(Math.round(rep*0.01))/10 + " kV";
+		}
+
+	}
+
+</script> </p>
+            <form name="resultat">
+              <div align="center"><center><table height="50%" width="90%" align="center" bgColor="#bc8f8f" border="8">
+<tbody>
+                <tr>
+                  <td align="middle" width="20%"><input onblur="tension(form)" onfocus="this.select()" type="texte" onchange="erreur(this.form)" size="10" name="source">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                  </td>
+                  <td align="left" width="20%"><input onclick=" tension(this.form)" type="radio" CHECKED value="u_crete" name="test"><font color="#000080" size="4">U-&gt;Û</font> <p><input onclick=" tension(this.form)" type="radio" value="u_nom" name="test"><font color="#000080" size="4">Û-&gt;U</font></p>
+                  <p><input onclick=" tension(this.form)" type="radio" value="u_max" name="test"><font color="#000080" size="4">U-&gt;U<sub>moy</sub></font></p>
+                  <p><input onclick=" tension(this.form)" type="radio" value="u_c_c" name="test"><font color="#000080" size="4">U-&gt;Crête à Creux</font></td>
+                  <td align="middle" width="20%"><input onblur="tension(form)" type="texte" size="10" name="reponse">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
+                </tr>
+</tbody>
+              </table>
+              </center></div>
+            </form>
+            <p>&nbsp;</p>
+            <div align="center"><center><table width="100%" border="0">
+<tbody>
+              <tr>
+                <td width="33%"><font color="#000080" <SMALL><i>merci à Gabriel BERCIU</i></font> <p><font color="#000080" <SMALL><i>école techinque informatique Lausanne pour ce document (2001) </i></font></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p align="center">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><div align="center"><p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><a href="Corpus_electro.htm" target="_parent"><img src="../Divers/Fond/titre.gif" width="40" height="40" alt="titre.gif (1044 octets)"></a></td>
+          <td width="50%"><p align="right"><a href="../index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" width="40" height="40" alt="dsdem.gif (1088 octets)"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

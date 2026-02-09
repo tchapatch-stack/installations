@@ -1,0 +1,2712 @@
+
+
+
+"attention</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<I><A HREF="../HELP/H41.2Protection pour assurer la sécurité </A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H53.2Appareillage</A></I><BR>
+"abat-jour</A></I><BR>
+<I><A HREF="../HELP/H48.2Protection contre l'incendie</A></I><BR>
+"abattoir</A></I><BR>
+<I><A HREF="../HELP/H46.3Coupure pour entretien</A></I><BR>
+"aboutir</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+"aboutissant</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts</A></I><BR>
+"abrégée</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.1" TARGET="V2">.5Classification des influences...</A></I><BR>
+"abreuvoirs</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts</A></I><BR>
+"abréviations</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+<I><A HREF="../HELP/H51.1Choix et mise en oeuvre des matériels électriques </A></I><BR>
+<I><A HREF="../HELP/H54.1Mises à la terre et conducteurs de protection </A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+"abritant</A></I><BR>
+<I><A HREF="../HELP/H32.3Détermination des caractéristiques générales </A></I><BR>
+"abrogation</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 7<A><BR>
+"abrogée</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 7</A></I><BR>
+"absence</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+"absolue</A></I><BR>
+<I><A HREF="../HELP/H33.2Conditions d'environnement</A></I><BR>
+"absolument</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts</A></I><BR>
+"ac1 ac2</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.1" TARGET="V2">Classification des influences (exemple)</A></I><BR>
+"accédant</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.2" TARGET="V2">Sectionnement</A></I><BR>
+"accéder</A></I><BR>
+<I><A HREF="../HELP/H48.1Choix des mesures de protection </A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+"accélération</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+<I><A HREF="../HELP/H33.2Conditions d'environnement</A></I><BR>
+"acceptable</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.3" TARGET="V2">Protection contre les courants</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.5.1" TARGET="V2">Exigences générales</A></I><BR>
+"acceptant</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+"acceptation</A></I><BR>
+préface NIBT 0.1 <A><BR>
+"accepte</A></I><BR>
+<I><A HREF="../HELP/H41.2Protection pour assurer la sécurité</A></I><BR>
+"accepter</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre les chocs électriques </A></I><BR>
+"accès</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.1" TARGET="V2">Locaux affectés à un service .</A></I><BR>
+<I><A HREF="../HELP/H48.1Choix des mesures de protection .</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4</A></I><BR>
+"accessibilité</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.3" TARGET="V2">Accessibilité</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.9" TARGET="V2">Choix et mise en oeuvre en .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H51.3Accessibilité</A></I><BR>
+"accessible*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts direct</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts indirect</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts direct+ indirect</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.3" TARGET="V2">Protection contre les brûlures</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.2" TARGET="V2">Nature des dispositifs de protection</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.4" TARGET="V2">.2Protection contre la haute tension</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.1" TARGET="V2">Locaux affectés à un service électrique</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.3" TARGET="V2">Accessibilité</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.6" TARGET="V2">Connexions électriques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.3" TARGET="V2">Circuits</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.3" TARGET="V2">Essais</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.3" TARGET="V2">Détermination des caractéristiques générales</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.5" TARGET="V2">Choix et mise en oeuvre des matériels électriques </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.4" TARGET="V2">Protection pour assurer la sécurité </A></I><BR>
+<I><A HREF="../HELP/H32.3But, alimentation et structure</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H46.3Coupure pour entretien</A></I><BR>
+<I><A HREF="../HELP/H47.2Application des mesures de protection pour assurer la sécurité</A></I><BR>
+<I><A HREF="../HELP/H481.htm" target="V2">Choix des mesures de prot. en fonction des influences exte.</A></I><BR>
+<I><A HREF="../HELP/H511.htm" target="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H53.2Dispositifs de protection contre les contacts indirects</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H561.htm" target="V2">Alimentations pour services de sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1</A></I><BR>
+"accessoire*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2"> Choix et mise en oeuvre en .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.6 Mise à la terre pour des .</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.3.1" TARGET="V2">Prescriptions des distributeurs d'énergie électrique </A></I><BR>
+<I><A HREF="../HELP/H481.htm" target="V2"> Locaux affectés à un service électrique</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1 </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3.</A></I><BR>
+"accident*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.3" TARGET="V2">Protection contre les brûlures</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et </A></I><BR>
+<I><A HREF="../HELP/H32.3Alimentations </A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H481.htm" target="V2">Locaux affectés à un service électrique</A></I><BR>
+<I><A HREF="../HELP/H511.htm" target="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2.</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4 </A></I><BR>
+"accompagnée*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3.</A></I><BR>
+"accompli*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5.</A></I><BR>
+"accord*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.3" TARGET="V2">Détermination des caractéristiques générales </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3.</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2.</A></I><BR>
+"accouchements</A></I><BR>
+I: 2.2.définitions .</A></I><BR>
+"accouplés</A></I><BR>
+<I><A HREF="../HELP/H32.4Division des installations</A></I><BR>
+"accréditée</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.4" TARGET="V2">.1Dérogations</A></I><BR>
+"accru*</A></I><BR>
+<I><A HREF="../HELP/H47.2 Protection complémentaire par dispositifs FI (DDR)</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.4Protection pour assurer la sécurité</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.4Protection pour assurer la sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1.</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2.</A></I><BR>
+"accueillir</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4.</A></I><BR>
+"accumulat*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.4" TARGET="V2">Protection contre les .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tension</A></I><BR>
+<I><A HREF="../HELP/H36.2Services de sécurité</A></I><BR>
+<I><A HREF="../HELP/H42.2Protection contre les effets thermiques</A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre les courants de surcharges</A></I><BR>
+<I><A HREF="../HELP/H561.htm" target="V2">Alimentations pour services de sécurité</A></I><BR>
+<I><A HREF="../HELP/H56.2Sources de courant</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.1Installations électriques dans les locaux à usage médicaux </A></I><BR>
+<I><A HREF="../HELP/H753.HTM" TARGET="V2">.4Unités de chauffage intégrées dans des parties de bâtiments </A></I><BR>
+"achevé</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2.</A></I><BR>
+"acier</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+"acoustique</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.1Installations électriques dans les locaux à usage médicaux </A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.4Protection pour assurer la sécurité</A></I><BR>
+"acquises</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 6 </A></I><BR>
+"actif*</A></I><BR>
+I: 2.1 définition A><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.2" TARGET="V2">Types de systèmes de distribution</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.2" TARGET="V2">Sectionnement</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.5" TARGET="V2">Commande fonctionnelle</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre les surintensités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.4" TARGET="V2">Sections minimales des conducteurs</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.4Mise à la terre pour des raisons de protection </A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.3" TARGET="V2">Essais</A></I><BR>
+<I><A HREF="../HELP/H511.htm" target="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H61.3Essais</A></I><BR>
+"action*</A></I><BR>
+I: 2.1DéfinitionsA><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.1" TARGET="V2">Généralités</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.3" TARGET="V2">Essais</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts</A></I><BR>
+<I><A HREF="../HELP/H61.3Essais</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Installations électriques dans les emplacements explosibles </A></I><BR>
+"activ*</A></I><BR>
+I: 2.1Définitions</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.2" TARGET="V2">Types de systèmes de distribution</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.1" TARGET="V2">Protection contre les tensions de contact trop-élevées </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts direct</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts indirec</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts direct et indidrect</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.2" TARGET="V2">Sectionnement</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.3" TARGET="V2">Essais</A></I><BR>
+<I><A HREF="../HELP/H41.2Protection pour assurer la sécurité</A></I><BR>
+<I><A HREF="../HELP/H611.htm" target="V2">Vérifications</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1 </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5.</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2.</A></I><BR>
+"actuel*</A></I><BR>
+<I><A HREF="../HELP/H521.htm" target="V2">Canalisations</A></I><BR>
+"adapt*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.2" TARGET="V2">Conditions de service et influences externes </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de canalisations</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.7Conducteurs d'équipotentialité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.2" TARGET="V2">Définitions</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3.</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4 </A></I><BR>
+"add*</A></I><BR>
+I: 2.2Définitions .</A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Installations électriques dans les emplacements explosibles </A></I><BR>
+"adéq*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.3" TARGET="V2">Circuits</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.5" TARGET="V2">Choix et mise en oeuvre des matériels électriques </A></I><BR>
+<I><A HREF="../HELP/H41.2Protection pour assurer la sécurité</A></I><BR>
+<I><A HREF="../HELP/H511.htm" target="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Installations électriques dans les emplacements explosibles </A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+"adj*</A></I><BR>
+I: 2.2Définitions</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et </A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+"adme*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.2" TARGET="V2">Nature des dispositifs de protection</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.5.1" TARGET="V2">Exigences générales</A></I><BR>
+<I><A HREF="../HELP/H56.2Sources de courant</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3.</A></I><BR>
+"admin*</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.5.1" TARGET="V2">Dispositions administratives</A></I><BR>
+<I><A HREF="../HELP/H32.3Détermination des caractéristiques génlrales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5</A></I><BR>
+Documents du Département DETEC</A></I><BR>
+"admis*</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.3.2" TARGET="V2">Autres prescriptions</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.4" TARGET="V2">.1Dérogations</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.6.1" TARGET="V2">Principes</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.6.3" TARGET="V2">Protection des personnes</A></I><BR>
+I: 2.1Définitions </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts indirect</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts direct</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.4" TARGET="V2">Protection contre les surchauffements</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.2" TARGET="V2">Nature des dispositifs de protection</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.3" TARGET="V2">Protection contre les courants de surcharge</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.4" TARGET="V2">Protection contre les courants de court-ciruit</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.6" TARGET="V2">Limitation des surintensités par les caractéristiques de l'alim.</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.2" TARGET="V2">Sectionnement</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.5" TARGET="V2">Commande fonctionnelle</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre les chocs électriques.</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre les surintensités </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.4" TARGET="V2">Identification</A></I><BR>
+Ï: 5.2.1Généralités et types de canalisations</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.3" TARGET="V2">Courants admissibles</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.4" TARGET="V2">Sections minimales des conducteurs</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.5" TARGET="V2">Chute de tension dans les installation</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et de commande</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.2" TARGET="V2">Sources de courant</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.2" TARGET="V2">Vérification par examen visuel</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.5" TARGET="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.5" TARGET="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.6.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.1" TARGET="V2">Domaine d'application, but</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.5" TARGET="V2">Choix et mise en oeuvre des des matériels électriques</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.5" TARGET="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.6.1" TARGET="V2">Tensions admissibles</A></I><BR>
+<I><A HREF="../HELP/H32.4Division des installations</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts indirect</A></I><BR>
+<I><A HREF="../HELP/H43.3Protection contre les courants de surcharge</A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants de court-circuit</A></I><BR>
+<I><A HREF="../HELP/H47.2Protection contre les contacts indirects</A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre les surintensités</A></I><BR>
+<I><A HREF="../HELP/H48.1Locaux affectés à un service électrique</A></I><BR>
+<I><A HREF="../HELP/H48.2Protection contre l'incendie </A></I><BR>
+<I><A HREF="../HELP/H51.3Accessibilité</A></I><BR>
+<I><A HREF="../HELP/H51.1Choix et mise en oeuvre des matériels électriques</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H53.2Dispositifs de protection FI (DDR)</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H56.1Alimentations pour services de sécurité</A></I><BR>
+<I><A HREF="../HELP/H61.1Vérifications</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">Protection pour assurer la sécurité.</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.5Choix et mise en oeuvre des matériels électriques</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2.</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3.</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4 </A></I><BR>
+"adopt*</A></I><BR>
+I: 2.2Définitions</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<I><A HREF="../HELP/H32.4Division des installations</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+"adres*</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.2.2" TARGET="V2">Entrée en vigueur et dispositions transitoires .</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+"aér*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.2" TARGET="V2">Nature des dispositifs de protection</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie dans des emplacements à risques</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.5" TARGET="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.5" TARGET="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<I><A HREF="../HELP/H42.2 Protection contre l'incendie.</A></I><BR>
+<I><A HREF="../HELP/H42.4Protection contre les surchauffements</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Installations électriques dans .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions </A></I><BR>
+générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A></I><BR>
+"affec*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.4" TARGET="V2">Division des installations</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8" TARGET="V2">Choix des mesures de protection </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.1" TARGET="V2">Locaux affectés à un service .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à bassetension</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.2" TARGET="V2">Sources de courant</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.3" TARGET="V2">Circuits</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.4" TARGET="V2">Matériels d'utilisation</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.3" TARGET="V2">Détermination des .</A></I><BR>
+II: 3Détermination des caractéristiques </A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+"affichera</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.5" TARGET="V2">Commande fonctionnelle</A></I><BR>
+"affilié</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+"agissant</A></I><BR>
+<I><A HREF="../HELP/H43Protection contre les surintensité</A></I><BR>
+"agrandir</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+"agressive</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+"agricoles</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.4" TARGET="V2">Sections minimales des conducteurs</A></I><BR>
+I: 7Règles pour les installations et .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5" TARGET="V2">Installations électriques dans .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.1" TARGET="V2">Domaine d'application, but, .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.5" TARGET="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+I<A HREF="../NIBT2K_7.HTM#7.5" TARGET="V2">Installations électriques dans </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+"aide</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité </A></I><BR>
+"aiguille*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+II: 6Vérifications</A></I><BR>
+"aiguisage*</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+"ailleurs</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .  </A></I><BR>
+<I><A HREF="../HELP/H51.3Accessibilité</A></I><BR>
+"air</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.4" TARGET="V2">Protection contre les .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre .  </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.1" TARGET="V2">Domaine d'application, but, .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.2" TARGET="V2">Définitions</A></I><BR>
+<I><A HREF="../HELP/H42.4Protection contre les surchauffements</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+"aisément</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.4" TARGET="V2">Identification</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et   </A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts   </A></I><BR>
+"ajusté</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+"alarme*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie .  </A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.6" TARGET="V2">Principes</A></I><BR>
+"alentours</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre .  </A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+"algébrique</A></I><BR>
+I: 2.1.3Chocs électriques [826-03]</A></I><BR>
+"aliment</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.2" TARGET="V2">Validité</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.1.1Caractéristiques des .</A></I><BR>
+I: 2.1.5Circuits électriques [826-05]</A></I><BR>
+I: 2.1.8Sectionnement et commande</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+I: 3Détermination des caractéristiques .  </A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2" TARGET="V2">But, alimentation et structure</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.2" TARGET="V2">Types de systèmes de distribution</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.3" TARGET="V2">Alimentations</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.4" TARGET="V2">Division des installations</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.3" TARGET="V2">Utilisation</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.6" TARGET="V2">Services de sécurité</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.6.2" TARGET="V2">Classification</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts .  </A></I><BR>
+"aliment*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.6" TARGET="V2">Limitation des surintensités .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.4" TARGET="V2">.2Protection contre la haute tensi  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie .  </A></I><BR>
+I: 5Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.6" TARGET="V2">Connexions électriques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5" TARGET="V2">Autres matériels</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tension </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6" TARGET="V2">Alimentations pour services de .  </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.2" TARGET="V2">Sources de courant</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.3" TARGET="V2">Circuits</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.4" TARGET="V2">Matériels d'utilisation</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.4" TARGET="V2">Protection pour assurer la sécurité  </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.5" TARGET="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.6.1" TARGET="V2">Domaine d'application, but, .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.6.4" TARGET="V2">Protection pour assurer la sécurité  </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8" TARGET="V2">Installations électriques des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.3" TARGET="V2">Détermination des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.1" TARGET="V2">0Installations électriques dans   </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.3" TARGET="V2">Détermination des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.5" TARGET="V2">Choix et mise en oeuvre des .  </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.5" TARGET="V2">Choix et mise en oeuvre des .  </A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.6" TARGET="V2">Principes</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.5" TARGET="V2">Choix et mise en oeuvre des .  </A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.6" TARGET="V2">Principes</A></I><BR>
+II: 3Détermination des caractéristiques   </A></I><BR>
+<I><A HREF="../HELP/H32.4Division des installations</A></I><BR>
+<I><A HREF="../HELP/H36Services de sécurité</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts   </A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants   </A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .  </A></I><BR>
+<I><A HREF="../HELP/H51.4Identification</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H56Alimentations pour services de   </A></I><BR>
+<I><A HREF="../HELP/H56.2Sources de courant</A></I><BR>
+<I><A HREF="../HELP/H56.3Circuits</A></I><BR>
+<I><A HREF="../HELP/H56.4Matériels d'utilisation</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.3Détermination des .</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.4Protection pour assurer la .  </A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné  </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:   </A></I><BR>
+"alinéa*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts .  </A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné  </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .  </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .  </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:   </A></I><BR>
+"allégées</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .  </A></I><BR>
+"allemande</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Installations électriques dans .  </A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné  </A></I><BR>
+"allum*</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.1" TARGET="V2">Généralités</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques   </A></I><BR>
+"alphabétique</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2.3Installations situées dans les .  </A></I><BR>
+"altérer</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .  </A></I><BR>
+"alterna*, alternatifs, alternative</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.6.2" TARGET="V2">Tensions normales</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.2" TARGET="V2">Types de systèmes de distribution  </A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.4" TARGET="V2">Compatibilité</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre .  </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2" TARGET="V2">Canalisations</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.3" TARGET="V2">Courants admissibles</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.4" TARGET="V2">Sections minimales des </A></I><BR>
+"conducteurs  </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.2" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tension </A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.3" TARGET="V2">Essais</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.4" TARGET="V2">Protection pour assurer la sécurité  </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.4" TARGET="V2">Protection pour assurer la sécurité  </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.6" TARGET="V2">Principes</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts   </A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H53Appareillage</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné  </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+"altitude</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3" TARGET="V2">Classification des influences .</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+"aluminium</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.4" TARGET="V2">Protection contre les courants .  </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.4" TARGET="V2">Sections minimales des conducteurs  </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.6Mise à la terre pour des .</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H61.3Essais</A></I><BR>
+"alvéole*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+II: 6Vérifications</A></I><BR>
+"amande*</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de .</A></I><BR>
+"ambiant*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.1.1Caractéristiques des .</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2" TARGET="V2">Canalisations</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.3" TARGET="V2">Courants admissibles</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.4" TARGET="V2">Sections minimales des conducteurs  </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.3" TARGET="V2">Détermination des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.3" TARGET="V2">Détermination des .</A></I><BR>
+<I><A HREF="../HELP/H43Protection contre les surintensités  </A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre   </A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+I<A HREF="../NIBT2K_7.HTM#7.3" TARGET="V2">Locaux contentant des radiateurs   </A></I><BR>
+"ambiguïté*</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+"ambulatoire</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2.3Installations situées dans les .  </A></I><BR>
+"âme*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie .  </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.6" TARGET="V2">Connexions électriques</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.5" TARGET="V2">Choix et mise en oeuvre des .  </A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts   </A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .  </A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .  </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoires  </A></I><BR>
+"améliore*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie .  </A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts   </A></I><BR>
+"aménag </A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .  </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoires  </A></I><BR>
+"amen* </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.5" TARGET="V2">Choix et mise en oeuvre des .  </A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts   </A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .  </A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .  </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoires  </A></I><BR>
+"amont</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.4" TARGET="V2">Protection contre les courants .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre .  </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.2" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tension </A></I><BR>
+<I><A HREF="../HELP/H42.4Protection contre les surchauffements</A></I><BR>
+<I><A HREF="../HELP/H43.3Protection contre les courants   </A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants   </A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre   </A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H53Appareillage</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+"amovible*</A></I><BR>
+I: 2.1.6Canalisations électriques .</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .  </A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+"ampères*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.4" TARGET="V2">Protection contre les courants .  </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+<I><A HREF="../HELP/H43Protection contre les surintensités  </A></I><BR>
+"amplificateur*</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de .</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+"an</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+"analgésies*</A></I><BR>
+I: 2.2.3Installations situées dans les .  </A></I><BR>
+"analogie*</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.2" TARGET="V2">Validité</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts .  </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+<I><A HREF="../HELP/H32.4Division des installations</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .  </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+"analogu*</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.3" TARGET="V2">Utilisation</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie .  </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.5" TARGET="V2">Indépendance des matériels</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.3" TARGET="V2">Courants admissibles</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.6" TARGET="V2">Connexions électriques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.8" TARGET="V2">Voisinage avec d'autres .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.9" TARGET="V2">Choix et mise en oeuvre en .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">Mises à la terre et conducteurs   </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.7Conducteurs d'équipotentialité</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.1" TARGET="V2">Généralités</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.2" TARGET="V2">Vérification par examen visuel</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.3" TARGET="V2">Essais</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.4" TARGET="V2">Protection pour assurer la sécurité  </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.5" TARGET="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.5" TARGET="V2">Choix et mise en oeuvre des .  </A></I><BR>
+II: 0Exemples et commentaires</A></I><BR>
+II: 3Détermination des caractéristiques   </A></I><BR>
+II: 4Protection pour assurer la sécurité  </A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts   </A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H43.3Protection contre les courants   </A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants   </A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre   </A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .  </A></I><BR>
+<I><A HREF="../HELP/H51.3Accessibilité</A></I><BR>
+<I><A HREF="../HELP/H52Canalisations</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H53Appareillage</A></I><BR>
+<I><A HREF="../HELP/H53.7Dispositifs de sectionnement et  </A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.4Protection pour assurer la .  </A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Installations électriques dans .  </A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.4Protection pour assurer la .  </A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques   </A></I><BR>
+"analysent</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .  </A></I><BR>
+"ancien*</A></I><BR>
+<I><A HREF="../HELP/H43Protection contre les surintensités  </A></I><BR>
+<I><A HREF="../HELP/H51.4Identification</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+"anesthési*</A></I><BR>
+I: 2.2.3Installations situées dans les .  </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.1" TARGET="V2">Domaine d'application, but, .  </A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">Installations électriques dans .  </A></I><BR>
+"angiographies*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2.3Installations situées dans les .  </A></I><BR>
+"anglais*</A></I><BR>
+I: 2.1.7Autres matériels [826-07]</A></I><BR>
+<I><A HREF="../HELP/H54Mises à la terre et conducteurs .  </A></I><BR>
+"angle*</A></I><BR>
+<I><A HREF="../HELP/H33Classification des influences .  </A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .  </A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+"anima*</A></I><BR>
+I: 2.1.3Chocs électriques [826-03]</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.1" TARGET="V2">Domaine d'application, but, .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.4" TARGET="V2">Protection pour assurer la sécurité </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.5" TARGET="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+"anneau*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+"année*</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoires  </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:   </A></I><BR>
+"annexe*</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.1" TARGET="V2">Bases juridiques</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.2" TARGET="V2">Validité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.3" TARGET="V2">Détermination des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.5" TARGET="V2">Choix et mise en oeuvre des .  </A></I><BR>
+II: 0Exemples et commentaires</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.3.2" TARGET="V2">Autres prescriptions</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts   </A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.3Détermination des .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+"annonc*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A></I><BR>
+"annulent*</A></I><BR>
+I: 7Règles pour les installations et .</A></I><BR>
+"anormale*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.2" TARGET="V2">Conditions de service et .</A></I><BR>
+"ans*</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: ÿÿÿ</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 6: Dispositions finales</A></I><BR>
+"antidéflagrant*</A></I><BR>
+I: 2.2.2Installations situées dans les </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.5" TARGET="V2">Choix et mise en oeuvre des .˜i(c) </A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts A </A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques  ˜¸ </A></I><BR>
+"antifeu*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.5" TARGET="V2">Indépendance des matériels</A></I><BR>
+"ap2*</A></I><BR>
+"appara*</A></I><BR>
+I: 2.1.2Tensions [826-02]</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.6" TARGET="V2">Connexions électriques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tension</A></I><BR>
+<I><A HREF="../HELP/H43Protection contre les surintensités</A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H53.7Dispositifs de sectionnement et</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">Installations électriques dans .</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A></I><BR>
+"appareil*</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.1.5Circuits électriques [826-05]</A></I><BR>
+I: 2.1.7Autres matériels [826-07]</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+I: 2.2.3Installations situées dans les .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.4" TARGET="V2">Protection contre les .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.5" TARGET="V2">Commande fonctionnelle</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.1" TARGET="V2">Locaux affectés à un service .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie dans des emplacements à risques</A></I><BR>
+I: 5Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.4" TARGET="V2">Identification</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.4" TARGET="V2">Sections minimales des conducteu1+</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.6" TARGET="V2">Connexions électriques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3" TARGET="V2">Appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.2" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.3" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.4" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.5" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.6" TARGET="V2">Coordination entre les .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.3" TARGET="V2">Essais</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+"appareil*</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3" TARGET="V2">Locaux contenant des radiateurs ¸</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.1" TARGET="V2">Domaine d'application, but, .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5" TARGET="V2">Installations électriques dans </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.5" TARGET="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.6.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8" TARGET="V2">Installations électriques des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.5" TARGET="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.1" TARGET="V2">0Installations électriques dans ¸</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.1" TARGET="V2">Domaine d'application, but, </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.5" TARGET="V2">Choix et mise en oeuvre des </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+II: 0Exemples et commentaires</A></I><BR>
+<I><A HREF="../HELP/H33.2Conditions d'environnement</A></I><BR>
+II: 4Protection pour assurer la sécurité¸</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H41.4Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H42.4Protection contre les surchauffements</A></I><BR>
+<I><A HREF="../HELP/H43Protection contre les surintensités</A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants </A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de .</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H53Appareillage</A></I><BR>
+<I><A HREF="../HELP/H53.7Dispositifs de sectionnement et</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">Installations électriques dans .</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.4Protection pour assurer la .</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.4Protection pour assurer la sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A></I><BR>
+"apparent*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.6" TARGET="V2">Connexions électriques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants ¸</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+"apparition*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+"appartement*</A></I><BR>
+II: 2Définitions</A></I><BR>
+<I><A HREF="../HELP/H32.4Division des installations</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+"appartena*</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et ¸</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.5" TARGET="V2">Choix et mise en oeuvre des </A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H56Alimentations pour services de ¸</A></I><BR>
+"appartien*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3" TARGET="V2">Classification des influences .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.1" TARGET="V2">Domaine d'application, but, .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.3" TARGET="V2">Détermination des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.3" TARGET="V2">Détermination des .</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.6" TARGET="V2">Principes</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.6.5" TARGET="V2">Protection contre les dangers </A></I><BR>
+II: 3Détermination des caractéristiques ¸</A></I><BR>
+<I><A HREF="../HELP/H32.4Division des installations</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques </A></I><BR>
+"applicable*</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.2" TARGET="V2">Validité</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.6.3" TARGET="V2">Protection des personnes</A></I><BR>
+I: 2Définitions</A></I><BR>
+I: 3Détermination des caractéristiques .L</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.1" TARGET="V2">Généralités</A></I><BR>
+I: 4Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.4" TARGET="V2">.2Protection contre la haute tension</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+I: 6Vérifications</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.3" TARGET="V2">Essais</A></I><BR>
+I: 7Règles pour les installations et .L</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.6.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.5" TARGET="V2">Choix et mise en oeuvre des</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.3.2" TARGET="V2">Autres prescriptions</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts</A></I><BR>
+<I><A HREF="../HELP/H51.3Accessibilité</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H61.3Essais</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+"applique*</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.6.3" TARGET="V2">Protection des personnes</A></I><BR>
+I: 2.2.2Installations situées dans les .</A></I><BR>
+I: 2.2.3Installations situées dans les .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.2" TARGET="V2">Sectionnement</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.8" TARGET="V2">Voisinage avec d'autres .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.8" TARGET="V2">Voisinage avec d'autres .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.6Mise à la terre pour des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<I><A HREF="../HELP/H32.4Division des installations</A></I><BR>
+II: 4Protection pour assurer la sécurité</A></I><BR>
+<I><A HREF="../HELP/H48.2Protection contre l'incendie dans des emplacements à risques</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H61.3Essais</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.3Détermination des .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+"apport*</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.3.2" TARGET="V2">Autres prescriptions</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.4" TARGET="V2">Dérogations</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.4" TARGET="V2">Dérogations</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+"appose*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+apprentis*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A></I><BR>
+"appropri*</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.4" TARGET="V2">Dérogations</A></I><BR>
+I: 2.1.9Compétence des personnes [826-09</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3" TARGET="V2">Classification des influences .</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.5" TARGET="V2">Maintenabilité</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.2" TARGET="V2">Nature des dispositifs de protection</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.4" TARGET="V2">Protection contre les courants .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.5.1" TARGET="V2">Exigences générales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.2" TARGET="V2">Sectionnement</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.2" TARGET="V2">Sectionnement</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie dans des emplacements à risques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.2" TARGET="V2">Conditions de service et .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.4" TARGET="V2">Identification</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.3" TARGET="V2">Courants admissibles</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.6" TARGET="V2">Connexions électriques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.7" TARGET="V2">Choix et mis en oeuvre pour .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.8" TARGET="V2">Voisinage avec d'autres .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.9" TARGET="V2">Choix et mise en oeuvre en .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.6Mise à la terre pour des .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tension</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.2" TARGET="V2">Sources de courant</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.2" TARGET="V2">Vérification par examen visuel</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.5" TARGET="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.6.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.1" TARGET="V2">Domaine d'application, but, .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.5" TARGET="V2">Choix et mise en oeuvre des .se</A></I><BR>
+II: 4Protection pour assurer la sécurité</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H51.3Accessibilité</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H53Appareillage</A></I><BR>
+<I><A HREF="../HELP/H53.7Dispositifs de sectionnement et</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">Installations électriques dans .</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoires</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+"approuvé*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 4Protection pour assurer la sécurité</A></I><BR>
+I: 5Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.1" TARGET="V2">Généralités</A></I><BR>
+I: 6Vérifications</A></I><BR>
+I: 7Règles pour les installations et .</A></I><BR>
+"approximati*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.4" TARGET="V2">Protection contre les courants .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.3" TARGET="V2">Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants </A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+"aptes*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A></I><BR>
+"aptitude*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.3" TARGET="V2">Alimentations</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A></I><BR>
+"aq*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+"ar1*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+"aratoire*</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+"arc*</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.6.4" TARGET="V2">Danger d'incendie</A></I><BR>
+I: 2.1.8Sectionnement et commande [826-</A></I><BR>
+0</A></I><BR>
+I: 2.2.2Installations situées dans les .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie dans des emplacements à risques</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.1" TARGET="V2">Domaine d'application, but, .</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Installations électriques dans .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+"architecte*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+"arête*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+"armature*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie dans des emplacements à risques</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A></I><BR>
+"armé*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<I><A HREF="../HELP/H48.2Protection contre l'incendie </A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+"armoire*</A></I><BR>
+<I><A HREF="../HELP/H22Définitions nationales</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H51.3Accessibilité</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+"armure*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.3" TARGET="V2">Courants admissibles</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.2" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A></I><BR>
+"arrêt*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.1.8Sectionnement et commande </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.4" TARGET="V2">Protection contre les .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et </A></I><BR>
+<I><A HREF="../HELP/H56.4Matériels d'utilisation</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.4Protection pour assurer la sécurité</A></I><BR>
+
+"arrière*</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+"arrive*</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+"arrondie*</A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre </A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+"arsenaux*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+"articulée*</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+"artificiel*</A></I><BR>
+I: 2.1.4Mises à la terre [826-04]</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+I: 2.2.3Installations situées dans les .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre .</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+"artisan*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.6" TARGET="V2">Principes</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.6.5" TARGET="V2">Protection contre les dangers .</A></I><BR>
+II: 3Détermination des caractéristiques </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+"as1*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+"ascenseur*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<I><A HREF="../HELP/H22Définitions nationales</A></I><BR>
+II: 3Détermination des caractéristiques </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+"asiles*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+"assemb*</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.7" TARGET="V2">Choix et mis en oeuvre pour .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.2" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques </A></I><BR>
+"assign*</A></I><BR>
+I: 2.1.5Circuits électriques [826-05]</A></I><BR>
+<I><A HREF="../HELP/H43Protection contre les surintensités</A></I><BR>
+"assimil*</A></I><BR>
+<I><A HREF="../HELP/H22Définitions nationales</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+"associ*</A></I><BR>
+I: 2.1.1Caractéristiques des .</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.2" TARGET="V2">Nature des dispositifs de protection</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.2" TARGET="V2">Conditions de service et .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tension</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.3.2" TARGET="V2">Autres prescriptions</A></I><BR>
+"assujettissement*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+"assuran*</A></I><BR>
+I: 2.1.3Chocs électriques [826-03]</A></I><BR>
+I: 2.1.4Mises à la terre [826-04]</A></I><BR>
+I: 2.1.6Canalisations électriques .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3" TARGET="V2">Protection contre les surintensité</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.2" TARGET="V2">Nature des dispositifs de protection</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.4" TARGET="V2">Protection contre les courants .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.5" TARGET="V2">Coordination entre la .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.5" TARGET="V2">Commande fonctionnelle</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.6Mise à la terre pour des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H43Protection contre les surintensités</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de .</A></I><BR>
+<I><A HREF="../HELP/H61.3Essais</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques </A></I><BR>
+"astreinte*</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.2" TARGET="V2">Validité</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.2.2" TARGET="V2">Entrée en vigueur et dispositions transitoires .</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.3" TARGET="V2">Prescriptions émanant de tiers</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.6.3" TARGET="V2">Protection des personnes</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3" TARGET="V2">Classification des influences .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tension</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Emoluments, recours, </A></I><BR>
+"asynchrone*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tension</A></I><BR>
+"atelier*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre .Ý6</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie dans des emplacements à risques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.5" TARGET="V2">Indépendance des matériels</A></I><BR>
+II: 2Définitions</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.3Détermination des .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+"atmosphère*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2.2Installations situées dans les .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.1" TARGET="V2">Domaine d'application, but, .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.3" TARGET="V2">Détermination des .</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Installations électriques dans .</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques </A></I><BR>
+"atteindr*</A></I><BR>
+I: 2.1.3Chocs électriques [826-03]</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.3" TARGET="V2">Protection contre les brûlures</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H32.4Division des installations</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H61.3Essais</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+"atteint*</A></I><BR>
+I: 2.2.2Installations situées dans les .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.6" TARGET="V2">Connexions électriques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.6.5" TARGET="V2">Protection contre les dangers .</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H43Protection contre les surintensités</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H53.7Dispositifs de sectionnement et</A></I><BR>
+"attente*</A></I><BR>
+<I><A HREF="../HELP/H56.4Matériels d'utilisation</A></I><BR>
+"attention*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+II: 4Protection pour assurer la sécurité</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H53Appareillage</A></I><BR>
+"attestation*</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques </A></I><BR>
+"attirant*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+II: 4Protection pour assurer la sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+"attirée*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+"augment*</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.1" TARGET="V2">Domaine d'application, but, .</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants </A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre </A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Installations électriques dans .</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+"autocommutation*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tension</A></I><BR>
+auto-excitation*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tens</A></I><BR>
+"automatique*</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.6.2" TARGET="V2">Classification</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1" TARGET="V2">Protection contre les tensions de </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.4" TARGET="V2">Protection contre les .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.5.1" TARGET="V2">Exigences générales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tension</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.1" TARGET="V2">Généralités</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1" TARGET="V2">Vérifications à la mise en service</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.3" TARGET="V2">Essais</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.3" TARGET="V2">Essais</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.6.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+II: 3Détermination des caractéristiques </A></I><BR>
+<I><A HREF="../HELP/H36Services de sécurité</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H41.4Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H42.4Protection contre les surchauffements</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de .</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+<I><A HREF="../HELP/H53Appareillage</A></I><BR>
+<I><A HREF="../HELP/H56Alimentations pour services de </A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.3Détermination des .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+"autonome*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2.2Installations situées dans les .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tension</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.1" TARGET="V2">Domaine d'application, but, .</A></I><BR>
+<I><A HREF="../HELP/H36Services de sécurité</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H56Alimentations pour services de </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A></I><BR>
+"autoporteuses*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.4" TARGET="V2">Construction des bâtiments</A></I><BR>
+"autoproductrices*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+"auto-régulateurs*</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+"autoris*</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.5" TARGET="V2">Dispositions administratives</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.2" TARGET="V2">Sectionnement</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tens</A></I><BR>
+<I><A HREF="../HELP/H53.7Dispositifs de sectionnement et</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.4Protection pour assurer la sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 6: Dispositions finales</A></I><BR>
+"autorité*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.3" TARGET="V2">Alimentations</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.5" TARGET="V2">Maintenabilité</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.6" TARGET="V2">Services de sécurité</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.3.2" TARGET="V2">Autres prescriptions</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.4" TARGET="V2">Dérogations</A></I><BR>
+"auto-tamponneuses*</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de .</A></I><BR>
+"autotransformateur*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+"auxiliaire*</A></I><BR>
+I: 2.1.3Chocs électriques [826-03]</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.2" TARGET="V2">Nature des dispositifs de protection</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6" TARGET="V2">Sectionnement et commande</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.5" TARGET="V2">Commande fonctionnelle</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.3" TARGET="V2">Accessibilité</A></I><BR>
+<I><A HREF="../HELP/H46.5Commande fonctionnelle</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de .</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+<I><A HREF="../HELP/H51.3Accessibilité</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux </A></I><BR>
+"aval*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.4" TARGET="V2">Protection contre les courants .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.5" TARGET="V2">Coordination entre la .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.2" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.6Mise à la terre pour des .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tens</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants z</A></I><BR>
+<I><A HREF="../HELP/H46Sectionnement et commande</A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre </A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.4Protection pour assurer la</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+"avantages*</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+"avaries*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.4" TARGET="V2">Division des installations</A></I><BR>
+"averti*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.1.9Compétence des personnes [826-09</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.2" TARGET="V2">Nature des dispositifs de protection</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.1" TARGET="V2">Locaux affectés à un service .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.2" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.2" TARGET="V2">Sources de courant</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.3" TARGET="V2">Circuits</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+II: 4Protection pour assurer la sécurité</A></I><BR>
+<I><A HREF="../HELP/H43Protection contre les surintensités</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H53Appareillage</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">Installations électriques dans .</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.4Protection pour assurer la .</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.4Protection pour assurer la sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoires</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.2" TARGET="V2">Nature des dispositifs de protection</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.1" TARGET="V2">Locaux affectés à un service .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.2" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.2" TARGET="V2">Sources de courant</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.3" TARGET="V2">Circuits</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+II: 4Protection pour assurer la sécurité</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H53Appareillage</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">Installations électriques dans .</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.4Protection pour assurer la .</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.4Protection pour assurer la sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoires</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux  </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+"avis*</A></I><BR>
+<I><A HREF="../HELP/H43.3Protection contre les courants </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+"avoisinantes*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+"b2*</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+"back-up"*</A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants</A></I><BR>
+"bague*</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+"baignoire*, bain*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.3" TARGET="V2">Accessibilité</A></I><BR>
+I: 7Règles pour les installations et .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.1" TARGET="V2">Locaux contenant une baignoire où </A></I><BR>
+II: 4Protection pour assurer la sécurité</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H51.3Accessibilité</A></I><BR>
+"bail*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions </A></I><BR>
+générales</A></I><BR>
+"baisse*</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+I: 4Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.5" TARGET="V2">Protection contre les baisses de .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.5.1" TARGET="V2">Exigences générales</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3" TARGET="V2">Appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.5" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<I><A HREF="../HELP/H53Appareillage</A></I><BR>
+"baladeuses*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.5" TARGET="V2">Indépendance des matériels</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.6.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+"balais*</A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre</A></I><BR>
+"balles*</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de .</A></I><BR>
+"bals*</A></I><BR>
+II: 3Détermination des caractéristiques</A></I><BR>
+"banc*</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+"bandages*</A></I><BR>
+I: 2.2.3Installations situées dans les</A></I><BR>
+"bande*</A></I><BR>
+II: 4Protection pour assurer la sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+"baraques*</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+"barbe-à-papa*</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de .</A></I><BR>
+"barre*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.1.4Mises à la terre [826-04]</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie dans des emplacements à risques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2" TARGET="V2">Canalisations</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">Mises à la terre et conducteurs </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H46Sectionnement et commande</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+III: Annexe</A></I><BR>
+"barricader*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A></I><BR>
+"barrière*</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.1.3Chocs électriques [826-03]</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1" TARGET="V2">Protection contre les tensions de </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2" TARGET="V2">Canalisations</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.7" TARGET="V2">Choix et mis en oeuvre pour .</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.2" TARGET="V2">Vérification par examen visuel</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.4" TARGET="V2">Protection pour assurer la sécur</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.4" TARGET="V2">Protection pour assurer la sécur</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.6.4" TARGET="V2">Protection pour assurer la sécur</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+<I><A HREF="../HELP/H51.3Accessibilité</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.4Protection pour assurer la sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoir</A></I><BR>
+III: Annexe</A></I><BR>
+"bas</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.3" TARGET="V2">Utilisation</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+III: Annexe</A></I><BR>
+"base*</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+I: 1Domaine d'application, but, principe</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.1" TARGET="V2">Bases juridiques</A></I><BR>
+I: 2Définitions</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.1.6Canalisations électriques .</A></I><BR>
+I: 3Détermination des caractéristiques .</A></I><BR>
+I: 4Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+I: 5Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.5" TARGET="V2">Indépendance des matériels</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+I: 6Vérifications</A></I><BR>
+I: 6Vérifications</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.4" TARGET="V2">Dérogations</A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants </A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H54.7Conducteurs d'équipotentialité</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques </A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+"basse*</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.1" TARGET="V2">Bases juridiques</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.2" TARGET="V2">Validité</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.5" TARGET="V2">Dispositions administratives</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.6" TARGET="V2">Principes</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.6.3" TARGET="V2">Protection des personnes</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+I: 2.2.2Installations situées dans les .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1" TARGET="V2">Protection contre les tensions de </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.4" TARGET="V2">.2Protection contre la haute tensi</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+I: 5Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.2" TARGET="V2">Conditions de service et .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.4" TARGET="V2">Sections minimales des conducteu</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.8" TARGET="V2">Voisinage avec d'autres .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5" TARGET="V2">Autres matériels</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tens</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.2" TARGET="V2">Vérification par examen visuel</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.3" TARGET="V2">Essais</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.4" TARGET="V2">Protection pour assurer la sécur</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.2" TARGET="V2">Définitions</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.6.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<I><A HREF="../HELP/H33.2Conditions d'environnement</A></I><BR>
+<I><A HREF="../HELP/H41.4Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de .</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H56.2Sources de courant</A></I><BR>
+II: 6Vérifications</A></I><BR>
+I<A HREF="../NIBT2K_7.HTM#7.5" TARGET="V2">Installations électriques dans </A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.4Protection pour assurer la .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Emoluments, recours, </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 6: Dispositions finales</A></I><BR>
+"bateau-balançoire*</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de .</A></I><BR>
+"bateaux*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+"batellerie*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+"bâti</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A></I><BR>
+"bâtimen*</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+I: 2Définitions</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.1.1Caractéristiques des .</A></I><BR>
+I: 2.1.5Circuits électriques [826-05]</A></I><BR>
+I: 2.1.6Canalisations électriques .</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+I: 3Détermination des caractéristiques .</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.3" TARGET="V2">Alimentations</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.4" TARGET="V2">Division des installations</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3" TARGET="V2">Classification des influences .</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.3" TARGET="V2">Utilisation</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.3" TARGET="V2">Utilisation</A></I><BR>
+I: 4Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.4" TARGET="V2">.1Principe</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.4" TARGET="V2">.2Protection contre la haute tensi</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.4" TARGET="V2">.3Protection contre les .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.1" TARGET="V2">Locaux affectés à un service .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie dans des emplacements à risques</A></I><BR>
+I: 5Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.3" TARGET="V2">Accessibilité</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.5" TARGET="V2">Indépendance des matériels</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2" TARGET="V2">Canalisations</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.7" TARGET="V2">Choix et mis en oeuvre pour .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.7Conducteurs d'équipotentialité</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tens</A></I><BR>
+I: 6Vérifications</A></I><BR>
+I: 7Règles pour les installations et .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5" TARGET="V2">3Unités de chauffage intégrées .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5" TARGET="V2">3Unités de chauffage intégrées .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+II: 0Exemples et commentaires</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.6.5" TARGET="V2">Protection contre les dangers .</A></I><BR>
+II: 2Définitions</A></I><BR>
+II: 3Détermination des caractéristiques </A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+<I><A HREF="../HELP/H48.2Protection contre l'incendie </A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H51.2Conditions de service et .</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.3Détermination des .</A></I><BR>
+<I><A HREF="../HELP/H753.HTM" TARGET="V2">Unités de chauffage intégrées </A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoir</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+"battantes*</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection </A></I><BR>
+"batterie*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.6" TARGET="V2">Services de sécurité</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.2" TARGET="V2">Sources de courant</A></I><BR>
+<I><A HREF="../HELP/H36Services de sécurité</A></I><BR>
+<I><A HREF="../HELP/H42.4Protection contre les surchauffements</A></I><BR>
+<I><A HREF="../HELP/H51.4Identification</A></I><BR>
+<I><A HREF="../HELP/H56Alimentations pour services de </A></I><BR>
+<I><A HREF="../HELP/H61.3Essais</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+"bc1, bd1, be, be1</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.3" TARGET="V2">Utilisation</A></I><BR>
+"bêches*</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+"bénéfice*, bénéficiant*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+"besoin*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.4" TARGET="V2">Division des installations</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+<I><A HREF="../HELP/H43.3Protection contre les courants </A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants </A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H56.4Matériels d'utilisation</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.4Protection pour assurer la sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+"béton*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H48.2Protection contre l'incendie </A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+"bien-fonds*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.3" TARGET="V2">Alimentations</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.1" TARGET="V2">Domaine d'application, but, .</A></I><BR>
+"bimétal*</A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre </A></I><BR>
+"biphasé*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.2" TARGET="V2">Types de systèmes de distributio</A></I><BR>
+"bipolaire*</A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants </A></I><BR>
+<I><A HREF="../HELP/H56Alimentations pour services de </A></I><BR>
+"blanc*</A></I><BR>
+II: 4Protection pour assurer la sécurité</A></I><BR>
+"blessure*</A></I><BR>
+I: 2.2.3Installations situées dans les .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.3" TARGET="V2">Détermination des .</A></I><BR>
+"bleu*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.4" TARGET="V2">Identification</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H51.4Identification</A></I><BR>
+<I><A HREF="../HELP/H54.6Mise à la terre pour des .</A></I><BR>
+"blindage*</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.4Protection pour assurer la .</A></I><BR>
+"blindée*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+bloc*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2.3Installations situées dans les .</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.3" TARGET="V2">Utilisation</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.8" TARGET="V2">Voisinage avec d'autres .</A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre </A></I><BR>
+"bloqué*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et </A></I><BR>
+<I><A HREF="../HELP/H43.3Protection contre les courants </A></I><BR>
+"bobine*</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+"bois*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.4" TARGET="V2">Construction des bâtiments</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie dans des emplacements à risques</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de .</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H61.3Essais</A></I><BR>
+"boît*</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie dans des emplacements à risques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.6" TARGET="V2">Connexions électriques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.2" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H32.4Division des installations</A></I><BR>
+<I><A HREF="../HELP/H32.4Division des installations</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H48.2Protection contre l'incendie </A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H53Appareillage</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+I<A HREF="../NIBT2K_7.HTM#7.3" TARGET="V2">Locaux contentant des radiateurs </A></I><BR>
+I<A HREF="../NIBT2K_7.HTM#7.5" TARGET="V2">Installations électriques dans </A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques </A></I><BR>
+<I><A HREF="../HELP/H753.HTM" TARGET="V2">Unités de chauffage intégrées </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+"bon*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+"bord*</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.3" TARGET="V2">Détermination des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.4" TARGET="V2">Protection pour assurer la sécur</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+<I><A HREF="../HELP/H51.3Accessibilité</A></I><BR>
+"borne*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.1.1Caractéristiques des .</A></I><BR>
+I: 2.1.4Mises à la terre [826-04]</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.2" TARGET="V2">Sectionnement</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie dans des emplacements à risques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.3" TARGET="V2">Courants admissibles</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.6" TARGET="V2">Connexions électriques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">Mises à la terre et conducteurs </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">Mises à la terre et conducteurs </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tens</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.2" TARGET="V2">Vérification par examen visuel</A></I><BR>
+II: 0Exemples et commentaires</A></I><BR>
+<I><A HREF="../HELP/H32.4Division des installations</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants </A></I><BR>
+<I><A HREF="../HELP/H46Sectionnement et commande</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H53Appareillage</A></I><BR>
+<I><A HREF="../HELP/H53.7Dispositifs de sectionnement et</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H54Mises à la terre et conducteurs .</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H61.3Essais</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">Installations électriques dans .</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+"boucl*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3" TARGET="V2">Protection contre les surintensité</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.3" TARGET="V2">Protection contre les courants .</A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants </A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<I><A HREF="../HELP/H56.2Sources de courant</A></I><BR>
+II: 6Vérifications</A></I><BR>
+"boue*</A></I><BR>
+I: 2.2.3Installations situées dans les .</A></I><BR>
+"bouilloire*</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+"boulevard*</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+"bouteille*</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.4Protection pour assurer la .</A></I><BR>
+"bouton*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et </A></I><BR>
+"branch*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+<I><A HREF="../HELP/H46.5Commande fonctionnelle</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.4Protection pour assurer la .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+"brasage*</A></I><BR>
+<I><A HREF="../HELP/H54.2Liaisons à la terre</A></I><BR>
+"bref*</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.3" TARGET="V2">Essais</A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre </A></I><BR>
+"bre*, brièveté*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3" TARGET="V2">Classification des influences .</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.6.2" TARGET="V2">Classification</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.3" TARGET="V2">Essais</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+"bri*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3" TARGET="V2">Classification des influences .</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.3" TARGET="V2">Utilisation</A></I><BR>
+"bronchoscopie*</A></I><BR>
+I: 2.2.3Installations situées dans les .</A></I><BR>
+"brouillard*</A></I><BR>
+I: 2.2.2Installations situées dans les </A></I><BR>
+"bruit*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">Mises à la terre et conducteurs </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.5Mise à la terre pour des .</A></I><BR>
+"brûl*</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2" TARGET="V2">Protection contre les effets .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.3" TARGET="V2">Protection contre les brûlures</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie dans des emplacements à risques</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+"brut*</A></I><BR>
+<I><A HREF="../HELP/H753.HTM" TARGET="V2">Unités de chauffage intégrées </A></I><BR>
+"bureau*</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+"butyle*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.4" TARGET="V2">Protection contre les courants .</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+"cabine*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2.3Installations situées dans les .</A></I><BR>
+<I><A HREF="../HELP/H22Définitions nationales</A></I><BR>
+II: 3Détermination des caractéristiques </A></I><BR>
+"câblage*</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+"câble*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.1.6Canalisations électriques .</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.4" TARGET="V2">.2Protection contre la haute tension</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie dans des emplacements à risques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.3" TARGET="V2">Courants admissibles</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.6" TARGET="V2">Connexions électriques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.7" TARGET="V2">Choix et mis en oeuvre pour .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.8" TARGET="V2">Voisinage avec d'autres .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.8" TARGET="V2">Voisinage avec d'autres .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.6Mise à la terre pour des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.2" TARGET="V2">Définitions</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts </A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants </A></I><BR>
+<I><A HREF="../HELP/H52Canalisations</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H56.3Circuits</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.4Protection pour assurer la sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A></I><BR>
+"cache*</A></I><BR>
+<I><A HREF="../HELP/H51.3Accessibilité</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+"cadenas*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+"cadre*</A></I><BR>
+I: 2.1.2Tensions [826-02]</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.4" TARGET="V2">Dérogations</A></I><BR>
+II: 4Protection pour assurer la sécurité</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H48.2Protection contre l'incendie </A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité</A></I><BR>
+"cafés*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+"cage*</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+"cahier*</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Installations électriques dans .</A></I><BR>
+"caillebotis*</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+"caisse*</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.3.2" TARGET="V2">Autres prescriptions</A></I><BR>
+II: 3Détermination des caractéristiques</A></I><BR>
+"calcul*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.4" TARGET="V2">Protection contre les courants </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.3" TARGET="V2">Courants admissibles</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+<I><A HREF="../HELP/H22Définitions nationales</A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+II: 6Vérifications</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+"calibrage*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.2" TARGET="V2">Nature des dispositifs de protection</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+"calorif*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.1.7Autres matériels [826-07]</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.4" TARGET="V2">Protection contre les .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H22Définitions nationales</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H51.2Conditions de service et .</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+"campement*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+"camping*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+"canal*</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+I: 2Définitions</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.1.6Canalisations électriques .</A></I><BR>
+I: 2.1.7Autres matériels [826-07]</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.4" TARGET="V2">Construction des bâtiments</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.3" TARGET="V2">Protection contre les courants</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.4" TARGET="V2">Protection contre les courants</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.5" TARGET="V2">Coordination entre la .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.5" TARGET="V2">Coordination entre la .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+I: 5Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1" TARGET="V2">Règles communes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.4" TARGET="V2">Identification</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2" TARGET="V2">Canalisations</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.3" TARGET="V2">Courants admissibles</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.4" TARGET="V2">Sections minimales des </A></I><BR>
+"conducteurs</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.5" TARGET="V2">Chute de tension dans les .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.6" TARGET="V2">Connexions électriques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.7" TARGET="V2">Choix et mis en oeuvre pour .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.8" TARGET="V2">Voisinage avec d'autres .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.9" TARGET="V2">Choix et mise en oeuvre en .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.2" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.4Mise à la terre pour des .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tension</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.3" TARGET="V2">Circuits</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2" TARGET="V2">Piscines</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3" TARGET="V2">Locaux contenant des radiateurs</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8" TARGET="V2">Installations électriques des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8" TARGET="V2">Installations électriques des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.1" TARGET="V2">0Installations électriques dans </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.5" TARGET="V2">Choix et mise en oeuvre des </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2" TARGET="V2">1Installations électriques dans .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5" TARGET="V2">3Unités de chauffage intégrées </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.5" TARGET="V2">Choix et mise en oeuvre des </A></I><BR>
+II: 0Exemples et commentaires</A></I><BR>
+<I><A HREF="../HELP/H32.4Division des installations</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts</A></I><BR>
+<I><A HREF="../HELP/H43Protection contre les surintensités</A></I><BR>
+<I><A HREF="../HELP/H43.3Protection contre les courants</A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de .</A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection</A></I><BR>
+<I><A HREF="../HELP/H51.3Accessibilité</A></I><BR>
+<I><A HREF="../HELP/H51.4Identification</A></I><BR>
+<I><A HREF="../HELP/H52Canalisations</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H53Appareillage</A></I><BR>
+<I><A HREF="../HELP/H53.7Dispositifs de sectionnement et</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+"canaux*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+"caniveau*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.1.6Canalisations électriques .</A></I><BR>
+<I><A HREF="../HELP/H56.3Circuits</A></I><BR>
+"cantona*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3" TARGET="V2">Classification des influences .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.4" TARGET="V2">Protection contre les .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.3" TARGET="V2">Détermination des .</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.3.2" TARGET="V2">Autres prescriptions</A></I><BR>
+<I><A HREF="../HELP/H22Définitions nationales</A></I><BR>
+<I><A HREF="../HELP/H36Services de sécurité</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H48.2Protection contre l'incendie </A></I><BR>
+<I><A HREF="../HELP/H56Alimentations pour services de </A></I><BR>
+<I><A HREF="../HELP/H56.2Sources de courant</A></I><BR>
+<I><A HREF="../HELP/H56.3Circuits</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité </A></I><BR>
+III: Notes</A></I><BR>
+"caoutchouc*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.4" TARGET="V2">Protection contre les courants</A></I><BR>
+<I><A HREF="../HELP/H52Canalisations</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H61.3Essais</A></I><BR>
+"capable*</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.3" TARGET="V2">Protection contre les courants</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.2" TARGET="V2">Conditions de service et .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.3" TARGET="V2">Essais</A></I><BR>
+<I><A HREF="../HELP/H36Services de sécurité</A></I><BR>
+<I><A HREF="../HELP/H43Protection contre les surintensit</A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A></I><BR>
+"capacit*</A></I><BR>
+I: 2.1.3Chocs électriques [826-03]</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.3" TARGET="V2">Alimentations</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<I><A HREF="../HELP/H36Services de sécurité</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H56.2Sources de courant</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Emoluments, recours</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Emoluments, recours</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 6: Dispositions finales</A></I><BR>
+"capsule*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions </A></I><BR>
+générales</A></I><BR>
+"capte*</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts</A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre </A></I><BR>
+<I><A HREF="../HELP/H48.2Protection contre l'incendie</A></I><BR>
+"caract*</A></I><BR>
+I: 0Installations à basse tension .</A></I><BR>
+I: 2Définitions</A></I><BR>
+I: 2.1.1Caractéristiques des .</A></I><BR>
+I: 2.1.3Chocs électriques [826-03]</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+I: 3Détermination des caractéristiques</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2" TARGET="V2">But, alimentation et structure</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.2" TARGET="V2">Types de systèmes de distribution</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.3" TARGET="V2">Alimentations</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.2.4" TARGET="V2">Division des installations</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3" TARGET="V2">Classification des influences .</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.4" TARGET="V2">Construction des bâtiments</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.4" TARGET="V2">Compatibilité</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.5" TARGET="V2">Maintenabilité</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.6" TARGET="V2">Services de sécurité</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.6.2" TARGET="V2">Classification</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3" TARGET="V2">Protection contre les surintensités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.2" TARGET="V2">Nature des dispositifs de protection</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.3" TARGET="V2">Protection contre les courants</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.4" TARGET="V2">Protection contre les courants</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.5" TARGET="V2">Coordination entre la .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.6" TARGET="V2">Limitation des surintensités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.5.1" TARGET="V2">Exigences générales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.2" TARGET="V2">Conditions de service et .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.3" TARGET="V2">Courants admissibles</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.7" TARGET="V2">Choix et mis en oeuvre pour .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tension</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2" TARGET="V2">Piscines</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.3" TARGET="V2">Détermination des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8" TARGET="V2">Installations électriques des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.3" TARGET="V2">Détermination des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.1" TARGET="V2">0Installations électriques dans</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.3" TARGET="V2">Détermination des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.3" TARGET="V2">Détermination des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.3" TARGET="V2">Détermination des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.5" TARGET="V2">Choix et mise en oeuvre des </A></I><BR>
+II: 2Définitions</A></I><BR>
+II: 3Détermination des caractéristiques</A></I><BR>
+<I><A HREF="../HELP/H32.4Division des installations</A></I><BR>
+<I><A HREF="../HELP/H33Classification des influences</A></I><BR>
+<I><A HREF="../HELP/H33.2Conditions d'environnement</A></I><BR>
+<I><A HREF="../HELP/H36Services de sécurité</A></I><BR>
+<I><A HREF="../HELP/H43Protection contre les surintensités</A></I><BR>
+<I><A HREF="../HELP/H43.3Protection contre les courants</A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de .</A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre</A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+II: 7Règles pour les installations et</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.3Détermination des .</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.3Détermination des .</A></I><BR>
+"caravane*</A></I><BR>
+I: 0Installations à basse tension</A></I><BR>
+I: 7Règles pour les installations et</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8" TARGET="V2">Installations électriques des</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.1" TARGET="V2">Domaine d'application, but</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.2" TARGET="V2">Définitions</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.3" TARGET="V2">Détermination des ...</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.4" TARGET="V2">Protection pour assurer la sécur</A></I><BR>
+"carbura*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2.2Installations situées dans les</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.1" TARGET="V2">Domaine d'application, but</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.3" TARGET="V2">Détermination des ...</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.3.2" TARGET="V2">Autres prescriptions</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Installations électriques dans</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+"cardiaque*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2.3Installations situées dans les</A></I><BR>
+"carénage*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+"carré*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+II: 6Vérifications</A></I><BR>
+<I><A HREF="../HELP/H61.3Essais</A></I><BR>
+"carrossable*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A></I><BR>
+"carrousels*</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+"carter*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A></I><BR>
+"cartouche*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.1" TARGET="V2">Généralités</A></I><BR>
+"cascade*</A></I><BR>
+II: 0Exemples et commentaires</A></I><BR>
+"case*</A></I><BR>
+III: Notes</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+"caserne*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+"catégorie*</A></I><BR>
+I: 2.2.3Installations situées dans les</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3" TARGET="V2">Classification des influences ...</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de ...</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.1" TARGET="V2">Domaine d'application, but</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.3" TARGET="V2">Détermination des ...</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.4" TARGET="V2">Protection pour assurer la ...</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.5" TARGET="V2">Choix et mise en oeuvre des </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.5" TARGET="V2">Choix et mise en oeuvre des </A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de ...</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">Installations électriques dans </A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.3Détermination des ...</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.4Protection pour assurer la </A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques ..</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques ..</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: .</A></I><BR>
+"cathétérisme*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2.3Installations situées dans les</A></I><BR>
+"cathodique*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts</A></I><BR>
+"cause*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.4" TARGET="V2">.1Principe</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.5.1" TARGET="V2">Exigences générales</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.2" TARGET="V2">Conditions de service et ...</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.4" TARGET="V2">Identification</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes..</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.7" TARGET="V2">Choix et mis en oeuvre pour ...</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets ...</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de ...</A></I><BR>
+II: 5Choix et mise en oeuvre des ...</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">Installations électriques dans</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">Installations électriques dans</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les ...</A></I><BR>
+"caution*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour ...</A></I><BR>
+"caverne*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+"cavité*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+"cb1*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.4" TARGET="V2">Construction des bâtiments</A></I><BR>
+"cei*</A></I><BR>
+I: 0Installations à basse tension ...</A></I><BR>
+I: 2Définitions</A></I><BR>
+I: 2.1.7Autres matériels [826-07]</A></I><BR>
+I: 2.2.2Installations situées dans les</A></I><BR>
+I: 3Détermination des caractéristiques</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+I: 4Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.2" TARGET="V2">Nature des dispositifs de ...</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.5" TARGET="V2">Coordination entre la ...</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.5.1" TARGET="V2">Exigences générales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.5.1" TARGET="V2">Exigences générales</A></I><BR>
+I: 5Choix et mise en oeuvre des ...</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.4" TARGET="V2">Identification</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de ...</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.3" TARGET="V2">Courants admissibles</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.7" TARGET="V2">Choix et mis en oeuvre pour ...</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+I: 6Vérifications</A></I><BR>
+I: 7Règles pour les installations et</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.5" TARGET="V2">Choix et mise en oeuvre des ...</A></I><BR>
+<I><A HREF="../HELP/H52Canalisations</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H54Mises à la terre et conducteurs</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H56.3Circuits</A></I><BR>
+"ceinturer*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+"cellule*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tens</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .</A></I><BR>
+"cem*</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts</A></I><BR>
+"cenelec*</A></I><BR>
+I: 0Installations à basse tension ...</A></I><BR>
+I: 1Domaine d'application, but, principe</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.4" TARGET="V2">Dérogations</A></I><BR>
+I: 2Définitions</A></I><BR>
+I: 3Détermination des caractéristiques .</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.3" TARGET="V2">Utilisation</A></I><BR>
+I: 4Protection pour assurer la sécurité</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.3" TARGET="V2">Protection contre les brûlures</A></I><BR>
+I: 5Choix et mise en oeuvre des ...</A></I><BR>
+I: 6Vérifications</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.3" TARGET="V2">Essais</A></I><BR>
+I: 7Règles pour les installations et</A></I><BR>
+<I><A HREF="../HELP/H52Canalisations</A></I><BR>
+<I><A HREF="../HELP/H52Canalisations</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour ...</A></I><BR>
+"central*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts  indirects</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.3.2" TARGET="V2">Autres prescriptions</A></I><BR>
+II: 3Détermination des caractéristiques </A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de ...</A></I><BR>
+<I><A HREF="../HELP/H52.6Connexions électriques</A></I><BR>
+<I><A HREF="../HELP/H56Alimentations pour services de </A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.3Détermination des ...</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A></I><BR>
+III: Notes</A></I><BR>
+III: Documents du Département DETEC</A></I><BR>
+"centre*</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+II: 3Détermination des caractéristiques</A></I><BR>
+III: Notes</A></I><BR>
+"cérébrale*</A></I><BR>
+I: 2.2.3Installations situées dans les</A></I><BR>
+"certifi*</A></I><BR>
+II: 5Choix et mise en oeuvre des ...</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour ...</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Emoluments, recours</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 6: Dispositions finales</A></I><BR>
+"cff*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+"chaîne*</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de ...</A></I><BR>
+"chaleur*</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.4" TARGET="V2">Protection contre les courants</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2" TARGET="V2">Canalisations</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes..</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.8" TARGET="V2">Voisinage avec d'autres ...</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.5" TARGET="V2">Choix et mise en oeuvre des ...</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.5" TARGET="V2">Choix et mise en oeuvre des</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets ...</A></I><BR>
+II: 5Choix et mise en oeuvre des ...</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H753.HTM" TARGET="V2">Unités de chauffage intégrées</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité</A></I><BR>
+"chambranle*</A></I><BR>
+I: 2.1.6Canalisations électriques ...</A></I><BR>
+"chambre*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2.3Installations situées dans les</A></I><BR>
+<I><A HREF="../HELP/H32.4Division des installations</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+"champ*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.2" TARGET="V2">Conditions d'environnement</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre ..</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de ...</A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.4Protection pour assurer la </A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+"chang*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre ..</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.6.5" TARGET="V2">Protection contre les dangers</A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre</A></I><BR>
+II: 5Choix et mise en oeuvre des ...</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+"chantier*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.6.5" TARGET="V2">Protection contre les dangers </A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de ...</A></I><BR>
+II: 5Choix et mise en oeuvre des ...</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les ...</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+"chape*</A></I><BR>
+<I><A HREF="../HELP/H753.HTM" TARGET="V2">Unités de chauffage intégrées </A></I><BR>
+"charge*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2" TARGET="V2">Canalisations</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.3" TARGET="V2">Courants admissibles</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.4" TARGET="V2">Sections minimales des conducteu</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.7" TARGET="V2">Choix et mis en oeuvre pour ...</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tens</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.5" TARGET="V2">Choix et mise en oeuvre des ...</A></I><BR>
+II: 0Exemples et commentaires</A></I><BR>
+<I><A HREF="../HELP/H22Définitions nationales</A></I><BR>
+<I><A HREF="../HELP/H36Services de sécurité</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets ...</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets ...</A></I><BR>
+<I><A HREF="../HELP/H43.3Protection contre les courants </A></I><BR>
+<I><A HREF="../HELP/H46.4Coupure d'urgence</A></I><BR>
+II: 5Choix et mise en oeuvre des ...</A></I><BR>
+<I><A HREF="../HELP/H52.2Choix et mise en oeuvre en fonction des influences externes..</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H53.7Dispositifs de sectionnement et</A></I><BR>
+<I><A HREF="../HELP/H56Alimentations pour services de </A></I><BR>
+<I><A HREF="../HELP/H61.3Essais</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Installations électriques dans .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les ...</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour ...</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A></I><BR>
+"chariot*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A></I><BR>
+"charnière*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+"charpente*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.7Conducteurs d'équipotentialité</A></I><BR>
+<I><A HREF="../HELP/H48.2Protection contre l'incendie dans des emplacements à risques</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A></I><BR>
+"chassi*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.4" TARGET="V2">Protection contre les ...</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.2" TARGET="V2">Définitions</A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A></I><BR>
+"chaud*</A></I><BR>
+I: 2.2.3Installations situées dans les</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.3" TARGET="V2">Utilisation</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.4" TARGET="V2">Protection contre les ...</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.5" TARGET="V2">Commande fonctionnelle</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.2" TARGET="V2">Choix et mise en oeuvre en fonction des influences externes..</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.1" TARGET="V2">Domaine d'application, but, ...</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.2" TARGET="V2">Définitions</A></I><BR>
+<I><A HREF="../HELP/H42.4Protection contre les ...</A></I><BR>
+<I><A HREF="../HELP/H48.2Protection contre l'incendie</A></I><BR>
+"chaudière*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.3" TARGET="V2">Utilisation</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+"chauffa*</A></I><BR>
+I: 0Installations à basse tension ...</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.4" TARGET="V2">Protection contre les ...</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6" TARGET="V2">Sectionnement et commande</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie ..</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.6" TARGET="V2">Connexions électriques</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.2Liaisons à la terre</A></I><BR>
+I: 7Règles pour les installations et ..</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.5" TARGET="V2">Choix et mise en oeuvre des ...</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.2.5" TARGET="V2">Choix et mise en oeuvre des ...</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.4" TARGET="V2">Protection pour assurer la sécur</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.4" TARGET="V2">Protection pour assurer la ...</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5" TARGET="V2">3Unités de chauffage intégrées .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.1" TARGET="V2">Domaine d'application, but</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.4" TARGET="V2">Protection pour assurer la ...</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.53.5" TARGET="V2">Choix et mise en oeuvre des </A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.6.5" TARGET="V2">Protection contre les dangers</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets ...</A></I><BR>
+<I><A HREF="../HELP/H42.4Protection contre les ...</A></I><BR>
+<I><A HREF="../HELP/H48.2Protection contre l'incendie dans des emplacements à risques</A></I><BR>
+II: 5Choix et mise en oeuvre des ...</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.4Protection pour assurer la ...</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Choix et mise en oeuvre des matériels électriques ..</A></I><BR>
+<I><A HREF="../HELP/H753.HTM" TARGET="V2">Unités de chauffage intégrées</A></I><BR>
+"chauffe*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.2" TARGET="V2">Protection contre l'incendie</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.4" TARGET="V2">Protection contre les ...</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.2" TARGET="V2">Définitions</A></I><BR>
+II: 0Exemples et commentaires</A></I><BR>
+<I><A HREF="../HELP/H32.4Division des installations</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets ...</A></I><BR>
+<I><A HREF="../HELP/H42.4Protection contre les ...</A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre ..</A></I><BR>
+II: 5Choix et mise en oeuvre des ...</A></I><BR>
+"chef*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux</A></I><BR>
+"chemin*</A></I><BR>
+I: 2.1Définitions harmonisées</A></I><BR>
+I: 2.1.6Canalisations électriques ...</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3.4" TARGET="V2">Construction des bâtiments</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de ...</A></I><BR>
+II: 3Détermination des caractéristiques</A></I><BR>
+<I><A HREF="../HELP/H36Services de sécurité</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H56Alimentations pour services de </A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Installations électriques dans </A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions gén</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions gén</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 7: Dispositions finales</A></I><BR>
+III: Notes</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 6: Dispositions finales</A></I><BR>
+III: Ordonnance sur les installations</A></I><BR>
+"chéneaux*</A></I><BR>
+<I><A HREF="../HELP/H41.3Protection contre les contacts</A></I><BR>
+"cherche*</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A></I><BR>
+"chevauchement*</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse tens</A></I><BR>
+"cheveux*</A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets ...</A></I><BR>
+"chiffre*</A></I><BR>
+<A HREF="../NIBT2K_3.HTM#3.3" TARGET="V2">Classification des influences ...</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.4" TARGET="V2">Identification</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de ...</A></I><BR>
+I: 7Règles pour les installations et </A></I><BR>
+II: 5Choix et mise en oeuvre des ...</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A></I><BR>
+III: Ordonnance sur les installations ..géné</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 5: Emoluments, recours</A></I><BR>
+"chimique*</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.1" TARGET="V2">Domaine d'application, but</A></I><BR>
+<I><A HREF="../HELP/H54.2Liaisons à la terre</A></I><BR>
+<I><A HREF="../HELP/H54.3Conducteur de protection</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">Installations électriques dans</A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.4Protection pour assurer la </A></I><BR>
+"chirurgicale*</A></I><BR>
+I: 2.2.3Installations situées dans les</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.3" TARGET="V2">Détermination des ...</A></I><BR>
+
+"dispositifs</A></I><BR>
+<A HREF="../NIBT2K_1.HTM#1.6.5" TARGET="V2">Protection contre les dangers   </A></I><BR>
+I: 2.1.4Mises à la terre [826-04]</A></I><BR>
+I: 2.1.5Circuits électriques [826-05]</A></I><BR>
+I: 2.1.7Autres matériels [826-07]</A></I><BR>
+I: 2.2Définitions nationales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1" TARGET="V2">Protection contre les tensions de   </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.2" TARGET="V2">Protection contre les contacts .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.3" TARGET="V2">Protection contre les contacts .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.1.4" TARGET="V2">Protection contre les contacts .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.2.4" TARGET="V2">Protection contre les .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3" TARGET="V2">Protection contre les surintensité  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.2" TARGET="V2">Nature des dispositifs de protection</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.3" TARGET="V2">Protection contre les courants .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.4" TARGET="V2">Protection contre les courants .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.3.5" TARGET="V2">Coordination entre la .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.4" TARGET="V2">.1Principe</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.4" TARGET="V2">.3Protection contre les .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.5.1" TARGET="V2">Exigences générales</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.3" TARGET="V2">Coupure pour entretien</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.4" TARGET="V2">Coupure d'urgence</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.6.5" TARGET="V2">Commande fonctionnelle</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7" TARGET="V2">Application des mesures de .</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.2" TARGET="V2">Mesures de protection contre .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.7.3" TARGET="V2">Mesures de protection contre .  </A></I><BR>
+<A HREF="../NIBT2K_4.HTM#4.8.2" TARGET="V2">Protection contre l'incendie .  </A></I><BR>
+I: 5Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1" TARGET="V2">Règles communes</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.1" TARGET="V2">Généralités</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.2" TARGET="V2">Conditions de service et .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.1.4" TARGET="V2">Identification</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.2.1" TARGET="V2">Généralités et types de .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3" TARGET="V2">Appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.2" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.3" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.4" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.5" TARGET="V2">Dispositifs de protection .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.6" TARGET="V2">Coordination entre les .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.7" TARGET="V2">Dispositifs de sectionnement et   </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.3.9" TARGET="V2">Ensembles d'appareillage</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">Mises à la terre et conducteurs   </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.3Conducteurs de protection</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.4" TARGET="V2">.4Mise à la terre pour des .</A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.5.1" TARGET="V2">Groupes générateurs à basse </A></I><BR>
+tension </A></I><BR>
+<A HREF="../NIBT2K_5.HTM#5.6.3" TARGET="V2">Circuits</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.2" TARGET="V2">Vérification par examen visuel</A></I><BR>
+<a href="../NIBT2K_6.htm#6.1.3" TARGET="V2">Essais</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.3.5" TARGET="V2">Choix et mise en oeuvre des .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.4" TARGET="V2">Protection pour assurer la sécurité </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.5.5" TARGET="V2">Choix et mise en oeuvre des matériels électriques</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.6.4" TARGET="V2">Protection pour assurer la sécurité </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.8.4" TARGET="V2">Protection pour assurer la sécurité </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.4" TARGET="V2">Protection pour assurer la .</A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.10.5" TARGET="V2">Choix et mise en oeuvre des .  </A></I><BR>
+<A HREF="../NIBT2K_7.HTM#7.21.4" TARGET="V2">Protection pour assurer la sécurité</A></I><BR>
+I<A HREF="../NIBT2K_1.HTM#1.6.5" TARGET="V2">Protection contre les dangers .  </A></I><BR>
+II: 3Détermination des caractéristiques   </A></I><BR>
+II: 4Protection pour assurer la sécurité  </A></I><BR>
+<I><A HREF="../HELP/H42Protection contre les effets .</A></I><BR>
+<I><A HREF="../HELP/H42.4Protection contre les surchauffements</A></I><BR>
+<I><A HREF="../HELP/H43Protection contre les surintensit  </A></I><BR>
+<I><A HREF="../HELP/H43.3Protection contre les courants   </A></I><BR>
+<I><A HREF="../HELP/H43.4Protection contre les courants   </A></I><BR>
+<I><A HREF="../HELP/H46.3Coupure pour entretien</A></I><BR>
+<I><A HREF="../HELP/H46.5Commande fonctionnelle</A></I><BR>
+<I><A HREF="../HELP/H47Application des mesures de .</A></I><BR></A></I><BR>
+<I><A HREF="../HELP/H47.3Mesures de protection contre   </A></I><BR></A></I><BR>
+<I><A HREF="../HELP/H48Choix des mesures de protection .  </A></I><BR></A></I><BR>
+II: 5Choix et mise en oeuvre des .</A></I><BR>
+<I><A HREF="../HELP/H52.3Courants admissibles</A></I><BR>
+<I><A HREF="../HELP/H53Appareillage</A></I><BR>
+<I><A HREF="../HELP/H53.7Dispositifs de sectionnement et  </A></I><BR>
+<I><A HREF="../HELP/H53.9Ensembles d'appareillage</A></I><BR>
+<I><A HREF="../HELP/H56Alimentations pour services de   </A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">Installations électriques dans .  </A></I><BR>
+<I><A HREF="../HELP/H710.HTM" TARGET="V2">.4Protection pour assurer la .  </A></I><BR>
+<I><A HREF="../HELP/H721.HTM" TARGET="V2">.4Protection pour assurer la .  </A></I><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions gé</A></I><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .  </A></I><BR>
+Ordon. Inst. él.à courant fort ch. 3</A></I><BR>
+
+

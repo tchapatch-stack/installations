@@ -1,0 +1,67 @@
+<html>
+
+<head><script language="JavaScript">
+
+var R0;//Ralim
+var R1; // Rligne
+var IK0;//Ik max
+var IK1;//Ik min
+var IK2; // IK adapté
+var TC; // temps de coupure
+var KK; // facteur K 115 = PVC
+var AL;// section ligne
+
+
+function voirIK(form)
+{
+IK0=form.IK0.value;
+AL=form.AL.value;
+R0= 230/IK0;
+R1= 0.0175*2*form.LL.value/AL;
+IK1= 230/(R0+R1);
+form.IK1.value = IK1
+IK1 = form.IK1.value;
+KK = form.KK.value;
+IK2 = IK1 *0.75;
+TC = KK * KK *AL*AL/(IK2*IK2);
+form.TC.value=TC
+}
+function voirIK2(form)
+{
+IK1 = form.IK1.value;
+KK = form.KK.value;
+AL=form.AL.value;
+IK2 = IK1 *0.75;
+TC = KK * KK *AL*AL/(IK2*IK2);
+form.TC.value=TC
+R1= 0.0175*2*form.LL.value/AL;
+IK0 = 230* (230/IK1 + R1);
+form.IK0.value=IK0;
+}
+</script>
+
+<base target="principal">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+<title>lsite des courbes de fusion</title>
+</head>
+
+<body>
+
+<form name="C1">
+  <div align="center"><center><h4>Liste des courbes pour coupe-surintensité:</h4>
+  </center></div><div align="center"><center><p> disjoncteur <br>
+  courbe<a target="V2" href="image/IdisjB.gif"> B</a>,<br>
+  courbe <a href="image/IdisjC.gif" target="V2">C</a><br>
+  courbe <a href="image/IdisjD.gif" target="V2">D</a> </p>
+  </center></div><div align="center"><center><p>voir fusible<br>
+  lent <a href="image/IfusL1.gif" target="V2">1 </a>ou <a href="image/IfusL2.gif"
+  target="V2">2<br>
+  </a>rapide <a href="image/IfusR1.gif" target="V2">1</a> ou <a href="image/IfusR2.gif"
+  target="V2">2</a> </p>
+  </center></div><div align="center"><center><p><a target="V2" href="fusion_t.htm">tableau</a></p>
+  </center></div>
+</form>
+
+<p>&nbsp;</p>
+</body>
+</html>

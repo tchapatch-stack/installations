@@ -1,0 +1,94 @@
+<html>
+
+<head>
+<title>Question 10</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"montres-moi c'que tu sais.."+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute >= 10)
+	{window.open ("../Q2nibt2K/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la réponse est juste :
+	if (form1.reponse.selectedIndex==4)
+	{
+		form1.nfautes.value = "";
+	window.open ("Qnibt11.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la réponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "j'sais mais j'dis pas";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "voir chapitre 5";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "voir art. 5.1.4.3.2";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "voir art. 5.1.4.3.2 au 5.2.1.1 p.14";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h2>Choix et mise en oeuvres des matÈriels Èlectriques</h2>
+<font COLOR="white">
+
+<table>
+  <tr>
+    <td><img src="fils.jpg" alt="fils.jpg (40987 octets)" WIDTH="394" HEIGHT="370"> </td>
+    <td><form NAME="form1">
+      <p><br>
+      Quelle est actuellement la couleur du fil neutre ?<br>
+      <select NAME="reponse" SIZE="4">
+        <option>vert</option>
+        <option>jaune-vert</option>
+        <option>vert-et-jaune</option>
+        <option>uniquement bleu clair</option>
+        <option>bleu clair / bleu</option>
+        <option>noir</option>
+        <option>rouge</option>
+        <option>blanc</option>
+      </select></p>
+      <p><input TYPE="button" VALUE="ce doit Ítre juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voil‡ ce que MOI, j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute ‡ cette question : <textarea NAME="nfautes" ROWS="1" COLS="3"></textarea>
+      </p>
+    </form>
+    </td>
+  </tr>
+</table>
+</font>
+</body>
+</html>

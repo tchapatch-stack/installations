@@ -1,0 +1,955 @@
+<html>
+
+<head>
+<meta NAME="Keywords" CONTENT="NF C15-100, norme sur les installations à basse tension">
+<meta NAME="description"
+CONTENT="TOUT CE QUE VOUS VOULIEZ SAVOIR SUR La NF C15-100 SANS JAMAIS OSER LE DEMANDER">
+<script language="JavaScript">
+function voirdef2 (form)
+{
+valeur=100 + document.liste.def2.selectedIndex;
+
+if (valeur==100)
+	form.rep.value="teste oK";
+if (valeur==101)
+	form.rep.value="243.1 liaison équipotentielle "+
+"liaison électrique mettant au même potentiel, ou à des potentiels voisins, des masses et des "+
+"éléments conducteurs.       "+
+"On distingue :       "+
+"- la liaison équipotentielle principale (411.3.1.1) ;    "+
+"- les liaisons équipotentielles supplémentaires (411.3.2.5) ;    "+
+"- les liaisons équipotentielles locales non reliées à la terre (annexe C.2 de la partie 4-41).";
+if (valeur==102)
+	form.rep.value=" 243.3 liaison équipotentielle fonctionnelle (826-04-21)      "+
+"liaison équipotentielle réalisée à des fins fonctionnelles autres que la sécurité.";
+if (valeur==103)
+	form.rep.value="243.2 liaison équipotentielle de protection (826-04-20)       "+
+"liaison équipotentielle réalisée à des fins de sécurité.           "+
+"NOTE : Lorsque l’expression « liaison équipotentielle » est utilisée, il s’agit de la liaison équipotentielle de protection.";
+if (valeur==104)
+	form.rep.value=" 232.8  masse (826-03-10)          "+
+	"partie conductrice accessible.  "+
+"partie conductrice d'un matériel, susceptible d'être touchée, et qui n'est pas normalement "+
+"sous tension, mais peut le devenir lorsque l'isolation principale est défaillante.  "+
+"NOTE- Une partie conductrice d'un matériel qui ne peut être mise sous tension en cas de défaut que par  "+
+"l'intermédiaire d'une masse n'est pas considérée comme une masse.    "+
+"Le terme de masse désigne essentiellement les parties métalliques accessibles des matériels "+
+"électriques séparées des parties actives par une isolation principale seulement (236.1) mais "+
+"susceptibles d'être mises accidentellement en liaison électrique avec des parties actives par "+
+"suite d'une défaillance des dispositions prises pour assurer leur isolation. Cette défaillance "+
+"peut résulter de la mise en défaut de l'isolation principale ou des dispositions de fixation et de "+
+"protection. Il en résulte que :          "+
+"- les parties métalliques accessibles des matériels électriques autres que ceux de la "+
+"classe II (237.3), les armures métalliques des câbles, les conduits métalliques lorsqu'ils "+
+"contiennent des conducteurs isolés sont des masses ;          "+
+"- aucune partie des matériels électriques de la classe II n'est considérée comme masse. ";
+if (valeur==105)
+	form.rep.value="270.1   matériel électrique (826-07-01)     "+
+"matériel utilisé pour la production, la transformation, le transport, la distribution ou l'utilisation "+
+"de l'énergie électrique, tel que machine, transformateur, appareillage, appareil de mesure, "+
+"dispositif de protection, canalisation électrique, matériels d'utilisation. ";
+if (valeur==106)
+	form.rep.value="270.2 matériel d'utilisation (826-07-02)          "+
+"matériel électrique destiné à transformer l'énergie électrique en une autre forme d'énergie, "+
+"par exemple lumineuse, calorifique, mécanique. ";
+if (valeur==7)
+	form.rep.value="271.2 matériel mobile (826-07-04)       "+
+"matériel qui est déplacé pendant son fonctionnement ou qui peut être facilement déplacé tout "+
+"en restant relié au circuit d'alimentation.    "+
+"Un matériel mobile peut, soit se déplacer par ses propres moyens, soit être déplacé pendant "+
+"qu'il est sous tension. ";
+if (valeur==108)
+	form.rep.value="271.1 matériel portatif (à main) (826-07-05)     "+
+"matériel prévu pour être tenu à la main en usage normal.   "+
+"Un matériel portatif est un matériel dont le fonctionnement exige l'action constante de la main "+
+"soit comme support, soit comme guide. ";
+if (valeur==109)
+	form.rep.value="271.3 matériel semi-fixe (stationnaire) (826-07-06)     "+
+"matériel non muni d'une poignée pour le transport et ayant une masse telle qu'il ne puisse "+
+"pas être déplacé facilement.         "+
+"Exemple : cette masse est fixée à 18 kg dans les normes relatives aux appareils "+
+"électrodomestiques.";
+if (valeur==110)
+	form.rep.value="271.4 matériel amovible      matériel portatif à main ou mobile ou semi-fixe.";
+if (valeur==111)
+	form.rep.value="271.5 matériel fixe    matériel scellé à un support ou fixé d'une autre manière à un endroit précis.";
+if (valeur==112)
+	form.rep.value="212.2 valeur nominale   "+
+"valeur utilisée pour dénommer un matériel par une grandeur qui le caractérise (intensité, "+
+"tension, etc.). Cette grandeur est généralement voisine de la valeur assignée de ce matériel. "+
+"Par exemple, pour un disjoncteur réglable de courant nominal In, le courant nominal "+
+"correspond au courant assigné maximal de réglage. ";
+if (valeur==113)
+	form.rep.value="235.5 obstacle (826-03-24)           "+
+"élément empêchant un contact direct fortuit mais ne s'opposant pas à un contact direct par "+
+"une action délibérée. ";
+if (valeur==114)
+	form.rep.value="211.3 origine de l'installation (826-01-02)         "+
+"point de livraison de l'énergie électrique à l’installation électrique.       "+
+"Une installation électrique peut avoir plusieurs origines. ";
+if (valeur==115)
+	form.rep.value="235.2 sols et parois isolants           "+
+"les sols et parois de locaux ou emplacements peuvent être considérés comme isolants "+
+"lorsque leur résistance électrique est suffisamment élevée pour limiter le courant de défaut "+
+"qu'ils peuvent transmettre à une valeur non dangereuse.          "+
+"La résistance mesurée dans les conditions décrites à l'article 612.5 doit être au moins égale "+
+"à :     "+
+"- 50 000 ohms si la tension nominale de l'installation n'est pas supérieure à 500 volts "+
+"(300 volts par rapport à la terre) ;          "+
+"- 100 000 ohms si la tension nominale de l installation est supérieure à 500 volts "+
+"(300 volts par rapport à la terre).         "+
+"En général, sont considérés comme sols isolants, les parquets en bois, les sols revêtus de "+
+"moquette ou avec revêtements plastiques ou en linoléum.           "+
+"Par contre, les sols en béton ou revêtus de carrelage ne sont pas considérés comme isolants; "+
+"il en est de même de tous les revêtements métalliques. ";
+if (valeur==116)
+	form.rep.value="232.4 partie active (826-03-08)           "+
+"conducteur ou partie conductrice destiné à être sous tension en service normal, ainsi que le "+
+"conducteur neutre mais, par convention, non le conducteur PEN.         "+
+"NOTE - Le terme partie active n'implique pas nécessairement un risque de choc électrique. ";
+if (valeur==117)
+	form.rep.value="232.5 partie active dangereuse (826-03-13)           "+
+"partie active qui peut provoquer, dans certaines conditions, un choc électrique nuisible. ";
+if (valeur==118)
+	form.rep.value="232.6 parties simultanément accessibles (826-03-12)       "+
+"conducteurs ou parties conductrices qui peuvent être touchés simultanément par une "+
+"personne ou par des animaux domestiques ou d'élevage.            "+
+"NOTE - Les parties simultanément accessibles peuvent être :      "+
+"- des parties actives      ou "+
+"- des masses      ou "+
+"- des éléments conducteurs  ou "+
+"- des conducteurs de protection  ou   "+
+"- le sol ou un plancher conducteur. ";
+if (valeur==119)
+	form.rep.value="232.7 partie intermédiaire            "+
+"partie conductrice inaccessible qui n'est pas sous tension en service normal, mais qui peut "+
+"être mise sous tension en cas de défaut.              "+
+"Les parties intermédiaires sont notamment les parties conductrices des matériels de la classe "+
+"II qui sont isolées des parties actives par une isolation principale seulement. ";
+if (valeur==120)
+	form.rep.value="292.2 passage de service (826-01-09)           "+
+"passage utilisé pour des besoins tels que commande, contrôle, réglage et observation des "+
+"matériels électriques. ";
+if (valeur==121)
+	form.rep.value="292.3 passage d'entretien (826-01-10)       "+
+"passage utilisé pour l'accès à des matériels électriques pour besoin d'entretien. ";
+if (valeur==122)
+	form.rep.value="291.2 personne avertie (en électricité) (826-09-02)           "+
+	"personne suffisamment informée ou surveillée par des personnes qualifiées en électricité "+
+"pour lui permettre de percevoir les risques et d'éviter les dangers que peut présenter "+
+"l'électricité.            "+
+"Cette définition correspond à la condition d'influence externe BA4 (512-2-16).      "+
+"En France, seules les personnes habilitées au sens de la publication UTE C 18-510 sont "+
+"autorisées à travailler dans les conditions BA4 et BA5.";
+if (valeur==123)
+	form.rep.value="291.3 personne ordinaire (826-09-03)          "+
+"personne qui n'est ni une personne qualifiée en électricité ni une personne avertie en électricité. ";
+if (valeur==124)
+	form.rep.value="291.1 personne qualifiée (en électricité) (826-09-01)         "+
+"personne ayant la formation et l'expérience appropriées pour lui permettre de percevoir les "+
+"risques et d'éviter les dangers que peut présenter l'électricité.           "+
+"Cette définition correspond à la condition d'influence externe BA5 (512.2.16).       "+
+"(*) La Publication UTE C 18-510 donne la définition suivante d'une personne qualifiée (2.1.9) : "+
+"« Personne possédant les connaissances théoriques et pratiques nécessaires à la bonne "+
+"exécution des tâches qui lui sont confiées mais qui peut ne pas posséder de connaissances "+
+"en matière de sécurité ».       "+
+"En France, seules les personnes habilitées au sens de la publication UTE C 18-510 sont "+
+"autorisées à travailler dans les conditions BA4 et BA5. ";
+if (valeur==125)
+	form.rep.value="271.1 matériel portatif (à main) (826-07-05)             "+
+"matériel prévu pour être tenu à la main en usage normal.           "+
+"Un matériel portatif est un matériel dont le fonctionnement exige l'action constante de la main "+
+"soit comme support, soit comme guide. ";
+if (valeur==126)
+	form.rep.value="254.4        pouvoir de coupure assigné ultime en court-circuit (Icu) "+
+"valeur du courant maximal de court-circuit que peut couper un disjoncteur.        "+
+"Ce pouvoir de coupure est appelé Icu pour les disjoncteurs industriels et Icn pour les "+
+"disjoncteurs domestiques. ";
+if (valeur==127)
+	form.rep.value="254.5    pouvoir de coupure assigné en service (Ics) "+
+"valeur de courant de court-circuit que peut couper un disjoncteur (exprimé en % du pouvoir "+
+"de coupure assigné ultime Icu ou Icn) sans dégradation de ses performances.";
+if (valeur==128)
+	form.rep.value="236.2  isolation principale (826-03-14)        "+
+"isolation des parties actives dangereuses qui assure la protection principale.       "+
+"NOTE - Cette notion n'est pas applicable à l'isolation exclusivement utilisée à des fins fonctionnelles.";
+if (valeur==129)
+	form.rep.value="241.5 prise de terre (826-04-06)           "+
+"partie conductrice, pouvant être incorporée dans le sol ou dans un milieu conducteur "+
+"particulier, par exemple, béton ou coke, en contact électrique avec la Terre. ";
+if (valeur==130)
+	form.rep.value="241.7    prise de terre indépendante (826-04-07)      "+
+"prise de terre suffisamment éloignée d'autres prises de terre, pour que son potentiel "+
+"électrique ne soit pas sensiblement affecté par les courants électriques s’écoulant dans "+
+"d’autres prises de terre. ";
+if (valeur==131)
+	form.rep.value="231.5 protection contre les chocs électriques (826-03-02)      "+
+"ensemble de mesures assurant un risque de choc électrique tolérable";
+if (valeur==132)
+	form.rep.value="231.6 protection principale (826-03-05)              "+
+"protection contre les chocs électriques en l'absence de défaut.";
+if (valeur==133)
+	form.rep.value="231.7 protection en cas de défaut (826-03-06)           "+
+"protection contre les chocs électriques dans des conditions de défaut. ";
+if (valeur==134)
+	form.rep.value="231.8 protection complémentaire (826-03-07)           "+
+"mesure de protection en complément de la protection principale et/ou de la protection en cas de défaut. ";
+if (valeur==135)
+	form.rep.value="251.4 protection contre les surintensités "+
+"fonction destinée à éviter que les matériels électriques ne soient parcourus par des "+
+"surintensités qui leur soient nuisibles ainsi qu'à leur environnement.         "+
+"Elle comporte :      "+
+"- la détection de surintensité ;      "+
+"- la coupure en charge du circuit.     "+
+"Suivant la nature des dispositifs de protection, les fonctions de détection, de surintensité et "+
+"de coupure en charge peuvent être assurées par le même dispositif ou par des dispositifs distincts.";
+if (valeur==136)
+	form.rep.value="291.1 personne qualifiée (en électricité) (826-09-01)            "+
+"personne ayant la formation et l'expérience appropriées pour lui permettre de percevoir les "+
+"risques et d'éviter les dangers que peut présenter l'électricité.          "+
+"Cette définition correspond à la condition d'influence externe BA5 (512.2.16).   "+
+"(*) La Publication UTE C 18-510 donne la définition suivante d'une personne qualifiée (2.1.9) :  "+
+"« Personne possédant les connaissances théoriques et pratiques nécessaires à la bonne "+
+"exécution des tâches qui lui sont confiées mais qui peut ne pas posséder de connaissances "+
+"en matière de sécurité ».              "+
+"En France, seules les personnes habilitées au sens de la publication UTE C 18-510 sont "+
+"autorisées à travailler dans les conditions BA4 et BA5. ";
+if (valeur==137)
+	form.rep.value="236.5  isolation renforcée (826-03-17)           "+
+"isolation des parties actives dangereuses assurant un degré de protection contre les chocs "+
+"électriques équivalent à celui d'une double isolation.       "+
+"NOTE - L'isolation renforcée peut comporter plusieurs";
+if (valeur==138)
+	form.rep.value="211.2    réseau de distribution : "+
+	"installations destinées au transport de l'énergie électrique entre les sources de production et "+
+"les installations d'utilisation.";
+if (valeur==139)
+	form.rep.value="281.1 sectionnement (826-08-01)        "+
+"fonction destinée à assurer la mise hors tension de tout ou partie d'une installation électrique "+
+"en séparant l'installation électrique ou une partie de l'installation électrique, de toute source "+
+"d'énergie électrique, pour des raisons de sécurité.         "+
+"La fonction de sectionnement contribue à garantir la sécurité des personnes devant effectuer "+
+"des travaux des réparations, la recherche de défaut ou le remplacement de matériels.";
+if (valeur==140)
+	form.rep.value="271.3 matériel semi-fixe (stationnaire) (826-07-06)     "+
+"matériel non muni d'une poignée pour le transport et ayant une masse telle qu'il ne puisse "+
+"pas être déplacé facilement.             "+
+"Exemple : cette masse est fixée à 18 kg dans les normes relatives aux appareils "+
+"électrodomestiques. ";
+if (valeur==141)
+		form.rep.value="271.3 matériel semi-fixe (stationnaire) (826-07-06)     "+
+	"matériel non muni d'une poignée pour le transport et ayant une masse telle qu'il ne puisse "+
+	"pas être déplacé facilement.             "+
+	"Exemple : cette masse est fixée à 18 kg dans les normes relatives aux appareils "+
+"électrodomestiques. ";
+if (valeur==142)
+	form.rep.value="235.6 séparation (électrique) simple (826-03-28)        "+
+"séparation entre circuits électriques ou entre un circuit électrique et la terre locale par une "+
+"isolation principale. ";
+if (valeur==143)
+	form.rep.value="235.7 séparation (électrique) de protection (826-03-29)    "+
+"séparation entre deux circuits électriques au moyen d'une double isolation ou d'une isolation principale et d'une protection électrique par écran ou d'une isolation renforcée. ";
+if (valeur==144)
+	form.rep.value="235.2 sols et parois isolants         "+
+"les sols et parois de locaux ou emplacements peuvent être considérés comme isolants "+
+"lorsque leur résistance électrique est suffisamment élevée pour limiter le courant de défaut "+
+"qu'ils peuvent transmettre à une valeur non dangereuse.              "+
+"La résistance mesurée dans les conditions décrites à l'article 612.5 doit être au moins égale à : "+
+"- 50 000 ohms si la tension nominale de l'installation n'est pas supérieure à 500 volts "+
+"(300 volts par rapport à la terre) ;   "+
+"- 100 000 ohms si la tension nominale de l installation est supérieure à 500 volts "+
+"(300 volts par rapport à la terre).            "+
+"En général, sont considérés comme sols isolants, les parquets en bois, les sols revêtus de "+
+"moquette ou avec revêtements plastiques ou en linoléum.         "+
+"Par contre, les sols en béton ou revêtus de carrelage ne sont pas considérés comme isolants; "+
+"il en est de même de tous les revêtements métalliques. ";
+if (valeur==145)
+	form.rep.value="213.3.5 source électrique de remplacement (826-01-08)            "+
+"source électrique prévue pour maintenir, pour des raisons autres que la sécurité des "+
+"personnes, l'alimentation d'une installation électrique ou de parties de celle-ci, en cas "+
+"d'interruption de l'alimentation normale.";
+if (valeur==146)
+	form.rep.value="213.3.2 source électrique de sécurité (826-01-05)       "+
+"source électrique prévue pour faire partie d’une alimentation électrique de sécurité. ";
+if (valeur==147)
+	form.rep.value="236.3 isolation supplémentaire (826-03-15)            "+
+"isolation indépendante prévue, en plus de l'isolation principale, en tant que protection en cas de défaut. ";
+if (valeur==148)
+	form.rep.value="252.4 courant de surcharge (826-02-15)                 "+
+"surintensité se produisant dans un circuit électrique, qui n’est pas due à un défaut électrique.";
+if (valeur==149)
+	form.rep.value=" 252.3 surintensité (826-02-14)        "+
+"valeur de courant électrique supérieur à la valeur assignée du courant électrique.   "+
+"Pour les conducteurs, la valeur du courant assignée est le courant admissible.       "+
+"Suivant son importance et sa durée d'application. une surintensité peut avoir ou non des "+
+"effets nuisibles.              "+
+"Les surintensités peuvent être la conséquence soit de surcharges dues aux appareils "+
+"d'utilisation, soit de défauts tels que courts-circuits ou défauts à la terre. ";
+if (valeur==150)
+	form.rep.value="251.5 tableau de distribution/répartition (826-07-08)              "+
+"ensemble comportant des dispositifs de manœuvre ou de protection associés à un ou "+
+"plusieurs circuits électriques de départ alimentés par un ou plusieurs circuits électriques "+
+"d'arrivée, ainsi que des bornes pour les conducteurs neutre et de protection. Il peut aussi "+
+"comporter des dispositifs de signalisation et d'autres dispositifs de commande. ";
+if (valeur==151)
+	form.rep.value="262.3 chemin de câbles (ou tablette) (Réf. 12, 13, 14) (826-06-08)        "+
+"support de câbles constitué d'une base continue et de rebords, et ne comportant pas de "+
+"couvercle.            "+
+"NOTE - Un chemin de câbles peut être perforé ou non.        "+
+"Si un chemin de câbles est muni d'un couvercle lors de son installation, il est alors considéré "+
+"comme une goulotte (262.8) pour la détermination des courants admissibles. ";
+if (valeur==152)
+	form.rep.value="216.1 température ambiante (826-01-03)            "+
+"température de l'air ou du milieu à l'emplacement où le matériel doit être utilisé. "+
+"La température ambiante à considérer pour le matériel est la température à l'endroit où ce "+
+"matériel doit être installé, résultant de l'influence de tous les autres matériels placés dans le "+
+"même endroit et en fonctionnement, sans tenir compte de la contribution thermique du "+
+"matériel considéré. ";
+if (valeur==153)
+	form.rep.value="234.2 tension de contact (effective) (826-02-05)        "+
+"tension entre des parties conductrices quand elles sont touchées par une personne ou un "+
+"animal domestique ou d’élevage.            "+
+"NOTE - La valeur de la tension de contact effective peut être sensiblement influencée par l'impédance de la personne "+
+"ou de l'animal domestique ou d'élevage en contact électrique avec ces parties conductrices. ";
+if (valeur==154)
+	form.rep.value="234.3 tension de contact présumée (826-02-03)           "+
+"tension apparaissant entre des parties conductrices simultanément accessibles quand ces "+
+"parties conductrices ne sont pas touchées par une personne ou un animal domestique ou "+
+"d’élevage. ";
+if (valeur==155)
+	form.rep.value="234.1 tension de défaut (826-02-02)            "+
+"tension entre un point de défaut donné et la terre de référence, consécutivement à un défaut de l'isolation. ";
+if (valeur==156)
+	form.rep.value="234.4 tension limite conventionnelle de contact (UL) (826-02-04)         "+
+"valeur maximale de la tension de contact présumée qu'il est admis de pouvoir maintenir "+
+"indéfiniment dans des conditions d'influences externes spécifiées.             "+
+"Dans certains textes réglementaires, cette tension est dénommée tension limite de sécurité. ";
+if (valeur==157)
+	form.rep.value="221.2 tension assignée de tenue aux chocs des matériels           "+
+"valeur de crête d’une tension de choc de forme et de polarité prescrite que le matériel est "+
+"susceptible de supporter sans dommage dans les conditions d’essais spécifiés et à laquelle "+
+"on se réfère pour les valeurs des distances d’isolement.                "+
+"Le paragraphe 443.2 classe les matériels en quatre catégories de surtension selon la valeur "+
+"de la tension assignée de tenue aux chocs des matériels. ";
+if (valeur==158)
+	form.rep.value="221.1 tension nominale d'une installation (826-02-01)          "+
+"tension par laquelle une installation électrique ou une partie d'installation électrique est "+
+"désignée.             "+
+"La valeur de la tension dans l'installation peut différer de la tension nominale dans les limites "+
+"des tolérances spécifiées (voir 313.1.1). ";
+if (valeur==159)
+	form.rep.value="222 + 223        -> 50 V AV ou 120V DC domaine I   "+
+" >50V AC ou >120 DC domaine II ";
+if (valeur==160)
+	form.rep.value="241.1 terre de référence (826-04-01)         "+
+"partie de la Terre considérée comme conductrice, dont le potentiel électrique est pris, par "+
+"convention, égal à zéro, étant hors de la zone d'influence de toute installation de mise à la terre.     "+
+"NOTE - La notion de « Terre » se réfère à la planète et à toute la matière dont elle est composée.     "+
+"La terre de référence est parfois appelée « terre lointaine ».";
+if (valeur==161)
+	form.rep.value=" 241.2 terre locale (826-04-02)              "+
+"partie de la Terre en contact électrique avec une prise de terre, et dont le potentiel électrique "+
+"n'est pas nécessairement égal à zéro.";
+if (valeur==162)
+	form.rep.value="241.3 mettre à la terre (826-04-03)       "+
+"réaliser une liaison électrique entre un point donné d'un réseau, d'une installation ou d'un "+
+"matériel et une terre locale.        "+
+"NOTE - La liaison à la terre locale peut être :      "+
+"- intentionnelle, ou      "+
+"- non intentionnelle ou accidentelle      "+
+"- et peut être permanente ou temporaire. ";
+if (valeur==163)
+	form.rep.value="262.10   "+
+"tranchée ouverture réalisée dans un terrain pour y poser des câbles, et rebouchée après leur pose. ";
+if (valeur==164)
+	form.rep.value="262.11 vide de construction (Réf. 21, 22, 23) (826-06-02)      "+
+"espace existant dans la structure ou les éléments d'un bâtiment et accessible seulement à "+
+"certains emplacements.         "+
+"NOTES -      "+
+"1 - Des espaces dans des parois. des planchers supportés. des plafonds et certains types d'huisseries de fenêtres "+
+"ou de portes et des chambranles sont des exemples de vides de construction.      "+
+"2 - Des vides de construction spécialement construits sont généralement dénommés ' alvéoles ' .  "+
+"Les gaines, galeries et caniveaux ne sont pas considérés comme des vides de construction. Il "+
+"en est de même des espaces au-dessus des faux plafonds suspendus démontables pour "+
+"lesquels les conditions de pose sont celles du montage apparent, les canalisations étant "+
+"fixées ou supportées indépendamment des panneaux démontables. ";
+if (valeur==165)
+	form.rep.value="235.1 volume d'accessibilité au toucher (826-03-19)         "+
+"zone s'étendant entre tout point de la surface où les personnes se tiennent et circulent "+
+"habituellement, et la limite qu'une personne peut atteindre avec la main, dans toutes les "+
+"directions, sans moyen auxiliaire              "+
+"Voir aussi annexe B2 de la partie 4-41.";
+if (valeur==166)
+	form.rep.value="292.1 zone d'accès limité (826-09-04)         "+
+"zone uniquement accessible aux personnes électriquement qualifiées et aux personnes "+
+"électriquement averties.";
+}
+function voirdef (form)
+{
+valeur= document.liste.def.selectedIndex;
+if (valeur==0)
+	form.rep.value="teste oK";
+if (valeur==1)
+	form.rep.value="213.3.5 Alimentation prévue pour maintenir le fonctionnement de l'installation ou de parties de celle-ci, en cas de défaillance de l'alimentation normale pour des raisons autres que la sécurité des personnes";
+if (valeur==2)
+	form.rep.value="213.3.1 Alimentation prévue pour maintenir le fonctionnement d'appareils essentiels pour la sécurité des personnes.";
+if (valeur==3)
+	form.rep.value="271.4 matériel portatif à main ou mobile ou semi-fixe";
+if (valeur==4)
+	form.rep.value="270.3 Matériel destiné à être relié à un circuit électrique en vue d'assurer une ou plusieurs des fonctions suivantes: protection, commande, sectionnement,"+
+" connexion.- Remarque  Les termes français et anglais peuvent être considérés comme équivalents dans la plupart des cas. Toutefois le terme français"+
+" couvre un domaine plus étendu que le terme anglais, et comprend notamment les dispositifs de connexion, les prises de courant, etc. En anglais, ces derniers dispositifs sont"+
+" dénommés accessories.";
+if (valeur==5)
+	form.rep.value="212.1 valeur d'une grandeur, fixée généralement par le constructeur pour le fonctionnement spécifié d'un composant d'un dispositif ou d'un matériel.";
+if (valeur==6)
+	form.rep.value="253.7 Appareil de connexion de commande et de protection. appareil de connexion comportant, intégré à l'appareil tous les dispositifs nécessaires pour assurer de façon coordonnée la commande, la protection contre les surcharge"+
+", la protection contre les courts-circuits.";
+if (valeur==7)
+	form.rep.value="2.2.1.55 Transformateur dont les enroulements primaire et secondaire sont connectés ensemble.";
+if (valeur==8)
+	form.rep.value="242.5.Borne ou barre prévue pour la connexion aux dispositifs de mise à la"+
+" terre de conducteurs de protection, y compris les conducteurs d'équipotentialité et"+
+" éventuellement les conducteurs assurant une mise à la terre fonctionnelle.";
+if (valeur==9)
+	form.rep.value="235.4  Elément assurant la protection contre les contacts directs dans toute direction habituelle d'accès";
+if (valeur==10)
+	form.rep.value="242.5 Borne ou barre prévue pour la connexion aux dispositifs de mise à la"+
+" terre de conducteurs de protection, y compris les conducteurs d'équipotentialité et"+
+" éventuellement les conducteurs assurant une mise à la terre fonctionnelle";
+if (valeur==11)
+	form.rep.value="241.6 partie conductrice incorporée dans les fouilles de fondation du bâtiment, "+
+"généralementg en forme de boucle fermée";
+if (valeur==12)
+	form.rep.value="262.6 Fourreau ou buse : élément entourant une canalisation et lui conférant une protection"+
+" complémentaire dans des traversées de paroi (mur, cloison, plancher, plafond) ou dans des parcours enterrés";
+if (valeur==13)
+	form.rep.value="261.2 ensemble constitué par :  un ou plusieurs conducteurs isolés,"+
+	" - leur revêtement individuel éventuel, - la protection d'assemblage éventuelle, - le ou les revêtements ou gaines de protection éventuels. Il peut comporter en plus un ou plusieurs conducteurs non"+
+	" isolés.                                     261.3 câble monoconducteur  ou  unipolaire : câble comprenant un seul conducteur isolé"+
+	".                                                            261.4 câble multiconducteur ou multipolaire : câble comprenant plus d'un conducteur isolé.";
+if (valeur==14)//50
+	form.rep.value="261.6 Ensemble constitué par un ou plusieurs conducteurs électriques et les"+
+	" éléments assurant leur fixation et, le cas échéant, leur protection mécanique. "+
+	"262.1 canalisation fixée aux parois : canalisation posée à la surface d'une "+
+	"paroi ou à sa proximité immédiate, cette paroi constituant un moyen de fixation "+
+	"et éventuellement un élément de protection.                                "+
+	"262.14 canalisation préfabriquée  : ensemble d’appareillage de série sous la "+
+	"forme d’un réseau conducteur comprenant, dans un conduit, une gaine ou une "+
+	"enveloppe, des jeux de barres séparés et supportés par des matériaux isolants.";
+if (valeur==15)
+	form.rep.value="262.2 Elément de canalisation situé au-dessus ou dans le sol ou le"+
+" plancher, ouvert, ventilé ou fermé, ayant des dimensions ne permettant pas aux personnes"+
+" d'y circuler, mais dans lequel les conduits ou câbles sont accessibles sur toute leur"+
+" longueur, pendant et après installation."+
+" - Remarque - Un caniveau peut ou non faire partie de la"+
+" construction du bâtiment.";
+if (valeur==16)
+	form.rep.value="262.3 Support de câbles constitué d'une base continue et de rebords, et ne comportant pas de couvercle.";
+if (valeur==17)
+	form.rep.value="231.1 Effet physiopathologique résultant du passage d'un courant électrique"+
+	" à travers le corps humain ou celui d'un animal.";
+if (valeur==18)
+	form.rep.value="251.1 Ensemble des matériels électriques de l'installation alimentés à"+
+" partir de la même origine et protégés contre les surintensités par le ou les mêmes dispositifs de protection.";
+if (valeur==19)
+	form.rep.value="281.5 circuit servant à transmettre des ordres à partir d'un organe de manœuvre "+
+	"tel que clé, manette, levier, bouton-poussoir, appareil de commande "+
+	"automatique,...) vers le dispositif assurant l'ouverture, la fermeture ou le réglage d'un autre circuit.";
+if (valeur==20)
+	form.rep.value="251.2 Circuit alimentant un ensemble d'appareillage";
+if (valeur==21)
+		form.rep.value="213.3.3 circuit électrique prévu pour faire partie d’une installation électrique de sécurité.";
+if (valeur==22)
+		form.rep.value="251.3 Circuit relié directement aux appareils d'utilisation ou aux de prises de courant.";
+if (valeur==23)
+form.rep.value="237.1 matériel dans lequel la protection contre les chocs électriques repose sur l'isolation"+
+"principale; Ceci implique qu'aucune disposition n'est prévue pour le raccordement des parties"+
+"conductrices accessibles, s'il y en a, à un conducteur de protection faisant partie du câblage"+
+"fixe de l'installation, la protection en cas de défaut de l'isolation principale reposant sur l'environnement.";
+if (valeur==24)
+	form.rep.value="237.2 Classe de protection I matériel dans lequel la protection contre les chocs électriques ne repose pas uniquement sur"+
+"l'isolation principale, mais qui comporte une mesure de sécurité supplémentaire sous la forme"+
+"de moyens de raccordement des parties conductrices accessibles à un conducteur de"+
+"protection mis à la terre, faisant partie du câblage fixe de l'installation, d'une manière telle"+
+"que des parties conductrices accessibles ne puissent devenir dangereuses en cas de défaut"+
+"de l'isolation principale.";
+if (valeur==25)
+	form.rep.value="237.3 matériel dans lequel la protection contre les chocs électriques ne repose pas uniquement sur"+
+"l'isolation principale mais qui comporte des mesures supplémentaires de sécurité, telles que"+
+"la double isolation ou l'isolation renforcée. Ces mesures ne comportent pas de moyen de"+
+"mise à la terre de protection et ne dépendent pas des conditions d'installation.";
+if (valeur==26)
+	form.rep.value="237.4 matériel dans lequel la protection contre les chocs électriques repose sur l'alimentation sous"+
+"très basse tension TBTS ou TBTP et dans lequel ne sont pas engendrées des tensions"+
+"supérieures à la limite supérieure du domaine I.";
+if (valeur==27)
+	form.rep.value="262.13 Supports disposés de place en place et qui retiennent mécaniquement un câble ou un conduit.";
+if (valeur==28)
+	form.rep.value="281.4 Action destinée à assurer la fermeture, l'ouverture ou la variation"+
+" de l'alimentation en énergie électrique de tout ou partie d'une installation à des fins de fonctionnement normal.";
+if (valeur==29)
+	form.rep.value="232.1 conducteur affecté à la transmission de l'énergie électrique, y compris le conducteur neutre"+
+"en courant alternatif et le compensateur en courant continu.                                                                  "+
+"261.1  conducteur (isolé) :ensemble comprenant l'âme, son enveloppe isolante et ses écrans éventuels."+
+"Par convention, dans la présente norme, le terme conducteur désigne un conducteur isolé."+
+"Lorsqu'il s'agit de conducteurs nus, le texte le précise explicitement."+
+"Le même terme désigne aussi bien le conducteur constitutif d'un câble, que le conducteur"+
+"utilisé séparément des autres.";
+if (valeur==30)
+	form.rep.value="243.4 Conducteur de protection assurant une liaison équipotentielle.";
+if (valeur==31)
+	form.rep.value="242.1 Conducteur prescrit dans certaines mesures de protection contre les"+
+" chocs électriques et destiné à relier électriquement certaines des parties"+
+" suivantes:  -  masses, "+
+" - éléments conducteurs,  - borne"+
+" principale de terre, -  prise de"+
+" terre,  - point d'alimentation relié à la terre ou au point neutre artificiel.";
+if (valeur==32)
+	form.rep.value="242.4 Conducteur de protection reliant la borne ou barre principale de terre à la prise de terre.";
+if (valeur==33)
+	form.rep.value="232.2 Conducteur relié au point neutre d'un réseau et pouvant contribuer au transport de l'énergie électrique.";
+if (valeur==34)
+	form.rep.value="232.3 Conducteur mis à la terre, assurant à la fois les fonctions de"+
+	" conducteur de protection et de conducteur neutre. - Remarque - La désignation PEN"+
+	" résulte de la combinaison des deux symboles PE pour le conducteur de protection et N pour le conducteur neutre.";
+if (valeur==35)
+	form.rep.value="242.2  conducteur principal de protection : conducteur de protection auquel sont reliés les conducteurs de protection des masses, les"+
+	"conducteurs de terre et éventuellement les conducteurs d'équipotentialité (243.3).";
+if (valeur==36)
+	form.rep.value="262.4 conduit (circulaire) : enveloppe fermée, de section droite circulaire, destinée à la mise en place ou au"+
+	"remplacement de conducteurs isolés ou de câbles par tirage, dans les installations électriques.                     "+
+	"262.5 conduit-profilé : enveloppe fermée, de section non circulaire, destinée à la mise en place ou au remplacement"+
+	"de conducteurs isolés ou de câbles par tirage, dans les installations électriques.";
+if (valeur==37)
+	form.rep.value="261.7 jonction matérielle entre conducteurs ou contacts, destinée à assurer le passage du courant.";
+if (valeur==38)
+	form.rep.value="253.5 appareil mécanique de connexion ayant une seule position de repos, commandé autrement"+
+	"qu'à la main, capable d'établir, de supporter et d'interrompre des courants dans les conditions"+
+	"normales du circuit, y compris les conditions de surcharge en service.";
+if (valeur==39)
+	form.rep.value="231.2 contact direct : contact électrique de personnes ou d'animaux domestiques ou d'élevage avec des parties actives.                                      "+
+"231.3 contact indirect : contact électrique de personnes ou d'animaux domestiques ou d'élevage avec des masses"+
+"mises sous tension à la suite d'un défaut d’isolement..";
+if (valeur==40)
+	form.rep.value="214.2 contrainte de tension admissible à fréquence industrielle"+
+	"contrainte de tension prise égale à la tension d'essai diélectrique (50 Hz) dont la valeur est"+
+	"fixée par les règles correspondantes des matériels.";
+if (valeur==41)
+	form.rep.value="262.9 supports horizontaux de câbles, disposés de place en place, fixés à une seule extrémité et"+
+	"sur lesquels les câbles sont posés.";
+if (valeur==42)
+	form.rep.value="253.3 appareil dont la fonction est d'ouvrir, par la fusion d'un ou de plusieurs de ses éléments"+
+	"conçus et calibrés à cet effet, le circuit dans lequel il est inséré en coupant le courant lorsque"+
+	"celui-ci dépasse pendant un temps suffisant une valeur donnée. Le fusible comprend toutes"+
+	"les parties qui constituent l'appareil complet.                                               "+
+	"Le coupe-circuit à fusibles comprend toutes les parties qui forment l'ensemble de l'appareil,"+
+	"notamment base et élément de remplacement.";
+if (valeur==43)
+	form.rep.value="234.5 interruption d’un ou de plusieurs conducteurs actifs provoquée par le fonctionnement"+
+	"automatique d'un dispositif de protection en cas de défaut.";
+if (valeur==44)
+	form.rep.value="281.2  Action destinée à couper l'alimentation des parties d'un matériel"+
+	" alimenté en énergie électrique de façon à éviter les dangers autres que ceux dus à"+
+	" des chocs électriques ou à des arcs, lors de travaux non électriques sur ce matériel.";
+if (valeur==45)
+	form.rep.value="281.3 Action destinée à supprimer aussi rapidement que possible les dangers"+
+	" qui peuvent survenir de façon imprévue.";
+if (valeur==46)
+	form.rep.value="252.2 Valeur maximale du courant qui peut parcourir en permanence, dans des"+
+" conditions données, un conducteur, sans que sa température de régime permanent soit"+
+" supérieure à la valeur spécifiée.";
+if (valeur==47)
+	form.rep.value="254.1 courant assigné d'un dispositif de protection (In)"+
+	"valeur du courant d'après laquelle sont déterminées les conditions de fonctionnement du"+
+	"dispositif de protection.                                                                "+
+	"Les dispositifs différentiels possèdent deux courants assignés désignés respectivement par In et Idn.";
+if (valeur==48)
+		form.rep.value="254.2 Valeur spécifiée du courant qui provoque le fonctionnement du"+
+" di	spositif de protection avant l'expiration d'une durée spécifiée, dénommée temps conventionnel.";
+if (valeur==49)
+	form.rep.value="231.4 courant électrique passant dans le corps humain ou dans celui d'un animal domestique ou"+
+	"d'élevage lorsqu'il est en contact avec une ou plusieurs parties accessibles d'une installation"+
+	"électrique ou de matériels électriques.";
+if (valeur==50)
+		form.rep.value="252.5 Surintensité produite par un défaut ayant une impédance négligeable"+
+	" entre des conducteurs actifs présentant une différence de potentiel en service normal.";
+if (valeur==51)
+	form.rep.value="233.5 Courant qui, en l'absence de défaut, s'écoule à la terre ou à des"+
+	" éléments conducteurs. - Remarque - Ce courant peut comporter une composante"+
+	" capacitive, y compris celle qui résulte de l'utilisation de condensateurs.";
+if (valeur==52)
+	form.rep.value="252.1 Courant destiné à être transporté dans un circuit en service normal.";
+if (valeur==53)
+	form.rep.value="233.3 courant s'écoulant en un point de défaut donné, "+
+	"consécutivement à un défaut de l'isolation.                                                       "+
+	"Dans ce document, l’expression « courant de défaut » est réservée à un courant s’écoulant"+
+	"entre un conducteur actif et une masse ou un conducteur de protection.";
+if (valeur==54)
+	form.rep.value="233.7  Somme algébrique des valeurs instantanées des courants parcourant tous les conducteurs actifs d'un circuit en un point de l'installation électrique.";
+if (valeur==55)
+	form.rep.value="   Courant qui traverse le corps humain ou le corps d'un animal et ayant"+
+" les caractéristiques susceptibles de provoquer des effets physiopathologiques.";
+if (valeur==56)
+	form.rep.value="233.6 courant électrique circulant dans un conducteur de protection, tel que courant de fuite ou de défaut.";
+if (valeur==57)
+	form.rep.value="254.3 valeur de courant de déclenchement d’un dispositif de protection contre les surintensités"+
+	"exprimée en ampères ou en multiple du courant assigné (In).";
+if (valeur==58)
+	form.rep.value="252.4 Surintensité se produisant dans un circuit en l'absence de défaut électrique.";
+if (valeur==59)
+	form.rep.value="233.1 défaillance de l'isolation d'une partie active produisant une réduction du niveau d'isolement et"+
+	"pouvant provoquer une liaison accidentelle entre deux points de potentiels différents.                                              "+
+	"Un défaut peut être franc ou présenter une certaine impédance. Un défaut franc entre"+
+	"conducteurs actifs est un court-circuit.";
+if (valeur==60)
+	form.rep.value="253.6 dispositif à courant différentiel-résiduel (en abrégé DDR)"+
+	"appareil mécanique ou association d'appareils destiné à provoquer l'ouverture des contacts"+
+	"quand le courant différentiel atteint, dans des conditions spécifiées, une valeur donnée."+
+	"Les dispositifs différentiels peuvent être des interrupteurs différentiels ou des disjoncteurs"+
+	"différentiels suivant qu'ils répondent également à la définition 253.2 ou 253.4."+
+	"Un dispositif différentiel peut être une combinaison de divers éléments séparés conçus pour"+
+	"détecter et mesurer le courant différentiel et pour établir ou interrompre le courant.";
+if (valeur==61)
+	form.rep.value="253.4 : appareil mécanique de connexion capable d'établir, de supporter et d'interrompre des"+
+	"courants dans les conditions normales du circuit, ainsi que d'établir, de supporter pendant"+
+	"une durée spécifiée et d'interrompre des courants dans des conditions anormales spécifiées"+
+	"du circuit telles que celles du court-circuit.                                                 "+
+	"Un disjoncteur est généralement prévu pour fonctionner peu fréquemment quoique certains"+
+	"types soient capables de manoeuvres fréquentes.";
+if (valeur==62)
+	form.rep.value="222  domaine I :  U inf à 50 V (L-L ou L-PE)           "+
+	"domaine II : 50 V < U  <= à 600 V (L-PE) ou <= 1000 V ( L-L)       >";
+if (valeur==63)
+	form.rep.value="223  domaine I :  U < ou = à 120 V (L-L ou L-PE)                                  "+
+	"     domaine II :   120 V <  U <= à 900 V (L-PE) ou <= 1500 V ( L-L)               >";
+if (valeur==64)
+	form.rep.value="236.4 isolation comprenant à la fois une isolation principale et une isolation supplémentaire.";
+if (valeur==65)
+	form.rep.value="262.12 échelle à câbles (Réf. 16) (826-06-09)                             "+
+	"support de câbles constitué d'une série d'éléments transversaux rigidement"+
+	" fixés à des montants principaux longitudinaux.";
+if (valeur==66)
+	form.rep.value=" 232.9 élément conducteur (étranger à l'installation électrique) (826-03-11)"+
+"partie conductrice ne faisant pas partie de l'installation électrique et susceptible d'introduire"+
+"un potentiel électrique, généralement celui d’une terre locale."+
+"Peuvent être des éléments conducteurs :                                                                    "+
+"- les éléments métalliques utilisés dans la construction des bâtiments ;                         "+
+"- les canalisations métalliques de gaz, eau, chauffage, etc., et les appareils non électriques qui leur sont reliés (radiateurs, cuisinières non électriques,  éviers métalliques, etc.) "+
+"- les sols et parois non isolants (235.2).";
+if (valeur==67)
+	form.rep.value="251.6 ensemble d’appareillage à basse tension    "+
+"combinaison d'un ou de plusieurs appareils de connexion à basse tension avec les matériels"+
+" associés de commande, de mesure, de signalisation, de protection, de régulation, etc.,"+
+"complètement assemblés sous la responsabilité du constructeur avec toutes leurs liaisons"+
+"internes mécaniques et électriques et leurs éléments de construction.                          "+
+"NOTE - Les constituants d'un ENSEMBLE peuvent être électromécaniques ou électroniques.";
+if (valeur==68)
+	form.rep.value="235.3 Elément assurant la protection des matériels contre certaines"+
+" influences externes et, dans toutes les directions, la protection contre les contacts directs.";
+if (valeur==69)
+	form.rep.value="216.2 environnement non conducteur (826-03-36)    "+
+"disposition par laquelle une personne ou un animal domestique ou d'élevage touchant une"+
+"partie conductrice accessible qui est devenue une partie active dangereuse est protégé par"+
+"l'impédance élevée de son environnement (par exemple murs et sols isolants) et par"+
+"l'absence de parties conductrices mises à la terre.";
+if (valeur==70)
+	form.rep.value="215.1 facteur d'utilisation           "+
+"rapport de la puissance effectivement absorbée par un appareil d'utilisation à sa puissance nominale.";
+
+if (valeur==71)
+	form.rep.value="215.2 facteur de simultanéité         "+
+"apport de la somme des puissances nominales des appareils susceptibles de fonctionner"+
+"simultanément à la somme des puissances nominales de tous les appareils alimentés par le"+
+"même circuit ou la même installation.            "+
+"Les puissances servant à la détermination des facteurs de simultanéité sont affectées, s'il y a"+
+"lieu, de facteurs d'utilisation.";
+if (valeur==72)
+	form.rep.value="271.5 matériel fixe         "+
+"matériel scellé à un support ou fixé d'une autre manière à un endroit précis.";
+if (valeur==73)
+	form.rep.value=" 262.6 fourreau (ou buse) (Réf. 61)        "+
+"élément entourant une canalisation et lui conférant une protection complémentaire dans des "+
+"traversées de paroi (mur, cloison, plancher, plafond) ou dans des parcours enterrés.";
+if (valeur==74)
+	form.rep.value=" 261.5 gaine (d'un câble) (461-05-03)        "+
+"revêtement tubulaire continu et uniforme en matériau métallique ou non métallique,"+
+"généralement extrudé.";
+if (valeur==75)
+	form.rep.value="262.7 galerie (826-06-06)             "+
+"couloir dont les dimensions permettent aux personnes d'y circuler librement sur toute sa "+
+"longueur, contenant des supports pour les câbles et leurs jonctions ou d'autres éléments de "+
+"canalisation.";
+if (valeur==76)
+	form.rep.value="262.8 Ensemble d'enveloppes fermées, munies d'un couvercle amovible et"+
+" destiné à la protection complète de conducteurs isolés ou de câbles, ainsi qu'à l'installation d'autres matériels électriques.";
+if (valeur==77)
+	form.rep.value="233.2  impédance de la boucle de défaut  "+
+"impédance totale offerte au passage du courant résultant d'un défaut."+
+"Dans chaque cas, il y a lieu de préciser la nature de l'impédance de la boucle de défaut, par  "+
+"exemple l'impédance de la boucle de défaut à la terre en cas de défaut entre une partie active  "+
+"et la terre, l'impédance de la boucle de défaut phase-neutre en cas de défaut entre un"+
+"conducteur de phase et le conducteur neutre.";
+if (valeur==78)
+	form.rep.value="211.1 installation électrique (826-01-01)    "+
+"ensemble de matériels électriques associés ayant des caractéristiques coordonnées en vue"+
+"d'une application donnée. ";
+if (valeur==79)
+	form.rep.value="213.1  installations temporaires       "+
+"installations qui n'ont qu'une durée limitée aux circonstances qui les motivent. ";
+if (valeur==80)
+	form.rep.value="213.2 installations de chantiers        "+
+"installations temporaires destinées à l'exécution de travaux de construction de bâtiments et analogues.                                               "+
+"Les installations extérieures de grands chantiers ou d'exploitations soumises à des conditions  "+
+"sévères peuvent faire l'objet de règles supplémentaires";
+if (valeur==81)
+	form.rep.value=" 213.1.1 - manque dans le NF C 15-100 ! ";
+if (valeur==82)
+	form.rep.value=" 213.1.2 installations de travaux             "+
+"installations réalisées pour permettre des réfections ou transformations d'installations sans en "+
+"interrompre l'exploitation.";
+if (valeur==83)
+	form.rep.value="213.1.3 installations semi-permanentes            "+
+"installations destinées à des aménagements de durée limitée, sortant du cadre des activités"+
+"habituelles des locaux ou se répétant périodiquement.                                     "+
+"Comme exemples d'installations semi-permanentes, on peut citer les installations des foires, "+
+"des expositions, des activités foraines. ";
+if (valeur==84)
+	form.rep.value="241.4  installation de mise à la terre (826-04-04)           "+
+"ensemble des liaisons électriques et dispositifs mis en œuvre dans la mise à la terre d'un "+
+"réseau, d'une installation ou d'un matériel. ";
+if (valeur==85)
+	form.rep.value="253.2 interrupteur (mécanique) (441-14-10)                 "+
+"appareil mécanique de connexion capable d'établir, de supporter et d'interrompre des "+
+"courants dans les conditions normales du circuit, y compris éventuellement les conditions "+
+"spécifiées de surcharge en service, ainsi que de supporter pendant une durée spécifiée des "+
+"courants dans des conditions anormales spécifiées du circuit telles que celles du court-circuit.          "+
+"NOTE - Un interrupteur peut être capable d'établir des courants de court-circuit mais n'est pas capable de les "+
+"couper.";
+if (valeur==86)
+	form.rep.value="235.2  sols et parois isolants        "+
+"les sols et parois de locaux ou emplacements peuvent être considérés comme isolants          "+
+"lorsque leur résistance électrique est suffisamment élevée pour limiter le courant de défaut  "+
+"qu'ils peuvent transmettre à une valeur non dangereuse.                                        "+
+"La résistance mesurée dans les conditions décrites à l'article 612.5 doit être au moins égale à :"+
+"- 50 000 ohms si la tension nominale de l'installation n'est pas supérieure à 500 volts "+
+"(300 volts par rapport à la terre) ;                 "+
+"- 100 000 ohms si la tension nominale de l installation est supérieure à 500 volts "+
+"(300 volts par rapport à la terre).                   "+
+"En général, sont considérés comme sols isolants, les parquets en bois, les sols revêtus de "+
+"moquette ou avec revêtements plastiques ou en linoléum.                "+
+"Par contre, les sols en béton ou revêtus de carrelage ne sont pas considérés comme isolants; "+
+"il en est de même de tous les revêtements métalliques. ";
+if (valeur==87)
+	form.rep.value="236.1 isolation (151-03-30)      "+
+"Ensemble de matériaux utilisés pour isoler un dispositif.";
+if (valeur==88)
+	form.rep.value="236.2  isolation principale (826-03-14)         "+
+"isolation des parties actives dangereuses qui assure la protection principale.         "+
+"NOTE - Cette notion n'est pas applicable à l'isolation exclusivement utilisée à des fins fonctionnelles. ";
+if (valeur==89)
+	form.rep.value="236.5 Isolation des parties actives dangereuses assurant un degré de"+
+" protection contre les chocs électriques équivalent à celui d'une double isolation. -"+
+" Remarque - L'isolation renforcée peut comporter plusieurs couches qui ne peuvent"+
+" pas être essayées séparément en tant qu'isolation principale ou supplémentaire.";
+if (valeur==90)
+	form.rep.value="236.3 Isolation indépendante prévue en plus de l'isolation principale en"+
+" vue d'assurer la protection contre les chocs électriques en cas de défaillance de l'isolation principale.";
+if (valeur==91)
+	form.rep.value="214.1 isolement (151-15-42)        "+
+"ensemble des propriétés qui caractérisent l’aptitude d’une isolation à assurer sa fonction.       "+
+"Note – Des exemples de propriétés pertinentes sont la résistance, la tension de claquage.";
+}
+</script>
+
+<link rel="stylesheet" Type="Text/css" href="Codefr.css">
+<title>Norme européenne et française</title>
+</head>
+
+<body>
+
+
+
+<form name="liste">
+  <em><div align="center"><center><p>de A à i <select name="def" size="1"
+  onchange="voirdef(this.form)">
+    <option value="0">répertoire A -&gt; I</option>
+    <option value="1">Alimentation de remplacement</option>
+    <option value="2">Alimentation pour services de sécurité</option>
+    <option value="3">Amovible (matériel)</option>
+    <option value="4">Appareillage</option>
+    <option value="5">Assignée</option>
+    <option value="6">ACP</option>
+    <option value="7">Autotransformateur</option>
+    <option value="8">Barre principale de terre</option>
+    <option value="9">Barrière</option>
+    <option value="10">Borne principale de terre</option>
+    <option value="11">Boucle à fond de fouille</option>
+    <option value="12">Buse</option>
+    <option value="13">câble uni, multi..</option>
+    <option value="14">Canalisation </option>
+    <option value="15">Caniveau</option>
+    <option value="16">Chemin de câbles</option>
+    <option value="17">Choc électrique</option>
+    <option value="18">Circuit électrique</option>
+    <option value="19">Circuit de commande</option>
+    <option value="20">Circuit de distribution</option>
+    <option value="21">Circuit de sécurité</option>
+    <option value="22">Circuit terminal</option>
+    <option value="23">Classes de protection 0</option>
+    <option value="24">Classes de protection 1</option>
+    <option value="25">Classes de protection 2</option>
+    <option value="26">Classes de protection 3</option>
+    <option value="27">Colliers</option>
+    <option value="28">Commande fonctionnelle</option>
+    <option value="29">Conducteur , ... actif</option>
+    <option value="30">Conducteur d'équipotentialité</option>
+    <option value="31">Conducteur de protection (PE)</option>
+    <option value="32">Conducteur de terre</option>
+    <option value="33">Conducteur neutre (N)</option>
+    <option value="34">Conducteur PEN (PEN)</option>
+    <option value="35">Conducteurs principal PE</option>
+    <option value="36">conduit circulaire / profilé</option>
+    <option value="37">Connexion</option>
+    <option value="38">Contacteur</option>
+    <option value="39">Contact direct et indirect</option>
+    <option value="40">Contrainte U et f industrielle</option>
+    <option value="41">Corbeau</option>
+    <option value="42">Coupe-circuit à fusible </option>
+    <option value="43">Coupure automatqiue de l'alimentation</option>
+    <option value="44">Coupure pour entretien mécanique</option>
+    <option value="45">Coupure d'urgence</option>
+    <option value="46">Courant admissible (permanent) Iz</option>
+    <option value="47">Courant assigné d'un disp. de prot. In</option>
+    <option value="48">Courant conventionnel de fonction.I2</option>
+    <option value="49">Courant de contact</option>
+    <option value="50">Courant de court-circuit Ik</option>
+    <option value="51">Courant de fuite</option>
+    <option value="52">Courant d'emploi (d'un circuit) Ib</option>
+    <option value="53">Courant de défaut à la terre</option>
+    <option value="54">Courant différentiel-résiduel</option>
+    <option value="55">* Courant de choc</option>
+    <option value="56">Courant dans le conducteur PE</option>
+    <option value="57">Courant de réglage Ir</option>
+    <option value="58">Courant de surcharge (d'un circuit)</option>
+    <option value="59">Défaut</option>
+    <option value="60">DDR</option>
+    <option value="61">Disjoncteur</option>
+    <option value="62">Domaines de tension AC </option>
+    <option value="63">Domaines de tension DC</option>
+    <option value="64">Double isolation</option>
+    <option value="65">Echelle à câbles</option>
+    <option value="66">Element conducteur</option>
+    <option value="67">Ensemble d'appareillage à BT</option>
+    <option value="68">Enveloppe</option>
+    <option value="69">Environnement non conducteur</option>
+    <option value="70">Facteur d'utilisation</option>
+    <option value="71">Facteur de simultanéité</option>
+    <option value="72">Fixe</option>
+    <option value="73">Fourreau</option>
+    <option value="74">Gaine (d'un câble)</option>
+    <option value="75">Galerie</option>
+    <option value="76">Goulotte</option>
+    <option value="77">Impédance de la boucle de défaut</option>
+    <option value="78">Installation électrique</option>
+    <option value="79">Installation temporaire</option>
+    <option value="80">Installation de chantier</option>
+    <option value="81">Installation de dépannage</option>
+    <option value="82">Installation de travaux</option>
+    <option value="83">Installation semi-permanente</option>
+    <option value="84">Installation de mise à terre</option>
+    <option value="85">Interrupteur</option>
+    <option value="86">Isolant (sol, porois)</option>
+    <option value="87">Isolation</option>
+    <option value="88">Isolation principale</option>
+    <option value="89">Isolation renforcée</option>
+    <option value="90">Isolation supplémentaire</option>
+    <option value="91">Isolement</option>
+
+  </select></em></p>
+  </center></div><div align="center"><center><p><em>de L à V <select name="def2" size="1"
+  onchange="voirdef2(this.form)">
+    <option value="100">répertoire L -&gt; Z</option>
+    <option value="101">Liaison équipotentielle</option>
+    <option value="102">Liaison équipotentielle fonctionnel</option>
+    <option value="103">Liaison équipotentielle de protection</option>
+    <option value="104">Masse</option>
+    <option value="105">Matériel électrique</option>
+    <option value="106">Matériel d'utilisation</option>
+    <option value="107">Mobile (matériel)</option>
+    <option value="108">Matériel portatif</option>
+    <option value="109">Matériel semi-fixe</option>
+    <option value="110">Matériel amovible</option>
+    <option value="111">Matériel fixe </option>
+    <option value="112">Nominale</option>
+    <option value="113">Obstacle</option>
+    <option value="114">Origine de l'installation</option>
+    <option value="115">Paroi isolante</option>
+    <option value="116">Partie active</option>
+    <option value="117">Partie active dangereuse</option>
+    <option value="118">Partie simultanément accessible</option>
+    <option value="119">Partie intermédiaire</option>
+    <option value="120">Passage de service</option>
+    <option value="121">Passage d'entretien</option>
+    <option value="122">Personne avertie</option>
+    <option value="123">Personne ordinaire</option>
+    <option value="124">Personne qualifiée</option>
+    <option value="125">Portatif à main (matériel)</option>
+    <option value="126">Pouvoir de coupure (Icu)</option>
+    <option value="127">Pouvoir de coupure assigné en service (Ics)</option>
+    <option value="128">Principale (isolation)</option>
+    <option value="129">Prise de terre</option>
+    <option value="130">Prise de terre indépendante</option>
+    <option value="131">Protection contre les chocs électriques</option>
+    <option value="132">Protection principale</option>
+    <option value="133">Protection en cas de défaut</option>
+    <option value="134">Protection complémentaire</option>
+    <option value="135">Protetcion contre les surintensités</option>
+    <option value="136">Qualifiée (personne)</option>
+    <option value="137">Renforcée (isolation)</option>
+    <option value="138">Réseau de ditribution</option>
+    <option value="139">Sectionnement</option>
+    <option value="140">Semi-fixe ( matériel)</option>
+    <option value="141">Stationnaire (matériel)</option>
+    <option value="142">Séparation électrique simple</option>
+    <option value="143">Séparation de protection</option>
+    <option value="144">Sol isolant</option>
+    <option value="145">Source électrique de remplacement</option>
+    <option value="146">Source électrique de sécurité</option>
+    <option value="147">Supplémentaire (isolation)</option>
+    <option value="148">Surcharge</option>
+    <option value="149">Surintensité</option>
+    <option value="150">Tableau de distribution</option>
+    <option value="151">Tablette</option>
+    <option value="152">Tempérautre ambiante</option>
+    <option value="153">Tension de contact (effective)</option>
+    <option value="154">Tension de contact présumée</option>
+    <option value="155">Tension de défaut</option>
+    <option value="156">Tension limite de contact (Ul)</option>
+    <option value="157">Tension de tenue aux chocs ...</option>
+    <option value="158">Tension nominale d'une installation</option>
+    <option value="159">Tension (domaine de)</option>
+    <option value="160">Terre de référence</option>
+    <option value="161">Terre locale</option>
+    <option value="162">Terre (mettre à la)</option>
+    <option value="163">Tranchée</option>
+    <option value="164">Vide de construction</option>
+    <option value="165">Volume d'accessiblité au toucher</option>
+    <option value="166">Zone d'accès limité</option>
+
+  </select></em> <br>
+  <textarea rows="15" name="rep" cols="80"></textarea></p>
+  </center></div>
+</form>
+
+<p><br>
+Les définitions de cette section n'ont pas encore été approuvées sur le plan
+international, elles sont basées sur les projets internationaux y relatifs et utilisés
+dans la présente norme.</p>
+
+<p>Des définitions sont également disponibles sur le <a
+href="../../Divers/dico/Lexique_fra.htm" target="_parent"><img
+src="../../Divers/Fond/dico.gif" alt="dico.gif (1042 octets)" WIDTH="40" HEIGHT="40"></a><br>
+</p>
+</body>
+</html>

@@ -1,0 +1,401 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur le monophasé</title>
+<meta NAME="description" CONTENT=" tout savoir sur le monophasé   ">
+<meta NAME="Keywords" CONTENT="MAGNETISME, triphasé, étoile, triangle, puissance, energie,
+ champ tournant">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="DS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20110816">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<script language="JavaScript">
+function CUL(form) {
+if (document.fo.test[0].checked)	{// garde U
+	fo.U.value = Math.sqrt(fo.UR.value * fo.UR.value + fo.UL.value*fo.UL.value);
+	Rfu();
+	Pfu(form);
+	}
+if (document.fo.test[1].checked)	{// garde Z
+	fo.I.value = fo.UL.value / fo.XL.value;
+	Ufz();
+	Pfu();
+	}
+if (document.fo.test[2].checked)	{// garde P
+	fo.I.value = fo.Var.value / fo.UL.value;
+	Zfp();
+	Ufz();
+	}
+}
+function CU(form) {
+if (document.fo.test[0].checked)	{// UL et Z ne change pas
+	fo.UR.value = Math.sqrt(fo.U.value * fo.U.value - fo.UL.value*fo.UL.value);
+	Rfu();
+	Pfu();
+	}
+if (document.fo.test[1].checked)	{// garde Z
+	fo.I.value = fo.U.value / fo.Z.value;
+	Ufz();
+	Pfu();
+	}
+if (document.fo.test[2].checked)	{// garde P
+	fo.I.value = fo.VA.value / fo.U.value;
+	Zfp();
+	Ufz();
+	}
+}
+function CUR(form) {
+if (document.fo.test[0].checked)	{//U et Z ne change pas
+	fo.UL.value = Math.sqrt(fo.U.value * fo.U.value - fo.UR.value*fo.UR.value);
+	Rfu();
+	Pfu();
+	}
+if (document.fo.test[1].checked)	{// garde Z
+	fo.I.value = fo.UR.value / fo.R.value;
+	Ufz();
+	Pfu();
+	}
+if (document.fo.test[2].checked)	{// garde P
+		fo.I.value = fo.W.value / fo.UR.value;
+		Zfp();
+		Ufz();
+	}
+}
+function CXL(form) {
+if (document.fo.test[0].checked)	{// les U ne change pas
+	fo.I.value = fo.UL.value / fo.XL.value;
+	fo.Z. value = fo.U.value / fo.I.value;
+	fo.R. value = fo.Z.value * fo.co.value;
+	fo.L.value = fo.XL.value / (2 * Math.PI * fo.f.value);
+	Pfu();
+	}
+if (document.fo.test[1].checked)	{// garde Z
+	fo.Z.value = Math.sqrt(Math.pow(fo.XL.value,2) + Math.pow(fo.R.value,2));
+	fo.I.value = fo.UL.value / fo.XL.value;
+	Ufz();
+	Pfu();
+	}
+if (document.fo.test[2].checked)	{// garde P
+		fo.I.value = Math.sqrt(fo.Var.value / fo.XL.value);
+		Zfp();
+		Ufz();
+	}
+
+}
+function CZ(form) {
+if (document.fo.test[0].checked)	{// les U ne change pas
+	fo.I.value = fo.U.value / fo.Z.value;
+	fo.XL. value = fo.UL.value / fo.I.value;
+	fo.R. value = fo.Z.value * fo.co.value;
+	fo.L.value = fo.XL.value / (2 * Math.PI * fo.f.value);
+	Pfu();
+	}
+if (document.fo.test[1].checked)	{// garde Z
+	fo.R.value = Math.sqrt(Math.pow(fo.Z.value,2) - Math.pow(fo.XL.value,2));
+	fo.I.value = fo.U.value / fo.Z.value;
+	Ufz();
+	Pfu();
+	}
+if (document.fo.test[2].checked)	{// garde P
+		fo.I.value = Math.sqrt(fo.VA.value / fo.Z.value);
+		Zfp();
+		Ufz();
+	}
+}
+function CR(form) {
+if (document.fo.test[0].checked)	{// les U ne change pas
+	fo.I.value = fo.UR.value / fo.R.value;
+	fo.Z. value = fo.U.value / fo.I.value;
+	fo.XL. value = fo.UL.value / fo.I.value;
+	fo.L.value = fo.XL.value / (2 * Math.PI * fo.f.value);
+	Pfu();
+	}
+if (document.fo.test[1].checked)	{// garde Z
+	fo.XL.value = Math.sqrt(Math.pow(fo.Z.value,2) - Math.pow(fo.R.value,2));
+	fo.I.value = fo.U.value / fo.Z.value;
+	Ufz();
+	Pfu();
+	}
+if (document.fo.test[2].checked)	{// garde P
+		fo.I.value = Math.sqrt(fo.W.value / fo.R.value);
+		Zfp();
+		Ufz();
+	}
+}
+function CQ(form) {
+if (document.fo.test[0].checked)	{// les U ne change pas
+	fo.XL.value = Math.pow (fo.UL.value,2)/fo.Var.value;
+	CXL(form);
+	}
+if (document.fo.test[1].checked)	{// garde Z
+	fo.UL.value = Math.sqrt(fo.Var.value * fo.XL.value,2);
+	CUL ();
+	}
+if (document.fo.test[2].checked)	{// garde P
+		fo.VA.value = Math.sqrt(Math.pow(fo.Var.value,2) + Math.pow(fo.W.value,2));
+		fo.I.value = fo.Var.value / fo.UL.value;
+		Zfp();
+		Ufz();
+	}
+}
+function CS(form) {
+if (document.fo.test[0].checked)	{ // les U ne change pas
+	fo.Z.value = Math.pow (fo.U.value,2)/fo.VA.value;
+	CZ(form);
+	}
+if (document.fo.test[1].checked)	{// garde Z
+	fo.U.value = Math.sqrt(fo.VA.value * fo.Z.value,2);
+	CU ();
+	}
+if (document.fo.test[2].checked)	{// garde P
+		fo.W.value = Math.sqrt(Math.pow(fo.VA.value,2) - Math.pow(fo.Var.value,2));
+		fo.I.value = fo.VA.value / fo.U.value;
+		Zfp();
+		Ufz();
+	}
+}
+function CP(form) { // les U ne change pas
+if (document.fo.test[0].checked)	{
+	fo.R.value = Math.pow (fo.UR.value,2)/fo.W.value;
+	CR(form);
+	}
+if (document.fo.test[1].checked)	{// garde Z
+	fo.UR.value = Math.sqrt(fo.W.value * fo.R.value,2);
+	CUR ();
+	}
+if (document.fo.test[2].checked)	{// garde P
+		fo.Var.value = Math.sqrt(Math.pow(fo.VA.value,2) - Math.pow(fo.W.value,2));
+		fo.I.value = fo.W.value / fo.UR.value;
+		Zfp();
+		Ufz();
+	}
+}
+function CL(form) { // les U ne change pas
+fo.XL.value = fo.L.value * 2 * Math.PI* fo.f.value;
+CXL(form);
+}
+function CI(form) { // les U ne change pas
+if (document.fo.test[0].checked)	{
+	fo.U.value = fo.Z.value * fo.I.value;
+	CU(form);
+	}
+if (document.fo.test[1].checked)	{
+	fo.Z.value = fo.U.value / fo.I.value;
+	CZ(form);
+	}
+}
+function Cphi(form) { // les U ne change pas
+if (document.fo.test[0].checked)	{
+	fo.UR.value = fo.U.value * fo.co.value;
+	CUR(form);
+	}
+if (document.fo.test[1].checked)	{
+	fo.R.value = fo.Z.value * fo.co.value;
+	CR(form);
+	}
+}
+
+
+function Rfu() {
+	fo.co.value = fo.UR.value / fo.U.value;
+	fo.R. value = fo.Z.value * fo.co.value;
+	fo.XL. value = Math.sqrt(Math.pow(fo.Z.value,2)- Math.pow(fo.R.value,2));
+	fo.L.value = fo.XL.value / (2 * Math.PI * fo.f.value);
+}
+
+function Pfu(form) {
+	fo.Var.value = Math.pow(fo.UL.value,2)/ fo.XL.value;
+	fo.VA.value = Math.pow(fo.U.value,2)/ fo.Z.value;
+	fo.W.value = Math.pow(fo.UR.value,2)/ fo.R.value;
+	fo.I.value = fo.U.value / fo.Z.value;
+}
+function Ufz(){
+	fo.co.value= fo.R.value/fo.Z.value;
+	fo.UL.value= fo.I.value * fo.XL.value;
+	fo.U.value = fo.I.value * fo.Z.value;
+	fo.UR.value = fo.I.value * fo.R.value;
+}
+function Zfp() {
+	fo.XL.value= fo.Var.value / Math.pow(fo.I.value,2);
+	fo.Z.value= fo.VA.value / Math.pow(fo.I.value,2);
+	fo.R.value= fo.W.value / Math.pow(fo.I.value,2);
+
+}
+</script>
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body><table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">Circuit RL
+            série </p>
+            <div align="center"><center><table>
+<tbody>
+            </table>
+            </center></div></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<form name="fo">
+              <div align="center"><center><p>&nbsp;</p>
+              </center></div><div align="center"><center><table>
+<tbody>
+                <tr>
+                  <td bgColor="#ffff00" colSpan="2"><span class="corps"><input type="radio" CHECKED value="GU" name="test"> garde les tensions </span></td>
+                  <td width="18" bgColor="#ffff00"><span class="corps"></span></td>
+                  <td bgColor="#ffff00" colSpan="2"><span class="corps"><input type="radio" value="GZ" name="test"> garde l'impédance </span></td>
+                  <td width="18" bgColor="#ffff00"><span class="corps"></span></td>
+                  <td bgColor="#ffff00" colSpan="2"><span class="corps"><input type="radio" value="GS" name="test">garde les puissances </span></td>
+                </tr>
+                <tr>
+                  <td>U<sub>L</sub> = <input onfocus="this.select()" onchange="CUL(form)" size="5" value="162.6" name="UL"> V<br>
+                  <img height="141" src="graph.JPG" width="141"> </td>
+                  <td><table height="170">
+<tbody>
+                    <tr vAlign="top" height="85">
+                      <td>U = <input onfocus="this.select()" onchange="CU(form)" size="5" value="230" name="U">
+                      V<br>
+                      </td>
+                    </tr>
+                    <tr vAlign="bottom" height="85">
+                      <td>U<sub>R</sub> = <input onfocus="this.select()" onchange="CUR(form)" size="5" value="162.6" name="UR"> V</td>
+                    </tr>
+</tbody>
+                  </table>
+                  </td>
+                  <td width="18"></td>
+                  <td>X<sub>L</sub> = <input onfocus="this.select()" onchange="CXL(form)" size="5" value="500" name="XL"> ohms<br>
+                  <img height="141" src="graph.JPG" width="141"> </td>
+                  <td><table height="170">
+<tbody>
+                    <tr vAlign="top" height="85">
+                      <td>Z = <input onfocus="this.select()" onchange="CZ(form)" size="5" value="707.1" name="Z">
+                      ohms<br>
+                      </td>
+                    </tr>
+                    <tr vAlign="bottom" height="85">
+                      <td>R = <input onfocus="this.select()" onchange="CR(form)" size="5" value="500" name="R"> ohms</td>
+                    </tr>
+</tbody>
+                  </table>
+                  </td>
+                  <td width="18"></td>
+                  <td>Q = <input onfocus="this.select()" onchange="CQ(form)" size="5" value="52.88" name="Var"> var<br>
+                  <img height="141" src="graph.JPG" width="141"> </td>
+                  <td><table height="170">
+<tbody>
+                    <tr vAlign="top" height="85">
+                      <td>S = <input onfocus="this.select()" onchange="CS(form)" size="5" value="74.78" name="VA"> VA<br>
+                      </td>
+                    </tr>
+                    <tr vAlign="bottom" height="85">
+                      <td>P = <input onfocus="this.select()" onchange="CP(form)" size="5" value="52.88" name="W">
+                      W</td>
+                    </tr>
+</tbody>
+                  </table>
+                  </td>
+                </tr>
+                <tr vAlign="bottom" height="50">
+                  <td align="middle" colSpan="4">L = <input onfocus="this.select()" onchange="CL(form)" value="1.592" name="L" size="20"> H</td>
+                  <td align="middle" colSpan="4">cos <font face="Symbol">f </font>= <input onfocus="this.select()" onchange="Cphi(form)" value="0.707" name="co" size="20"></td>
+                </tr>
+                <tr vAlign="bottom" height="50">
+                  <td align="middle" colSpan="4">I = <input onfocus="this.select()" onchange="CI(form)" value="0.325" name="I" size="20"> A</td>
+                  <td align="middle" colSpan="4">f = <input onfocus="this.select()" onchange="CL(form)" value="50" name="f" size="20"> Hz</td>
+                </tr>
+<!-- Bouton permettant de lancer la séquence de calcul -->
+                <tr height="50">
+                  <td width="100%"><div align="center"><center><p><input onfocus="this.fo()" type="reset" maxLength="7" size="7" value="valeurs initiales" name="Reset"></td>
+                </tr>
+</tbody>
+              </table>
+              </center></div><div align="center"><center><p>exemples d'utilisation :</p>
+              </center></div><div align="center"><center><table width="90%" border="1" bordercolorlight="#0000FF" bordercolordark="#0000FF">
+<tbody>
+                <tr>
+                  <th width="33%" class="tbl1">vous avez Pet Q</th>
+                  <th width="33%" class="tbl1">vous avez UL et U </th>
+                  <th width="34%" class="tbl1">vous avez Z et R </th>
+                </tr>
+                <tr>
+                  <td width="33%"><ul>
+                    <li><div align="left"><p>valider &quot;garde les puissances&quot; </p>
+                      </div></li>
+                    <li><div align="left"><p>entrez d'abord P puis Q </p>
+                      </div></li>
+                    <li><div align="left"><p>puis une tension ou une valeur ohmique</p>
+                      </div></li>
+                  </ul>
+                  </td>
+                  <td width="33%"><ul>
+                    <li><div align="left"><p>valider &quot; garde les tensions </p>
+                      </div></li>
+                    <li><div align="left"><p>entrer d'abord UL puis U </p>
+                      </div></li>
+                    <li><div align="left"><p>puis une valeur ohmique ou une puissance</p>
+                      </div></li>
+                  </ul>
+                  </td>
+                  <td width="34%"><ul>
+                    <li><div align="left"><p>valider &quot;garde l'impédance&quot; </p>
+                      </div></li>
+                    <li><div align="left"><p>entrer d'abord Z puis R </p>
+                      </div></li>
+                    <li><div align="left"><p>puis une valeur de tension ou de puissance</p>
+                      </div></li>
+                  </ul>
+                  </td>
+                </tr>
+</tbody>
+              </table>
+              </center></div>
+            </form>
+            <p align="center"><em>cette page&nbsp; aété réalisée avec la colaboration d'Alain
+            Veya.</em></p>
+            <p align="center">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><div align="center"><p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+           <td width="50%"><p class="auto-style1"><a href="../I_index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" WIDTH="96" HEIGHT="108" alt="dsdem.gif (1088 octets)"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+<script language="JavaScript"> <!--
+function click()
+{
+if (event.button==2)
+{
+alert('dS_de_M vous remercie pour votre visite');
+}
+}
+document.onmousedown=click
+//-->
+</script>
+
+</html>

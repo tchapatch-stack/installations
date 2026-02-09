@@ -1,0 +1,317 @@
+<html>
+
+<head><script language="JavaScript">
+
+var In;
+var Iz
+var Imax;
+var If;
+var TT;// température
+var KT;
+var NC;// nombre de circuit
+var Kgh;
+var Tm ; // nombre de conducteurs chargés
+var CP; // couche plafond
+
+function calculIn(form)
+{
+CP =form.CP.value;
+Tm = form.Tm.value;
+Iz = form.T1.value;
+TT = form.TT.value;
+NC = form.NC.value;
+voirTT (TT);
+voirNC (NC);
+
+In = Iz / (Kgh * KT);
+
+voirA3f (In)
+form.T2.value=Amin;// section
+form.T3.value=In;// Icalculé
+form.T4.value=If;//Ifusible
+}
+
+function voirA3f (In)
+{
+if (Tm == 3) // triphasé :
+{
+if (In <=18.5 )
+	{
+	Amin =1.5;
+	If=16;
+	}
+if (In >18.5 && In<= 25 )
+	{
+	Amin =2.5;
+	If=25;
+	}
+if (In >25 && In <= 34 )
+	{
+	Amin =4;
+	If=32;
+	}
+if (In >34 && In<= 43 )
+	{
+	Amin =6;
+	If=40;
+	}
+if (In >43 && In<= 60 )
+	{
+	Amin =10;
+	If=63;
+	}
+if (In >60 && In<= 80 )
+	{
+	Amin =16;
+	If=80;
+	}
+if (In>80 && In<= 101)
+	{
+	Amin =25;
+	If=101;
+	}
+if (In>101 && In<=126 )
+	{
+	Amin =35;
+	If=125;
+	}
+if (In>126 && In<= 153)
+	{
+	Amin =50;
+	If=150;
+	}
+if (In>153 && In<= 196)
+	{
+	Amin =70;
+	If=200;
+	}
+if (In>196 && In<=238 )
+	{
+	Amin =95;
+	If=250;
+	}
+if (In>238 && In<= 276)
+	{
+	Amin =120;
+	If=250;
+	}
+if (In>276 && In<= 319)
+	{
+	Amin =150;
+	If="315";
+	}
+if (In>319 && In<= 364)
+	{
+	Amin =185;
+	If="???";
+	}
+if (In>364 && In<= 430)
+	{
+	Amin =240;
+	If=400;
+	}
+if (In>430 && In<= 497)
+	{
+	Amin =300;
+	If=500;
+	}
+if (In>497 )
+	{
+	Amin="In/2";
+	Imax="-";
+	If="revoir";
+	}
+}
+else
+{
+
+if (In <=22 )
+	{
+	Amin=1.5;
+	If=20;
+	}
+if (In >22 && In<= 30 )
+	{
+	Amin=2.5;
+	If=25;
+	}
+if (In >30 && In <= 40 )
+	{
+	Amin=4;
+	If=40;
+	}
+if (In >40 && In<= 51 )
+	{
+	Amin=6;
+	If=50;
+	}
+if (In >51 && In<= 70 )
+	{
+	Amin=10;
+	If=63;
+	}
+if (In >70 && In<= 94 )
+	{
+	Amin=16;
+	If=80;
+	}
+if (In >94 && In<= 119 )
+	{
+	Amin=25;
+	If=100;
+	}
+if (In>119 && In<= 148)
+	{
+	Amin=35;
+	If=125;
+	}
+if (In>148 && In<=180)
+	{
+	Amin=50;
+	If=160;
+	}
+if (In>180 && In<= 232)
+	{
+	Amin=70;
+	If=200;
+	}
+if (In>232 && In<= 282)
+	{
+	Amin=95;
+	If=250;
+	}
+if (In>282 && In<=328 )
+	{
+	Amin=120;
+	If=315;
+	}
+if (In>328 && In<= 379)
+	{
+	Amin =150;
+	If="???";
+	}
+if (In>379 && In<=434)
+	{
+	Amin =185;
+	If=400;
+	}
+if (In>434 && In<= 514)
+	{
+	Amin =240;
+	If=500;
+	}
+if (In>514 && In<= 593)
+	{
+	Amin =300;
+	If=600;
+	}
+if (In>593 )
+	{
+	Amin="In/2";
+	Imax="-";
+	If="revoir";
+	}
+}
+return Amin;
+return Imax;
+return If;
+}
+
+function voirTT (TT) // températue
+{
+
+if (TT <=10)
+	KT = 1.22;
+if (TT >10 && TT <= 15)
+	KT = 1.17;
+if (TT >15 && TT <= 20)
+	KT = 1.12;
+if (TT >20 && TT <= 25)
+	KT = 1.06;
+if (TT >25 && TT <= 30)
+	KT = 1;
+if (TT >30 && TT <= 35)
+	KT = 0.94;
+if (TT >35 && TT <= 40)
+	KT = 0.87;
+if (TT >40 && TT <= 45)
+	KT = 0.79;
+if (TT >45 && TT <= 50)
+	KT = 0.71;
+if (TT >50 && TT <= 55)
+	KT = 0.61;
+if (TT >55 && TT <= 60)
+	KT = 0.5;
+}
+
+function voirNC (NC)
+{
+if (CP==1)
+{
+if (NC==1)
+	Kgh=1;
+if (NC==2)
+	Kgh=0.97;
+if (NC==3)
+	Kgh=0.96;
+if (NC==4)
+	Kgh=0.95;
+if (NC==5)
+	Kgh=0.95;
+if (NC >=6)
+	Kgh=0.94;
+}
+if (CP==2)
+{
+if (NC==1)
+	Kgh=1;
+if (NC==2)
+	Kgh=0.88;
+if (NC==3)
+	Kgh=0.83;
+if (NC==4)
+	Kgh=0.8;
+if (NC==5)
+	Kgh=0.78;
+if (NC==6)
+	Kgh=0.77;
+if (NC==7)
+	Kgh=0.76;
+if (NC==8)
+	Kgh=0.75;
+if (NC==9)
+	Kgh=0.73;
+if (NC > 9 && NC <=12)
+	Kgh=0.72;
+if (NC >12 && NC <= 16)
+	Kgh=0.71;
+if (NC >16 && NC <= 20)
+	Kgh=0.7;
+}
+return Kgh;
+}
+
+</script>
+
+<title>calcul de In d'une ligne</title>
+<base target="principal">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body>
+
+<form name="C1">
+  <p>réf. <strong>E :</strong> I =<input type="text" name="T1" value="11" size="5" onfocus="this.select()" onchange="calculIn(this.form)"> [A], &nbsp;<span class="sym">Q</span> :<input type="text" name="TT" value="30" size="3" onfocus="this.select()" onchange="calculIn(this.form)">°C&nbsp;&nbsp; nombre de
+  câble <input type="text" name="NC" value="1" size="3" onfocus="this.select()" onchange="calculIn(this.form)"> (
+  Kgh&nbsp; ,1 couche =1,&nbsp; torche=2<input type="text" name="CP" value="1" size="1" onfocus="this.select()" onchange="calculIn(this.form)">)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; nombre de
+  cond.chargé<input type="text" name="Tm" value="3" size="1" onfocus="this.select()" onchange="calculIn(this.form)">(2
+  ou 3)</p>
+  <p>&nbsp; section de la ligne <input type="text" name="T2" value="1.5" size="3"> [mm<span class="exp">2</span>]&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<em>I</em><span class="ind">ref</span><input type="text" name="T3" value="11" size="3"> [A]
+  &nbsp;&nbsp;&nbsp;fusible :<input type="text" name="T4" value="16" size="5"> [A] (coupe à
+  1,45<em>I</em><span class="ind">n</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; isolation<strong>
+  PVC</strong> max 70 °C&nbsp;âme <strong>Cu</strong>, </p>
+</form>
+
+<p>&nbsp;</p>
+</body>
+</html>

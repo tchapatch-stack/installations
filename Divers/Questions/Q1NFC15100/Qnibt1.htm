@@ -1,0 +1,82 @@
+<html>
+
+<head>
+<title>Question 1</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<bgsound SRC="../../Fond/Faux.wav" LOOP="1">
+<script LANGUAGE="JavaScript">
+function compare (form1)
+{
+// innitialisation :
+	var champ = "NEIN," + "\r"+"relire protection pour assurer la sécurité"+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute == 10)
+	{	window.open ("Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if (form1.reponse.value=="50" || form1.reponse.value=="50 V"|| form1.reponse.value=="50V" )
+	{
+	window.open ("Qnibt2.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "voir dans la NF C 15-100";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "voir art. num  41x";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "voir art. num  411";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "voir art. num  411.3";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h1>Protection pour assurer la sécurité </h1>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+      Indiquez dans le rectangle la valeur maximale de la tension alternative considérée généralement comme non dangereuse<br>
+      <p><input TYPE="text" NAME="reponse" SIZE="10" onfocus="this.value=''"></p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de fautes à cette question : <textarea NAME="nfautes" ROWS="1" COLS="3"></textarea>
+      </p>
+    </form>
+    </td>
+    <td><img src="../Q1nibt2K/electr.gif" alt="electr.gif (673926 octets)" WIDTH="640" HEIGHT="480"> </td>
+  </tr>
+</table>
+</body>
+</html>

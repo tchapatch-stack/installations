@@ -1,0 +1,221 @@
+<html>
+
+<head>
+<title>r�sistivit�</title>
+<meta name="GENERATOR" content="Microsoft FrontPage 3.0">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+ <Script Language ="JavaScript">
+function C1(form){
+  alfa.R20.value=alfa.L20.value * alfa.ro20.value / alfa.A20.value;
+alfa .ro30.value = alfa.ro20.value*(1+alfa.Alpha.value *(alfa.T30.value-20));
+alfa .R30.value = alfa.R20.value*(1+alfa.Alpha.value *(alfa.T30.value-20));
+}
+function C2 (form) {
+alfa.L20.value= alfa.R20.value *alfa.A20.value/alfa.ro20.value;
+C1(form);
+}
+function C3 (form) {
+alfa.ro20.value= alfa.ro30.value / (1+alfa.Alpha.value *(alfa.T30.value-20));
+C1(form);
+}
+function C4 (form) {
+alfa.T30.value=(((alfa.R30.value / alfa.R20.value)-1 )/ alfa.Alpha.value)-20;
+C2(form);
+}
+</script>
+</head>
+
+<body>
+
+<p><strong>r�sistivit�&nbsp;&nbsp;&nbsp; <span class="sym">r</span> [ohmsm]</strong>
+</p>
+
+<p>La r�sistivit� exprime la <a href="../../Electr/Ett.htm#RESI" target="_parent">r�sistance</a>
+d'un mat�riau d'une longueur de 1 [m] et d'une section de 1[m<sup>2</sup>]. Pour des
+raisons pratique les �lectriciens ont adopter une section de 1[mm<sup>2</sup>], ce qui
+donne comme unit� de r�sistivit� [<span class="sym">W</span> mm2 / m].</p>
+
+<p>Le rapport qui lie&nbsp; r�sistivit� et r�sistance est&nbsp;&nbsp; :<em>&nbsp; R</em>
+= <span class="sym">r</span>. <em>l </em>/ <em>A</em>&nbsp; [<span class="sym">W</span>]</p>
+<div align="center"><center>
+
+<table border="2" width="100%">
+  <tr>
+    <th width="25%">mati�re conductrice</th>
+    <th width="25%"><strong><span class="sym">r</span> [ohmsm]</strong>
+    </th>
+    <th width="25%">mati�re &quot;isolante&quot;</th>
+    <th width="25%"><strong><span class="sym">r</span> [ohmsm]</strong>
+    </th>
+  </tr>
+  <tr>
+    <td width="25%" align="center">argent</td>
+    <td width="25%" align="center">1,59 . 10<sup>-8</sup></td>
+    <td width="25%" bgcolor="#FFFF00" align="center">eau</td>
+    <td width="25%" bgcolor="#FFFF00" align="center">2 . 10<sup>5</sup></td>
+  </tr>
+  <tr>
+    <td width="25%" bgcolor="#FFFF00" align="center">cuivre</td>
+    <td width="25%" bgcolor="#FFFF00" align="center">1,75 . 10<sup>-8 </sup>� 20 �C
+    &nbsp;&nbsp; et&nbsp;&nbsp; 2,1. 10<sup>-8</sup>&nbsp; � 70 �C</td>
+    <td width="25%" align="center">paraffine</td>
+    <td width="25%" align="center">2,2 . 10<sup>12</sup></td>
+  </tr>
+  <tr>
+    <td width="25%" align="center">or</td>
+    <td width="25%" align="center">2,35 . 10<sup>-8</sup></td>
+    <td width="25%" bgcolor="#FFFF00" align="center">mica</td>
+    <td width="25%" bgcolor="#FFFF00" align="center">5 . 10<sup>14&nbsp; </sup>� 10<sup>17</sup></td>
+  </tr>
+  <tr>
+    <td width="25%" bgcolor="#FFFF00" align="center">maillechort</td>
+    <td width="25%" bgcolor="#FFFF00" align="center">0,3 . 10<sup>-6</sup></td>
+    <td width="25%" align="center">quartz</td>
+    <td width="25%" align="center">5 . 10<sup>16</sup></td>
+  </tr>
+  <tr>
+    <td width="25%" align="center">manganine</td>
+    <td width="25%" align="center">0,43 . 10<sup>-6</sup></td>
+    <td width="25%" align="center" bgcolor="#FFFF00">poly�thyl�ne</td>
+    <td width="25%" align="center" bgcolor="#FFFF00">10<sup>16</sup></td>
+  </tr>
+  <tr>
+    <td width="25%" bgcolor="#FFFF00" align="center">constantant</td>
+    <td width="25%" bgcolor="#FFFF00" align="center">0,49 . 10<sup>-6</sup></td>
+    <td width="25%" align="center">soufre</td>
+    <td width="25%" align="center">2<sup> </sup>. 10<sup>15</sup></td>
+  </tr>
+  <tr>
+    <td width="25%" align="center">nickeline</td>
+    <td width="25%" align="center">0,45 . 10<sup>-6</sup></td>
+    <td width="25%" align="center" bgcolor="#FFFF00">verre</td>
+    <td width="25%" align="center" bgcolor="#FFFF00">2 � 5 . 10<sup>12</sup></td>
+  </tr>
+  <tr>
+    <td width="25%" bgcolor="#FFFF00" align="center">chrome-nickel Ni 80 Cr 20</td>
+    <td width="25%" bgcolor="#FFFF00" align="center">1,05 . 10<sup>-6</sup></td>
+    <td width="25%" align="center">marbre</td>
+    <td width="25%" align="center">4 . 10<sup>8</sup></td>
+  </tr>
+  <tr>
+    <td width="25%" bgcolor="#FFFFFF" align="center">chrome-nickel Ni 60 Cr 12 Fe 28</td>
+    <td width="25%" bgcolor="#FFFFFF" align="center">1,2 . 10<sup>-6</sup></td>
+    <td width="25%" align="center" bgcolor="#FFFF00">bois de ch�me</td>
+    <td width="25%" align="center" bgcolor="#FFFF00">3 . 10<sup>7</sup></td>
+  </tr>
+  <tr>
+    <td width="25%" bgcolor="#FFFF00" align="center">chrome-fer-Al&nbsp; Cr 30 Fe 65 Al 5</td>
+    <td width="25%" bgcolor="#FFFF00" align="center">1,4 . 10<sup>-6</sup></td>
+    <td width="25%" align="center">porcelaine</td>
+    <td width="25%" align="center">10<sup>11</sup></td>
+  </tr>
+  <tr>
+    <td width="25%" bgcolor="#FFFFFF" align="center">acier</td>
+    <td width="25%" bgcolor="#FFFFFF" align="center">11 . 10<sup>-8</sup></td>
+    <td width="25%" align="center" bgcolor="#FFFF00">huiles min�rales</td>
+    <td width="25%" align="center" bgcolor="#FFFF00">10<sup>10 </sup>� 10<sup>16</sup></td>
+  </tr>
+  <tr>
+    <td width="25%" bgcolor="#FFFF00" align="center">laiton</td>
+    <td width="25%" bgcolor="#FFFF00" align="center">7 . 10<sup>-8</sup></td>
+    <td width="25%" align="center">papier</td>
+    <td width="25%" align="center">10<sup>15</sup></td>
+  </tr>
+  <tr>
+    <td width="25%" align="center">mangan�se</td>
+    <td width="25%" align="center">1,8 . 10<sup>-6</sup></td>
+    <td width="25%" align="center" bgcolor="#FFFF00">caoutchouc</td>
+    <td width="25%" align="center" bgcolor="#FFFF00">10<sup>13 </sup>� 10<sup>16</sup></td>
+  </tr>
+  <tr>
+    <td width="25%" bgcolor="#FFFF00" align="center">mercure</td>
+    <td width="25%" bgcolor="#FFFF00" align="center">98,4 . 10<sup>-8</sup></td>
+    <td width="25%" align="center">polyvinyle ( PVC)</td>
+    <td width="25%" align="center">10<sup>14</sup></td>
+  </tr>
+  <tr>
+    <td width="25%" align="center">tungst�ne</td>
+    <td width="25%" align="center">5,6 . 10<sup>-8</sup></td>
+    <td width="25%" align="center" bgcolor="#FFFF00">ph�noplastes ( thermodurcissable)</td>
+    <td width="25%" align="center" bgcolor="#FFFF00">10<sup>9 </sup>� 10<sup>12</sup></td>
+  </tr>
+  <tr>
+    <td width="25%" bgcolor="#FFFF00" align="center">zinc</td>
+    <td width="25%" bgcolor="#FFFF00" align="center">6 . 10<sup>-8</sup></td>
+    <td width="25%" align="center">r�sines �poxydes</td>
+    <td width="25%" align="center">10<sup>14</sup></td>
+  </tr>
+</table>
+</center></div>
+
+<p align="center"><strong><a name="calcul">calcul</a> de la modifiction de la
+r�sistivit� en&nbsp; fonction de la temp�rature :</strong></p>
+
+<p align="left">modifiez l'une ou l'autre des valeurs, le tableau sera automatiquement mis
+� jour&nbsp;&nbsp; ( <a href="../Questions/Crho.htm" target="_parent">s'exercer</a>)</p>
+
+<form name="alfa">
+  <table border="1" width="100%">
+    <tr>
+      <th width="48%" colspan="3">&nbsp;</th>
+      <th width="34%" colspan="2">� 20 [�C]</th>
+      <th width="51%" colspan="3">� chaud</th>
+    </tr>
+    <tr>
+      <th width="16%">l [m]</th>
+      <th width="16%">A&nbsp; [mm<sup>2</sup>] . </th>
+      <th width="16%">a [1/K]</th>
+      <th width="17%"><font face="Symbol">r</font>&nbsp; [ohms mm<sup>2</sup>/m]
+      . </th>
+      <th width="17%">R&nbsp; [ohms ] . </th>
+      <th width="17%"><font face="Symbol">q</font><sub>finale</sub> [�C]</th>
+      <th width="17%"><font face="Symbol">r</font>&nbsp; [ohms mm<sup>2</sup>/m]
+      . </th>
+      <th width="17%">R&nbsp; [ohms ] . </th>
+    </tr>
+    <tr>
+      <td width="16%"><input type="text" name="L20" size="5" value="100" onFocus="this.select()"
+      onchange="C1(form)"> </td>
+      <td width="16%"><input type="text" name="A20" size="5" value="1.5" onFocus="this.select()"
+      onchange="C1(form)"></td>
+      <td width="16%"><input type="text" name="Alpha" size="5" value="0.004"
+      onFocus="this.select()" onchange="C1(form)"></td>
+      <td width="17%"><input type="text" name="ro20" size="5" value="0.0175"
+      onFocus="this.select()" onchange="C1(form)"></td>
+      <td width="17%"><input type="text" name="R20" size="5" value="1.1667"
+      onFocus="this.select()" onchange="C2(form)"></td>
+      <td width="17%"><input type="text" name="T30" size="5" value="70" onFocus="this.select()"
+      onchange="C1(form)"></td>
+      <td width="17%"><input type="text" name="ro30" size="5" value="0.021"
+      onFocus="this.select()" onchange="C3(form)">&nbsp;</td>
+      <td width="17%"><input type="text" name="R30" size="5" value="30" onFocus="this.select()"
+      onchange="C4(form)"></td>
+    </tr>
+  </table>
+</form>
+
+<p>info : 
+
+<ul>
+  <li>une modification de la r�sistiv� � chaud&nbsp; calcul une r�sistaivit� � froid en
+    gardant la temp�rature finale indiqu�e</li>
+  <li>une modification de la r�sistance � chaud calcul la temp�rature finale en gardant la
+    r�sistance � froid indiqu�e</li>
+  <li>toute autre modification entr�ine le calcul des valeur � chaud avec la temp�rature
+    indiqu�e.</li>
+</ul>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="33%"><a href="Lexique_fra.htm" target="_parent"><img src="../Fond/dico.gif"
+    width="40" height="40" alt="dico.gif (1042 octets)"></a> dico : <a
+    href="E_r�sistance.htm">r�sistance</a></td>
+    <td width="33%"></td>
+    <td width="34%"><a href="../../index.htm" target="_parent"><img src="../Fond/dsdem.gif"
+    width="40" height="40" alt="dsdem.gif (1088 octets)" align="right"></a><a
+    href="../../Electr/Ett.htm#RESI" target="_parent">r�sistance</a> , <a
+    href="../../Electr/Ett.htm#Rcompoth" target="_parent">comportement thermique</a></td>
+  </tr>
+</table>
+</body>
+</html>

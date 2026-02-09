@@ -1,0 +1,171 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur le monophasé</title>
+<meta NAME="description" CONTENT=" tout savoir sur le monophasé   ">
+<meta NAME="Keywords" CONTENT="MAGNETISME, triphasé, étoile, triangle, puissance, energie,
+ champ tournant">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="DS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20110816">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<script language="JavaScript">
+function changeU(form)
+{
+	var U =document.rlc.U.value;
+	var I = U / document.rlc.Zs.value;
+	document.rlc.Iz.value = I;
+	document.rlc.Ur.value = document.rlc.R.value * I;
+	document.rlc.Uxl.value = document.rlc.Xl.value * I;
+	document.rlc.Uz.value = U;
+}
+function changeL(form)
+{
+	var rad=2*Math.PI*document.rlc.f.value;
+	document.rlc.Xl.value=document.rlc.L.value*rad;
+	phi =Math.atan(document.rlc.Xl.value / document.rlc.R.value) 
+	document.rlc.phis.value=Math.cos(phi);
+	var Z =document.rlc.R.value/Math.cos(phi);
+	document.rlc.Zs.value=Z;
+	var U =document.rlc.U.value;
+	var I = U / document.rlc.Zs.value;
+	document.rlc.Iz.value = I;
+	document.rlc.Ur.value = document.rlc.R.value * I;
+	document.rlc.Uxl.value = document.rlc.Xl.value * I;
+	document.rlc.Uz.value = U;
+}
+function changeR(form)
+{
+	phi =Math.atan(document.rlc.Xl.value / document.rlc.R.value);
+	document.rlc.phis.value=Math.cos(phi);
+	var Z =document.rlc.R.value/Math.cos(phi);
+	document.rlc.Zs.value=Z;
+	var U =document.rlc.U.value;
+	var I = U / document.rlc.Zs.value;
+	document.rlc.Iz.value = I;
+	document.rlc.Ur.value = document.rlc.R.value * I;
+	document.rlc.Uxl.value = document.rlc.Xl.value * I;
+	document.rlc.Uz.value = U;
+}
+
+function changePHI(form)
+{
+if (document.rlc.phis.value>1)
+{alert("aie ! Dans les lois traditionnelles de la trigonometrie, la valeur du cosinus ne peut pas atteindre une telle valeur !!?!");
+document.rlc.phis.value= Math.cos(Math.atan(document.rlc.Xl.value / document.rlc.R.value));}
+else
+	{
+if (document.rlc.phis.value<0)
+{alert("aie ! On admet habituellement qu'il n'est pas possible d'avoir un dephasage courant-tension compris entre 90 et 270 degres et je partage cet avis et donc te prie de bien vouloir changer cette valeur");
+document.rlc.phis.value= Math.cos(Math.atan(document.rlc.Xl.value / document.rlc.R.value));
+	}
+}
+}
+function changeXL(form)
+{
+	var rad=2*Math.PI*document.rlc.f.value;
+	document.rlc.L.value=document.rlc.Xl.value / rad;
+	phi =Math.atan(document.rlc.Xl.value / document.rlc.R.value) 
+	document.rlc.phis.value=Math.cos(phi);
+	var Z =document.rlc.R.value/Math.cos(phi);
+	document.rlc.Zs.value=Z;
+	var U =document.rlc.U.value;
+	var I = U / document.rlc.Zs.value;
+	document.rlc.Iz.value = I;
+	document.rlc.Ur.value = document.rlc.R.value * I;
+	document.rlc.Uxl.value = document.rlc.Xl.value * I;
+	document.rlc.Uz.value = U;
+}
+function changeIZ(form)
+{
+retourcos=prompt("quelle autre valeur gardes-tu (une seule lettre) : R, L, ou le cos phi(P)?","R");
+if ((retourcos == "R")||(retourcos=="r"))
+	{
+	if (document.rlc.Iz.value>document.rlc.Uz.value/document.rlc.R.value)
+		{alert("aie ! le courant total est trop grand !!");
+	document.rlc.Iz.value = document.rlc.Uz.value/document.rlc.Zs.value;}
+else
+{
+ document.rlc.Zs.value = document.rlc.Uz.value / document.rlc.Iz.value
+	var phi =Math.acos(document.rlc.R.value / document.rlc.Zs.value);
+	document.rlc.phis.value=Math.cos(phi);
+  document.rlc.Xl.value =Math.sin(phi)*document.rlc.Zs.value;
+document.rlc.Uxl.value=Math.sin(phi)*document.rlc.Uz.value;
+  document.rlc.Ur.value =Math.cos(phi)*document.rlc.Uz.value;
+ var rad=2*Math.PI*document.rlc.f.value;
+	document.rlc.L.value=document.rlc.Xl.value / rad;
+}
+}
+if ((retourcos == "L")||(retourcos=="l"))
+{
+	if (document.rlc.Iz.value>document.rlc.Uz.value/document.rlc.Xl.value)
+	{alert("aie ! le courant total est trop grand !!");
+	document.rlc.Iz.value = document.rlc.Uz.value / document.rlc.Zs.value;}
+else
+{
+  document.rlc.Zs.value = document.rlc.Uz.value / document.rlc.Iz.value;
+	var phi =Math.asin(document.rlc.Xl.value / document.rlc.Zs.value);
+	document.rlc.phis.value=Math.cos(phi);
+  document.rlc.R.value =Math.cos(phi)*document.rlc.Zs.value;
+ document.rlc.Uxl.value=Math.sin(phi)*document.rlc.Uz.value;
+  document.rlc.Ur.value =Math.cos(phi)*document.rlc.Uz.value;
+}
+}
+if ((retourcos =="P")||(retourcos=="p"))
+{
+	var phi =Math.acos(document.rlc.phis.value);
+  document.rlc.Zs.value = document.rlc.Uz.value / document.rlc.Iz.value;
+	document.rlc.Xl.value=Math.sin(phi)*document.rlc.Zs.value;
+ var rad=2*Math.PI*document.rlc.f.value;
+	document.rlc.L.value=document.rlc.Xl.value / rad;
+  document.rlc.R.value =Math.cos(phi)*document.rlc.Zs.value;
+ document.rlc.Uxl.value=Math.sin(phi)*document.rlc.Uz.value;
+  document.rlc.Ur.value =Math.cos(phi)*document.rlc.Uz.value;
+}
+if (retourcos == "nul")
+{
+  document.rlc.Iz.value = document.rlc.Uz.value / document.rlc.Zs.value;
+}
+}
+</script>
+</head>
+
+<body><table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">monophasé </td>
+          </tr>
+          <tr>            <td class="tbl2">&nbsp;<p>calcul :<ul>
+              <li><a href="I_RL-s.htm" target="_parent"><img height="52" src="../Divers/Fond/rlsbt.gif" width="106"> </a></li>
+              <li><a href="I_RC-s.htm" target="_parent"><img height="52" src="../Divers/Fond/rcsbt.gif" width="106"> </a></li>
+              <li>&nbsp;<a href="I_RL-p.htm" target="_parent"><img height="84" src="../Divers/Fond/rlpbt.gif" width="106"></a></li>
+              <li><a href="I_RC-p.htm" target="_parent"><img height="84" src="../Divers/Fond/rcpbt.gif" width="106"></a></li>
+              <li><a href="I_RLC-s.htm" target="_parent"><img height="52" src="../Divers/Fond/rlcsbt.gif" width="106"></a></li>
+              <li><a href="I_RLC-p.htm" target="_parent"><img height="84" src="../Divers/Fond/rlcpbt.gif" width="106"></a></li>
+              </ul>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+   </td>
+  </tr>
+</table>
+<div align="center">
+
+<p align="center">&nbsp;</p>
+
+<p align="center">&nbsp;</p>
+</div>
+</body>
+
+
+</html>

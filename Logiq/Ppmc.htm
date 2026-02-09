@@ -1,0 +1,1159 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur les automates programmables </title>
+<meta NAME="description" CONTENT=" tout savoir sur les automates programmables">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20060721">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<base target="principal">
+</head>
+
+<body><IFRAME src="../Apelm/titre_API.htm"," name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../Divers/tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">Automates</td>
+          </tr>
+          <tr>
+            <td class="tbl2">&nbsp;<p>Logiciel de programmation CAP 4001<ul>
+              <li>intro -&gt;</li>
+              <li><a href="#commencer" target="_parent">commencer</a> un prog</li>
+              <li>éditeur de<ul>
+                  <li><a href="#variables" target="_parent">variables</a></li>
+                  <li><a href="#d'instructions" target="_parent">instruction</a></li>
+                  <li><a href="#MACRO" target="_parent">LI-MACRO</a></li>
+                  <li><a href="#LOGSR" target="_parent">LOGSR</a></li>
+                  <li><a href="#GRA" target="_parent">GRA</a></li>
+                </ul>
+              </li>
+              <li><a href="#Récapitulation" target="_parent">récapitulation</a></li>
+            </ul>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p><img height="2" src="../Divers/Fond/Flecha4.gif" width="7" border="0"><a href="../Apelm/Autoprog.htm#CONSTI" target="_parent">Constitution</a> des AP.</p>
+            <p><img height="6" src="../Divers/Fond/Flecha3.gif" width="11" border="0"><a href="../Apelm/Apiliste2.htm#MODEFC" target="_parent">Mode de fonctionnement</a> </p>
+            <p><img height="10" src="../Divers/Fond/Flecha2.gif" width="15" border="0"><a href="../Apelm/Apiliste2.htm#RACC0" target="_parent">Raccordement</a> des AP </p>
+            <p><img height="10" src="../Divers/Fond/flecha1.gif" width="15" border="0"><a href="../Apelm/Apiliste2.htm#MODEPRO0" target="_parent">Mode</a> de programmation</p>
+            <p><img height="10" src="../Divers/Fond/flecha4.gif" width="15" border="0"><a href="../Apelm/Apiliste2.htm#LOGICO" target="_parent"> logiciel </a><small>de programmation</small></p>
+            <p><img height="10" src="../Divers/Fond/Flecha3.gif" width="15" border="0"><a href="Logiq.htm" target="_parent">électronique numérique</a></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">thèmes associés</td>
+          </tr>
+          <tr>
+            <td class="tbl2" onmouseover="this.className = 'tbl2';" onmouseout="this.className = 'tbl2';" width="10%">&nbsp;<p>introduction aux langages de
+            programmation </p>
+            <p>&nbsp;<ul>
+              <li><a href="Html.htm" target="_parent">HTML</a> </li>
+              <li><a href="Java/Java_index.htm" target="_parent">JAVA - Script</a> </li>
+              <li><a href="Java/Java_index.htm" target="_parent">JAVA - APPLET</a> </li>
+            </ul>
+            <hr width="80%" color="#0000FF">
+            <p>&nbsp;<ul>
+              <li><a href="../Apelm/Eclaira.htm" target="_parent">éclairagisme</a> </li>
+            </ul>
+            <ul>
+              <li><a href="../Apelm/Transfo.htm" target="_parent">Transformateurs</a> </li>
+            </ul>
+            <ul>
+              <li><a href="../Apelm/Moteu/Moteu.htm" target="_parent">Moteurs électriques</a> </li>
+            </ul>
+            <ul>
+              <li><a href="../Apelm/technmes.htm" target="_parent">les appareils de mesure </a></li>
+            </ul>
+            <ul>
+              <li><a href="../Apelm/Chauf.htm" target="_parent">chauffage</a> </li>
+            </ul>
+            <ul>
+              <li><a href="../Apelm/Sources/Source.htm" target="_parent">sources électriques </a></li>
+            </ul>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p><a href="../Apelm/Mater/Materiel.htm" target="_parent">matériel</a></p>
+            <p><a href="../Divers/grosiste.htm" target="_parent">liste des grossistes</a></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">liens sur le web</td>
+          </tr>
+          <tr>
+            <td class="tbl2" onmouseover="this.className = 'tbl2';" onmouseout="this.className = 'tbl2';" width="10%"><p align="left"><a target="_blank" href="http://homepage.sunrise.ch/mysunrise/denis.schneider/index.html">divers appareils
+            (caractéristiques et achat)</a> </p>
+            <p align="left">voir aussi : <a href="http://www.abcclim.net" target="_blank">www.abcclim.net</a></p>
+            <p align="left"><a href="http://www.webnet.qc.ca/~petedan/apprend/27.0/27.0.htm" target="_blank">thermométrie</a> - calculs frigorifiques </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </div><hr width="50%" color="#0000FF" size="1">
+    </div><!--webbot bot="HTMLMarkup" TAG="XBOT1" endspan-- StartSpan -->
+<IFRAME src="../Divers/menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1700" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot BOT="HTMLMarkup" endspan -->
+<p>&nbsp;. </p>
+    <hr width="50%" color="#0000FF" size="1">
+    <p align="center"><a href="../Apelm/Apifra.htm" target="_parent"><img src="../Divers/Fond/titre.gif" alt="titre.gif (1044 octets)" width="40" height="40"></a></td>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center">Programmer avec
+            CAP 4001 pour PMC20</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="justify">&nbsp;</p>
+            <p align="justify">CAP 4øø1 est un logiciel de programmation pour les AP Selectron. qui
+            permet de programmer en:</p>
+            <p align="justify">&nbsp;</p>
+            <ul>
+              <li>LI Liste Instructions très proche de l'assembleur </li>
+              <li>Macro-LI liste d'instructions pré-définies </li>
+              <li>LOGSR Logigramme portes logiques&nbsp;&nbsp; et schéma à relais ladder diagramme </li>
+              <li>GRA GRAFCET déroulement séquentiel&nbsp;&nbsp; (lui-même écrit en LI ou LOG) </li>
+            </ul>
+            <p align="justify">Les programmes fait en LOG ou en GRA devront être compilé (traduit en
+            LI) avant d'être transmis à l'automate. Le PMC ne travaillant qu'avec des instructions
+            ou codes, tous les renseignements complémentaires dans le programme ne sont gardées que
+            dans le programme fait dans le PC et pas du tout dans l'automate.</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Le CAP 4øøø a une bibliothèque &quot;fournisseur&quot; de Macro-LI
+            existante non modifiable et une &quot;utilisateur&quot; que l'utilisateur peut créer (pas
+            dans la version CAP 4øø).</p>
+            <font size="2"><p align="justify"></font>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center">Pour <a name="commencer">commencer</a> un programme.</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="justify">&nbsp;</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Lancez le programme soit avec la commande PMC depuis le dos, soit en
+            choisissant <i>autoprog</i> puis <i>CAP4001</i> dans le menu démarrer de Windows 95.</p>
+            <p align="justify">&nbsp;</p>
+            <blockquote>
+              <p align="justify">Une fenêtre &quot;Données du projet&quot; s'ouvre.</p>
+              <p align="justify">Pour reprendre ou créer un projet existant indiquez le chemin:</p>
+              <p align="justify">par exemple: C:\CAP4øø1\Ecole\num_1</p>
+              <p align="justify">les autres paramètres sont facultatifs.</p>
+              <p align="justify">Quitter cette fenêtre avec &lt;ESC&gt;</p>
+            </blockquote>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Lorsqu'un <b>mot de passe </b>vous est demandé, tapez : <b>PMC.</b></p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Dans la nouvelle fenêtre &quot;Configuration du programme&quot;,
+            donnez le chemin de la bibliothèque utilisateur:</p>
+            <blockquote>
+              <p align="justify">C:\CAP4øø1\BIB</p>
+              <p align="justify">Quitter cette fenêtre avec &lt;ESC&gt;</p>
+            </blockquote>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Quand vous êtes enfin dans votre programme, vous avez le choix du mode
+            de programmation ou de communiquer avec le PMC ou de faire une visualisation ON-LINE du
+            fonctionnement de votre programme ou encore de modifier divers paramètres.</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Commencer par définir ses variables (I/O/K/..) semble être un bon
+            début à tout programme (mais ce n'est pas indispensable). Pour cela vous utiliserez
+            l'éditeur de variables.</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Avant d'utiliser un éditeur, il est bon de savoir qu'en tout temps on
+            peut appeler une fenêtre d'aide en pressant sur <i><b>F1ø</b></i> ou faire apparaître
+            une fenêtre de choix (choix de contacts, choix de fonctions logiques, compiler, etc...)
+            en pressant sur la barre d'<i><b>espace</b></i>.</p>
+            <dir>
+              <ul>
+                <p>&nbsp;</p>
+              </ul>
+            </dir>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center">Éditeur de <a name="variables">variables</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="justify">&nbsp;</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Celui-ci contient la liste des Opérandes utilisés dans le projet. A
+            chaque variable, on peut lui attribuer un symbole et un commentaire. Voici ce que vous
+            pourrez avoir à l'écran:</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify"><font color="#000080">Selectron PMC 2ø Éditeur de variables E2222</font></p>
+            <p align="justify"><font color="#000080">_____________________________________________________________________________</font></p>
+            <p align="justify"><font color="#000080">E Variable Symboles Texte long</font></p>
+            <p align="justify"><font color="#000080">I øø.ø1 niv ø Fin de course bas</font></p>
+            <p align="justify"><font color="#000080">I øø.ø2 niv 1 encl. 1ère vitesse</font></p>
+            <p align="justify"><font color="#000080">I øø.ø3 niv 2 encl. 2ème vitesse</font></p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">L'éditeur de variable contrôle automatiquement la syntaxe de vos
+            entrée. Les variables peuvent être entrées dans les autres éditeurs directement par
+            leur symbole (il faut donc choisir des symboles explicites). Si dans un autre éditeur, on
+            doit utiliser une variable non définie, cette dernière peut l'être depuis l'éditeur en
+            cours d'utilisation et elle sera directement reportée dans l'éditeur de variable.</p>
+            <p align="justify">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center"><a name="Description">Description</a> des éléments</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="justify">&nbsp;</p>
+            <h3 align="justify">Pour commencer un programme.</h3>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Lancez le programme soit avec la commande PMC depuis le dos, soit en
+            choisissant <i>autoprog</i> puis <i>CAP4001</i> dans le menu démarrer de Windows 95.</p>
+            <p align="justify">Une fenêtre &quot;Données du projet&quot; s'ouvre.</p>
+            <p align="justify">Pour reprendre ou créer un projet existant indiquez le chemin:</p>
+            <p align="justify">par exemple: C:\CAP4øø1\Ecole\num_1</p>
+            <p align="justify">les autres paramètres sont facultatifs.</p>
+            <p align="justify">Quitter cette fenêtre avec &lt;ESC&gt;</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Lorsqu'un <b>mot de passe </b>vous est demandé, tapez : <b>PMC.</b></p>
+            <p align="justify">Dans la nouvelle fenêtre &quot;Configuration du programme&quot;,
+            donnez le chemin de la bibliothèque utilisateur:</p>
+            <p align="justify">C:\CAP4øø1\BIB</p>
+            <p align="justify">Quitter cette fenêtre avec &lt;ESC&gt;</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Quand vous êtes enfin dans votre programme, vous avez le choix du mode
+            de programmation ou de communiquer avec le PMC ou de faire une visualisation ON-LINE du
+            fonctionnement de votre programme ou encore de modifier divers paramètres.</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Commencer par définir ses variables (I/O/K/..) semble être un bon
+            début à tout programme (mais ce n'est pas indispensable). Pour cela vous utiliserez
+            l'éditeur de variables.</p>
+            <p align="justify">Avant d'utiliser un éditeur, il est bon de savoir qu'en tout temps on
+            peut appeler une fenêtre d'aide en pressant sur <i><b>F1ø</b></i> ou faire apparaître
+            une fenêtre de choix (choix de contacts, choix de fonctions logiques, compiler, etc...)
+            en pressant sur la barre d'<i><b>espace</b></i>.</p>
+            <dir>
+              <ul>
+                <p>&nbsp;</p>
+              </ul>
+            </dir>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">..</p>
+    <p>.</p>
+    <p>&nbsp;</p>
+    <div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center"><font>Éditeur <a name="d'instructions">d'instructions</a> ( LI )</font></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="justify">&nbsp;</p>
+            <p align="justify">&nbsp;</p>
+            <dir>
+              <p>Chaque ligne d'instruction doit comprendre une opération et une opérande ( le symbole
+              et son texte long ne sont pas obligatoire). Lorsqu'on rentre une opérande déjà définie
+              dans la table des variables, son symbole et son texte son directement inscrit dans le
+              programme. On peut aussi entrer directement le symbole pré-défini dans la table des
+              variables sans entrer l'opérande (le programme se chargeant de le faire). Si l'opérande
+              n'a pas été définie dans la table des variables, le programme vous demande d'y mettre
+              son symbole et son texte sans quitter l'éditeur LI (et complète automatiquement la table
+              des variables).</p>
+              <p align="justify">&nbsp;</p>
+              <p align="justify">e<font color="#000080">xemple de programme:</font></p>
+              <p align="justify">&nbsp;</p>
+              <p align="justify"><font color="#000080">Selectron PMC 2ø Éditeur liste d'instructions
+              NOMPROG</font><font size="1"></p>
+              <p align="justify"><font color="#000080">_______________________________________________________________________________________</font></font><font></p>
+              <p align="justify"><font color="#000080">Phras Mot Comm.SF IOP GNR.KN Symboles Texte long</font></p>
+              <p align="justify"><font color="#000080">øøøøø øøøøø L I øø.ø1 niv ø Fin de
+              course </font></p>
+              <p align="justify"><font color="#000080">øøøø1 A I øø.ø2 niv 1 encl. 1ère vitesse</font></p>
+              <p align="justify"><font color="#000080">øøøø2 = O ø1.øø</font></p>
+              <p align="justify"><font color="#000080">øøøø1 øøøø3 L I øø.ø1 niv ø Fin de
+              course bas</font></p>
+              <p align="justify"><font color="#000080">øøøø4 = O ø1.ø1</font></p>
+              <p align="justify"><font color="#000080">øøøø5 EP</font></p>
+              <p align="justify">&nbsp;</p>
+              <p><i>&nbsp;</p>
+              <p align="justify">Attention, il est indispensable de terminer le programme par EP</i>.</p>
+              <p align="justify">&nbsp;</p>
+              <p align="justify">&nbsp;</p>
+              <p align="justify">Ce programme correspond aux deux équations suivantes:</p>
+              <p align="justify">&nbsp;</p>
+              <p align="justify"><font color="#FF0000">I øø.ø1 * I øø.ø2 = O ø1.øø I øø.ø1 =
+              O ø1.ø1</font></p>
+              <p align="justify">&nbsp;</p>
+              <p align="justify">&nbsp;</p>
+              <p align="justify">ou aux fonctions logiques suivantes:</p>
+              <p align="justify">&nbsp;</p>
+              <p align="center"><img src="image1.gif" width="168" height="46"></p>
+              <p align="justify">&nbsp;</p>
+              <p align="center"><font color="#FF0000">I øø.ø1 _______________________________O
+              ø1.ø1</font></p>
+              <p align="justify">&nbsp;</p>
+              <h3 align="justify">Exercice LI: </h3>
+              <p align="justify">Faire un programme LI qui répond aux équations suivantes puis faire
+              le schéma en portes logiques:</p>
+              <p align="justify">I øø.øø * I øø.ø1 = O ø1.øø</p>
+              <p align="justify">I øø.øø + I øø.ø1 = O ø1.ø1</p>
+              <p align="justify">I øø.ø5 * I øø.øø * I øø.ø1 = O ø1.ø2</p>
+              <p align="justify">I øø.øø + I øø.ø1 + I øø.ø2 = O ø1.ø3</p>
+              <p align="justify">I øø.øø * I øø.ø1 * (I øø.ø2 + I øø.ø3) = O ø1.ø4</p>
+              <p align="justify">&nbsp;</p>
+              <p align="justify">Selectron PMC 2ø Éditeur liste d'instructions NOMPROG</font><font size="1"></p>
+              <p align="justify">________________________________________________________________________________</font><font></p>
+              <p align="justify">Phras Mot Comm.SF IOP GNR.KN Symboles Texte long</p>
+              <p align="justify">&nbsp;</p>
+              <p align="justify">øøøøø øøøøø L I øø.øø </p>
+              <p align="justify">øøøø1 A I øø.ø1 niv ø Fin de course bas</p>
+              <p align="justify">øøøø2 = O</p>
+              <p align="justify">øøøø1 øøøø3</p>
+              <p align="justify">øøøø4</p>
+              <p align="justify">øøøø5</p>
+              <p align="justify">øøøø2 øøøø6</p>
+              <p align="justify">øøøø7</p>
+              <p align="justify">øøøø8</p>
+              <p align="justify">øøøø9 = O ø1.ø2</p>
+              <p align="justify">øøøø3 øøø1ø</p>
+              <p align="justify">øøø11</p>
+              <p align="justify">øøø12</p>
+              <p align="justify">øøø13 =</p>
+              <p align="justify">øøøø4 øøø14</p>
+              <p align="justify">øøø15</p>
+              <p align="justify">øøø16 L I</p>
+              <p align="justify">øøø17</p>
+              <p align="justify">øøø18 AB</p>
+              <p align="justify">øøø19</p>
+              <p align="justify">øøø2ø</font></p>
+            </dir>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p>&nbsp;</p>
+    <div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center"><font>Éditeur
+            LI-<a name="MACRO">MACRO</a></font></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="justify">&nbsp;</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Avec cet éditeur, on a accès à une bibliothèque d'éléments
+            fonctionnels - EF - prédéfinis, qu'il suffit de paramétrer selon les opérandes de
+            notre programme.</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Par exemple: </p>
+            <blockquote>
+              <ul>
+                <li>portes logiques </li>
+                <li>compteur </li>
+                <li>minuterie </li>
+              </ul>
+            </blockquote>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Avec le logiciel CAP 4øø, on ne peut qu'utiliser les macros
+            existantes alors qu'avec le CAP 4øø1, on peut créer ses propres EF</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Par exemple: </p>
+            <ul>
+              <li>minuterie de ventilation de toilettes </li>
+              <li>éclairage de rampes lumineuses (bureau) en fonction de l'éclairage extérieur, </li>
+              <li>vitesse d'avancement d'un tapis roulant en fonction du nombre de pièces posées dessus.
+              </li>
+            </ul>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Il sera plus agréable d'utiliser ces EF dans l'éditeurs LOGSR. Dés
+            que la fonction est appelée, une rectangle (avec ses entrées et sorties - à définir)
+            représentant l'EF apparaît à l'écran. La structure du code LI existe déjà et il sera
+            complété lors de la compilation.</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">exemple: appel d'un élément fonctionnel OR.</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">procédure d'accès: affichage écran (LI) affichage écran (LOGSR)</p>
+            <div align="center"><center><table cellSpacing="1" cellPadding="4" width="468" border="1" bordercolorlight="#0000FF" bordercolordark="#0000FF">
+<tbody>
+              <tr>
+                <td vAlign="top" width="179"><font face="New York" size="2"><hr width="3%" SIZE="1">
+                <hr width="3%" SIZE="1">
+                <hr width="3%" SIZE="1">
+                <p align="justify">appel du menu : &lt;espace&gt;</p>
+                <p align="justify">choix: &quot;menu EF&quot;</p>
+                <p align="justify">choix: &quot;insérer EF&quot;</p>
+                <p align="justify">appel de OR: &lt;return&gt; (sur OR)</font></td>
+                <td vAlign="top" width="148"><p align="justify">&nbsp;</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">00000 00000 $</p>
+                <p align="justify">00001</p>
+                <p align="justify">00002</p>
+                <p align="justify">00003</p>
+                <p align="justify">00004</td>
+                <td vAlign="middle" width="105"><p align="justify"><img src="Image2.gif" width="101" height="61"></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>&nbsp;</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Définition des opérandes d'entrées - sorties (en mode LI)</p>
+            <div align="center"><center><table cellSpacing="1" cellPadding="4" width="429" border="1" bordercolorlight="#0000FF" bordercolordark="#0000FF">
+<tbody>
+              <tr>
+                <td vAlign="top" width="54%"><font face="New York" size="2"><hr align="right" width="1%" SIZE="1">
+                <hr align="right" width="1%" SIZE="1">
+                <hr align="right" width="1%" SIZE="1">
+                <p>amener le curseur sur la 1ère ligne </p>
+                <p align="justify">taper &quot;I øø.ø1 &lt;return&gt;&quot;</p>
+                <p align="justify">taper &quot;I øø.ø2 &lt;return&gt;&quot;</p>
+                <p align="justify">taper &quot; O ø1.øø &lt;return&gt;&quot;</font></td>
+                <td vAlign="top" width="46%"><p align="justify">&nbsp;</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">00000 00000 $ OR</p>
+                <p align="justify">00001 I 00.01</p>
+                <p align="justify">00002 I 00.02</p>
+                <p align="justify">00003 O 01.00 </p>
+                <p align="justify">00004</td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>&nbsp;</p>
+            <p align="justify">Pour le mode <a href="#LOGSR" target="_parent">LOGSR</a> voir le
+            chapitre qui s'y rapporte.</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">&nbsp;</p>
+            <dir>
+              <ul>
+                <p>&nbsp;</p>
+              </ul>
+            </dir>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center"><font>Éditeur <a name="LOGSR">LOGSR</a></font></td>
+          </tr>
+          <tr>
+            <td class="tbl2"><p align="justify">&nbsp;</p>
+            <p align="justify">L'éditeur LOGSR comprend un éditeur SR et un éditeur LOG. On peut
+            ainsi utiliser les deux types de programmation au sein d'un même programme ce qui permet
+            l'emploi de la bibliothèque des blocs fonctionnels. On peut programmer soit avec les
+            variables soit avec leur symbole. De même manière qu'en programmation LI, le logiciel
+            complète la table des variables s'il y a lieu. Avec LOGSR il est <b>indispensable de
+            compiler</b> (traduire en LI) votre programme.</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">&nbsp;</p>
+            <h3 align="justify">Utilisation du schéma à relais:</h3>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">exemple : commande d'un moteur K1,1 poussoir marche S1, 1 poussoir stop
+            Sø</p>
+            <p><i>&nbsp;</p>
+            <p align="justify">remarque : toujours laisser de la place au-dessus du contact pour la
+            variable et son symbole sinon le logiciel ne vous autorisa pas son affichage et indique
+            &quot;&nbsp; colision&nbsp;&quot;.</i></p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">commande raccourci visualisation de écran</p>
+            <blockquote>
+              <blockquote>
+                <p align="justify">&lt;espace&gt; (appel du menu) </p>
+                <p align="justify">choix &quot;Éditer&quot;</p>
+                <p align="justify">choix &quot;Contacts&quot;</p>
+                <p align="justify">sélectionner le contact de départ (2ème) &lt;ALT&gt; F2 <font face="Symbol"><b>]</b></font>&#150;&#150;&#150;] [&#150;&#150;&#150;&#150;</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">placer le curseur après le premier contact <font face="Symbol"><b>]</b></font>&#150;&#150;&#150;]
+                [&#150;&#150;&#150;<font size="4"><b>I</b></font>-&#150;&#150;&#150;</p>
+                <p align="justify">&lt;espace&gt;</p>
+                <p align="justify">sélectionner le contact série (3ème) &lt;INS&gt; <font face="Symbol"><b>]</b></font>&#150;&#150;&#150;]
+                [&#150;&#150;&#150;] [&#150;&#150;&#150;</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">placer le curseur après le dernier contact <font face="Symbol"><b>]</b></font>&#150;&#150;&#150;]
+                [-&#150;&#150;&#150;] [&#150;&#150;<font size="4"><b>I</b></font></p>
+                <p align="justify">&lt;espace&gt;</p>
+                <p align="justify">sélectionner le contact d'assignation (5ème) &lt;ALT&gt; F5 <font face="Symbol"><b>]</b></font>&#150;&#150;&#150;] [&#150;&#150;&#150;] [&#150;&#150;&#150;(
+                )</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">placer le curseur entre les contacts <font face="Symbol"><b>]</b></font>&#150;&#150;&#150;]
+                [&#150;&#150;&#150;]<font size="4"><b>I</b></font>[&#150;&#150;&#150;( )</p>
+                <p align="justify">&lt;return&gt; <font face="Symbol"><b>]</b></font>&#150;&#150;&#150;]
+                [&#150;&#150;&#150;]<font size="4">/</font>[&#150;&#150;&#150;( )</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">placer le curseur avant (avec &lt;return&gt;) &lt;ALT&gt; F6 <font face="Symbol"><b>]</b></font>&#150;<font size="4"><b>I</b></font>&#150;] [----<font size="4"><b>I</b></font>--]<font size="4">/</font>[&#150;&#150;&#150;( )<font face="New York" size="2"></p>
+                <p align="justify"></font>et après le contact <font face="Symbol"><b>]</b></font>&#150;
+                &#150;&#150;] [&#150;&#150;&#150;&#150;]<font size="4">/</font>[&#150;&#150;&#150;( )</p>
+                <p><b>&nbsp;</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify"></b>&#150;&#150;] [&#150;&#150;&#150;</p>
+                <p align="justify"><font size="1">Sø</font> <font size="1">K1</font></p>
+                <p align="justify"><b>I<font size="4"> </font></b><font size="1">I øø.ø1</font><font size="4"><b> </b></font><font size="1">O ø1.øø</font><font face="New York" size="2"></p>
+                <p align="justify"></font>placer le curseur au-dessus du contact <font face="Symbol"><b>]</b></font>&#150;
+                &#150;&#150;] [&#150;&#150;&#150;&#150;]<font size="4">/</font>[&#150;&#150;&#150;( )</p>
+                <p align="justify">entrer soit la variable, soit son symbole</p>
+                <p><b>&nbsp;</p>
+                <p align="justify"></b>&#150;&#150;] [&#150;&#150;&#150;</p>
+              </blockquote>
+            </blockquote>
+            <p align="justify">&nbsp;</p>
+            <h3 align="justify">Utilisation du Logigramme</h3>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">On peut faire des programmes comprenant un ensemble d'EF (souvent des
+            fonctions logiques) avec ou sans l'usage du SR. </p>
+            <p align="justify">Lorsqu'on utilise un EF (élément fonctionnel), il est indispensable
+            de raccorder toutes ses entrées et sa sortie. Attention une entrée d'EF peut être un
+            paramètre tel qu'une constante Kxxxx . Avant de connecter les EF entre eux, il faut les
+            placer à leur place sur votre ordinogramme. Les connections entre EF se font de haut
+            (sortie de l&#146;une) en bas (entrée de l&#146;autre).</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Pour appeler un EF il faut :</p>
+            <ul>
+              <li>placer le curseur à l'emplacement choisi </li>
+              <li>soit par le menu <font size="2">(&lt;espace&gt;,&quot;Éditer&quot;, &quot;Choix
+                bibliothèque EF&quot;, choisir son EF)</font> </li>
+              <li>soit taper au clavier le nom de l'EF choisi, puis &lt;return&gt; </li>
+            </ul>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Pour déplacer un EF (avant qu&#146;il ne soit raccordé) , cliquer une
+            fois dans l'EF puis à sa nouvelle place.</p>
+            <p align="justify">&nbsp;</p>
+            <div align="center"><center><table cellSpacing="0" cellPadding="4" width="80%" border="0">
+<tbody>
+              <tr>
+                <td vAlign="top" width="33%"><p align="justify">Pour connecter les EF, cliquer sur une
+                entrée, puis sur la même ligne à gauche.</p>
+                <p align="justify">Pour connecter le sortie de l'EF, cliquer sur une sortie, puis sur la
+                même ligne à droite </td>
+                <td vAlign="top" width="67%"><p align="center"><img src="Image3.gif" width="276" height="100"></td>
+              </tr>
+              <tr>
+                <td vAlign="top" width="33%"><p align="justify">ou sur l'entrée d'un autre EF</p>
+                <p align="justify">Pour inverser une sortie ou une entrée, cliquer juste devant l'entrée
+                ou derrière la sortie.</td>
+                <td vAlign="top" width="67%"><p align="center"><img src="Image4.gif" width="303" height="101"></td>
+              </tr>
+              <tr>
+                <td vAlign="top" width="33%"><p align="justify">Pour assigner une variable, cliquer sur
+                les points. Vous pouvez également compléter l'éditeur de variable si nécessaire.</td>
+                <td vAlign="top" width="67%"><p align="center"><img src="Image5.gif" width="320" height="101"></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p><b>&nbsp;</p>
+            <p align="justify"></b>&nbsp;</p>
+            <h3 align="justify">Compilation:<b> </b></h3>
+            <p align="justify">(n'oubliez pas que le programme se termine par l'EF &quot;EP&quot; -
+            end programm)</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Chaque programme écrit en LOGSR doit être traduit en code LI avant
+            d'être envoyé vers l'AP. </p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Pour compiler votre programme, il faut taper &lt;espace&gt; pour
+            appeler le menu</p>
+            <ul>
+              <li>choisir &quot;Compilation&quot;, puis &quot;Tout&quot;. </li>
+            </ul>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">En cas d'erreur, vous pouvez appeler une liste d'erreur: taper
+            &lt;espace&gt;</p>
+            <ul>
+              <li>choisir &quot;Recherche d'erreur&quot;.</li>
+            </ul>
+            <p>Chaque erreur est affichée avec son éventuelle cause. (attention une compilation sans
+            erreur n&#146;est pas égale à un programme sans erreur...)</p>
+            <p><b>&nbsp;</p>
+            <p align="justify">&nbsp;</p>
+            </b><dir>
+              <ul>
+                <p>&nbsp;</p>
+              </ul>
+            </dir>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center"><font>Éditeur <a name="GRA">GRA</a></font></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="justify">&nbsp;</p>
+            <p align="justify">L'éditeur GRA permet de programmer graphiquement des déroulements
+            séquentiels. On peut programmer les LOUPES (les pas et les transitions) soit en LI soit
+            en LOGSR. Une fois le programme terminé, il faut le compiler avant de le transmettre au
+            PMC.</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Une chaîne de pas commence par une &quot;&nbsp;chaîne de pas de
+            début&nbsp;&quot; puis les séquences transitions - pas et fini toujours par un saut.
+            Seule exception, les &quot;&nbsp;chaînes de pas permanent&nbsp;&quot; par exemple celle
+            qui contient l&#146;EF de fin de programme (EP). L&#146;indication du pas se trouve
+            affichée en haut à droite de la fenêtre. Dans un premier temps, il est inutile de tenir
+            compte de la numérotation des pas et transitions. Il suffit de renuméroter
+            lorsqu&#146;on a fini de dessiner le programme.</p>
+            <p align="justify">&nbsp;</p>
+            <p><i>&nbsp;</p>
+            <p align="justify">remarques schéma Pas</i></p>
+            <div align="center"><center><table cellSpacing="0" cellPadding="4" width="101%" border="0">
+<tbody>
+              <tr>
+                <td vAlign="top" width="84%"><b><p align="right"></b>&nbsp;</p>
+                <p align="right"><b>Chaîne de pas de début </b>: contient les conditions initiales</p>
+                <b><p align="right">transition</b> : contient la condition qui doit être satisfaite pour
+                changer de pas</p>
+                <b><p align="right">pas: </b>un seul pas est actif à la fois dans une chaîne, contient
+                les opérations à exécuter</p>
+                <p align="right">&nbsp;</p>
+                <b><p align="right">embranchement alternatif</b> :</p>
+                <b><p align="right">pas </p>
+                <p align="right">transition</b> </p>
+                <p align="right">&nbsp;</p>
+                <b><p align="right">embranchement simultané </p>
+                <p align="right">pas </b></p>
+                <b><p align="right">transition </p>
+                <p align="right">Saut :</b> renvois à un pas de programme (souvent øø1)</p>
+                <b><p align="justify"></b>&nbsp;</td>
+                <td vAlign="top" width="22%"><b><p align="justify"><img src="Image6.gif" width="142" height="265"></b></td>
+                <td vAlign="top" width="50"><b><p align="justify">&nbsp;</p>
+                <p align="justify">T</p>
+                <p align="justify">TA</p>
+                <p align="justify">S</p>
+                <p align="justify">SA</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">T</p>
+                <p align="justify">TA</p>
+                <p align="justify">S</p>
+                <p align="justify">SA</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">T</p>
+                <p align="justify">TA</p>
+                <p align="justify">S</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify"></b>&nbsp;</td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p align="justify">La représentation écran peut être modifiée dans le
+            menu &quot;LAYOUT&quot;, ce qui permet d'agrandir l'image et de visualiser des
+            commentaires (utilisez de préférence la valeur 13 signes/Tab).</p>
+            <p align="justify">&nbsp;</p>
+            <h3 align="justify">Programmation :</h3>
+            <i><table border="1" width="100%" bordercolorlight="#0000FF" bordercolordark="#0000FF">
+              <tr>
+                <th class="tbl1"><span class="corps">pour</span></th>
+                <th class="tbl1"><span class="corps">cliquer sur </span></th>
+                <th class="tbl1"><span class="corps">puis</span></th>
+              </tr>
+              <tr>
+                <td></i><span class="corps">commencer</span></td>
+                <td><span class="corps">choisir &quot;Chaîne de pas de début&quot;</span></td>
+                <td><span class="corps">les 2 premiers pas apparaissent</span></td>
+              </tr>
+              <tr>
+                <td><span class="corps">ajouter un pas T</span></td>
+                <td><span class="corps">puis cliquer juste en-dessous</span></td>
+                <td><span class="corps">insère un pas + une transition</span></td>
+              </tr>
+              <tr>
+                <td><span class="corps">appeler un saut </span></td>
+                <td><span class="corps">S</span></td>
+                <td><span class="corps">choisir &quot;saut&quot; dans le menu</span></td>
+              </tr>
+              <tr>
+                <td><span class="corps">noter le pas d'arrivée </span></td>
+                <td><span class="corps">S</span></td>
+                <td><span class="corps">taper le numéro du pas d'arrivée</span></td>
+              </tr>
+              <tr>
+                <td><span class="corps">renuméroter </span></td>
+                <td><span class="corps">&lt;ALT&gt; F9</span></td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td><span class="corps">embranch. altern.</span></td>
+                <td><span class="corps">SA </span></td>
+                <td><span class="corps">puis TA</span></td>
+              </tr>
+              <tr>
+                <td><span class="corps">effacer un embr. alt</span></td>
+                <td><span class="corps">TA</span></td>
+                <td><span class="corps">+ 2* &quot;return&quot; </span></td>
+              </tr>
+              <tr>
+                <td><span class="corps">embranch. simultané</span></td>
+                <td><span class="corps">TA</span></td>
+                <td><span class="corps">SA</span></td>
+              </tr>
+              <tr>
+                <td><span class="corps">mettre un commentaire</span></td>
+                <td><span class="corps">S</span></td>
+                <td><span class="corps">entrer le texte au clavier - par exemple pompe 1 enc, vérin 2
+                hors</span></td>
+              </tr>
+              <tr>
+                <td><span class="corps">appeler une Loupe</span></td>
+                <td><span class="corps">S ou T </span></td>
+                <td><span class="corps">F1</span></td>
+              </tr>
+            </table>
+            <p align="justify">Avant de commencer à écrire les loupes, il faut choisir le type
+            programmation à utiliser (LI ou LOGSR) avec &quot;définir loupe&quot;.</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Pour programmer une transition en LI: placer le curseur en T puis
+            presser F1. L'éditeur LI s'ouvre. Entrer la commande <i><b>L I øø.øø
+            &lt;return&gt;&lt;return&gt; &lt;ESC&gt;</b></i> .</p>
+            <p align="justify">Noter qu'à coté de la transition programmée, les lettres LI
+            s'inscrivent. Le pas suivant ne pourra être exécuté que lorsque I øø.øø sera à
+            &quot;1&quot;.</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Les 2 pressions sur <i><b>&lt;return&gt; </b></i>seront évitées si la
+            variable est déjà déclarée dans l&#146;éditeur de variable. L&#146;on peut aussi
+            remplir déclarer la variable à ce moment, l&#146;editeur de variable sera alors
+            automatiquement mis à jour.</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Pour programmer un pas en LI: placer le curseur en S puis presser F1.</p>
+            <ul>
+              <li>Entrer la commande<i><b> LS &lt;TAB&gt; # &lt;return&gt; &lt;return&gt; </b></i></li>
+              <li>puis par exemple:<i><b> S O ø1.øø &lt;return&gt; &lt;ESC&gt;.</b></i> </li>
+            </ul>
+            <p align="justify">Arrivé à ce pas la sortie O ø1.øø est activée (jusqu'à ce que le
+            programme rencontre dans un autre pas l'instruction R O ø1.øø ). Le pas suivant ne sera
+            exécuté que lorsque la condition de la transition suivante sera remplie.</p>
+            <p align="justify">&nbsp;</p>
+            <h3 align="justify">Plan d'un programme :</h3>
+            <p align="justify">Chaque programme peut contenir plusieurs mini-programmes (ou chaîne en
+            GRA). En appelant le menu &quot;GESTION&quot;, on peut créer de nouveau mini-programme.
+            En GRA on créera obligatoirement un dernier mini-programme qui ne contiendra qu'un pas
+            permanent &quot;EP&quot;.</p>
+            <dir>
+              <ul>
+                <p>&nbsp;</p>
+              </ul>
+            </dir>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center"><font><a name="Récapitulation">Récapitulation</a> de quelques possibilités d'édition</font></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="justify">&nbsp;</p>
+            <dir>
+              <ul>
+                <blockquote>
+                  <blockquote>
+                    <p align="justify">&nbsp;</p>
+                    <table cellSpacing="1" cellPadding="4" width="469" border="1" bordercolorlight="#0000FF" bordercolordark="#0000FF">
+<tbody>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">commande:</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">raccourci clavier</font></td>
+                        <td vAlign="top" width="7%"><font size="1"><p align="justify">VAR</font></td>
+                        <td vAlign="top" width="8%"><font size="1"><p align="justify">LI</font></td>
+                        <td vAlign="top" width="7%"><font size="1"><p align="justify">LOGRS</font></td>
+                        <td vAlign="top" width="7%"><font size="1"><p align="justify">GRA</font></td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Tri par variables / par
+                        symboles</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;F9&gt;</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Un champ d'entrée vers la
+                        gauche</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;shift&gt;&lt;TAB&gt;</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><b><p align="justify">Représentation</b></font></td>
+                        <td vAlign="top" width="16%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Insérer une ligne</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; N</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="8%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Effacer une ligne</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; Y</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="8%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Effacer jusqu'à la fin</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; B</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Curseur en début de projet</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; QR</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Curseur en fin de projet</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; QC</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><b><p align="justify">Recherche / remplacement</b></font></td>
+                        <td vAlign="top" width="16%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Chercher des variables</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; QFA</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="8%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Chercher des symboles</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; QFO</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="8%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Répéter la recherche</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; L</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="8%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Chercher des variables non
+                        utilisées</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; QFS</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Chercher numéro de phrase</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; QFS</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Chercher numéro de mot</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; QFW</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><b><p align="justify">Editer des blocs</b></font></td>
+                        <td vAlign="top" width="16%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Marquer début de bloc</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTL&gt; KB</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="8%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Marquer la fin de bloc</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; KK</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="8%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Décaler bloc</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; KV</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%"><p align="justify">x</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%"><p align="justify">x</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Copier bloc</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; KC</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%"><p align="justify">x</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%"><p align="justify">x</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Effacer marquage de bloc</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; KH</font></td>
+                        <td vAlign="top" width="7%"><p align="justify">x</td>
+                        <td vAlign="top" width="8%"><p align="justify">x</td>
+                        <td vAlign="top" width="7%"><p align="justify">x</td>
+                        <td vAlign="top" width="7%"><p align="justify">x</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Sauvergarder bloc sur
+                        disque dur</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; KW</font></td>
+                        <td vAlign="top" width="7%"><p align="justify">x</td>
+                        <td vAlign="top" width="8%"><p align="justify">x</td>
+                        <td vAlign="top" width="7%"><p align="justify">x</td>
+                        <td vAlign="top" width="7%"><p align="justify">x</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Récupérer bloc sur disque
+                        dur</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; KR</font></td>
+                        <td vAlign="top" width="7%"><p align="justify">x</td>
+                        <td vAlign="top" width="8%"><p align="justify">x</td>
+                        <td vAlign="top" width="7%"><p align="justify">x</td>
+                        <td vAlign="top" width="7%"><p align="justify">x</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Effacer variables de blocs
+                        non utilisées</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt;KY</font></td>
+                        <td vAlign="top" width="7%"><p align="justify">x</td>
+                        <td vAlign="top" width="8%"><p align="justify">x</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Effacer bloc</font></td>
+                        <td vAlign="top" width="16%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%"><font size="1"><p align="justify">&lt;DEL&gt;</font></td>
+                        <td vAlign="top" width="7%"><font size="1"><p align="justify">CTRL KY</font></td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><b><p align="justify">Divers</b></font></td>
+                        <td vAlign="top" width="16%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Menu</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;espace&gt;</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="8%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Compiler</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">F3</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">-</font></td>
+                        <td vAlign="top" width="8%"><font size="2"><p align="justify">-</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Importer variables</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; KI</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Exporter variables</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; KE</font></td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">7 signes/TAB (2=F1; 5=F2;
+                        13=F4)</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;CTRL&gt; F3</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Effacer chaîne de pas</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;ALT&gt;</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Renuméroter</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;ALT&gt; F8</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Appeler loupe</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">F1</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                      </tr>
+                      <tr>
+                        <td vAlign="top" width="55%"><font size="2"><p align="justify">Effacer loupe</font></td>
+                        <td vAlign="top" width="16%"><font size="2"><p align="justify">&lt;ALT&gt; F1ø</font></td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="8%">&nbsp;</td>
+                        <td vAlign="top" width="7%">&nbsp;</td>
+                        <td vAlign="top" width="7%"><font size="2"><p align="justify">x</font></td>
+                      </tr>
+</tbody>
+                    </table>
+                  </blockquote>
+                </blockquote>
+              </ul>
+            </dir>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    </div></div></div></div></div><div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><a href="../Apelm/Apifra.htm" target="_parent"><img src="../Divers/Fond/titre.gif" width="40" height="40" alt="titre.gif (1044 octets)"></a></td>
+          <td width="50%"><p align="right"><a href="../index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" width="40" height="40" alt="dsdem.gif (1088 octets)"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</td>
+  </tr>
+</table>
+</body>
+<script language="JavaScript"> <!--
+function click()
+{
+if (event.button==2)
+{
+alert('dS_de_M vous remercie pour votre visite');
+}
+}
+document.onmousedown=click
+//-->
+</script>
+
+</html>

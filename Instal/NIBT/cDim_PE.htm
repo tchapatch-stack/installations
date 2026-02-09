@@ -1,0 +1,66 @@
+<html>
+
+<head><script language="JavaScript">
+
+var APE;
+var AL1;
+
+
+function voirDimPE(form)
+{
+AL1 = form.TL1.value;
+
+if (AL1 <=16)
+	APE=AL1;
+if (AL1 >16 && AL1<=35)
+	APE=16;
+if (AL1>35)
+	{
+	if (AL1==50)
+		APE=25;
+	if (AL1==70)
+		APE=35;
+	if (AL1==95)
+		APE=50;
+	if (AL1==120)
+		APE=70;
+	if (AL1==150)
+		APE=95;
+	if (AL1==185)
+		APE=95;
+	if (AL1==240)
+		APE=120;
+	if (AL1==300)
+		APE=150;
+	if (AL1==400)
+		APE=240;
+	if (AL1==500)
+		APE=300;
+	if (AL1==630)
+		APE=400;
+	}
+form.TPE.value=APE
+}
+
+</script>
+
+<title>dim du PE</title>
+<base target="principal">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body>
+
+<form name="C1">
+  <p><strong><em>A</em><sub>PE</sub>&nbsp;</strong> variante 1 : section conducteurs
+  polaires&nbsp; <input type="text" name="TL1" value="35" size="3"
+  onfocus="this.select()" onchange="voirDimPE (this.form)"> [mm<sup>2</sup>]&nbsp;&nbsp; &nbsp;section du ocnducteur
+  de protection<input type="text" name="TPE" value="16" size="5"> [mm<sup>2</sup>]&nbsp;<br>
+  var 2 : (non traitée : A = (I<sup>2</sup> *t)<sup>0,5</sup>/k )&nbsp;&nbsp;&nbsp;&nbsp;
+  si tiré séparé des conducteurs polaires, Amin = 2,5 [mm<sup>2</sup>]&nbsp; avec
+  protection et sans protection mécanique 4 [mm<sup>2</sup>]&nbsp;</p>
+</form>
+
+<p>&nbsp;</p>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<html>
+
+<head><script language="JavaScript">
+
+var R0;//Ralim
+var R1; // Rligne
+var IK0;//Ik max
+var IK1;//Ik min
+var IK2; // IK adapté
+var TC; // temps de coupure
+var KK; // facteur K 115 = PVC
+var AL;// section ligne
+
+
+function voirIK(form)
+{
+R0= 230/form.IK0.value;
+R1= 0.035*form.LL.value/form.AL.value;
+form.IK1.value = 230/(R0+R1);
+IK2 = 230/(R0+R1) *0.75;
+form.TC.value = form.KK.value* form.KK.value *form.AL.value*form.AL.value/(IK2*IK2);
+}
+function voirIK2(form)
+{
+form.TC.value = form.KK.value * form.KK.value *form.AL.value*form.AL.value/(form.IK1.value*form.IK1.value *0.5625);
+form.IK0.value = 230 / ((230/form.IK1.value) - (0.035*form.LL.value/form.AL.value));
+}
+</script>
+
+
+<title>dim selon Ik</title>
+<base target="principal">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body>
+
+<form name="C1">
+  <p><strong>temps de coupure :</strong>&nbsp;&nbsp;<em> I</em><span class="ind">cc max (au
+  c.-s</span>) L-PE . <input type="text" name="IK0" size="5" value="150"
+  onfocus="this.select()" onchange="voirIK(this.form)"> [A] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<em>&nbsp; l</em><sub>ligne</sub>
+  <input type="text" name="LL" size="4" value="35" onfocus="this.select()" onchange="voirIK(this.form)">[m]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <em>A</em><sub>ligne</sub> <input type="text" name="AL" size="4" value="1.5"
+  onfocus="this.select()" onchange="voirIK(this.form)">[mm<sup>2</sup>]&nbsp;&nbsp;&nbsp;<em>&nbsp; I</em><span
+  class="ind">cc min</span>. <input type="text" name="IK1" size="4" value="98"
+  onfocus="this.select()" onchange="voirIK2(this.form)">[A]&nbsp;&nbsp;&nbsp; k =<input type="text" name="KK"
+  size="4" value="115" onfocus="this.select()" onchange="voirIK(this.form)"><br>
+  pour un<em> I</em><span class="ind">cc</span> mesuré L-N ou L-PE le <em>t</em><sub><span
+  class="ind">max</span></sub>.&nbsp; <input type="text" name="TC" size="4" value="5.5">[s]&nbsp;
+  &nbsp;&nbsp; voir disjoncteur courbe <a href="image/IdisjB.gif" target="V2">B</a>, <a
+  href="image/IdisjC.gif" target="V2">C</a>, <a href="image/IdisjD.gif" target="V2">D</a> ;
+  voir fusible lent <a href="image/IfusL1.gif" target="V2">1 </a>ou <a
+  href="image/IfusL2.gif" target="V2">2 </a>rapide <a href="image/IfusR1.gif" target="V2">1</a>
+  ou <a href="image/IfusR2.gif" target="V2">2</a> ou tableau</p>
+</form>
+
+<p>&nbsp;</p>
+</body>
+</html>

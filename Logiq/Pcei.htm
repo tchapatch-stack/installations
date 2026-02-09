@@ -1,0 +1,294 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur les automates programmables </title>
+<meta NAME="description" CONTENT=" tout savoir sur les automates programmables">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20060721">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<base target="principal">
+</head>
+
+<body><IFRAME src="titre_logique.htm"," name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../Divers/tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">Automates</td>
+          </tr>
+          <tr>
+            <td class="tbl2">&nbsp;<p>Logiciel de programmation CEI 1131 :<ul>
+              <li><a href="#Acces" target="_parent">accès</a></li>
+              <li><a href="#Configuration" target="_parent">configuration</a></li>
+              <li>programmer un&nbsp; <a href="#POU" target="_parent">POU</a></li>
+            </ul>
+            <p><img height="2" src="../Divers/Fond/Flecha4.gif" width="7" border="0"><a href="../Apelm/Autoprog.htm#CONSTI" target="_parent">Constitution</a> des AP.</p>
+            <p><img height="6" src="../Divers/Fond/Flecha3.gif" width="11" border="0"><a href="../Apelm/Apiliste2.htm#MODEFC" target="_parent">Mode de fonctionnement</a> </p>
+            <p><img height="10" src="../Divers/Fond/Flecha2.gif" width="15" border="0"><a href="../Apelm/Apiliste2.htm#RACC0" target="_parent">Raccordement</a> des AP </p>
+            <p><img height="10" src="../Divers/Fond/flecha1.gif" width="15" border="0"><a href="../Apelm/Apiliste2.htm#MODEPRO0" target="_parent">Mode</a> de programmation</p>
+            <p><img height="10" src="../Divers/Fond/flecha4.gif" width="15" border="0"><a href="../Apelm/Apiliste2.htm#LOGICO" target="_parent"> logiciel </a><small>de programmation</small></p>
+            <p><img height="10" src="../Divers/Fond/Flecha3.gif" width="15" border="0"><a href="Logiq.htm" target="_parent">électronique numérique</a></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">thèmes associés</td>
+          </tr>
+          <tr>
+            <td class="tbl2" onmouseover="this.className = 'tbl2';" onmouseout="this.className = 'tbl2';" width="10%">&nbsp;<p>introduction aux langages de
+            programmation </p>
+            <p>&nbsp;<ul>
+              <li><a href="Html.htm" target="_parent">HTML</a> </li>
+              <li><a href="Java/Java_index.htm" target="_parent">JAVA - Script</a> </li>
+              <li><a href="Java/Java_index.htm" target="_parent">JAVA - APPLET</a> </li>
+            </ul>
+            <hr width="80%" color="#0000FF">
+            <p>&nbsp;<ul>
+              <li><a href="../Apelm/Eclaira.htm" target="_parent">éclairagisme</a> </li>
+            </ul>
+            <ul>
+              <li><a href="../Apelm/Transfo.htm" target="_parent">Transformateurs</a> </li>
+            </ul>
+            <ul>
+              <li><a href="../Apelm/Moteu/Moteu.htm" target="_parent">Moteurs électriques</a> </li>
+            </ul>
+            <ul>
+              <li><a href="../Apelm/technmes.htm" target="_parent">les appareils de mesure </a></li>
+            </ul>
+            <ul>
+              <li><a href="../Apelm/Chauf.htm" target="_parent">chauffage</a> </li>
+            </ul>
+            <ul>
+              <li><a href="../Apelm/Sources/Source.htm" target="_parent">sources électriques </a></li>
+            </ul>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p><a href="../Apelm/Mater/Materiel.htm" target="_parent">matériel</a></p>
+            <p><a href="../Divers/grosiste.htm" target="_parent">liste des grossistes</a></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">liens sur le web</td>
+          </tr>
+          <tr>
+            <td class="tbl2" onmouseover="this.className = 'tbl2';" onmouseout="this.className = 'tbl2';" width="10%"><p align="left"><a target="_blank" href="http://homepage.sunrise.ch/mysunrise/denis.schneider/index.html">divers appareils
+            (caractéristiques et achat)</a> </p>
+            <p align="left">voir aussi : <a href="http://www.abcclim.net" target="_blank">www.abcclim.net</a></p>
+            <p align="left"><a href="http://www.webnet.qc.ca/~petedan/apprend/27.0/27.0.htm" target="_blank">thermométrie</a> - calculs frigorifiques </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </div><hr width="50%" color="#0000FF" size="1">
+    </div><!--webbot bot="HTMLMarkup" TAG="XBOT1" endspan-- StartSpan -->
+<IFRAME src="../Divers/menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1700" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot BOT="HTMLMarkup" endspan -->
+<p>&nbsp;. </p>
+    <hr width="50%" color="#0000FF" size="1">
+    <p align="center"><a href="../Apelm/Apifra.htm" target="_parent"><img src="../Divers/Fond/titre.gif" alt="titre.gif (1044 octets)" width="40" height="40"></a></td>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><b><p class="titre" align="center">Logiciel de
+            programmation CEI 1131</b></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><blockquote>
+              <blockquote>
+                <p>&nbsp;</p>
+                <h3><a name="Acces">Accès</a> au programme :</h3>
+                <p>&nbsp;</p>
+                <p>Pour accéder au programme, il faut cliquer sur le raccourci CAP1131 dans le menu
+                Démarrer de Windows95 (eventuellement dans le répartoire<font color="#af0000"><i> </i><a href="../Apelm/Autoprog.htm" target="_parent">autoprog</a></font>).</p>
+                <p>&nbsp;</p>
+                <p>Le programme se charge. Vous devez encore cliquer sur le bouton SELECTRON dans le
+                fenêtre qui s'est ouverte pour pouvoir entrer dans le programme CAP1131. Une bar de menu
+                s'affiche avec 3 menus à choix :</p>
+                <p>&nbsp;<ul>
+                  <li><u>P</u>rojet <u>N</u>ouveau, <u>O</u>uvrir, ..., <u>Q</u>uiter</li>
+                  <li><u>T</u>ools pas traité dans ce cours</li>
+                  <li><u>H</u>elp aide</li>
+                </ul>
+                <p>&nbsp;</p>
+                <p><em><font size="2">note : les lettres soulignées de la bar des menu indiquent un
+                raccourci clavier en combinaison avec la touche </font><font color="#af0000" size="2">Alt.</font><font size="2"> La sélection dans un menu (par exemple <u>N</u>ew dans <u>P</u>rojet) se
+                entrant directement la lettre soulignée ( </font><font color="#af0000" size="2">N</font><font size="2">).</font> </em></p>
+                <p>&nbsp;</p>
+                <p>La première fois faites un nouveau projet <font color="#af0000">Alt P - N </font>et
+                indiquez le chemin d'accès au dossier qui doit contenir votre fichier . Pour cela soit
+                vous complétez la ligne de commande c:/... ou vous sélectionnez un ou plusieurs disques
+                / dossiers, (faire un double clique sur votre sélection) jusqu'à ce que l'adresse soit
+                complète avec son nom, puis vous validez avec le bouton <font color="#af0000">Créate.</font></p>
+                <p>Un nouvelle fenêtre s'ouvrent et vous permet de commencer votre programme.</p>
+              </blockquote>
+            </blockquote>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center"><a name="Configuration">Configuration</a> du programme</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>Il est indispensable de structurer le programme avant de
+            commencer la programmation.</p>
+            <p>Pour cela il faut définir : <dir>
+              <p>1° dans <font color="#af0000">PLC_Config </font>les différents éléments raccordés
+              entre eux (CPU715). <dir>
+                <p>en cliquant sur ces élements définisez le nom de chacune des entrées / sorties </p>
+              </dir>
+              <p>2° dans <font color="#af0000">POU_Pool,</font> chaque sous-programme - POU - utilisé
+              dans le projet : <dir>
+                <font color="#d6d600"><p>Alt E - N - P</font><i>, </i>indiquer le nom - <font color="#00af00">par exemple prog_1</font>. </p>
+                <p>Il doit y avoir au minimum 1 POU de défini.</p>
+                <p>Il faut également définir quel mode de programmation -<font color="#00af00"> IL, LD,
+                FB, ...</font>- sera utilisé pour ce POU. </p>
+                <p><font size="2">Note : les Class FUN et FB ne sont pas étudiées dans ce cours.</font></p>
+              </dir>
+              <p>3° dans <font color="#af0000">Task_Pool</font><i>, </i>le nombre de tâche - Task -
+              qu'aura votre programme : <dir>
+                <font color="#d6d600"><p>Alt E - N - T</font><i>, </i>indiquer le nom - <font color="#00af00">par exemple tâche_1</font>. </p>
+                <p>Il doit y avoir au minimum 1 tâche de définie. </p>
+              </dir>
+              <p>-4° dans chaque Task, quel POU est utilisé. <dir>
+                <p>double clic sur le nom du Task - <font color="#00af00">tâche_1 </font>- dans <font color="#af0000">Task_Pool</font> </p>
+                <p>entrer au clavier le nom du POU - <font color="#00af00">prog_1 </font>- dans la case <font color="#af0000">POU_Name</font>, la case <font color="#af0000">Comment</font> est
+                facultative . Pour ajouter des lignes supplémentaires, cliquez sur l'icône
+                correspondante dans la barre des outils.</p>
+              </dir>
+              <p>5° chaque entête - Header - de tous les POU</p>
+              <p>double clic sur le nom du POU - <font color="#00af00">prog1 </font>- dans <font color="#af0000">POU_Pool</font></p>
+              <p>puis double clic sur <font color="#af0000">Header</font> et définir les entrées
+              utilisées. <dir>
+                <p>les entrées / sorties sont des VAR_EXTERNAL (Identifier contient leur nom). </p>
+                <blockquote>
+                  <blockquote>
+                    <dir>
+                    </dir>
+                  </blockquote>
+                </blockquote>
+              </dir>
+            </dir>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--></p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center">programmation
+            d'un <a name="POU">POU</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>&nbsp;</p>
+            <p>Pour entrer dans l'éditeur d'un POU, il suffit de faire un double clic sur son <font color="#af0000">Body</font> - Dans <font color="#00af00">prog_1</font>, dans <font color="#af0000">POU_Pool</font>. L'éditeur s'ouvre en fonction du choix qui a été fait
+            lors de sa création.</p>
+            <p>&nbsp;</p>
+            <p>A tous moments on peut vérifier le projet en cliquant sur la 6ème icône de la barre
+            d'outils. Cette action lance la compilation du projet et la recherche d'erreur.</p>
+            <p>&nbsp;</p>
+            <h3>Liste d'instructions:</h3>
+            <p>&nbsp;</p>
+            <p>Lors de l'appel de l'éditeur IL la fenêtre s'ouvre avec 3 zones. Cliquez sur la zone
+            en haut à droite et taper les commandes . Pour ajouter une zone de programmation, cliquer
+            sur l'icône de insérer de la barre d'outils.</p>
+            <p>La partie de gauche de la fenêtre permet de définir un label (utile pour des sauts).</p>
+            <p>&nbsp;</p>
+            <p>Si une variable n'a pas été déclarée, cela créera une erreur.</p>
+            <p>Pour plus d'information sur la <a href="../Apelm/Autoprog.htm#LI" target="_parent">programmation
+            en LI</a></p>
+            <p>&nbsp;</p>
+            <h3>Ladder:</h3>
+            <p>&nbsp;</p>
+            <p>Lors de l'appel de l'éditeur IL la fenêtre s'ouvre avec 3 zones. Sélectionnez
+            l'élément dont vous avec besoin et cliquez dans la zone en haut à droite pour le placer
+            et taper son nom à la place de Var ( proposé par défaut). Placez les connections entre
+            ces éléments - prendre l'outil connection ( le curseur se transforme en crayon) et
+            dessinez les liaisons. Pour ajouter une zone de programmation, cliquer sur l'icône de
+            insérer de la barre d'outils.</p>
+            <p>Pour utiliser une fonction, sélectionnez cet outil, définissez s'il s'agit d'un
+            opérateur logique (porte And, Or, etc..) ou d'une fonction (compteur) dans la nouvelle
+            fenêtre - choisissez votre fonction en cliquant sur son nom puis sur OK.</p>
+            <p>&nbsp;</p>
+            <p>La partie de gauche de la fenêtre permet de définir un label (utile pour des sauts).</p>
+            <p>&nbsp;</p>
+            <p>Pour plus d'information sur la <a href="../Apelm/Autoprog.htm#LADDER" target="_parent">programmation
+            LD</a> </p>
+            <p><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><div align="center"></div><div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><a href="../Apelm/Apifra.htm" target="_parent"><img src="../Divers/Fond/titre.gif" width="40" height="40" alt="titre.gif (1044 octets)"></a></td>
+          <td width="50%"><p align="right"><a href="../index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" width="40" height="40" alt="dsdem.gif (1088 octets)"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+<script language="JavaScript"> <!--
+function click()
+{
+if (event.button==2)
+{
+alert('dS_de_M vous remercie pour votre visite');
+}
+}
+document.onmousedown=click
+//-->
+</script>
+
+</html>

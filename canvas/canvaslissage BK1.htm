@@ -1,0 +1,244 @@
+<html>
+
+<head>
+<meta content="text/html; charset=windows-1252" http-equiv="Content-Type"></meta>
+</head>
+	<body>
+	
+	Capacité du condensateur = <input type="text" value="100" id="C1" size ="5" onChange="condo()"> microFarad </P><P>
+	Résistance de la charge = <input type="text" value="200" id="R1" size ="5" onChange="condo()"> ohms</P><P>
+
+	<canvas id ="canvliss" width ="860" height ="600" onclick="voirsouris2(event)">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<P><script>
+
+
+var canvliss = document.getElementById('canvliss');
+var contextliss = canvliss.getContext('2d');
+
+
+var Ox = 10;
+var Oy = 300;
+var Ual = 3;
+var Uali; // valeur instantanée de la tension d'alimentation
+var Uci;
+var Udi;
+var fre=50;
+var ech = Ual/100;
+var t=0;
+var i;
+var sourisX; var sourisY;
+var R=200;
+var C=0.0001;
+var Tau = R*C;
+
+
+function condo() {
+C=0.000001*document.getElementById('C1').value;
+R=document.getElementById('R1').value;
+Tau = Math.round (1000000*R*C)/1000000;
+traceLiss();
+}
+function voirsouris2(event) {
+	var XYrect = canvliss.getBoundingClientRect(); //**
+	sourisX = Math.round(event.clientX- XYrect.left);
+	sourisY = Math.round(event.clientY - XYrect.top);
+	if (sourisX > 180 && sourisX < 199 && sourisY < 11 )
+	{Ual = Ual * 2;}
+	if (sourisX > 200 && sourisX < 210 && sourisY < 11 )
+	{Ual = Ual / 2;}
+	if (sourisX > 430 && sourisX < 449 && sourisY < 11 )
+	{fre = fre * 1.1;}
+	if (sourisX > 450 && sourisX < 460 && sourisY < 11 )
+	{fre = fre / 1.1;}
+	traceLiss();	
+}
+
+function traceLiss(){
+ech = Ual/100;
+contextliss.clearRect(0, 0, canvliss.width, canvliss.height);
+
+tracecredre1();
+//choix de la source
+contextliss.beginPath(); 
+contextliss.fillStyle  = "rgba(0,0,0,1)";
+contextliss.font = "12pt Times, Arial";
+contextliss.textAlign = "right";
+contextliss.fillText("tension source :  +   -",210 , 10); //signal =2
+contextliss.fillText("fréquence source :  +   -" ,460 , 10); // signal =1
+contextliss.stroke()
+
+t=0;
+Uci=0;
+
+contextliss.beginPath(); // signal source
+contextliss.fillStyle  = "rgba(0,0,250,1)";
+contextliss.font = "12pt Times, Arial";
+contextliss.textAlign = "left";
+contextliss.fillText("Û",Ox+10 , Oy-110);
+contextliss.fillText("alimentation = "+ Ual+"[V]",Ox+20 , Oy-108);
+contextliss.stroke()
+
+contextliss.beginPath();  // axe 1
+contextliss.lineWidth  = 1;
+contextliss.strokeStyle   = "rgba(0,0,0,1)"
+contextliss.moveTo( Ox, Oy-90);
+contextliss.lineTo( Ox, Oy+80) ;
+Fx=Ox; Fy=Oy-90; flechev();
+contextliss.moveTo( Ox, Oy);
+contextliss.lineTo( Ox+500, Oy) ;
+Fx=Ox+500; Fy=Oy;
+flecheh();
+contextliss.stroke();
+
+
+contextliss.beginPath(); // affiche axes
+contextliss.fillStyle  = "rgba(0,0,00,1)";
+contextliss.textAlign = "left";	
+contextliss.fillText("t = 25 [ms]",450, Oy+20);
+contextliss.fillText("u",1, Oy-100);
+contextliss.fillText("fréquence = "+ Math.round(fre)+ "[Hz]",Ox+10, Oy+120);
+contextliss.stroke();
+
+contextliss.beginPath();   //  ******  sinusiode
+contextliss.lineWidth  = 2;
+contextliss.strokeStyle   = "rgba(0,0,250,1)"
+contextliss.moveTo( Ox, Oy);
+
+for (i=0; i<fre*0.09*Math.PI; i+=0.0006*fre) {
+	t +=1;
+	Uali = Ual*Math.sin(i);
+	contextliss.lineTo( Ox +t, Oy  - Uali/ech) ;
+}
+contextliss.stroke();
+
+
+contextliss.beginPath();   //   ************ Uc = Ur
+contextliss.strokeStyle   = "rgba(150,150,250,1)";
+t=0;
+contextliss.moveTo( Ox, Oy);
+
+
+for (i=0; i<fre*0.09*Math.PI; i+=0.0006*fre) {
+	t +=1;
+	Uali = Ual*Math.sin(i);
+	if (Uali > 0.7) {
+		Uci=(Uali-0.7)
+	} else {
+		if (i < Math.PI/2) {  // 1ère alternance
+			Uci=0;
+		} else{
+			Uci=0 ;
+		}
+	}
+	contextliss.lineTo( Ox +t, Oy  - Uci/ech) ;
+	contextliss.stroke();
+	contextliss.beginPath();
+}
+contextliss.stroke();
+
+
+
+contextliss.beginPath();   // ******     diode
+contextliss.strokeStyle   = "rgba(250,0,250,1)"
+t=0;
+contextliss.moveTo( Ox, Oy);
+
+for (i=0; i<fre*0.09*Math.PI; i+=0.0006*fre) {
+	t +=1;
+	if (Ual*Math.sin(i) > 0.7) {
+		contextliss.lineTo( Ox +t, Oy  - 0.7/ech) ;
+	} else {
+		contextliss.lineTo( Ox +t, Oy  - Ual/ech*Math.sin(i)) ;
+	}
+}
+contextliss.stroke();
+
+
+
+
+} // fin traceLiss
+
+
+traceLiss();
+function flechev () { // flèche verti
+	contextliss.moveTo( Fx-5,Fy+10);
+	contextliss.lineTo( Fx, Fy) ;
+	contextliss.lineTo( Fx+5, Fy+10) ;
+} // fin fleche verticale
+function flecheh () { // flèche hori
+	contextliss.moveTo( Fx-10,Fy-5);
+	contextliss.lineTo( Fx, Fy) ;
+	contextliss.lineTo( Fx-10, Fy+5) ;
+} // fin fleche hori
+
+function tracecredre1() {
+	contextliss.beginPath(); 
+	var Oxr = Ox + 530;
+	var Oyr = Oy - 80;
+	contextliss.lineWidth  = 2;
+	contextliss.strokeStyle = "black";
+	contextliss.arc( Oxr,Oyr+70,20, 0, 2*Math.PI) // source U
+	
+	contextliss.moveTo(Oxr,Oyr+140);  // circuit
+	contextliss.lineTo(Oxr,Oyr);
+	contextliss.lineTo(Oxr+300,Oyr) ;
+	contextliss.lineTo(Oxr+300,Oyr+30) ;
+	contextliss.moveTo(Oxr,Oyr+140) ;
+	contextliss.lineTo(Oxr+300,Oyr+140) ;
+	contextliss.lineTo(Oxr+300,Oyr+110) ;
+	contextliss.moveTo(Oxr+120,Oyr+140) ;
+	contextliss.lineTo(Oxr+120,Oyr+73) ;
+	contextliss.moveTo(Oxr+120,Oyr) ;
+	contextliss.lineTo(Oxr+120,Oyr+67) ;
+	contextliss.stroke();
+	
+	contextliss.beginPath(); 
+	contextliss.strokeStyle = "rgba(150,150,250,1)";
+	contextliss.rect(Oxr+290,Oyr+30,20,80); // résistance
+	contextliss.moveTo(Oxr+105,Oyr+67) ; // condo
+	contextliss.lineTo(Oxr+135,Oyr+67) ;
+	contextliss.moveTo(Oxr+105,Oyr+73) ; 
+	contextliss.lineTo(Oxr+135,Oyr+73) ;
+	contextliss.stroke();
+	
+	contextliss.beginPath(); 
+	contextliss.strokeStyle = "rgba(250,0,250,1)";
+	contextliss.moveTo(Oxr+80,Oyr-10) ;  // doide
+	contextliss.lineTo(Oxr+80,Oyr+10) ;
+	contextliss.lineTo(Oxr+100,Oyr) ;
+	contextliss.lineTo(Oxr+80,Oyr-10) ;
+	contextliss.moveTo(Oxr+100,Oyr-10) ;
+	contextliss.lineTo(Oxr+100,Oyr+10) ;
+	contextliss.stroke();
+	
+    contextliss.font = "12pt Times, Arial";
+	contextliss.textAlign = "left";
+	contextliss.fillStyle  = "rgba(0,0,250,1)";
+	contextliss.fillText("Û = "+ Ual+"[V]",Oxr+25 , Oyr+65);
+	contextliss.fillStyle  = "rgba(250,0,250,1)";
+	contextliss.fillText("tension de seuil de la diode : 0,7 [V]",Oxr , Oyr-25);
+	contextliss.fillText("constante de temps "+ Tau+"[ms]",Oxr ,Oyr - 75);
+	contextliss.fillText("durée de la charge  "+ 5*Tau+"[ms]",Oxr ,Oyr - 50);
+	contextliss.fillStyle  = "rgba(0,0,0,1)";
+	contextliss.fillText("diode selon le modèle à coude",Oxr , Oyr+185);
+	contextliss.fillStyle  = "rgba(0,0,0,1)";
+
+	contextliss.stroke();
+	contextliss.fillStyle  = "rgba(150,150,250,1)";
+	contextliss.textAlign = "right";
+	var Ucc = Ual-0.7
+	if (Ucc <0){Ucc=0}
+	contextliss.fillText("Ûc = Ûr ="+ Math.round (1000*Ucc)/1000 + "[V]",Oxr+280 , Oyr+85);
+	contextliss.stroke();
+	
+	
+} // fin trace redresseur 1
+
+      </script>
+			
+			
+			
+	</body>
+</html>

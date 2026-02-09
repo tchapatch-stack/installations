@@ -1,0 +1,81 @@
+<html>
+
+<head>
+<title>Question 13</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"voir partie 7"+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute == 5)
+	{window.open ("../Q1NFC15100/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if (parseInt(form1.reponse.value)==500)
+	{window.open ("Qnibt15.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "voir les équipements de chauffage..";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "voir art. num  75x";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "753.X";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "753.4";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h1>Chauffage par planchers rayonnants </h1>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+      Quelle est la valeur max. de l'intensité différentiel-résiduel du DDR en amont d'éléments<BR>
+de chauffage isolés avec armure métallique mis à la terre ?     <br>
+      <input TYPE="text" NAME="reponse" SIZE="10" onfocus="this.value=''"> mA</p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute à cette question : <textarea NAME="nfautes" ROWS="1" COLS="10"></textarea>
+      </p>
+    </form>
+    </td>
+    <td><img src="../Q2nibt2k/Qnibt13.gif" WIDTH="240" HEIGHT="140"> </td>
+  </tr>
+</table>
+</body>
+</html>

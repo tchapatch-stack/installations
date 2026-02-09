@@ -1,0 +1,85 @@
+<html>
+
+<head>
+<title>Question 11</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"Tu n'sais plus rien "+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute == 5)
+	{window.open ("../Q1nibt2K/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if (form1.reponse.selectedIndex==2)
+	{window.open ("Qnibt12.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "lire l'index";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "voir désignation des canalisations";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "voir désignation des canalisations";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "voir page 8";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h2>Petit problème de terme ...</h2>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+      Quel est le nom de ce tronçon ? <br>
+      <select NAME="reponse" SIZE="4">
+        <option>ligne d'abonné; </option>
+        <option>ligne principale </option>
+        <option>ligne d'amenée </option>
+        <option>ligne de circuit de courant final </option>
+      </select></p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute à cette question : <textarea NAME="nfautes" ROWS="1" COLS="3"></textarea>
+      </p>
+    </form>
+    </td>
+    <td><img src="intro.jpg" alt="intro.jpg (38224 octets)" WIDTH="369" HEIGHT="421"> </td>
+  </tr>
+</table>
+</body>
+</html>

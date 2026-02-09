@@ -1,0 +1,129 @@
+<html>
+
+<head>
+<meta content="text/html; charset=windows-1252" http-equiv="Content-Type"></meta>
+</head>
+
+
+
+	<body>
+		
+
+<p> <B>Résistances du couplage étoile (T) :</B>
+
+ <div align="center"><center><BR>
+ R<sub>a</sub> =<input type="text" onfocus="RA.select()" onchange="calcul1()" size="5 value="10" id="RA">ohms,&nbsp;&nbsp;&nbsp;
+ R<sub>b</sub> =<input type="text" onfocus="RB.select()" onchange="calcul1()" size="5" value="10" id="RB">ohms,&nbsp;&nbsp;&nbsp;
+ R<sub>c</sub> = <input type="text" onfocus="RC.select()" onchange="calcul1()" size="5" value="10" id="RC">ohms</p>
+ 
+ </center></div>
+ <p>&nbsp;</p><B>Résistances du couplage triangle (P) :</B>
+ <div align="center"><center><BR>
+ R<sub>1 </sub> =<input type="text" onfocus="R1.select()" onchange="calcul2()" size="5" value="30" id="R1"> ohms,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+ R<sub>2 </sub>=<input type="text" onfocus="R2.select()" onchange="calcul2()" size="5" value="30" id="R2">ohms, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+ R<sub>3 </sub>=<input type="text" onfocus="R3.select()" onchange="calcul2()" size="5" value="30" id="R3">ohms </p>
+   </center></div>
+   <p align="left">modifiez à votre guise l'une des résistances, les valeurs de l'autre couplage seront recalculées et affichées.</p>
+
+   <canvas width = "820"; height = "300";  id = "PI_T" >
+			Autorise Canvas
+		</canvas>
+
+		<script>
+			var cvs1 = document.getElementById("PI_T");
+			var ctx = cvs1.getContext("2d");
+			var R1;
+			var R2;
+			var R3;
+			var RA;
+			var RB
+			var RC;
+			calcul1();
+			
+function calcul1() {
+	RA =  document.getElementById('RA').value;
+	RB =  document.getElementById('RB').value;
+	RC =  document.getElementById('RC').value;
+	R1= 0.01 * Math.round (100*(RA * RB + RA * RC + RB * RC )/ RC) ;
+	R2= 0.01 * Math.round (100*(RA * RB + RA * RC + RB * RC )/ RB) ;
+	R3= 0.01 * Math.round (100*(RA * RB + RA * RC + RB * RC )/ RA);
+	document.getElementById('R1').value = R1+" ";
+	document.getElementById('R2').value = R2+" ";
+	document.getElementById('R3').value = R3+" ";
+	affiche()
+}
+function calcul2() {
+	R1 =  document.getElementById('R1').value;
+	R2 =  document.getElementById('R2').value;
+	R3 =  document.getElementById('R3').value;
+	RA = 0.01 * Math.round (100* R1 * R2 /( R1 *1+ R2 *1+1* R3 ));
+	RB = 0.01 * Math.round (100* R1 * R3 /( R1 *1+ R2 *1+1* R3 ));
+	RC = 0.01 * Math.round (100* R2 * R3 /( R1 *1+ R2 *1+1* R3 ));
+	document.getElementById('RA').value = RA+" ";
+	document.getElementById('RB').value = RB+" ";
+	document.getElementById('RC').value = RC+" ";
+
+	affiche()
+}
+function affiche() {
+	
+	ctx.textAlign ="left";
+	ctx.textBaseline = "middle";
+	ctx.clearRect(0,0,820,300); // efface
+
+	ctx.fillStyle="black"
+	ctx.font = "12pt Times, Arial";
+	ctx.fillText ("Ra = "+RA + " [ohms]",180,230);
+	ctx.fillText ("Rb = "+RB + " [ohms]",70,80);
+	ctx.fillText ("Rc = "+RC + " [ohms]",190,140);
+	ctx.fillText ("R1 = "+R1 + " [ohms]",490,180);
+	ctx.fillText ("R2 = "+R2 + " [ohms]",690,180);
+	ctx.fillText ("R3 = "+R3 + " [ohms]",500,80);
+	ctx.fillText ("B",25,112);
+	ctx.fillText ("C",305,112);
+	ctx.fillText ("A",170,270);
+	ctx.fillText ("B",425,112);
+	ctx.fillText ("C",705,112);
+	ctx.fillText ("A",570,270);
+	ctx.lineWidth   = "1";
+	ctx.strokeStyle = "black";       //R variable
+	ctx.fillStyle = "white";
+	ctx.beginPath();
+	ctx.moveTo(40,112);   // lignes T
+	ctx.lineTo(300, 112);
+	ctx.moveTo(175,112);
+	ctx.lineTo(175, 250);
+	ctx.moveTo(440,112);   // lignes PI
+	ctx.lineTo(700, 112);
+	ctx.moveTo(470,112);
+	ctx.lineTo(470,230);
+	ctx.lineTo(670,230);
+	ctx.lineTo(670,112);
+	ctx.moveTo(575,230); 
+	ctx.lineTo(575,250);
+	ctx.stroke();
+	ctx.fillRect(80,100,70,25); //Ra à RC
+	ctx.strokeStyle = "black";
+	ctx.strokeRect(80,100,70,25);
+	ctx.fillStyle = "white";
+	ctx.fillRect(200,100,60,25);
+	ctx.strokeRect(200,100,60,25);
+	ctx.fillRect(163,155,25,60);
+	ctx.strokeRect(163,155,25,60);
+	ctx.fillRect(535,100,70,25); //R1 à R3
+	ctx.strokeRect(535,100,70,25);
+	ctx.fillRect(460,150,25,60);
+	ctx.strokeRect(460,150,25,60);
+	ctx.fillRect(660,150,25,60);
+	ctx.strokeRect(660,150,25,60);
+	
+ }// fin affiche
+		</script>
+		
+		
+
+			
+			
+			
+	</body>
+</html>

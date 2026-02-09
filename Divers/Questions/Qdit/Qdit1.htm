@@ -1,0 +1,92 @@
+<html>
+
+<head>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<meta NAME="Author" CONTENT="dS_de_M">
+<meta NAME="description"
+CONTENT="&#03;questionaire sur les directives pour les installations de t?l?communication - CH">
+<meta NAME="Keywords" CONTENT="DIT, questionnaire, exercice">
+<title>Question 1</title>
+<meta NAME="GENERATOR" CONTENT="dS_de_M">
+<bgsound SRC="attention.wav" LOOP="1">
+</head>
+<body>
+<IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >
+.
+</IFRAME>
+<IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >
+.
+</IFRAME>
+<script LANGUAGE="JavaScript">
+
+var nombre_faute="0"
+var champ = "Non, c'est pas cela.." + "\r"
+function compare (form1)
+{
+	
+// si la rŽponse est juste :
+	if (form1.reponse.value=="point de coupure" || form1.reponse.value=="Point de coupure" )
+	{
+	form1.resultat.value = "oui, c'est cela,<BR>un peu de patience,<BR> je cherche la question suivante";
+		nombre_faute = "0";
+
+nouvel=window.open("Qdit2.htm","_self","status=yes, toolbar=yes,location=yes, directories=yes, menubar=no, scrollbars=no, resizable=yes, width=600,height=600"); 
+	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "voir établissement des installations intérieures";
+		form1.resultat.value = champ;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ+ "\r" + "voir Généralité ";
+				form1.resultat.value = champ;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ+ "\r" + "voir art. num  5.1.2";
+							form1.resultat.value = champ;
+						}
+						else
+						{		
+			alert("Tu dois tout recommencer, car tu as fait trop de fautes");
+			window.close();
+			window.close();
+						}
+					}						
+				}
+	}
+}
+</script>
+
+
+<h1>Terminologie appliquée</h1>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+      Qu'est-ce que le NTS&nbsp; ?</p>
+      <p>&nbsp;</p>
+      <p>c'est le : <input TYPE="text" NAME="reponse" SIZE="36"><font size="-1"> </font></p>
+      <p><font size="-1">taper &quot;e&quot; pour &quot;é&quot;, &quot;ê&quot; ou &quot;
+      è&quot;, &quot;i&quot; pour&quot; î&quot;, &quot;a pour &quot;à&quot; ou
+      &quot;â&quot;,etc..</font></p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="50"></textarea></p>
+    </form>
+    </td>
+    <td><img SRC="Qdit1.gif" WIDTH="400"> </td>
+  </tr>
+</table>
+
+<p><font color="#FF0000">note : ce questionnaire est adapté à la <strong>DIT 2006</strong>
+</body>
+</html>

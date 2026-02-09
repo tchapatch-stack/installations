@@ -1,0 +1,33 @@
+	#topset {position:absolute; z-index:0; left: 0px; top: 0px;}
+	#tabellespanner {position:absolute; z-index:1; left: 0px; top: 0px;}
+	#bgborder {position:absolute; z-index:0; left: 5px; top: 20px;}
+	#bgheader {position:absolute; z-index:0; left: 0px; top: 17px;}
+	#bgbottom {position:absolute; z-index:0; left: 5px; top: 0px;}
+	#searchdiv {position:absolute; z-index:2; left: 5px; top: 25px;}
+	#body {position:absolute; z-index:2; width: 357px; left: 10px; top: 0;}
+	#Homemap {position:absolute; width:250; height:99; z-index:100; left:0px; top: 0; visibility: visible;}
+	#Homenav {position:absolute; width:126; height:19; z-index:100; left:0px; top: 0; visibility: hidden;}
+	#Home {position:absolute; width:126; height:19; z-index:2; left:0px; top: 0; visibility: visible;}
+	#navigationhome {position:absolute; width:126; z-index:2; left:0px; top: -170; visibility: visible;}	
+
+	.headline_css { font-family: arial,sans-serif,helvetica; color: #C63F00; font-size:10pt; text-decoration: none;line-height:11pt; font-weight:bold;}
+	.blacktext { font-family: arial,sans-serif,helvetica; color: black; font-size:8pt; text-decoration: none;line-height:11pt; font-weight:normal;}
+	.blacktextsmall { font-family: arial,sans-serif,helvetica; color: black; font-size:8pt; text-decoration: none;line-height:11pt; font-weight:normal;}
+	.greytext_css { font-family: arial,sans-serif,helvetica; color: #8D8A8A; font-size:8pt; text-decoration: none;line-height:11pt; font-weight:normal;}
+	.greytextbold { font-family: arial,sans-serif,helvetica; color: #8D8A8A; font-size:8pt; text-decoration: none;line-height:11pt; font-weight:bold;}
+	.whitetextbold { font-family: arial,sans-serif,helvetica; color: #DCDCDC; font-size:10pt; text-decoration: none;line-height:11pt; font-weight:bold;}
+	.whitetext_css { font-family: arial,sans-serif,helvetica; color: #DCDCDC; font-size:8pt; text-decoration: none;line-height:11pt; font-weight:bold;}
+	.blacktextbold { font-family: arial,sans-serif,helvetica; color: #000000; font-size:8pt; text-decoration: none;line-height:11pt; font-weight:bold;}
+	.redtextbold { font-family: arial,sans-serif,helvetica; color: red; font-size:8pt; text-decoration: none;line-height:11pt; font-weight:bold;}
+	A.1:Hover { font-family: arial,sans-serif,helvetica; color: #CB3502; font-size:8pt; text-decoration: none;line-height:11pt; font-weight:bold; text-decoration:underline}
+	A.1{ font-family: arial,sans-serif,helvetica; color: black; font-size:8pt; text-decoration: none;line-height:11pt; font-weight:bold;text-decoration:none}
+	A.2:Hover { font-family: arial,sans-serif,helvetica; color: #CB3502; font-size:8pt; text-decoration: none;line-height:11pt; font-weight:normal;text-decoration:none}
+	A.2{ font-family: arial,sans-serif,helvetica; color: black; font-size:8pt; text-decoration: none;line-height:11pt; font-weight:normal;text-decoration:none}
+	.link_css { font-family: arial,sans-serif,helvetica; color: #C63F00; font-size:9pt; text-decoration: none;line-height:11pt; font-weight:normal;text-decoration:underline}
+	A.3 {color:black;text-decoration : none;}
+	A.3:Hover {color:black;text-decoration : none;}
+	TD.2 {font-family : Arial, Helvetica, sans-serif;font-size: 10px;text-align: left;text-decoration : none;}
+.h1  { font-family: arial,sans-serif,helvetica; color: #C63F00; font-size:10pt; text-decoration: none;line-height:11pt; font-weight:bold;}
+
+.b font-family: arial,sans-serif,helvetica; color: black; font-size:9pt; text-decoration: none;line-height:11pt; font-weight:normal;}
+td {font-family: arial,sans-serif,helvetica; color: black; font-size:8pt; text-decoration: none;line-height:11pt; font-weight:normal;}

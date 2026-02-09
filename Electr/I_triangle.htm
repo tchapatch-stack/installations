@@ -1,0 +1,1171 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type"
+content="text/html; charset=iso-8859-1">
+<meta http-equiv="Content-Language" content="fr">
+<meta http-equiv="CONTENT-LANGAGE" content="francais">
+<meta name="description" content=" tout savoir sur le triphasé   ">
+<meta name="Keywords" content=", triphasé, vecteur, courant, phase, 3*400V,couplage triangle, puissance, energie,">
+<meta name="AUTHOR" content="ds_de_M">
+<meta name="CREATION_DATE" content="20151104">
+<meta name="Identifier-URL" content="http://www.installations-electriques.net/">
+<meta name="GENERATOR" content="dS_de_Mo">
+<title> tout savoir sur le couplage triangle en triphasé</title>
+<title> tout savoir sur le triphasé</title>
+<link rel="stylesheet" type="Text/css" href="code11s.css">
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body
+onload="window.open('titre_electro.htm','titrepage',' status= no')">
+<script language="JavaScript">
+function UaP(form) {
+	form.Up1.value= form.U1.value/1.732;
+	form.Ip1.value=form.I1.value;
+	form.Z1.value = form.Ip1.value/form.Up1.value;
+	form.Pp1.value= form.Up1.value * form.I1.value*form.cos1.value;
+	form.P1.value = 3* form.Pp1.value;
+	form.S1.value = 3 * form.Up1.value * form.I1.value;
+	form.Q1.value= 3* form.Up1.value * form.I1.value*Math.sin(Math.acos(form.cos1.value));
+}
+function PaU(form) {
+	if (form.P2.value * 1 > form.S2.value * 1)
+		form.P2.value=form.S2.value * form.cos2.value;
+	form.cos2.value= form.P2.value/form.S2.value;
+	form.Q2.value = form.S2.value * Math.sin(Math.acos(form.cos2.value));
+	form.Pp2.value=form.P2.value/3;
+	form.Ip2.value= Math.pow(form.S2.value*form.Z2.value/3,0.5);
+	form.I2.value=form.Ip2.value;
+	form.Up2.value= Math.pow(form.S2.value/(3*form.Z2.value),0.5);
+	form.U2.value=form.Up2.value*1.732;
+}
+
+function voirA (angle){
+	if (angle > 90 )
+		alert ("angle de déphasage trop grand (max. 90 degrés)");
+	if (angle < (-90))
+		alert ("angle de déphasage trop petit (min. -90 degrés)");
+}
+function voircos (cos){
+	if (cos > 1 )
+		alert ("le cos ne peut pas être supérieur à 1");
+	if (cos < (-1))
+		alert ("le cos ne peut pas être inférieur à -1");
+}
+function voir3(form) {
+	form.I1.value = 400/form.Z1.value;
+	form.I2.value = 400/form.Z2.value;
+	form.I3.value = 400/form.Z3.value;
+	form.P.value = 400 * (form.I1.value * Math.cos(form.F1.value * 0.017453292)+ form.I2.value * Math.cos(form.F2.value * 0.017453292)+ form.I3.value * Math.cos(form.F3.value * 0.017453292));
+	form.Q.value = 400 * (form.I1.value * Math.sin(form.F1.value * 0.017453292)+ form.I2.value * Math.sin(form.F2.value * 0.017453292)+ form.I3.value * Math.sin(form.F3.value * 0.017453292));
+}
+function voir4(form) {
+	A1 = - form.C31.value;
+	A2 = 240 - form.C32.value ;
+	A3 = 120 - form.C33.value;
+
+	Ix1 = form.I331.value * Math.cos(A1*0.017453292);
+	Iy1 = form.I331.value * Math.sin(A1*0.017453292);
+	Ix2 = form.I332.value * Math.cos(A2*0.017453292);
+	Iy2 = form.I332.value * Math.sin(A2*0.017453292);
+	Ix3 = form.I333.value * Math.cos(A3*0.017453292);
+	Iy3 = form.I333.value * Math.sin(A3*0.017453292);
+	Ixr1 = Ix1*1 - Ix3*1;
+	Iyr1 = Iy1*1 - Iy3*1;
+	Ixr2 = Ix2*1 - Ix1*1;
+	Iyr2 = Iy2*1 - Iy1*1;
+	Ixr3 = Ix3*1 - Ix2*1;
+	Iyr3 = Iy3*1 - Iy2*1;
+	form.IR1.value = Math.pow(Math.pow(Ixr1,2)+Math.pow(Iyr1,2),0.5);
+	if (form.IR1.value < 0.00001)
+		form.IR1.value =0;
+	form.IR2.value = Math.pow(Math.pow(Ixr2,2)+Math.pow(Iyr2,2),0.5);
+	if (form.IR2.value < 0.00001)
+		form.IR2.value =0;
+	form.IR3.value = Math.pow(Math.pow(Ixr3,2)+Math.pow(Iyr3,2),0.5);
+	if (form.IR3.value < 0.00001)
+		form.IR3.value =0;
+
+ }
+
+
+ </script>
+
+<table border="0" cellspacing="0" width="100%">
+    <tr>
+        <td valign="top" width="80%"><!-- ******  1er moteur asynchrone //--> <div align="center"><center><table
+        border="0" cellpadding="0" cellspacing="1" width="100%"
+        class="bordure">
+            <tr>
+                <td width="100%"><div align="center"><center><table
+                border="0" cellpadding="5" cellspacing="1"
+                width="100%">
+                    <tr>
+                        <td valign="top" width="100%"
+                        class="tbl1"><h3 align="center"
+                        class="titre"><a name="TOILE"><b>- </b></a>couplage
+                        <font size="4" face="Symbol">D</font><b> </b><a
+                        name="TOILE"><b></b></a><b>-</b></h3>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="100%" class="tbl2"><div
+                        align="center"><center><table border="1"
+                        cellpadding="2" width="100%">
+<tbody>                            <tr>
+                                <td width="57%"><p align="left">En
+                                général, ce mode raccordment
+                                est utilisé pour des récepteurs
+                                équilibrés.</p>
+                                <p align="left"><br>
+                                Le couplage triangle n'a pas
+                                besoin du conducteur neutre.</p>
+                                <p align="left">Le courant <em>I</em>
+                                est la différence de courant
+                                entre deux couants&nbsp; de phase
+                                donc <em>I </em>vaut la
+                                différence vectorielle (géométrique)
+                                entre deux courant de phase. Ce
+                                qui nous donne </p>
+                                <p align="left">- pour un circuit
+                                équilibré:</p>
+                                <p align="center"><font
+                                color="#FF0000" size="4"><em><strong>I</strong></em><strong>
+                                = </strong><em><strong>I</strong></em><sub><strong>ph</strong></sub><strong>
+                                * 3</strong><sup><strong>0,5</strong></sup><strong>
+                                </strong></font></p>
+                                <p align="left">- pour un circuit
+                                désequilibré (il s'agit donc de
+                                vecteurs courants):</p>
+                                <p align="center"><font
+                                color="#FF0000" size="4"><em><strong>I</strong></em><sub><strong>1</strong></sub><strong>
+                                = </strong><em><strong>I</strong></em><sub><strong>ph1</strong></sub><strong>
+                                </strong><em><strong>- I</strong></em><sub><strong>ph3</strong></sub></font></p>
+                                <p align="center"><font
+                                color="#FF0000" size="4"><em><strong>I</strong></em><sub><strong>2</strong></sub><strong>
+                                = </strong><em><strong>I</strong></em><sub><strong>ph2</strong></sub><strong>
+                                </strong><em><strong>- I</strong></em><sub><strong>ph1</strong></sub></font></p>
+                                <p align="center"><font
+                                color="#FF0000" size="4"><em><strong>I</strong></em><sub><strong>3</strong></sub><strong>
+                                = </strong><em><strong>I</strong></em><sub><strong>ph3</strong></sub><strong>
+                                </strong><em><strong>- I</strong></em><sub><strong>ph3</strong></sub></font></p>
+                                <p align="left">La tension de
+                                phase est égale à la tension de
+                                ligne</p>
+                                <p align="center"><font
+                                color="#0000FF" size="4"><em>U</em><sub>ph</sub>
+                                = <em>U</em></font></p>
+                                <p align="left">sur le réseau,
+                                on admet les valeurs suivantes : </p>
+                                <p align="center"><em>U</em> =
+                                400 [V]&nbsp; et <font
+                                color="#000000"><em>U</em><sub>ph</sub>
+                                = 400 [V ] </font></p>
+                                <p align="left"><font
+                                color="#000000">( la tension de
+                                phase est la tension mesurée aux
+                                bornes de chacune des impédances
+                                composant le couplage triphasé)</font></p>
+                                </td>
+                                <td width="43%"><p align="center"><img
+                                src="triangle1.gif"
+                                alt="triangle1.gif (3512 octets)"
+                                width="270" height="230"></p>
+                                </td>
+                            </tr>
+</tbody>                        </table>
+                        </center></div><p align="left">Ci-<a
+                        name="vecteurs">dessous</a> une
+                        representation vectorielle des tensions
+                        de ligne (tensions composées) / tensions
+                        de phase et des courants de ligne, de
+                        phase pour un circuit triangle
+                        déséquilibré.</p>
+                        <ul>
+                            <li><p align="left"><font
+                                color="#0080C0">en bleu :<em> U</em>&nbsp;
+                                ou <em>U</em><sub>ph</sub></font></p>
+                            </li>
+                            <li><p align="left"><font
+                                color="#FF80C0">en rose <em>I</em><sub>ph</sub></font></p>
+                                <p align="left"><font
+                                color="#FF0000">en rouge <em>I</em></font></p>
+                                <p align="left"><table>
+	<TR>
+	<TD><p>
+	I<sub>phi1</sub> = <input type="text" value="10" id="Iph1" size ="5" onChange="MAJ()"> [A];
+	phi<sub>1</sub> = <input type="text" value="0" id="phi1" size ="5" onChange="MAJ()"> [°]; <i> (angle positif =inductif, angle négatif = capacitif)</i>	</P><P>
+	I<sub>ph2</sub> = <input type="text" value="10" id="Iph2" size ="5" onChange="MAJ()"> [A];
+	phi<sub>2</sub> = <input type="text" value="10" id="phi2" size ="5" onChange="MAJ()"> [°];	<i> (angle positif =inductif, angle négatif = capacitif)</i></P><P>
+	I<sub>ph3</sub> = <input type="text" value="10" id="Iph3" size ="5" onChange="MAJ()"> [A];
+	phi<sub>3</sub> = <input type="text" value="-10" id="phi3" size ="5" onChange="MAJ()"> [°];<i> (angle positif =inductif, angle négatif = capacitif)</i>	</P>
+	<p><i>Echelle du courant :  1 / <input type="text" value="10" id="Ech" size ="3" onChange="MAJ()">.</i>
+	</TR></TD>
+	<TR>
+	<TD>
+	
+	<canvas id ="canvTRIANGLE" width ="450" height ="450">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<P><script>
+
+
+var canvTRIANGLE = document.getElementById('canvTRIANGLE');
+var TRIANGLE = canvTRIANGLE.getContext('2d');
+
+
+var Ox = 225;
+var Oy = 225;
+var Iph1 = 10;
+var phi1 = 0;
+var Iph2 = 10;
+var phi2 = 10;
+var Iph3 = 10;
+var phi3 = -10;
+var U1 = 400;
+var Ech = 0.5; // Echelle (max 400)
+var EchI = 10; // Echelle courant (max 130)
+var phi1rad; // déphasage Uph et Iph en rad
+var phi2rad;
+var phi3rad;
+var angle;
+var AUph1 = 0; // 0  position des tension de phase
+var AUph2 =2.09;//120
+var AUph3 = 4.18; // 240
+var Ix;
+var Iy;
+
+
+var EA=0;
+
+function MAJ(){
+Iph1=document.getElementById('Iph1').value;
+phi1=document.getElementById('phi1').value;
+Iph2=document.getElementById('Iph2').value;
+phi2=document.getElementById('phi2').value;
+Iph3=document.getElementById('Iph3').value;
+phi3=document.getElementById('phi3').value;
+EchI=document.getElementById('Ech').value;
+EA=0;
+if (phi1 > 90 || phi1 <-90) {
+	phi1=0;Iph1=0; Iph2=0;Iph3=0;EA+=1;
+	
+}
+if (phi2 > 90 || phi2 <-90) {
+	phi2=0;Iph1=0; Iph2=0;Iph3=0;EA+=1;
+	
+}
+if (phi3 > 90 || phi3 <-90) {
+	phi3=0;Iph1=0; Iph2=0;Iph3=0;EA1+=1;
+}
+trace();
+} // fin MAJ
+
+function trace(){
+//EchI=300/(1*Iph1+1*Iph2+1*Iph3);
+phi1rad =  phi1*Math.PI/180;
+phi2rad =  phi2*Math.PI/180;
+phi3rad =  phi3*Math.PI/180;
+TRIANGLE.clearRect(0, 0, canvTRIANGLE.width, canvTRIANGLE.height);
+if (EA>0) {
+	TRIANGLE.beginPath(); // erreur d'angle
+	TRIANGLE.fillStyle  = "rgba(0,200,0,1)";
+	TRIANGLE.font = "16pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("il y a " + EA,Ox, Oy-150);
+	TRIANGLE.fillText("angle(s) impossible(s) !!",Ox, Oy-100);
+	TRIANGLE.fillText(" max 90°, min -90°",Ox, Oy-50);
+	TRIANGLE.stroke();
+}	
+
+
+TRIANGLE.beginPath();  //Dessine U1 
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(95,197,222,1)"
+	TRIANGLE.moveTo( Ox, Oy);
+	TRIANGLE.lineTo( Ox + U1*Ech, Oy) ;
+	angle = AUph1;
+	TRIANGLE.lineTo(Ox+U1*Ech+10*Math.cos(angle+2.79),Oy-10*Math.sin(angle+2.79)); 
+TRIANGLE.lineTo(Ox + U1*Ech, Oy)
+TRIANGLE.lineTo(Ox + U1*Ech+10*Math.cos(angle+3.49),Oy-10*Math.sin(angle+3.49));
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs U1 en bleu clair
+	TRIANGLE.fillStyle  = "rgba(95,197,222,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "right";
+	//TRIANGLE.textBaseline = "middle";;	
+	TRIANGLE.fillText("U12 = Uph1",Ox + U1*Ech+15, Oy+18);
+TRIANGLE.stroke();
+
+TRIANGLE.beginPath();  //Dessine U2 
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(95,197,222,1)"
+	angle = AUph2;
+	TRIANGLE.moveTo( Ox, Oy);
+	TRIANGLE.lineTo( Ox + U1*Ech*Math.cos(angle), Oy+ U1*Ech*Math.sin(angle)) ;
+	TRIANGLE.lineTo(Ox + U1*Ech*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ U1*Ech*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	TRIANGLE.lineTo(Ox + U1*Ech*Math.cos(angle), Oy+ U1*Ech*Math.sin(angle));
+	TRIANGLE.lineTo(Ox + U1*Ech*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ U1*Ech*Math.sin(angle)+10*Math.sin(angle+3.49));
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs U2 en bleu clair
+	TRIANGLE.fillStyle  = "rgba(95,197,222,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("U23 = Uph2",Ox + U1*Ech*Math.cos(angle)-7, Oy+ U1*Ech*Math.sin(angle)+16);
+TRIANGLE.stroke();
+
+TRIANGLE.beginPath();  //Dessine U3 
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(95,197,222,1)"
+	angle = AUph3;
+	TRIANGLE.moveTo( Ox, Oy);
+	TRIANGLE.lineTo( Ox + U1*Ech*Math.cos(angle), Oy+ U1*Ech*Math.sin(angle)) ;
+	TRIANGLE.lineTo(Ox + U1*Ech*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ U1*Ech*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	TRIANGLE.lineTo(Ox + U1*Ech*Math.cos(angle), Oy+ U1*Ech*Math.sin(angle));
+	TRIANGLE.lineTo(Ox + U1*Ech*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ U1*Ech*Math.sin(angle)+10*Math.sin(angle+3.49));
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs U2 en bleu clair
+	TRIANGLE.fillStyle  = "rgba(95,197,222,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("U31 = Uph3",Ox + U1*Ech*Math.cos(angle)-7, Oy+ U1*Ech*Math.sin(angle)-16);
+TRIANGLE.stroke();
+ 
+
+TRIANGLE.beginPath();  //Dessine Iph1 
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(250,0,0,1)"
+	angle = AUph1+phi1rad; //
+	TRIANGLE.moveTo( Ox, Oy);
+	TRIANGLE.lineTo( Ox + Iph1*EchI*Math.cos(angle), Oy+ Iph1*EchI*Math.sin(angle)) ;  // Iph1
+	TRIANGLE.lineTo(Ox + Iph1*EchI*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ Iph1*EchI*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	TRIANGLE.lineTo(Ox + Iph1*EchI*Math.cos(angle), Oy+ Iph1*EchI*Math.sin(angle));
+	TRIANGLE.lineTo(Ox + Iph1*EchI*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ Iph1*EchI*Math.sin(angle)+10*Math.sin(angle+3.49));
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs Iph1 en rouge
+	TRIANGLE.fillStyle  = "rgba(255,0,0,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("Iph1",Ox + Iph1*EchI*Math.cos(angle)-16, Oy+ Iph1*EchI*Math.sin(angle)+16);
+TRIANGLE.stroke();
+
+
+
+TRIANGLE.beginPath();  //Dessine Iph2
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(250,0,0,1)"
+	angle = AUph2+phi2rad; 
+	TRIANGLE.moveTo( Ox, Oy);
+	TRIANGLE.lineTo( Ox + Iph2*EchI*Math.cos(angle), Oy+ Iph2*EchI*Math.sin(angle)) ;  // Iph2
+	TRIANGLE.lineTo(Ox + Iph2*EchI*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ Iph2*EchI*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	TRIANGLE.lineTo(Ox + Iph2*EchI*Math.cos(angle), Oy+ Iph2*EchI*Math.sin(angle));
+	TRIANGLE.lineTo(Ox + Iph2*EchI*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ Iph2*EchI*Math.sin(angle)+10*Math.sin(angle+3.49));
+TRIANGLE.stroke();
+
+TRIANGLE.beginPath(); // note les valeurs Iph2 en rouge
+	TRIANGLE.fillStyle  = "rgba(255,0,0,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("Iph2",Ox + Iph2*EchI*Math.cos(angle)-16, Oy+ Iph2*EchI*Math.sin(angle)+16);
+TRIANGLE.stroke();
+
+
+
+
+TRIANGLE.beginPath();  //Dessine Iph3
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(250,0,0,1)"
+	angle = AUph3+phi3rad; //
+	TRIANGLE.moveTo( Ox, Oy);
+	TRIANGLE.lineTo( Ox + Iph3*EchI*Math.cos(angle), Oy+ Iph3*EchI*Math.sin(angle)) ;  // Iph3
+	TRIANGLE.lineTo(Ox + Iph3*EchI*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ Iph3*EchI*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	TRIANGLE.lineTo(Ox + Iph3*EchI*Math.cos(angle), Oy+ Iph3*EchI*Math.sin(angle));
+	TRIANGLE.lineTo(Ox + Iph3*EchI*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ Iph3*EchI*Math.sin(angle)+10*Math.sin(angle+3.49));
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs Iph3 en rouge
+	TRIANGLE.fillStyle  = "rgba(255,0,0,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("Iph3",Ox + Iph3*EchI*Math.cos(angle)-16, Oy+ Iph3*EchI*Math.sin(angle)-16);
+TRIANGLE.stroke();
+TRIANGLE.beginPath();  //Dessine Iph1-Iph2
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(180,250,100,1)"
+	angle = AUph1+phi1rad; 
+	TRIANGLE.moveTo( Ox + Iph1*EchI*Math.cos(angle), Oy+ Iph1*EchI*Math.sin(angle));
+	angle = AUph2+phi2rad;
+	TRIANGLE.lineTo( Ox + Iph1*EchI*Math.cos(AUph1+phi1rad)- Iph2*EchI*Math.cos(angle), Oy+ Iph1*EchI*Math.sin(AUph1+phi1rad)- Iph2*EchI*Math.sin(angle)) ;  // Iph2
+TRIANGLE.stroke();
+TRIANGLE.beginPath();  //Dessine I1
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(255,0,0,1)" 
+	TRIANGLE.moveTo( Ox, Oy);
+	angle = AUph2+phi2rad;
+	Ix =Iph1*EchI*Math.cos(AUph1+phi1rad)- Iph2*EchI*Math.cos(angle);
+	Iy = Iph1*EchI*Math.sin(AUph1+phi1rad)- Iph2*EchI*Math.sin(angle);
+	TRIANGLE.lineTo( Ox + Ix, Oy+ Iy) ;  // Iph2
+	if (Ix >1){
+	TRIANGLE.lineTo(Ox + Ix+10*Math.cos(Math.atan (Iy/Ix)+2.79),Oy+ Iy+10*Math.sin(Math.atan (Iy/Ix)+2.79)); 
+	TRIANGLE.lineTo(Ox + Ix, Oy+ Iy);
+	TRIANGLE.lineTo(Ox + Ix+10*Math.cos(Math.atan (Iy/Ix)+3.49),Oy+ Iy+10*Math.sin(Math.atan (Iy/Ix)+3.49));
+	}
+	if (Ix <=1){
+	TRIANGLE.lineTo(Ox + Ix-10*Math.cos(Math.atan (Iy/Ix)+2.79),Oy+ Iy-10*Math.sin(+Math.atan (Iy/Ix)+2.79)); 
+	TRIANGLE.lineTo(Ox + Ix, Oy+ Iy);
+	TRIANGLE.lineTo(Ox + Ix-10*Math.cos(+Math.atan (Iy/Ix)+3.49),Oy+ Iy-10*Math.sin(+Math.atan (Iy/Ix)+3.49));
+	}
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs I1 en rouge
+	TRIANGLE.fillStyle  = "rgba(255,0,0,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("I1",Ox + Ix+16, Oy + Iy +6);
+	TRIANGLE.fillText("I1 = env. "+ Math.round(Math.pow(Math.pow(Ix/EchI,2)+Math.pow(Iy/EchI,2),0.5)*100)/100+ "[A]",50,16);
+TRIANGLE.stroke();
+
+TRIANGLE.beginPath();  //Dessine I2
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(255,0,0,1)" 
+	TRIANGLE.moveTo( Ox, Oy);
+	angle = AUph3+phi3rad;
+	Ix =Iph2*EchI*Math.cos(AUph2+phi2rad)- Iph3*EchI*Math.cos(angle);
+	Iy = Iph2*EchI*Math.sin(AUph2+phi2rad)- Iph3*EchI*Math.sin(angle);
+	TRIANGLE.lineTo( Ox + Ix, Oy+ Iy) ;  // Iph2
+	if (Ix >1){
+	TRIANGLE.lineTo(Ox + Ix+10*Math.cos(Math.atan (Iy/Ix)+2.79),Oy+ Iy+10*Math.sin(Math.atan (Iy/Ix)+2.79)); 
+	TRIANGLE.lineTo(Ox + Ix, Oy+ Iy);
+	TRIANGLE.lineTo(Ox + Ix+10*Math.cos(Math.atan (Iy/Ix)+3.49),Oy+ Iy+10*Math.sin(Math.atan (Iy/Ix)+3.49));
+	}
+	if (Ix <=1){
+	TRIANGLE.lineTo(Ox + Ix-10*Math.cos(Math.atan (Iy/Ix)+2.79),Oy+ Iy-10*Math.sin(+Math.atan (Iy/Ix)+2.79)); 
+	TRIANGLE.lineTo(Ox + Ix, Oy+ Iy);
+	TRIANGLE.lineTo(Ox + Ix-10*Math.cos(+Math.atan (Iy/Ix)+3.49),Oy+ Iy-10*Math.sin(+Math.atan (Iy/Ix)+3.49));
+	}
+	TRIANGLE.stroke();
+	TRIANGLE.beginPath(); // note les valeurs I2 en rouge
+	TRIANGLE.fillStyle  = "rgba(255,0,0,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("I2",Ox + Ix+10, Oy + Iy +18);
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs I1 en rouge
+	TRIANGLE.fillStyle  = "rgba(255,0,0,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("I2",Ox + Ix+16, Oy + Iy +6);
+	TRIANGLE.fillText("I2 = env. "+ Math.round(Math.pow(Math.pow(Ix/EchI,2)+Math.pow(Iy/EchI,2),0.5)*100)/100+ "[A]",200,16);
+TRIANGLE.stroke();
+
+TRIANGLE.beginPath();  //Dessine I3
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(255,0,0,1)" 
+	TRIANGLE.moveTo( Ox, Oy);
+	angle = AUph1+phi1rad;
+	Ix =Iph3*EchI*Math.cos(AUph3+phi3rad)- Iph1*EchI*Math.cos(angle);
+	Iy = Iph3*EchI*Math.sin(AUph3+phi3rad)- Iph1*EchI*Math.sin(angle);
+	TRIANGLE.lineTo( Ox + Ix, Oy+ Iy) ;  // Iph2
+	if (Ix >1){
+	TRIANGLE.lineTo(Ox + Ix+10*Math.cos(Math.atan (Iy/Ix)+2.79),Oy+ Iy+10*Math.sin(Math.atan (Iy/Ix)+2.79)); 
+	TRIANGLE.lineTo(Ox + Ix, Oy+ Iy);
+	TRIANGLE.lineTo(Ox + Ix+10*Math.cos(Math.atan (Iy/Ix)+3.49),Oy+ Iy+10*Math.sin(Math.atan (Iy/Ix)+3.49));
+	}
+	if (Ix <=1){
+	TRIANGLE.lineTo(Ox + Ix-10*Math.cos(Math.atan (Iy/Ix)+2.79),Oy+ Iy-10*Math.sin(+Math.atan (Iy/Ix)+2.79)); 
+	TRIANGLE.lineTo(Ox + Ix, Oy+ Iy);
+	TRIANGLE.lineTo(Ox + Ix-10*Math.cos(+Math.atan (Iy/Ix)+3.49),Oy+ Iy-10*Math.sin(+Math.atan (Iy/Ix)+3.49));
+	}
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs I3 en rouge
+	TRIANGLE.fillStyle  = "rgba(255,0,0,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("I3",Ox + Ix+10, Oy + Iy - 10);
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs I3 en rouge
+	TRIANGLE.fillStyle  = "rgba(255,0,0,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("I3",Ox + Ix+16, Oy + Iy +6);
+	TRIANGLE.fillText("I3 = env. "+ Math.round(Math.pow(Math.pow(Ix/EchI,2)+Math.pow(Iy/EchI,2),0.5)*100)/100+ "[A]",350,16);
+TRIANGLE.stroke();
+TRIANGLE.beginPath();  //Dessine Iph2-Iph3
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(180,250,100,1)"
+	angle = AUph2+phi2rad; 
+	TRIANGLE.moveTo( Ox + Iph2*EchI*Math.cos(angle), Oy+ Iph2*EchI*Math.sin(angle));
+	angle = AUph3+phi3rad;
+	TRIANGLE.lineTo( Ox + Iph2*EchI*Math.cos(AUph2+phi2rad)- Iph3*EchI*Math.cos(angle), Oy+ Iph2*EchI*Math.sin(AUph2+phi2rad)- Iph3*EchI*Math.sin(angle)) ;  // Iph2
+TRIANGLE.stroke();
+
+TRIANGLE.beginPath();  //Dessine Iph3-Iph1
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(180,250,100,1)"
+	angle = AUph3+phi3rad; 
+	TRIANGLE.moveTo( Ox + Iph3*EchI*Math.cos(angle), Oy+ Iph3*EchI*Math.sin(angle));
+	angle = AUph1+phi1rad;
+	TRIANGLE.lineTo( Ox + Iph3*EchI*Math.cos(AUph3+phi3rad)- Iph1*EchI*Math.cos(angle), Oy+ Iph3*EchI*Math.sin(AUph3+phi3rad)- Iph1*EchI*Math.sin(angle)) ;  // Iph2
+TRIANGLE.stroke();
+
+
+
+
+}
+trace();
+      </script>
+		</TD>
+</TR>
+</table> </p>
+                            </li>
+                        </ul>
+                        </td>
+                    </tr>
+                </table>
+                </center></div></td>
+            </tr>
+        </table>
+        </center></div><table border="0" cellpadding="0"
+        cellspacing="1" width="100%" class="bordure">
+            <tr>
+                <td width="100%"><div align="center"><center><table
+                border="0" cellpadding="5" cellspacing="1"
+                width="100%">
+                    <tr>
+                        <td valign="top" width="100%"
+                        class="tbl1"><p align="center"
+                        class="titre"><a name="PUITRI">Les
+                        puissances en triphasé</a></p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="100%" class="tbl2"><p
+                        align="left">&nbsp;Dans les coupages
+                        triphasés, la puissance<a
+                        href="I_Ett.htm#PUISP" target="_parent">
+                        active</a> totale est égale à la somme
+                        des puissances de chaque <a
+                        href="I_Ett.htm#IMPE" target="_parent">impédance
+                        </a>.</p>
+                        <p align="center"><font color="#008000"
+                        size="4"><em><b>P</b></em><b> = </b><em><b>P</b></em><sub><b>1</b></sub><b>+</b><em><b>P</b></em><sub><b>2</b></sub><b>+</b><em><b>
+                        P</b></em><sub><b>3</b></sub></font></p>
+                        <p align="left"><br>
+                        </p>
+                        <p align="left">Dans les couplages
+                        équilibrés (<em>Z</em><sub>1</sub> = Z<sub>2</sub>
+                        = Z<sub>3</sub>, cos <font face="Symbol">f</font><sub>1</sub>
+                        = cos&nbsp; <font face="Symbol">f</font><sub>2</sub>
+                        = cos&nbsp; <font face="Symbol">f</font><sub>
+                        3</sub>), les calculs se simplifient:</p>
+                        <div align="center"><center><table
+                        border="0" width="90%">
+<tbody>                            <tr>
+                                <td><p align="right"><font
+                                color="#008000"><em><b>P</b></em><b>
+                                =3 . </b><em><b>P</b></em><sub><b>1
+                                &nbsp;&nbsp;&nbsp; </b></sub></font></p>
+                                </td>
+                                <td align="middle"><font
+                                color="#008000"><b>= 3 . </b><em><b>U</b></em><sub><b>r</b></sub><b>
+                                .</b><em><b> I</b></em><sub><b>r</b></sub><b>
+                                </b></font></td>
+                                <td align="middle"><font
+                                color="#008000"><b>= 3</b><sup><b>0,5</b></sup><b>
+                                . </b><em><b>U</b></em><b> .</b><em><b>
+                                I</b></em><b>&nbsp; . cos</b> </font><font
+                                color="#008000" face="Symbol">f</font></td>
+                                <td><font color="#008000"><b>= </b><em><b>S</b></em><b>
+                                . cos</b> </font><font
+                                color="#008000" face="Symbol">f</font></td>
+                            </tr>
+                            <tr>
+                                <td><p align="right"><font
+                                color="#008000"><em><b>Q </b></em><b>=
+                                3 . </b><em><b>Q</b></em><sub><b>1</b></sub></font></p>
+                                </td>
+                                <td align="middle"><font
+                                color="#008000"><b>= 3 . </b><em><b>U</b></em><sub><b>x</b></sub><b>
+                                . </b><em><b>I</b></em><sub><b>x</b></sub><b>
+                                </b></font></td>
+                                <td align="middle"><font
+                                color="#008000"><b>=</b><em><b> </b></em><b>3</b><sup><b>0,5</b></sup><b>
+                                . </b><em><b>U</b></em><b> .</b><em><b>
+                                I</b></em><b>&nbsp; . cos</b> </font><font
+                                color="#008000" face="Symbol">f</font></td>
+                                <td><font color="#008000"><em><b>=S</b></em><b>
+                                sin </b></font><font
+                                color="#008000" face="Symbol">f</font></td>
+                            </tr>
+                            <tr>
+                                <td><p align="right"><font
+                                color="#008000"><em><b>S </b></em><b>=
+                                3 . </b><em><b>S</b></em><sub><b>1</b></sub></font></p>
+                                </td>
+                                <td align="middle"><font
+                                color="#008000"><b>= 3 . </b><em><b>U</b></em><sub><b>ph</b></sub><b>
+                                . </b><em><b>I</b></em><sub><b>ph</b></sub></font></td>
+                                <td align="middle"><font
+                                color="#008000">&nbsp; <b>= 3</b><sup><b>0,5</b></sup><b>
+                                . </b><em><b>U</b></em><b> .</b><em><b>
+                                I</b></em><b>&nbsp; . cos</b> </font><font
+                                color="#008000" face="Symbol">f</font></td>
+                                <td><font color="#0000FF">&nbsp; </font>Pythagore
+                                ou trigonométrie</td>
+                            </tr>
+</tbody>                        </table>
+                        </center></div><ul>
+                            <li><a href="I_Ett.htm#PUISP"
+                                target="_parent">la puissance
+                                active</a> = la somme
+                                arithmétique des puissances
+                                actives : <font color="#008000"><em>P
+                                </em>=<em> P</em><sub>1</sub>+<em>P</em><sub>2</sub>+
+                                <em>P</em><sub>3</sub>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [W]</font>
+                            </li>
+                            <li><a href="Ett.htm#PUISQ"
+                                target="_parent">la puissance
+                                réactive</a> = la somme
+                                algébrique des puissances
+                                réactives : <font
+                                color="#008000"><em>Q</em> = <em>Q</em><sub>1</sub>+
+                                <em>Q</em><sub>2</sub> +<em> Q</em><sub>3</sub>
+                                &nbsp; [var]</font> (on admettra
+                                conventionnelement que si la
+                                puissance réactive est inductive
+                                son signe est positif et si elle
+                                est <strong>capacitif</strong>
+                                son signe est <strong>négatif</strong>)
+                            </li>
+                            <li><a href="Ett.htm#PUISS"
+                                target="_parent">la puissance
+                                apparente</a> = la somme
+                                géométrique des puissances
+                                apparentes : addition vectorielle.&nbsp;&nbsp;
+                                [VA]<br>
+                                </li>
+                        </ul>
+                        <p align="left"><em>note: Pour des </em><a
+                        href="Ett.htm#IMPE" target="_parent"><em>impédances
+                        </em></a><em>équivalentes, le couplage
+                        étoile est trois fois moins puissant.</em></p>
+                        <h3 align="left"><b><i>panne en triangle:</i></b></h3>
+                        <p align="left">Si un fusible fond dans
+                        un couplage triangle, sa puissance
+                        divisée par 2. <br>
+                        Si une impédance est rompue la puissance
+                        n'est plus que des 2/3.<br>
+                        </p>
+                        </td>
+                    </tr>
+                </table>
+                </center></div></td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="1"
+        width="100%" class="bordure">
+            <tr>
+                <td width="100%"><div align="center"><center><table
+                border="0" cellpadding="5" cellspacing="1"
+                width="100%">
+                    <tr>
+                        <td valign="top" width="100%"
+                        class="tbl1"><p align="center"
+                        class="titre"><a name="résolution"><strong>résolution</strong></a><strong>
+                        d'exercices</strong></p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="100%" class="tbl2"><h3
+                        align="left"><a name="résolution">résolution</a>
+                        d'exercices : triangle &nbsp; équilibré</h3>
+                        <form name="etoile">
+                            <table border="1" width="100%">
+<tbody>                                <tr>
+                                    <td align="middle"
+                                    rowspan="2" width="9%"><span class="corps">priorité
+                                    à gauche (U)</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><em>I </em>[A]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><em>U</em>[V]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><em>I</em><sub>ph</sub>
+                                    [A]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><em>U</em><sub>ph</sub>
+                                    [V]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><em>Z</em>
+                                    [ohm]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps">cos <font
+                                    face="Symbol">f</font></span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#C0C0C0"><span class="corps"><em>P</em><sub>ph</sub>
+                                    [W]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#C0C0C0"><span class="corps"><em>P </em>[W]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#C0C0C0"><span class="corps"><em>Q</em>
+                                    [var]</span></td>
+                                    <td align="middle"
+                                    width="10%" bgcolor="#C0C0C0"><span class="corps"><em>S
+                                    </em>[VA]</span></td>
+                                </tr>
+                                <tr>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="5"
+                                    name="U1" value="17.3"
+                                    onfocus="this.select()"
+                                    onchange="UaP(this.form)"> </span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="5"
+                                    name="I1" value="400"
+                                    onfocus="this.select()"
+                                    onchange="UaP(this.form)"> </span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="5"
+                                    name="Up1" value="10"
+                                    onfocus="this.select()"
+                                    onchange="U1.value=this.value*1.732;UaP(this.form)">
+</span>                                    </td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="5"
+                                    name="Ip1" value="400"
+                                    onfocus="this.select()"
+                                    onchange="I1.value=this.value;UaP(this.form)">
+</span>                                    </td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="5"
+                                    name="Z1" value="40"
+                                    onfocus="this.select()"
+                                    onchange="U1.value=Ip1.value*1.732/this.value;UaP(this.form)">
+</span>                                    </td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="5"
+                                    name="cos1" value="1"
+                                    onfocus="this.select()"
+                                    onchange="voircos(this.value);UaP(this.form)">
+</span>                                    </td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#C0C0C0"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="Pp1" value="4000"
+                                    onfocus="this.select()"
+                                    onchange="U1.value=this.value*1.732/(I1.value*cos1.value);UaP(this.form)">
+</span>                                    </td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#C0C0C0"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="P1" value="12000"
+                                    onfocus="this.select()"
+                                    onchange="UaP(this.form)"> </span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#C0C0C0"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="Q1" value="0"
+                                    onfocus="this.select()"
+                                    onchange="UaP(this.form)"> </span></td>
+                                    <td align="middle"
+                                    width="10%" bgcolor="#C0C0C0"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="S1" value="12000"
+                                    onfocus="this.select()"
+                                    onchange="UaP(this.form)"> </span></td>
+                                </tr>
+                                <tr>
+                                    <td align="middle"
+                                    rowspan="2" width="9%"><span class="corps">priorité
+                                    a droite (S)</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#C0C0C0"><span class="corps"><em>I</em>
+                                    [A]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#C0C0C0"><span class="corps"><em>U</em>
+                                    [V]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#C0C0C0"><span class="corps"><em>I</em><sub>ph</sub>[A]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#C0C0C0"><span class="corps"><em>U</em><sub>ph</sub>
+                                    [V]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><em>Z</em>
+                                    [ohm]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps">cos<font
+                                    face="Symbol">f</font></span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><em>P</em><sub>ph</sub>
+                                    [W]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><em>P</em>
+                                    [W]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><em>Q</em>
+                                    [var]</span></td>
+                                    <td align="middle"
+                                    width="10%" bgcolor="#FFFF00"><span class="corps"><em>S</em>
+                                    [VA]</span></td>
+                                </tr>
+                                <tr>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#C0C0C0"><span class="corps"><input
+                                    type="text" size="5"
+                                    name="U2" value="17.3"
+                                    onfocus="this.select()"
+                                    onchange="PaU(this.form)"> </span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#C0C0C0"><span class="corps"><input
+                                    type="text" size="5"
+                                    name="I2" value="400"
+                                    onfocus="this.select()"
+                                    onchange="Ip2.value=I2.value;PaU(this.form)">
+</span>                                    </td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#C0C0C0"><span class="corps"><input
+                                    type="text" size="5"
+                                    name="Up2" value="10"
+                                    onfocus="this.select()"
+                                    onchange="PaU(this.form)"> </span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#C0C0C0"><span class="corps"><input
+                                    type="text" size="5"
+                                    name="Ip2" value="400"
+                                    onfocus="this.select()"
+                                    onchange="PaU(this.form)"> </span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="5"
+                                    name="Z2" value="40"
+                                    onfocus="this.select()"
+                                    onchange="PaU(this.form)"> </span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="5"
+                                    name="cos2" value="1"
+                                    onfocus="this.select()"
+                                    onchange="voircos(this.value);P2.value=S2.value*this.value;PaU(this.form)">
+</span>                                    </td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="Pp2" value="4000"
+                                    onfocus="this.select()"
+                                    onchange="P2.value=this.value*3;PaU(this.form)">
+</span>                                    </td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="P2" value="12000"
+                                    onfocus="this.select()"
+                                    onchange="PaU(this.form)"> </span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="Q2" value="0"
+                                    onfocus="this.select()"
+                                    onchange="cos2.value=Math.cos(Math.asin(this.value/S2.value));P2.value=S2.value*cos2.value;PaU(this.form)">
+</span>                                    </td>
+                                    <td align="middle"
+                                    width="10%" bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="S2" value="12000"
+                                    onfocus="this.select()"
+                                    onchange="PaU(this.form)"> </span></td>
+                                </tr>
+</tbody>                            </table>
+                        </form>
+                        <p align="left">mode d'emploi : modifiez
+                        une valeur (seulement les cases jaunes)
+                        et les autres valeurs se mettent
+                        automatiquement à jour. Sur la première
+                        ligne si vous modifiez une valeur , par
+                        exemple Z, la tension reste inchangée et
+                        c'est la puissance qui est modifiée.
+                        Dans la seconde ligne, c'est la puissance
+                        qui est ne change pas et la tension qui s'adapte.</p>
+                        <h3 align="left"><a name="resolution In">Résolution</a>
+                        d'exercices : triangle deséquilibré: (U=400
+                        V, un angle <font face="Symbol">f </font>&gt;
+                        0 = inductif )</h3>
+                        <form name="In2">
+                            <table border="1" width="100%">
+<tbody>                                <tr>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps">Z<sub>1</sub>
+                                    [ohm]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><font
+                                    face="Symbol">f</font><sub>1</sub>
+                                    [° ]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps">I<sub>ph1</sub>
+                                    [A]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps">Z<sub>2</sub>
+                                    [ohm]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><font
+                                    face="Symbol">f</font><sub>2</sub>
+                                    [° ]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps">I<sub>ph2</sub>
+                                    [A]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps">Z<sub>3</sub>[ohm]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><font
+                                    face="Symbol">f</font><sub>3</sub>
+                                    [° ]</span></td>
+                                    <td align="middle" width="9%"
+                                    bgcolor="#FFFF00"><span class="corps">I<sub>Ip3</sub>
+                                    [A]</span></td>
+                                    <td align="middle"
+                                    width="10%" bgcolor="#C0C0C0"><span class="corps">Ptot
+                                    [W]</span></td>
+                                    <td align="middle"
+                                    width="10%" bgcolor="#C0C0C0"><span class="corps">Qtot
+                                    [var]</span></td>
+                                </tr>
+                                <tr>
+                                    <td width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="Z1" value="40"
+                                    onfocus="this.select()"
+                                    onchange="voir3(this.form)"> </span></td>
+                                    <td width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="F1" value="0"
+                                    onfocus="this.select()"
+                                    onchange="voirA(this.value);voir3(this.form)">
+</span>                                    </td>
+                                    <td width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="I1" value="10"
+                                    onfocus="this.select()"
+                                    onchange="Z1.value=400/this.value;voir3(this.form)">
+</span>                                    </td>
+                                    <td width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="Z2" value="40"
+                                    onfocus="this.select()"
+                                    onchange="voir3(this.form)"> </span></td>
+                                    <td width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="F2" value="0"
+                                    onfocus="this.select()"
+                                    onchange="voirA(this.value);voir3(this.form)">
+</span>                                    </td>
+                                    <td width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="I2" value="10"
+                                    onfocus="this.select()"
+                                    onchange="Z2.value=400/this.value;voir3(this.form)">
+</span>                                    </td>
+                                    <td width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="Z3" value="40"
+                                    onfocus="this.select()"
+                                    onchange="voir3(this.form)"> </span></td>
+                                    <td width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="F3" value="0"
+                                    onfocus="this.select()"
+                                    onchange="voirA(this.value);voir3(this.form)">
+</span>                                    </td>
+                                    <td width="9%"
+                                    bgcolor="#FFFF00"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="I3" value="10"
+                                    onfocus="this.select()"
+                                    onchange="Z3.value=400/this.value;voir3(this.form)">
+</span>                                    </td>
+                                    <td width="10%"
+                                    bgcolor="#C0C0C0"><span class="corps"><input
+                                    type="text" size="6" name="P"
+                                    value="12000"
+                                    onchange="voir3(this.form)"> </span></td>
+                                    <td width="10%"
+                                    bgcolor="#C0C0C0"><span class="corps"><input
+                                    type="text" size="6" name="Q"
+                                    value="0"
+                                    onchange="voir3(this.form)"></span></td>
+                                </tr>
+</tbody>                            </table>
+                        </form>
+                        <p align="left">mode d'emploi : modifiez
+                        une valeur (uniquement les cases jaunes)
+                        et les autres valeurs se mettent
+                        automatiquement à jour.</p>
+                        <h3 align="left">C<a name="Iligne">alcul
+                        des courants de ligne</a>s : d'un montage
+                        déséquilibré</h3>
+                        <form name="I123">
+                            <table border="1" width="100%">
+<tbody>                                <tr>
+                                    <th align="middle"
+                                    width="25%">&nbsp;</th>
+                                    <th align="middle"
+                                    width="25%" class="tbl1"><span class="corps">Z [ohm]</span></th>
+                                    <th align="middle"
+                                    width="25%" class="tbl1"><span class="corps">angle
+                                    phi [°]</span></th>
+                                    <th align="middle"
+                                    width="25%" class="tbl1"><span class="corps">I<sub>ph
+                                    </sub>[A]</span></th>
+                                </tr>
+                                <tr>
+                                    <th width="25%" class="tbl1"><span class="corps">entre
+                                    L1 et L2</span></th>
+                                    <td align="middle"
+                                    width="25%" id="tjau1"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="Z31" value="40"
+                                    onfocus="this.select()"
+                                    onchange="I331.value=400/this.value;voir4(this.form)">
+</span>                                    </td>
+                                    <td align="middle"
+                                    width="25%" id="tjau1"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="C31" value="0"
+                                    onfocus="this.select()"
+                                    onchange="voir4(this.form)"></span></td>
+                                    <td align="middle"
+                                    width="25%" id="tjau1"><span class="corps">I<sub>ph1</sub>
+                                    =<input type="text" size="6"
+                                    name="I331" value="10"
+                                    onfocus="this.select()"
+                                    onchange="Z31.value=400/this.value;voir4(this.form)"></span></td>
+                                </tr>
+                                <tr>
+                                    <th width="25%" class="tbl1"><span class="corps">entre
+                                    L2 et L3</span></th>
+                                    <td align="middle"
+                                    width="25%" id="tjau1"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="Z32" value="40"
+                                    onfocus="this.select()"
+                                    onchange="I332.value=400/this.value;voir4(this.form)"></span></td>
+                                    <td align="middle"
+                                    width="25%" id="tjau1"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="C32" value="0"
+                                    onfocus="this.select()"
+                                    onchange="voir4(this.form)"></span></td>
+                                    <td align="middle"
+                                    width="25%" id="tjau1"><span class="corps">I<sub>ph2</sub>
+                                    =<input type="text" size="6"
+                                    name="I332" value="10"
+                                    onfocus="this.select()"
+                                    onchange="Z32.value=400/this.value;voir4(this.form)"></span></td>
+                                </tr>
+                                <tr>
+                                    <th width="25%" class="tbl1"><span class="corps">entre
+                                    L3 et L1</span></th>
+                                    <td align="middle"
+                                    width="25%" id="tjau1"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="Z33" value="40"
+                                    onfocus="this.select()"
+                                    onchange="I333.value=400/this.value;voir4(this.form)"></span></td>
+                                    <td align="middle"
+                                    width="25%" id="tjau1"><span class="corps"><input
+                                    type="text" size="6"
+                                    name="C33" value="0"
+                                    onfocus="this.select()"
+                                    onchange="voir4(this.form)"></span></td>
+                                    <td align="middle"
+                                    width="25%" id="tjau1"><span class="corps">I<sub>ph3</sub>
+                                    =<input type="text" size="6"
+                                    name="I333" value="10"
+                                    onfocus="this.select()"
+                                    onchange="Z33.value=400/this.value;voir4(this.form)"></span></td>
+                                </tr>
+                                <tr>
+                                    <th width="25%">&nbsp;</th>
+                                    <td align="middle"
+                                    width="25%" id="tgri"><span class="corps">I<sub>1
+                                    </sub>=<input type="text"
+                                    size="6" name="IR1"
+                                    value="17.3"
+                                    onchange="voir4(this.form)">
+                                    [A]</span></td>
+                                    <td align="middle"
+                                    width="25%" id="tgri"><span class="corps">I<sub>2</sub>
+                                    =<input type="text" size="6"
+                                    name="IR2" value="17.3"
+                                    onchange="voir4(this.form)">
+                                    [A]</span></td>
+                                    <td align="middle"
+                                    width="25%" id="tgri"><span class="corps">I<sub>3&nbsp;
+                                    </sub>=<input type="text"
+                                    size="6" name="IR3"
+                                    value="17.3"
+                                    onchange="voir4(this.form)">
+                                    [A]</span></td>
+                                </tr>
+</tbody>                            </table>
+                        </form>
+                        <p align="left">rappel : un angle positif
+                        implique une impédance inductive et donc
+                        une angle négatif implique une
+                        impédance capacitive..</p>
+                        <p align="left">testez : une impédance
+                        infinie (par exemple 1000000000) avec
+                        soit</p>
+                        <ul>
+                            <li><p align="left">un angle de 30
+                                degrés</p>
+                            </li>
+                            <li><p align="left">un angle de -30
+                                degrés</p>
+                            </li>
+                            <li><p align="left">un angle de 60 et
+                                l'autre de -60 </p>
+                            </li>
+                            <li><p align="left">un angle de -60
+                                et l'autre de 60</p>
+                            </li>
+                        </ul>
+                        </td>
+                    </tr>
+                </table>
+                </center></div></td>
+            </tr>
+        </table>
+        <div align="center"><center><table border="0"
+        cellspacing="5" width="100%">
+            <tr>
+                <td width="50%"><p class="auto-style1"><a
+                href="../I_index.htm" target="_parent"><img
+                src="../Divers/Fond/dsdem.gif"
+                alt="dsdem.gif (1088 octets)" width="40"
+                height="40"></a></p>
+                </td>
+            </tr>
+        </table>
+        </center></div><p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+        </td>
+    </tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<html>
+
+<head>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<meta NAME="Author" CONTENT="dS_de_M">
+<meta NAME="description"
+CONTENT="&#03;questionaire sur les directives pour les installations de t?l?communication - CH">
+<meta NAME="Keywords" CONTENT="DIT, questionnaire, exercice">
+<title>Question 33</title>
+<meta NAME="GENERATOR" CONTENT="dS_de_M">
+</head>
+<body>
+<IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >
+.
+</IFRAME>
+<IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >
+.
+</IFRAME>
+<script LANGUAGE="JavaScript">
+
+var nombre_faute="0"
+var champ = "Non, c'est pas cela.." + "\r"
+function compare (form1)
+{
+	
+// si la réponse est juste :
+	if (form1.reponse.value=="2.5" || form1.reponse.value=="2,5")
+	{
+		nombre_faute = "0";
+form1.resultat.value = "oui, c'est bien";
+nouvel=window.open("Qdit34.htm","_self","status=yes, toolbar=yes,location=yes, directories=yes, menubar=no, scrollbars=no, resizable=yes, width=40,height=40"); 
+	}
+	else
+// si la réponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "voir partie 7";
+		form1.resultat.value = champ;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ+ "\r" + "introduction souterraine ";
+				form1.resultat.value = champ;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ+ "\r" + "voir les images";
+							form1.resultat.value = champ;
+						}
+						else
+						{		
+			alert("Tu dois tout recommencer, car tu as fait trop de fautes");
+			// window.close();
+	nouvel=window.open("Qdit1.htm","_self","status=yes, toolbar=yes,location=yes, directories=yes, menubar=no, scrollbars=no, resizable=yes, width=40,height=40"); 
+
+						}
+					}						
+				}
+	}
+}
+</script>
+
+
+<h1>Mise ‡ terre</h1>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+      Quelle est la section minimum du conducteur de terre lors d'une introduction souterraine
+      selon l'exploitant de rÈseau Swisscom SA ? </p>
+      <p><input TYPE="text" NAME="reponse" SIZE="10"><font size="-1">mm<sup>2</sup></font></p>
+      <p><input TYPE="button" VALUE="ce doit Ítre juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voil‡ ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="50"></textarea></p>
+    </form>
+    </td>
+    <td><img SRC="Qdit32.gif" WIDTH="300" HEIGHT="300"> </td>
+  </tr>
+</table>
+</body>
+</html>

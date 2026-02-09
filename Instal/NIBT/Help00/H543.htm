@@ -1,0 +1,455 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<title>Vive les NIBT - Help</title>
+<link rel="stylesheet" Type="Text/css" href="../help/Code.css">
+</head>
+
+<body>
+
+<h3>5.4.3&nbsp;&nbsp;&nbsp; Conducteur de protection</h3>
+
+<h4>5.4.3.1&nbsp;&nbsp;&nbsp; Sections minimales</h4>
+
+<p align="left"><a href="../Nibt2000_5.htm#5.4.3.1.2" target="_self">5.4.3.1.2&nbsp;</a>&nbsp;&nbsp;
+Choix du facteur k et méthode de calcul<br>
+<br>
+Au cas où les valeurs des T 21 à 25 ne correspondent pas à la situation, il y a lieu
+d'appliquer la formule suivante:</p>
+
+<p align="center"><span class="bleu"><strong>k = { Qc . (B+20) . In
+. [1+ (Tf-Ti) / (B + Ti)]&nbsp;&nbsp;&nbsp; /<big><big> </big>rho<sub>20</sub>&nbsp;</big>
+}<sup>0,5</sup></strong></font></span></p>
+
+<p align="left">&nbsp;&nbsp;&nbsp; Signification des abréviations:<br>
+<br>
+<em>Q</em><sup>c</sup>&nbsp;&nbsp;&nbsp; Capacité thermique volumique du matériau du
+conducteur en [ J/°C mm<sup>2<strong> </strong></font></sup>]</p>
+
+<p align="left">B&nbsp;&nbsp;&nbsp; Inverse du coefficient de température de la
+résistivité à 0 °C pour le conducteur en °C</p>
+
+<p align="left">rho<sub>20</sub>&nbsp;&nbsp;&nbsp; Résistivité électrique du matériau
+du conducteur à 20 °C en ohm m</p>
+
+<p align="left">Ti&nbsp;&nbsp;&nbsp; Température initiale du conducteur en °C</p>
+
+<p align="left">Tf&nbsp;&nbsp; Température finale du conducteur en °C<br>
+</p>
+
+<p align="left"><a name="T 21">T 21</a>&nbsp; Détermination du facteur k</p>
+<div align="center"><center>
+
+<table border="1" cellpadding="2" width="100%">
+  <tr>
+    <th width="20%" align="center"><em><strong>Matériau</strong></em></th>
+    <th width="20%" align="center"><em><strong>B<sup>1)</font></sup></strong></em><p><em>C
+    °</em></th>
+    <th width="20%" align="center"><em><strong>Qc<sup>2)</font></sup></strong></em><p><em>J
+    / (°C mm<sup>3 )</font></sup></em></th>
+    <th width="20%" align="center"><em><strong>rho 20<sup>1)</font></sup></strong></em><p><em><span class="sym">W</span>&nbsp; m</em></th>
+    <th width="20%" align="center"><em><strong>Qc</strong></em><p><em>S / mm<sup>2</font></sup></em></th>
+  </tr>
+  <tr>
+    <td width="20%" align="center" id="tjau2">Cuivre</td>
+    <td width="20%" align="center" id="tjau2">234,5</td>
+    <td width="20%" align="center" id="tjau2">3,45 . 10<sup>-3</font></sup></td>
+    <td width="20%" align="center" id="tjau2">17,241 . 10<sup>-6</font></sup></td>
+    <td width="20%" align="center" id="tjau2">226</td>
+  </tr>
+  <tr>
+    <td width="20%" align="center" id="tjau1">Aluminium</td>
+    <td width="20%" align="center" id="tjau1">228</td>
+    <td width="20%" align="center" id="tjau1">2,5 . 10<sup>-3</font></sup></td>
+    <td width="20%" align="center" id="tjau1">28,264 . 10<sup>-6</font></sup></td>
+    <td width="20%" align="center" id="tjau1">148</td>
+  </tr>
+  <tr>
+    <td width="20%" align="center" id="tjau2">Plomb</td>
+    <td width="20%" align="center" id="tjau2">230</td>
+    <td width="20%" align="center" id="tjau2">1,45 . 10<sup>-3</font></sup></td>
+    <td width="20%" align="center" id="tjau2">214 . 10<sup>-6</font></sup></td>
+    <td width="20%" align="center" id="tjau2">42</td>
+  </tr>
+  <tr>
+    <td width="20%" align="center" id="tjau1">Acier</td>
+    <td width="20%" align="center" id="tjau1">202</td>
+    <td width="20%" align="center" id="tjau1">3,8 . 10<sup>-3</font></sup></td>
+    <td width="20%" align="center" id="tjau1">138 ´ 10<sup>-6</font></sup></td>
+    <td width="20%" align="center" id="tjau1">78</td>
+  </tr>
+</table>
+</center></div>
+
+<p align="left">Légende</p>
+
+<p align="left">&nbsp; 1)&nbsp;&nbsp;&nbsp; Valeurs extraites des Publications 28
+(édition 1925), 111 (édition 1959) et 287 (édition 1969), tableau III, Document de
+référence CEI 364-5-54, édition 1980.<br>
+&nbsp;&nbsp;&nbsp; 2)&nbsp;&nbsp;&nbsp; Valeurs extraites de ELECTRA, 24. octobre 1972,
+page 63, éditeur: Cigré (Conférence Internationale des Grands Réseaux Electriques à
+haute tension, 112 Boulevard Haussmann, 75008 Paris).<br>
+&nbsp;&nbsp;&nbsp; 3)&nbsp;&nbsp;&nbsp; Qc . (B+20) &nbsp; / <span class="sym">r</span><sub> 20</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [ A S<sup>0,5</sup>
+/ mm]</font><br>
+<br>
+<br>
+Les valeurs k pour les cas d'application les plus courants ressortent des T 22 à 25.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Valeurs du facteur k<br>
+&nbsp;&nbsp;&nbsp; -&nbsp;&nbsp;&nbsp; pour des conducteurs de protection isolés qui ne
+sont pas incorporés aux câbles et canalisations&nbsp;&nbsp;&nbsp; ou<br>
+&nbsp;&nbsp;&nbsp; -&nbsp;&nbsp;&nbsp; pour des conducteurs de protection nus qui peuvent
+entrer en contact avec le revêtement de câbles ou de canalisations.<br>
+<br>
+<a name="T 22">T 22</a></p>
+<div align="center"><center>
+
+<table border="1" cellpadding="2" width="100%">
+  <tr>
+    <th width="25%" rowspan="3">&nbsp;<p><em>Matériau du conducteur</em></th>
+    <th width="75%" colspan="3" align="center"><em><strong>Nature de l'isolant</strong></em></th>
+  </tr>
+  <tr>
+    <th width="25%"><em>Polychlorure de vinyle (PVC)</em></th>
+    <th width="25%"><em>Polyéthylène réticulé (VPE), Ethylène-propylène (EPR)</em></th>
+    <th width="25%"><em>Caoutchouc butyle IIK</em></th>
+  </tr>
+  <tr>
+    <th width="75%" colspan="3"><p align="center"><em>Facteur k</em></th>
+  </tr>
+  <tr>
+    <td width="25%" id="tjau2">Cuivre</td>
+    <td width="25%" id="tjau2">143</td>
+    <td width="25%" id="tjau2">176</td>
+    <td width="25%" id="tjau2">166</td>
+  </tr>
+  <tr>
+    <td width="25%" id="tjau1">Aluminium</td>
+    <td width="25%" id="tjau1">95</td>
+    <td width="25%" id="tjau1">116</td>
+    <td width="25%" id="tjau1">110</td>
+  </tr>
+  <tr>
+    <td width="25%" id="tjau2">Acier</td>
+    <td width="25%" id="tjau2">52</td>
+    <td width="25%" id="tjau2">64</td>
+    <td width="25%" id="tjau2">60</td>
+  </tr>
+  <tr>
+    <td width="25%" bgcolor="#C0C0C0"><em>Température finale</em></td>
+    <td width="25%" bgcolor="#C0C0C0"><em>160 °C</em></td>
+    <td width="25%" bgcolor="#C0C0C0"><em>250 °C</em></td>
+    <td width="25%" bgcolor="#C0C0C0"><em>220 °C</em></td>
+  </tr>
+</table>
+</center></div>
+
+<p align="left"><em>Remarque&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; La température
+initiale du conducteur est supposée être de 30 °C.</em><br>
+</p>
+
+<p align="left">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Valeurs du facteur k<br>
+&nbsp;&nbsp;&nbsp; -&nbsp;&nbsp;&nbsp; pour des conducteurs de protection intégrés à un
+câble ou à une canalisation multiconducteurs<br>
+<br>
+<a name="T 23">T 23</a></p>
+<div align="center"><center>
+
+<table border="1" cellpadding="2" width="100%">
+  <tr>
+    <th width="25%" rowspan="3">&nbsp;<p><em>Matériau du conducteur</em></th>
+    <th width="75%" colspan="3" align="center"><em><strong>Nature de l'isolant</strong></em></th>
+  </tr>
+  <tr>
+    <th width="25%"><em>Polychlorure de vinyle (PVC)</em></th>
+    <th width="25%"><em>Polyéthylène réticulé (VPE), Ethylène-propylène (EPR)</em></th>
+    <th width="25%"><em>Caoutchouc butyle IIK</em></th>
+  </tr>
+  <tr>
+    <th width="75%" colspan="3"><p align="center"><em>Facteur k</em></th>
+  </tr>
+  <tr>
+    <td width="25%" id="tjau2">Cuivre</td>
+    <td width="25%" id="tjau2"><span class="evid"><strong> 115</strong></font></span></td>
+    <td width="25%" id="tjau2">143</td>
+    <td width="25%" id="tjau2">134</td>
+  </tr>
+  <tr>
+    <td width="25%" id="tjau1">Aluminium</td>
+    <td width="25%" id="tjau1">76</td>
+    <td width="25%" id="tjau1">94</td>
+    <td width="25%" id="tjau1">89</td>
+  </tr>
+  <tr>
+    <td width="25%" id="tjau2">Acier</td>
+    <td width="25%" id="tjau2">52</td>
+    <td width="25%" id="tjau2">64</td>
+    <td width="25%" id="tjau2">60</td>
+  </tr>
+  <tr>
+    <td width="25%" bgcolor="#C0C0C0"><em>Ti - Tf</em></td>
+    <td width="25%" bgcolor="#C0C0C0"><em>70 - 160 °C</em></td>
+    <td width="25%" bgcolor="#C0C0C0"><em>90 -250 °C</em></td>
+    <td width="25%" bgcolor="#C0C0C0"><em>85 - 220 °C</em></td>
+  </tr>
+</table>
+</center></div>
+
+<p align="left"><em>Remarque&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; La température
+initiale du conducteur est supposée être de 30 °C.</em><br>
+<br>
+Valeurs du facteur k<br>
+&nbsp;&nbsp; -&nbsp;&nbsp;&nbsp; pour des conducteurs de protection constitués par les
+armures ou gaines de câbles<br>
+<br>
+&nbsp;&nbsp;T 24 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (en préparation)<br>
+<br>
+Valeurs du facteur k<br>
+&nbsp;&nbsp;&nbsp; -&nbsp;&nbsp;&nbsp; pour des conducteurs de protection nus ne risquant
+pas d'endommager les matériaux voisins par les températures indiquées dans le </p>
+
+<p align="left">T25</p>
+<div align="center"><center>
+
+<table border="1" cellpadding="2" width="100%" height="219">
+  <tr>
+    <td width="20%" rowspan="2" bgcolor="#C0C0C0" height="54"><em>Matériau du conducteur</em></td>
+    <td width="80%" colspan="4" align="center" bgcolor="#C0C0C0" height="16"><em><strong>Conditions</strong></em></td>
+  </tr>
+  <tr>
+    <td width="20%" bgcolor="#C0C0C0" height="30"></td>
+    <td width="20%" bgcolor="#C0C0C0" height="30"><em>Visibles et dans des emplacements
+    réservés1)</em></td>
+    <td width="20%" bgcolor="#C0C0C0" height="30"><em>Conditions normales</em></td>
+    <td width="20%" bgcolor="#C0C0C0" height="30"><em>Risques d'incendie</em></td>
+  </tr>
+  <tr>
+    <td width="20%" height="33" rowspan="2">Cuivre</td>
+    <td width="20%" height="14">Tmax</td>
+    <td width="20%" height="14">500 °C</td>
+    <td width="20%" height="14">200 °C</td>
+    <td width="20%" height="14">150 °C</td>
+  </tr>
+  <tr>
+    <td width="20%" height="19">Facteur k</td>
+    <td width="20%" height="19">228</td>
+    <td width="20%" height="19">159</td>
+    <td width="20%" height="19">138</td>
+  </tr>
+  <tr>
+    <td width="20%" height="38" rowspan="2" id="tjau1">Aluminium</td>
+    <td width="20%" height="19" id="tjau1">Tmax</td>
+    <td width="20%" height="19" id="tjau1">300 °C</td>
+    <td width="20%" height="19" id="tjau1">200 °C</td>
+    <td width="20%" height="19" id="tjau1">150 °C</td>
+  </tr>
+  <tr>
+    <td width="20%" height="19" id="tjau1">Facteur k</td>
+    <td width="20%" height="19" id="tjau1">125</td>
+    <td width="20%" height="19" id="tjau1">105</td>
+    <td width="20%" height="19" id="tjau1">91</td>
+  </tr>
+  <tr>
+    <td width="20%" height="38" rowspan="2">Acier</td>
+    <td width="20%" height="19">Tmax</td>
+    <td width="20%" height="19">500 °C</td>
+    <td width="20%" height="19">200 °C</td>
+    <td width="20%" height="19">150 °C</td>
+  </tr>
+  <tr>
+    <td width="20%" height="19">Facteur k</td>
+    <td width="20%" height="19">82</td>
+    <td width="20%" height="19">58</td>
+    <td width="20%" height="19">50</td>
+  </tr>
+</table>
+</center></div>
+
+<p align="left"><em>&nbsp;Remarque&nbsp;&nbsp;&nbsp; -&nbsp;&nbsp;&nbsp; La température
+initiale du conducteur est supposée être de 30 °C.</em><br>
+&nbsp; 1)&nbsp;&nbsp;&nbsp; Les valeurs de température indiquées supposent qu'elles ne
+compromettent pas les qualités de ses connexions.<br>
+&nbsp; <a href="../Nibt2000_5.htm#5.4.3.1.2" target="_self">retour</a></p>
+
+<p align="left" id="CH"><br>
+<a name="5.4.3.1.5" href="../Nibt2000_5.htm#5.4.3.1.5" target="_self">5.4.3.1.5</a>&nbsp;&nbsp;&nbsp; Lorsqu'un conducteur de protection commun est
+posé séparément pour plusieurs canalisations, il doit être dimensionné selon les
+figures 1 à 4 ci-après:<br>
+<br>
+figure 1</font></p>
+
+<p align="left" id="CH"><img src="../image/IcondE1.gif" alt="IcondE1.gif (2664 octets)" WIDTH="395" HEIGHT="133"><br>
+<br>
+figure 2<br>
+<img src="../image/Iconde2.gif" alt="Iconde2.gif (2655 octets)" WIDTH="395" HEIGHT="133"><br>
+<br>
+figure 3<br>
+<img src="../image/IcondE3.gif" alt="IcondE3.gif (2745 octets)" WIDTH="395" HEIGHT="133"><br>
+<br>
+figure 4<br>
+<img src="../image/Iconde4.gif" alt="Iconde4.gif (2723 octets)" WIDTH="395" HEIGHT="133"><br>
+Légende<br>
+&nbsp;&nbsp;&nbsp; 1)&nbsp;&nbsp;&nbsp; section correspondant à la moitier de 70 mm<sup>2</sup><br>
+&nbsp;&nbsp;&nbsp; 2)&nbsp;&nbsp;&nbsp; section correspondant àla moitier de 50 mm<sup>2</sup>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="../Nibt2000_5.htm#5.4.3.1.5" target="_self">retour</a><br>
+</font></p>
+
+<h4 align="left" id="CH"><a name="5.4.3.2.2">5.4.3.2</a>&nbsp;&nbsp;&nbsp; Types de
+conducteurs de protection</h4>
+
+<p align="left" id="CH"><a href="../Nibt2000_5.htm#5.4.3.2.2" target="_self">5.4.3.2.2</a>&nbsp;&nbsp;&nbsp; Les exigences permettant d'utiliser comme
+conducteur de protection des parties de construction ou des enveloppes métalliques sont
+satisfaites si les conditions suivantes sont remplies.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Pour dériver des conducteurs de protection
+depuis des ensembles d'appareillage ou des objets, il faut prévoir des points de
+connexion appropriés pour le raccordement des conducteurs de protection séparés (fig.
+&nbsp; pos. 3).<br>
+5.4.3.2.2.1.&nbsp;&nbsp;&nbsp; Liaisons entre matériels électriques et parties de
+construction fixés rigidement ensemble.<br>
+&nbsp;&nbsp;&nbsp; Les parties de construction ou les enveloppes métalliques peuvent
+être utilisées comme conducteur de protection à condition qu'elles présentent une
+liaison galvanique et mécanique durable et suffisante. Pour cela, les liaisons doivent
+être soudées, rivées, vissées ou similaires de façon à exclure tout desserrage
+intempestif (par exemple: rondelles à ressort, rondelles dentelées ou analogues, fig.
+pos. 7).<br>
+&nbsp;&nbsp;&nbsp; La qualité d'une liaison galvanique peut être vérifiée à l'aide
+d'une source de tension &lt; 4,5 V (par exemple un ronfleur à pile ou une lampe de
+poche).<br>
+&nbsp;&nbsp;&nbsp; Il n'est pas nécessaire de relier à un conducteur de protection ad
+hoc les matériels fixés à des parties de construction ou enveloppes métalliques
+lorsqu'il n'est pas possible de les enlever sans déconnexion préalable de la ligne
+d'alimentation (fig. pos. 8).<br>
+&nbsp;&nbsp;&nbsp; Par contre, un conducteur de protection est nécessaire si les
+matériels peuvent être enlevés des parties de construction ou enveloppes métalliques
+sans déconnexion préalable de la ligne d'alimentation (vannes, thermostats, pressostats,
+fig.pos. 9).<br>
+<br>
+Disposition des conducteurs de protection dans un ensemble d'appareillage<br>
+<img src="../image/Iesemb.gif" alt="Iesemb.gif (9072 octets)" WIDTH="485" HEIGHT="512"><br>
+Légende<br>
+<br>
+&nbsp;&nbsp;&nbsp; 1&nbsp;&nbsp;&nbsp; Arrivée du conducteur de protection<br>
+&nbsp;&nbsp;&nbsp; 2&nbsp;&nbsp;&nbsp; Conducteur de protection de la vanne magnétique<br>
+&nbsp;&nbsp;&nbsp; 3&nbsp;&nbsp;&nbsp; Point de connexion pour conducteur de protection
+séparé<br>
+&nbsp;&nbsp;&nbsp; 4&nbsp;&nbsp;&nbsp; Barre PE<br>
+&nbsp;&nbsp;&nbsp; 5&nbsp;&nbsp;&nbsp; Armoire métallique<br>
+&nbsp;&nbsp;&nbsp; 6&nbsp;&nbsp;&nbsp; Supports d'appareils<br>
+&nbsp;&nbsp;&nbsp; 7&nbsp;&nbsp;&nbsp; Points de fixation<br>
+&nbsp;&nbsp;&nbsp; 8&nbsp;&nbsp;&nbsp; Matériel démontable après déconnexion de
+l'alimentation<br>
+&nbsp;&nbsp;&nbsp; 9&nbsp;&nbsp;&nbsp; Matériel démontable sans déconnexion de
+l'alimentation<br>
+</font></p>
+
+<p align="left" id="CH">Raccordement du conducteur de protection à
+une platine supportant des appareils<br>
+&nbsp;&nbsp;&nbsp; Un conducteur de protection est nécessaire parce que la platine
+supporte des matériels accessibles sans déconnexion de l'alimentation.<br>
+<br>
+<a name="5.4.3.2.2.2">5.4.3.2.2.2</a>.&nbsp;&nbsp;&nbsp; Liaisons entre matériels
+électriques mobiles et parties de construction.<br>
+&nbsp;&nbsp;&nbsp; Un conducteur de protection séparé doit relier au bâti de l'objet
+chaque partie de construction mobile comportant des matériels électriques applicable
+pour autant que la tension nominale dépasse 50 V.<br>
+<br>
+Raccordement du conducteur de protection à une machine<br>
+&nbsp;&nbsp;&nbsp; Un conducteur de protection est nécessaire pour<br>
+&nbsp;&nbsp;&nbsp; 1&nbsp;&nbsp;&nbsp; Commutateur à pied<br>
+&nbsp;&nbsp;&nbsp; 2&nbsp;&nbsp;&nbsp; Moteur<br>
+&nbsp;&nbsp;&nbsp; 3.&nbsp;&nbsp;&nbsp; Liaisons soumises à des influences chimiques et
+électrochimiques.<br>
+&nbsp;&nbsp;&nbsp; Lorsque des parties de construction servant de conducteur de protection
+sont soumises à des influences chimiques ou électrochimiques, leur continuité
+électrique doit être assurée durablement par des mesures appropriées.<br>
+&nbsp;&nbsp;&nbsp; Si cela ne peut pas être assuré, il y a lieu d'utiliser des
+conducteurs de protection séparés.</font></p>
+
+<p align="left" id="CH"><a href="../Nibt2000_5.htm#5.4.3.2.2" target="_self">retour</a></p>
+
+<p align="left" id="CH"><br>
+<br>
+</font><a name="5.4.3.2.5" href="../Nibt2000_5.htm#5.4.3.2.4" target="_self">5.4.3.2.5&nbsp;</a>&nbsp;&nbsp; Il s'agit ici des engins de levage et de
+transport installés sur des chantiers à titre temporaire et que l'on démonte ensuite.
+Lorsque ces engins sont fixés aux rails, ils ne sont pas «mobiles» au sens donné ici
+à ce mot.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Du fait des démontages et remontages
+successifs, ainsi que de la dureté des conditions dans lesquelles sont utilisées les
+grues de chantier, leur équipement et leur câblage électriques sont particulièrement
+exposés aux dégradations mécaniques. C'est la raison pour laquelle on doit installer,
+en plus du conducteur de protection faisant partie de la ligne d'alimentation de la grue,
+un second conducteur de protection, raccordé à la voie de roulement, afin de doubler
+ainsi la sécurité.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ce second conducteur de protection doit être
+raccordé aux conducteurs PEN ou PE de l'installation fixe, à l'amont de l'interrupteur
+général, c'est-à-dire avant la canalisation mobile de l'engin.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Les rails constituant la voie de roulement
+doivent être raccordés tous les deux à ce conducteur de protection spécial (fig. 1 et
+2)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; En raison du risque d'endommagement mécanique,
+ce conducteur de protection doit avoir une section d'au moins 50 mm<span class="exp">2</span> Cu.<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; On veillera à ce que l'éclissage des rails
+soit tel qu'ils présentent entre eux une bonne liaison électrique.<br>
+</font></p>
+
+<p align="left" id="CH">figure.1 Raccordement à un réseau avec
+mise au neutre (TN)<br>
+<img src="../image/Ipen1.gif" alt="Ipen1.gif (6772 octets)" WIDTH="485" HEIGHT="376"><br>
+<br>
+&nbsp;&nbsp;&nbsp; Légende<br>
+&nbsp;&nbsp;&nbsp; 1&nbsp;&nbsp;&nbsp; Interrupteur général<br>
+&nbsp;&nbsp;&nbsp; 2&nbsp;&nbsp;&nbsp; Dispositif à courant différentiel-résiduel (en
+supplément éventuel)<br>
+&nbsp;&nbsp;&nbsp; 3&nbsp;&nbsp;&nbsp; Coupe-circuit à fusibles<br>
+&nbsp;&nbsp;&nbsp; 4&nbsp;&nbsp;&nbsp; Conducteur de protection spécial<br>
+&nbsp;&nbsp;&nbsp; 5&nbsp;&nbsp;&nbsp; Câble d'alimentation mobile<br>
+&nbsp;&nbsp;&nbsp; 6&nbsp;&nbsp;&nbsp; Borne (ou barre) de protection sur la grue<br>
+<br>
+figure 2 Raccordement à un réseau avec mise à la terre directe (TT)<br>
+<img src="../image/ITT.gif" alt="ITT.gif (6078 octets)" WIDTH="485" HEIGHT="376"><br>
+Le raccordement à un réseau avec mise à la terre directe peut être réalisé selon
+l'une des variantes a-d.<br>
+<br>
+Légende<br>
+&nbsp;&nbsp;&nbsp; 1&nbsp;&nbsp;&nbsp; Interrupteur général<br>
+&nbsp;&nbsp;&nbsp; 2&nbsp;&nbsp;&nbsp; Dispositif à courant différentiel-résiduel (en
+supplément éventuel)<br>
+&nbsp;&nbsp;&nbsp; 3&nbsp;&nbsp;&nbsp; Coupe-circuit à fusibles<br>
+&nbsp;&nbsp;&nbsp; 4&nbsp;&nbsp;&nbsp; Conducteur de protection spécial<br>
+&nbsp;&nbsp;&nbsp; 5&nbsp;&nbsp;&nbsp; Câble d'alimentation mobile<br>
+&nbsp;&nbsp;&nbsp; 6&nbsp;&nbsp;&nbsp; Borne (ou barre) de protection sur la grue<br>
+&nbsp;&nbsp;&nbsp; 7&nbsp;&nbsp;&nbsp; Prise de terre<br>
+</font><br>
+</p>
+
+<h4 align="left" id="CH"><a name="5.4.3.4.3">5.4.3.4</a>&nbsp;&nbsp;&nbsp; Disposition du
+conducteur de protection</h4>
+
+<p align="left" id="CH"><a href="../Nibt2000_5.htm#5.4.3.4" target="_self">5.4.3.4.3</a>&nbsp;&nbsp;&nbsp; Les conducteurs de protection nus (PE) qui
+présentent, par rapport aux conducteurs polaires, une conductance plus faible, peuvent
+être parcourus par un courant de court-circuit pouvant provoquer une augmentation de la
+température du conducteur de protection. Quand bien même la durée du court-circuit est
+limitée ( 5 sec), le conducteur de protection peut atteindre une température suffisante
+pour enflammer une matière combustible. C'est pour cette raison qu'il est exigé que les
+conducteurs de protection nus (PE) soient tenus à distance des matières combustibles.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Dans les cas où des parties métalliques sont
+admises comme conducteur de protection et que leur conductance est nettement plus élevée
+que celle de chaque conducteur polaire, il ne se produit pas d'échauffement dans les
+parties métalliques en cas de court-circuit. De ce fait, il n'y a pas de danger pour les
+matières combustibles. De telles parties métalliques peuvent, dans ce cas, être en
+contact avec des matières combustibles.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Dans les systèmes de rails de distribution,
+les boîtiers métalliques peuvent servir de conducteur de protection pour autant que leur
+conductibilité soit garantie durablement et que leur conductance corresponde au moins à
+celle de la ligne d'alimentation. Lorsque le boîtier sert de conducteur de protection et
+que sa conductance n'atteint pas au moins le quadruple de celle de la ligne
+d'alimentation, celui-ci ne devra pas être monté sur une matière combustible. (ASE
+1079)</font></p>
+</body>
+</html>

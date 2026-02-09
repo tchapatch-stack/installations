@@ -1,0 +1,318 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur le monophasé</title>
+<meta NAME="description" CONTENT=" tout savoir sur le monophasé   ">
+<meta NAME="Keywords" CONTENT="MAGNETISME, triphasé, étoile, triangle, puissance, energie,
+ champ tournant">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20060711">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<script language="JavaScript">
+function changeU(form)
+{
+	var U =document.rlc.U.value;
+	var I = U / document.rlc.Zs.value;
+	document.rlc.Iz.value = I;
+	document.rlc.Ur.value = document.rlc.R.value * I;
+	document.rlc.Uxl.value = document.rlc.Xl.value * I;
+	document.rlc.Uz.value = U;
+}
+function changeL(form)
+{
+	var rad=2*Math.PI*document.rlc.f.value;
+	document.rlc.Xl.value=document.rlc.L.value*rad;
+	phi =Math.atan(document.rlc.Xl.value / document.rlc.R.value) 
+	document.rlc.phis.value=Math.cos(phi);
+	var Z =document.rlc.R.value/Math.cos(phi);
+	document.rlc.Zs.value=Z;
+	var U =document.rlc.U.value;
+	var I = U / document.rlc.Zs.value;
+	document.rlc.Iz.value = I;
+	document.rlc.Ur.value = document.rlc.R.value * I;
+	document.rlc.Uxl.value = document.rlc.Xl.value * I;
+	document.rlc.Uz.value = U;
+}
+function changeR(form)
+{
+	phi =Math.atan(document.rlc.Xl.value / document.rlc.R.value);
+	document.rlc.phis.value=Math.cos(phi);
+	var Z =document.rlc.R.value/Math.cos(phi);
+	document.rlc.Zs.value=Z;
+	var U =document.rlc.U.value;
+	var I = U / document.rlc.Zs.value;
+	document.rlc.Iz.value = I;
+	document.rlc.Ur.value = document.rlc.R.value * I;
+	document.rlc.Uxl.value = document.rlc.Xl.value * I;
+	document.rlc.Uz.value = U;
+}
+
+function changePHI(form)
+{
+if (document.rlc.phis.value>1)
+{alert("aie ! Dans les lois traditionnelles de la trigonometrie, la valeur du cosinus ne peut pas atteindre une telle valeur !!?!");
+document.rlc.phis.value= Math.cos(Math.atan(document.rlc.Xl.value / document.rlc.R.value));}
+else
+	{
+if (document.rlc.phis.value<0)
+{alert("aie ! On admet habituellement qu'il n'est pas possible d'avoir un dephasage courant-tension compris entre 90 et 270 degres et je partage cet avis et donc te prie de bien vouloir changer cette valeur");
+document.rlc.phis.value= Math.cos(Math.atan(document.rlc.Xl.value / document.rlc.R.value));
+	}
+}
+}
+function changeXL(form)
+{
+	var rad=2*Math.PI*document.rlc.f.value;
+	document.rlc.L.value=document.rlc.Xl.value / rad;
+	phi =Math.atan(document.rlc.Xl.value / document.rlc.R.value) 
+	document.rlc.phis.value=Math.cos(phi);
+	var Z =document.rlc.R.value/Math.cos(phi);
+	document.rlc.Zs.value=Z;
+	var U =document.rlc.U.value;
+	var I = U / document.rlc.Zs.value;
+	document.rlc.Iz.value = I;
+	document.rlc.Ur.value = document.rlc.R.value * I;
+	document.rlc.Uxl.value = document.rlc.Xl.value * I;
+	document.rlc.Uz.value = U;
+}
+function changeIZ(form)
+{
+retourcos=prompt("quelle autre valeur gardes-tu (une seule lettre) : R, L, ou le cos phi(P)?","R");
+if ((retourcos == "R")||(retourcos=="r"))
+	{
+	if (document.rlc.Iz.value>document.rlc.Uz.value/document.rlc.R.value)
+		{alert("aie ! le courant total est trop grand !!");
+	document.rlc.Iz.value = document.rlc.Uz.value/document.rlc.Zs.value;}
+else
+{
+ document.rlc.Zs.value = document.rlc.Uz.value / document.rlc.Iz.value
+	var phi =Math.acos(document.rlc.R.value / document.rlc.Zs.value);
+	document.rlc.phis.value=Math.cos(phi);
+  document.rlc.Xl.value =Math.sin(phi)*document.rlc.Zs.value;
+document.rlc.Uxl.value=Math.sin(phi)*document.rlc.Uz.value;
+  document.rlc.Ur.value =Math.cos(phi)*document.rlc.Uz.value;
+ var rad=2*Math.PI*document.rlc.f.value;
+	document.rlc.L.value=document.rlc.Xl.value / rad;
+}
+}
+if ((retourcos == "L")||(retourcos=="l"))
+{
+	if (document.rlc.Iz.value>document.rlc.Uz.value/document.rlc.Xl.value)
+	{alert("aie ! le courant total est trop grand !!");
+	document.rlc.Iz.value = document.rlc.Uz.value / document.rlc.Zs.value;}
+else
+{
+  document.rlc.Zs.value = document.rlc.Uz.value / document.rlc.Iz.value;
+	var phi =Math.asin(document.rlc.Xl.value / document.rlc.Zs.value);
+	document.rlc.phis.value=Math.cos(phi);
+  document.rlc.R.value =Math.cos(phi)*document.rlc.Zs.value;
+ document.rlc.Uxl.value=Math.sin(phi)*document.rlc.Uz.value;
+  document.rlc.Ur.value =Math.cos(phi)*document.rlc.Uz.value;
+}
+}
+if ((retourcos =="P")||(retourcos=="p"))
+{
+	var phi =Math.acos(document.rlc.phis.value);
+  document.rlc.Zs.value = document.rlc.Uz.value / document.rlc.Iz.value;
+	document.rlc.Xl.value=Math.sin(phi)*document.rlc.Zs.value;
+ var rad=2*Math.PI*document.rlc.f.value;
+	document.rlc.L.value=document.rlc.Xl.value / rad;
+  document.rlc.R.value =Math.cos(phi)*document.rlc.Zs.value;
+ document.rlc.Uxl.value=Math.sin(phi)*document.rlc.Uz.value;
+  document.rlc.Ur.value =Math.cos(phi)*document.rlc.Uz.value;
+}
+if (retourcos == "nul")
+{
+  document.rlc.Iz.value = document.rlc.Uz.value / document.rlc.Zs.value;
+}
+}
+</script>
+</head>
+
+<body><IFRAME src="titre_electro.htm"," name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../Divers/tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">monophasé </td>
+          </tr>
+          <tr>
+            <td class="tbl2">&nbsp;<font color="#0000ff"><p>calcul :<ul>
+              <li><a href="RL-s.htm" target="_parent"><img height="14" src="../Divers/Fond/rlsbt.gif" width="33"> </a></li>
+              <li><a href="RC-s.htm" target="_parent"><img height="16" src="../Divers/Fond/rcsbt.gif" width="35"> </a></li>
+              <li><a href="RL-p.htm" target="_parent"><img height="28" src="../Divers/Fond/rlpbt.gif" width="33"></a><a href="RC-s.htm" target="_parent"> </a></li>
+              <li><a href="RC-p.htm" target="_parent"><img height="28" src="../Divers/Fond/rcpbt.gif" width="33"></a><a href="RL-p.htm" target="_parent"> </a></li>
+              <li><a href="RLC-s.htm" target="_parent"><img height="14" src="../Divers/Fond/rlcsbt.gif" width="33"></a><a href="RC-p.htm" target="_parent"> </a></li>
+              <li><a href="RLC-p.htm" target="_parent"><img height="28" src="../Divers/Fond/rlcpbt.gif" width="33"></a><a href="RLC-s.htm" target="_parent"> </a></li>
+            </ul>
+            <ul>
+              <li>couplage <a href="Pont.htm#titre" target="_parent">en pont</a></li>
+              <li>circuit <a href="Ett.htm#RL" target="_parent">RL</a> &nbsp;/ <a href="Ett.htm#RC" target="_parent">RC</a> &nbsp; .....</li>
+              <li><a href="RLCfra.htm" target="_parent">Calcul de circuits RL, RC, RLC</a> </li>
+              <li>&nbsp;</li>
+            </ul>
+            <hr width="80%" color="#0000FF">
+            <p>résolutions :</p>
+            <p><a href="Ett.htm#OHM" target="_parent">&nbsp;<ul>
+              <li>Loi d'Ohm</li>
+              </a>
+            </ul>
+            <ul>
+              <li><a href="Eln.htm#NORTO" target="_parent">Norton</a> &nbsp;&nbsp;&nbsp; - <a href="Pont.htm#pontnorton" target="_parent">calcul d'un couplage</a> en pont</li>
+            </ul>
+            <ul>
+              <li><a href="Eln.htm#SUPER" target="_parent">Superposition</a></li>
+            </ul>
+            <hr width="80%" color="#0000FF">
+            <ul>
+              <li><a href="../Divers/Formu.htm" target="_parent">Formules</a><br>
+                <br>
+                </font></li>
+            </ul>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">thèmes associés</td>
+          </tr>
+          <tr>
+            <td class="tbl2" width="10%"><p class="corps"><a href="Uift.htm" target="_parent">représentation
+            vectorielle et temporelle</a> de <em>U</em> et <em>I</em> en monophasés</p>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <ul>
+              <li><a href="corpus_electro.htm#bases" target="_parent">bases</a> </li>
+              <li><a href="corpus_electro.htm#composants" target="_parent">composants</a> </li>
+              <li><a href="corpus_electro.htm#théorie" target="_parent">théorie</a> </li>
+              <li><a href="corpus_electro.htm#résolution" target="_parent">résolution</a> </li>
+            </ul>
+            <p>&nbsp;</p>
+            <p><a href="#siggeny" target="_parent">électronique</a> (pages de Y. S. - également sur
+            le <a href="../cours/boutique.htm" target="_parent">CD</a>)</p>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p>&nbsp;<ul>
+              <li><a href="../Divers/Questions/Crrs.htm" target="_parent">Exercices</a> &nbsp;</li>
+            </ul>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">liens sur le web</td>
+          </tr>
+          <tr>
+            <td class="tbl2" onmouseover="this.className = 'tbl2';" onmouseout="this.className = 'tbl2';" width="10%"><a href="http://subaru2.univ-lemans.fr/enseignements/physique/02/electri/menuelec.html" target="_blank">&nbsp;<ul>
+              <li>physique électrique</a> <a href="http://subaru2.univ-lemans.fr/enseignements/physique/02/electri/menuelec.html" target="_blank"></li>
+            </ul>
+            <p></a></p>
+            <p>&nbsp;<ul>
+              <li>l'<a onmouseover="window.status = 'vous quitterez les supers rubriques de dS_de_M'" href="http://etronics.free.fr/dossiers/index.htm" target="_blank">électronique vu par un
+                autre</a>(numérique / analogique) </li>
+            </ul>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </div><hr width="50%" color="#0000FF" size="1">
+    </div><!--webbot bot="HTMLMarkup" TAG="XBOT1" endspan-- StartSpan -->
+<IFRAME src="../Divers/menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1800" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot BOT="HTMLMarkup" endspan -->
+<p>&nbsp;. </p>
+    <hr width="50%" color="#0000FF" size="1">
+    <p align="center"><a target="_parent" href="Corpus_electro.htm"><img src="titre.gif" width="40" height="40" alt="titre.gif (1044 octets)"></a></td>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><img src="../Divers/Fond/rlsbt.gif" width="33" height="14" alt="rlsbt.gif (71 octets)"> &nbsp;
+            Circuit RL série&nbsp; <img src="../Divers/Fond/rlsbt.gif" width="33" height="14" alt="rlsbt.gif (71 octets)"></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+      <tr>
+        <td width="100%" class="tbl2">&nbsp;<table>
+          <tr>
+            <td><p align="center">&nbsp;</p>
+            <p align="center">note : modifier en premier la fréquence ou rajouter un 0 (ou .0) soit
+            à la valeur de L soit à la valeur de X<sub>l</sub> pour confirmer celui qui ne doit pas
+            changer. </p>
+            <form name="rlc">
+              <p><strong><em>f</em> = <input onfocus="this.select()" maxLength="7" size="7" value="50" name="f">&nbsp; Hz <em>; U</em> =<input onfocus="this.select()" maxLength="7" onchange="changeU(this.form)" size="7" value="230" name="U"> V ;<em> L</em> =<input onfocus="this.select()" maxLength="7" onchange="changeL(this.form)" size="7" value="0" name="L"> H ;<em> R</em> =<input onfocus="this.select()" maxLength="7" onchange="changeR(this.form)" size="7" value="100" name="R">ohms <em>;
+              X</em><sub>l</sub> =<input onfocus="this.select()" maxLength="7" onchange="changeXL(this.form)" size="7" value="0" name="Xl">ohms
+              ;&nbsp; </strong><a href="son_electro2.htm" target="titrepage"><img alt="sons.gif (1069 octets)" src="../Divers/Fond/sons.gif" width="40" height="40"></a></p>
+              <div align="center"><center><p><font color="#000040"><strong><input onfocus="this.select()" type="reset" maxLength="7" size="7" value="valeurs initiales" name="Reset"></strong></font></p>
+              </center></div><div align="center"><center><p><font color="#000040"><strong><em>I</em><sub>z</sub><em>=I</em><sub>r</sub>
+              =<em>I</em><sub>Xl</sub>=<input onfocus="this.select()" maxLength="7" onchange="changeIZ(this.form)" size="7" value="2.3" name="Iz">A; <em>U</em><sub>z</sub> =<input onfocus="this.select()" maxLength="7" onchange="changeU(this.form)" size="7" value="230" name="Uz"> V ;<em> U</em><sub>r</sub> =<input onfocus="this.select()" maxLength="7" size="7" value="230" name="Ur"> V ;<em> U</em><sub>xl</sub> =<input onfocus="this.select()" maxLength="7" size="7" value="0" name="Uxl"> V ;<em> Z</em> =<input onfocus="this.select()" maxLength="7" size="7" value="100" name="Zs">ohms ; cos <font face="Symbol">f</font> =<input onfocus="this.select()" maxLength="7" onchange="changePHI(this.form)" size="7" value="1" name="phis"> </strong></font></p>
+              </center></div>
+            </form>
+            </td>
+          </tr>
+          <tr>
+            <td><p align="center">
+            <applet height="440" width="500" code="affiche.class">
+              <param name="_cx" value="13229">
+              <param name="_cy" value="11642">Il te manque JAVA pour tout voir
+            </applet>
+            </td>
+          </tr>
+</tbody>
+        </table>
+        </td>
+      </tr>
+    </table>
+    </center></div></div></td>
+  </tr>
+</table>
+<div align="center">
+
+<p align="center">&nbsp;</p>
+<div align="center"><center>
+
+<table border="0" cellspacing="5" width="100%">
+  <tr>
+    <td width="50%"><a href="Corpus_electro.htm" target="_parent"><img src="../Divers/Fond/titre.gif" width="40" height="40" alt="titre.gif (1044 octets)"></a></td>
+      <td width="50%"><p align="right"><a href="../index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" width="40" height="40" alt="dsdem.gif (1088 octets)"></a></td>
+  </tr>
+</table>
+</center></div>
+
+<p align="center">&nbsp;</p>
+
+<p align="center">&nbsp;</p>
+
+<p align="center">&nbsp;</p>
+</div>
+</body>
+
+
+</html>

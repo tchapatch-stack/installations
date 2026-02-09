@@ -1,0 +1,92 @@
+<html>
+
+<head>
+<title>Question 9</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"montres-moi c'que tu sais.."+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute >= 10)
+	{window.open ("Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if (form1.reponse.selectedIndex==4)
+	{
+		form1.nfautes.value = "";
+	window.open ("Qnibt10.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "je ne sais pas non plus...";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "voir partie technique";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "voir valeurs normalisées";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "voir art. F 2.2.2 p.33";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h2>Domaine d'application, buts et prinicpes</h2>
+<font COLOR="white">
+
+<table>
+  <tr>
+    <td><img src="sources.jpg" alt="sources.jpg (39802 octets)" WIDTH="397" HEIGHT="554"> </td>
+    <td><form NAME="form1">
+      <p><br>
+      Laquelle de ces tensions AC ou DC <br>
+      n'est pas normalisées ?<br>
+      <select NAME="reponse" SIZE="1">
+        <option>boff ?!</option>
+        <option> 12 [V] alternatif</option>
+        <option> 220 [V] continu</option>
+        <option> 230 [V]AC</option>
+        <option> 400 [V] DC </option>
+      </select></p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que MOI, j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute à cette question : <textarea NAME="nfautes" ROWS="1" COLS="3"></textarea>
+      </p>
+    </form>
+    </td>
+  </tr>
+</table>
+</font>
+</body>
+</html>

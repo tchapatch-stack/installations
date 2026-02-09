@@ -1,0 +1,427 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title>tout savoir en installation électrique</title>
+<meta NAME="description" CONTENT="mini traité d'électricité">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20060715">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<script language="JavaScript">
+function voirRE (form) {
+	RomEn.BLU.value = 12*32.28 + RomEn.HP.value*0.2130 + RomEn.HC.value*0.1184
+	RomEn.BD.value = 12*10.76 + RomEn.HP.value*0.2593 + RomEn.HC.value*0.1388;
+	RomEn.BS.value = 12*7.10 +RomEn.HP.value * 0.2313 + RomEn.HC.value * 0.2313;
+	RomEn.CHA.value = 12*16.14 +RomEn.HP.value * 0.2130 + RomEn.HC.value * 0.1184;
+}
+function voir(form) {
+if (conso.Pui.value > 0 && conso.Pui.value <=3) {
+	conso.Pui.value = 3;
+	conso.OB.value = 23.86 + conso.jour.value * 0.129 + conso.nuit.value * 0.129;
+	conso.ODT.value = "----";
+	conso.OBT.value = "----";
+}
+if (conso.Pui.value > 3 && conso.Pui.value <=6) {
+	conso.Pui.value = 6;
+	conso.OB.value = 60.78 + conso.jour.value * 0.1057 + conso.nuit.value * 0.1057;
+	conso.OBT.value = "----";
+	conso.ODT.value = 105.28 + conso.jour.value * 0.1057 + conso.nuit.value * 0.0644;
+	if (conso.nuit.value < 1080)
+		conso.ODT.value = 105.28 + conso.jour.value * 0.1057 + 1080 * 0.0644;
+	
+}
+if (conso.Pui.value > 6 && conso.Pui.value <=9) {
+	conso.Pui.value = 9;
+	conso.OB.value = 119.88 + conso.jour.value * 0.1057 + conso.nuit.value * 0.1057;
+	conso.OBT.value = 162.42 + (conso.jour.value * 0.0553 + conso.nuit.value * 0.0446)*300/365 +(conso.jour.value * 0.1075 + conso.nuit.value * 0.0907)*43/365 +(conso.jour.value * 0.4702 + conso.nuit.value * 0.1682)*22/3665 ;
+	conso.ODT.value = 189.09 + conso.jour.value * 0.1057 + conso.nuit.value * 0.0644;	
+	if (conso.nuit.value < 1680)
+		conso.ODT.value = 189.09 + conso.jour.value * 0.1057 + 1680 * 0.0644;
+	
+
+}
+if (conso.Pui.value > 9 && conso.Pui.value <=12) {
+	conso.Pui.value = 12;
+	conso.OB.value = 172.1 + conso.jour.value * 0.1057 + conso.nuit.value * 0.1057;
+	conso.OBT.value = 222.36 + (conso.jour.value * 0.0553 + conso.nuit.value * 0.0446)*300/365 +(conso.jour.value * 0.1075 + conso.nuit.value * 0.0907)*43/365 +(conso.jour.value * 0.4702 + conso.nuit.value * 0.1682)*22/3665 ;	
+	conso.ODT.value = 272.89 + conso.jour.value * 0.1057 + conso.nuit.value * 0.0644;
+	if (conso.nuit.value < 2440)
+			conso.ODT.value = 272.89 + conso.jour.value * 0.1057 + 2440 * 0.0644;
+
+}
+if (conso.Pui.value > 12 && conso.Pui.value <=15) {
+	conso.Pui.value = 15;
+	conso.OB.value = 224.32 + conso.jour.value * 0.1057 + conso.nuit.value * 0.1057;
+	conso.OBT.value = 222.36 + (conso.jour.value * 0.0553 + conso.nuit.value * 0.0446)*300/365 +(conso.jour.value * 0.1075 + conso.nuit.value * 0.0907)*43/365 +(conso.jour.value * 0.4702 + conso.nuit.value * 0.1682)*22/3665 ;	
+	conso.ODT.value = 356.7 + conso.jour.value * 0.1057 + conso.nuit.value * 0.0644;
+	if (conso.nuit.value < 3200)
+		conso.ODT.value = 356.7 + conso.jour.value * 0.1057 + 3200 * 0.0644;
+
+}
+if (conso.Pui.value > 15 && conso.Pui.value <=18) {
+	conso.Pui.value = 18;
+	conso.OB.value = 276.54 + conso.jour.value * 0.1057 + conso.nuit.value * 0.1057;
+	conso.OBT.value = 222.36 + (conso.jour.value * 0.0553 + conso.nuit.value * 0.0446)*300/365 +(conso.jour.value * 0.1075 + conso.nuit.value * 0.0907)*43/365 +(conso.jour.value * 0.4702 + conso.nuit.value * 0.1682)*22/3665 ;		
+	conso.ODT.value = 440.51 + conso.jour.value * 0.1057 + conso.nuit.value * 0.0644;
+	if (conso.nuit.value < 3970)
+			conso.ODT.value = 440.51 + conso.jour.value * 0.1057 + 3970 * 0.0644;
+}
+if (conso.Pui.value > 18 && conso.Pui.value <=24) {
+	conso.Pui.value = 24;
+	conso.OB.value = 461.84 + conso.jour.value * 0.1057 + conso.nuit.value * 0.1057;
+	conso.OBT.value = 409.06 + (conso.jour.value * 0.0553 + conso.nuit.value * 0.0446)*300/365 +(conso.jour.value * 0.1075 + conso.nuit.value * 0.0907)*43/365 +(conso.jour.value * 0.4702 + conso.nuit.value * 0.1682)*22/3665 ;	
+	conso.ODT.value = 736.98 + conso.jour.value * 0.1057 + conso.nuit.value * 0.0644;
+	if (conso.nuit.value < 6660)
+		conso.ODT.value = 736.98 + conso.jour.value * 0.1057 + 6660 * 0.0644;
+
+}
+if (conso.Pui.value > 24 && conso.Pui.value <=30) {
+	conso.Pui.value = 30;
+	conso.OB.value = 647.14 + conso.jour.value * 0.1057 + conso.nuit.value * 0.1057;
+	conso.OBT.value = 409.06 + (conso.jour.value * 0.0553 + conso.nuit.value * 0.0446)*300/365 +(conso.jour.value * 0.1075 + conso.nuit.value * 0.0907)*43/365 +(conso.jour.value * 0.4702 + conso.nuit.value * 0.1682)*22/3665 ;	
+	conso.ODT.value = 1033.46 + conso.jour.value * 0.1057 + conso.nuit.value * 0.0644;
+	if (conso.nuit.value < 9350)
+		conso.ODT.value = 1033.46 + conso.jour.value * 0.1057 + 9350 * 0.0644;
+
+}
+if (conso.Pui.value > 30) {
+	conso.Pui.value = 36;
+	conso.OB.value = 832.44 + conso.jour.value * 0.1057 + conso.nuit.value * 0.1057;
+	conso.OBT.value = 549.72 + (conso.jour.value * 0.0553 + conso.nuit.value * 0.0446)*300/365 +(conso.jour.value * 0.1075 + conso.nuit.value * 0.0907)*43/365 +(conso.jour.value * 0.4702 + conso.nuit.value * 0.1682)*22/3665 ;	
+	conso.ODT.value = 1329.94 + conso.jour.value * 0.1057 + conso.nuit.value * 0.0644;
+	if (conso.nuit.value < 12060)
+			conso.ODT.value = 1329.94 + conso.jour.value * 0.1057 + 12060 * 0.0644;
+
+}
+
+}
+</script>
+</head>
+
+<body>
+<IFRAME src="titre_installation.htm" name="zone1" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >
+.
+</IFRAME>
+<IFRAME src="../Divers/tdm.htm" name="zone2" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >
+.
+</IFRAME>
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">conduits</td>
+          </tr>
+          <tr>
+            <td class="tbl2">&nbsp;<ul>
+              <li><a href="Tubefr.htm#choix" target="_parent">choix </a>en fonction des influences externes</li>
+              <li><a href="../Apelm/Mater/Tube.htm" target="_parent">type de..</a></li>
+            </ul>
+            <p>&nbsp;<ul>
+              <li>pose selon <a href="NIBT/thema/Tube.htm">NIBT</a></li>
+              <li>pose selon <a href="NIBT/FR_gener.htm#canalisations" target="_parent">NF-C 15-100</a></li>
+            </ul>
+            <p>&nbsp;<ul>
+              <li><a href="Tubefr.htm#IK" target="_parent">indice</a> IK</li>
+            </ul>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">thèmes associés</td>
+          </tr>
+          <tr>
+            <td class="tbl2" width="10%"><ul>
+              <li><a href="production.htm" target="_parent"><span class="corps">production / consomation</span></a></li>
+            </ul>
+            <p>&nbsp;<ul>
+              <li><span class="corps"><a href="corpus_installation.htm" target="_parent">installations</a> électriques
+                - généralités</span> </li>
+            </ul>
+            <ul>
+              <li><img alt="normes.GIF (1026 octets)" src="../Divers/Fond/normes.GIF" width="32" height="36"></li>
+              <li>les <a href="NIBT/Normes_index.htm" target="_parent">normes</a>&nbsp;&nbsp; <ul>
+                  <li><a href="NIBT/OIBT.htm" target="_parent">OIBT</a></li>
+                  <li><a href="NIBT/OIBT.htm" target="_parent">PDIE</a></li>
+                </ul>
+                <p>&nbsp;</p>
+              </li>
+              <li><a href="../Apelm/Mater/Materiel.htm" target="_parent">choix du matériel</a> </li>
+            </ul>
+            <ul>
+              <li><a href="CFC.htm" target="_parent">CAN</a> </li>
+              <li><a href="../Apelm/Mater/Materiel.htm" target="_parent">matériel</a></li>
+            </ul>
+            <hr width="80%" color="#0000FF">
+            <p><a href="../Divers/grosiste.htm" target="_parent">liste des grossistes</a></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">liens sur le web</td>
+          </tr>
+          <tr>
+            <td class="tbl2" onmouseover="this.className = 'tbl2';" onmouseout="this.className = 'tbl2';" width="10%"><p align="left">&nbsp;</p>
+            <ul>
+              <li><a href="http://sitelec.free.fr/cours.htm" target="_blank">cours</a> </li>
+              <li><a href="http://fpastor.neuf.fr/electro.htm/" target="_blank">animations</a></li>
+              <li><a href="http://www.oltec.ch" target="_blank">achat en Suisse</a></li>
+              <li><a href="http://www.castorama.fr/boutique/category/index.jhtml?elementId=CastoC5&amp;navAction=jump&amp;navCount=0" target="_blank">achats en France</a></li>
+              <li><a href="http://perso.orange.fr/xcotton/electron/coursetdocs.htm" target="_blank">tout
+                savoir</a></li>
+              <li><a href="http://brico.jeditoo.com/brico5.html#france" target="_blank">pour les
+                bricoleurs..</a></li>
+            </ul>
+            <p>&nbsp;</p>
+            <p align="left">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </div><hr width="50%" color="#0000FF" size="1">
+    </div><!--webbot bot="HTMLMarkup" TAG="XBOT1" endspan-- StartSpan -->
+<IFRAME src="../Divers/menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1800" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot BOT="HTMLMarkup" endspan -->
+<p>&nbsp;. </p>
+    <hr width="50%" color="#0000FF" size="1">
+    <p align="center"><a href="corpus_installation.htm" target="_parent"><img src="titre.gif" width="40" height="40" alt="titre.gif (1044 octets)"></a></td>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><a name="choix">choix</a>
+            des conduits en fonction des influences externes</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>choix des conduits en fonction des influences externes <small>(la
+            canalisation peut être posée dans toutes les classes inféreures ou égales à celle
+            indiqué)</small></p>
+            <div align="center"><center><table width="90%" border="1" bordercolorlight="#0000FF" bordercolordark="#0000FF">
+<tbody>
+              <tr>
+                <td width="6%">&nbsp;</td>
+                <td width="6%">&nbsp;</td>
+                <td width="48%" colSpan="8" class="tbl1"><p align="center"><span class="corps">environnement</span></td>
+                <td width="26%" colSpan="4" class="tbl1"><p align="center"><span class="corps">utilisation</span></td>
+                <td width="14%" colSpan="2" class="tbl1"><span class="corps">construction</span></td>
+              </tr>
+              <tr>
+                <td width="6%" align="center" class="tbl1"><span class="corps"><small>UTE</small></span></td>
+                <td width="6%" align="center" class="tbl1"><span class="corps"><small>EN</small></span></td>
+                <td width="6%" align="center" class="tbl1"><span class="corps">AA</span></td>
+                <td width="6%" align="center" class="tbl1"><span class="corps">AD</span></td>
+                <td width="6%" align="center" class="tbl1"><span class="corps">AE</span></td>
+                <td width="6%" align="center" class="tbl1"><span class="corps">AF</span></td>
+                <td width="6%" align="center" class="tbl1"><span class="corps">AG</span></td>
+                <td width="6%" align="center" class="tbl1"><span class="corps">AH</span></td>
+                <td width="6%" align="center" class="tbl1"><span class="corps">AK</span></td>
+                <td width="6%" align="center" class="tbl1"><span class="corps">AL</span></td>
+                <td width="6%" align="center" class="tbl1"><span class="corps">BB</span></td>
+                <td width="6%" align="center" class="tbl1"><span class="corps">BC</span></td>
+                <td width="7%" align="center" class="tbl1"><span class="corps">BD</span></td>
+                <td width="7%" align="center" class="tbl1"><span class="corps">BE</span></td>
+                <td width="7%" align="center" class="tbl1"><span class="corps">CA</span></td>
+                <td width="7%" align="center" class="tbl1"><span class="corps">CB</span></td>
+              </tr>
+              <tr>
+                <td width="6%" bgColor="#ffffff" align="center"><span class="corps">IRO </span><p><span class="corps">ICO</span></td>
+                <td width="6%" bgColor="#ffffff" align="center"><span class="corps">IRL </span><p><span class="corps">ICA</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">4,5,6</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">6</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">4</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">1,2,3</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">2</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">1</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">1</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">1</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">4</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">4</span></td>
+                <td align="center" width="7%" bgColor="#ffffff"><span class="corps">4</span></td>
+                <td align="center" width="7%" bgColor="#ffffff"><span class="corps">1,2</span></td>
+                <td align="center" width="7%" bgColor="#ffffff"><span class="corps">2</span></td>
+                <td align="center" width="7%" bgColor="#ffffff"><span class="corps">1</span></td>
+              </tr>
+              <tr>
+                <td width="6%" bgColor="#ffff00" align="center"><span class="corps">ICD </span><p><span class="corps">ICT</span></p>
+                <p><span class="corps">MSB</span></td>
+                <td width="6%" bgColor="#ffff00" align="center"><span class="corps">ICTL </span><p><span class="corps">ICTA</span></p>
+                <p><span class="corps">CSA</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">1 à 6</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">2</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">4</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">1,2,3</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">3</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">3</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">2</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">2</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">2</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">2</span></td>
+                <td align="center" width="7%" bgColor="#ffff00"><span class="corps">4</span></td>
+                <td align="center" width="7%" bgColor="#ffff00"><span class="corps">1,2,3</span></td>
+                <td align="center" width="7%" bgColor="#ffff00"><span class="corps">2</span></td>
+                <td align="center" width="7%" bgColor="#ffff00"><span class="corps">1, 3*, 4*</span></td>
+              </tr>
+              <tr>
+                <td width="6%" bgColor="#ffffff" align="center"><span class="corps">MRB</span></td>
+                <td width="6%" bgColor="#ffffff" align="center"><span class="corps">MRL</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">1 à 6</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">2</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">4</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">1</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">4</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">1</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">2</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">2</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">2</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">2</span></td>
+                <td align="center" width="7%" bgColor="#ffffff"><span class="corps">4</span></td>
+                <td align="center" width="7%" bgColor="#ffffff"><span class="corps">1,2,3</span></td>
+                <td align="center" width="7%" bgColor="#ffffff"><span class="corps">2</span></td>
+                <td align="center" width="7%" bgColor="#ffffff"><span class="corps">1</span></td>
+              </tr>
+              <tr>
+                <td width="12%" bgColor="#ffff00" colSpan="2" align="center"><span class="corps">moulure
+                bois</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">4,5,6</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">1</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">3</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">1</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">1</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">1</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">1</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">1</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">2</span></td>
+                <td align="center" width="6%" bgColor="#ffff00"><span class="corps">2</span></td>
+                <td align="center" width="7%" bgColor="#ffff00"><span class="corps">1</span></td>
+                <td align="center" width="7%" bgColor="#ffff00"><span class="corps">1</span></td>
+                <td align="center" width="7%" bgColor="#ffff00"><span class="corps">1</span></td>
+                <td align="center" width="7%" bgColor="#ffff00"><span class="corps">1</span></td>
+              </tr>
+              <tr>
+                <td width="12%" bgColor="#ffffff" colSpan="2" align="center"><span class="corps">moulure
+                plastique</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">4,5,6</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">2</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">3</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">1,2,3</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">1</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">1</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">1</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">1</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">2</span></td>
+                <td align="center" width="6%" bgColor="#ffffff"><span class="corps">3</span></td>
+                <td align="center" width="7%" bgColor="#ffffff"><span class="corps">4</span></td>
+                <td align="center" width="7%" bgColor="#ffffff"><span class="corps">1,2</span></td>
+                <td align="center" width="7%" bgColor="#ffffff"><span class="corps">2</span></td>
+                <td align="center" width="7%" bgColor="#ffffff"><span class="corps">1</span></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>* conducteurs type H 07 V-K</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">Indice <a name="IK">IK </a>:</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p class="corps">protection mécanique:</p>
+            <div align="center"><center><table width="100%" border="1">
+<tbody>
+              <tr>
+                <td align="middle" width="9%" class="tbl1"><span class="corps">IK</span></td>
+                <td align="center" width="9%" bgColor="#ffffff"><span class="corps">00</span></td>
+                <td align="center" width="9%" bgColor="#ffff00"><span class="corps">01 (AG1)</span></td>
+                <td align="center" width="9%" bgColor="#ffffff"><span class="corps">02</span></td>
+                <td align="center" width="9%" bgColor="#ffff00"><span class="corps">03</span></td>
+                <td align="center" width="9%" bgColor="#ffffff"><span class="corps">04</span></td>
+                <td align="center" width="9%" bgColor="#ffff00"><span class="corps">05</span></td>
+                <td align="center" width="9%" bgColor="#ffffff"><span class="corps">06</span></td>
+                <td align="center" width="9%" bgColor="#ffff00"><span class="corps">07 (AG2)</span></td>
+                <td align="center" width="9%" bgColor="#ffffff"><span class="corps">08 (AG3)</span></td>
+                <td align="center" width="10%" bgColor="#ffff00"><span class="corps">09</span></td>
+                <td align="center" width="10%" bgColor="#ffffff"><span class="corps">10 (AG4)</span></td>
+              </tr>
+              <tr>
+                <td align="middle" width="9%" class="tbl1"><span class="corps">Energie du choc </span><p><span class="corps">[J]</span></td>
+                <td align="center" width="9%" bgColor="#ffffff"><span class="corps">0</span></td>
+                <td align="center" width="9%" bgColor="#ffff00"><span class="corps">0,15</span></td>
+                <td align="center" width="9%" bgColor="#ffffff"><span class="corps">0,20</span></td>
+                <td align="center" width="9%" bgColor="#ffff00"><span class="corps">0,35</span></td>
+                <td align="center" width="9%" bgColor="#ffffff"><span class="corps">0,50</span></td>
+                <td align="center" width="9%" bgColor="#ffff00"><span class="corps">0,70</span></td>
+                <td align="center" width="9%" bgColor="#ffffff"><span class="corps">1</span></td>
+                <td align="center" width="9%" bgColor="#ffff00"><span class="corps">2</span></td>
+                <td align="center" width="9%" bgColor="#ffffff"><span class="corps">5</span></td>
+                <td align="center" width="10%" bgColor="#ffff00"><span class="corps">10</span></td>
+                <td align="center" width="10%" bgColor="#ffffff"><span class="corps">20</span></td>
+              </tr>
+              <tr>
+                <td width="9%" class="tbl1"><span class="corps">tests :</span></td>
+                <td width="9%" bgColor="#ffffff"><span class="corps">pas de chocs</span></td>
+                <td width="9%" bgColor="#ffff00"><span class="corps"><img height="39" alt="IK01.gif (891 octets)" src="IK01.gif" width="74"></span></td>
+                <td width="9%" bgColor="#ffffff"><span class="corps"><img height="39" alt="IK02.gif (1105 octets)" src="IK02.gif" width="74"></span></td>
+                <td width="9%" bgColor="#ffff00"><span class="corps"><img height="39" alt="IK03.gif (1117 octets)" src="IK03.gif" width="74"></span></td>
+                <td width="9%" bgColor="#ffffff"><span class="corps"><img height="39" alt="IK04.gif (1121 octets)" src="IK04.gif" width="74"></span></td>
+                <td width="9%" bgColor="#ffff00"><span class="corps"><img height="39" alt="IK05.gif (1125 octets)" src="IK05.gif" width="74"></span></td>
+                <td width="9%" bgColor="#ffffff"><span class="corps"><img height="39" alt="IK06.gif (1122 octets)" src="IK06.gif" width="74"></span></td>
+                <td width="9%" bgColor="#ffff00"><span class="corps"><img height="39" alt="IK07.gif (1120 octets)" src="IK07.gif" width="74"></span></td>
+                <td width="9%" bgColor="#ffffff"><span class="corps"><img height="39" alt="IK08.gif (1129 octets)" src="IK08.gif" width="74"></span></td>
+                <td width="10%" bgColor="#ffff00"><span class="corps"><img height="39" alt="IK09.gif (1124 octets)" src="IK09.gif" width="74"></span></td>
+                <td width="10%" bgColor="#ffffff"><span class="corps"><img height="39" alt="IK10.gif (1109 octets)" src="IK10.gif" width="74"></span></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><a href="corpus_installation.htm" target="_parent"><img src="../Divers/Fond/titre.gif" width="40" height="40" alt="titre.gif (1044 octets)"></a></td>
+          <td width="50%"><p align="right"><a href="../index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" width="40" height="40" alt="dsdem.gif (1088 octets)"></a> </td>
+      </tr>
+    </table>
+    </center></div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

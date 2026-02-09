@@ -1,0 +1,81 @@
+<html>
+
+<head>
+<title>Question 13</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"revoir le dimensionnement des DDR"+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute == 5)
+	{window.open ("../Q1nibt2K/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if (parseInt(form1.reponse.value)==25000 || form1.reponse.value=="25 000" )
+	{window.open ("Qnibt14.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "choix  et mise en oeuvre";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "voir art. num  5.3.2..."+"\n"+"la somme des I = 30 A";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "le coéficien = 0,8";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "30000*0,4 =24000 donc...";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h1>Dispositif de protection contre les contacts indirects </h1>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+      Quelle est la valeur de l'intensité nominale du courant à travers le DDR .... <b>(en mA)</b>
+      <br>
+      <input TYPE="text" NAME="reponse" SIZE="10" onfocus="this.value=''"> mA</p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute à cette question : <textarea NAME="nfautes" ROWS="1" COLS="10"></textarea>
+      </p>
+    </form>
+    </td>
+    <td><img SRC="../Q2nibt2k/Qnibt13.gif" WIDTH="240" HEIGHT="140"> </td>
+  </tr>
+</table>
+</body>
+</html>

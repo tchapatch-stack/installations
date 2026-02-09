@@ -1,0 +1,121 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur le triphasé</title>
+<meta NAME="description" CONTENT=" tout savoir sur le triphasé   ">
+<meta NAME="Keywords" CONTENT="MAGNETISME, triphasé, étoile, triangle, puissance, energie,
+ champ tournant">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="DS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20060713">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<script language="JavaScript">
+function PI_T(form)
+{
+	form.RA.value=form.R1.value*form.R2.value/(form.R1.value*1+form.R2.value*1+1*form.R3.value);
+	form.RB.value=form.R1.value*form.R3.value/(form.R1.value*1+form.R2.value*1+1*form.R3.value);
+	form.RC.value=form.R2.value*form.R3.value/(form.R1.value*1+form.R2.value*1+1*form.R3.value);
+}
+function T_PI(form)
+{
+	form.R1.value= (form.RA.value*form.RB.value+form.RA.value*form.RC.value+form.RB.value*form.RC.value)/form.RC.value;
+	form.R2.value= (form.RA.value*form.RB.value+form.RA.value*form.RC.value+form.RB.value*form.RC.value)/form.RB.value;
+	form.R3.value= (form.RA.value*form.RB.value+form.RA.value*form.RC.value+form.RB.value*form.RC.value)/form.RA.value;
+}
+
+</script>
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body><table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 align="center" class="titre">Transformation
+            étoile (T)&nbsp; triangle (<font face="Symbol">p</font>) - Théorème de Kennely</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><div align="center"><p>&nbsp;</p>
+            <p align="left">Cette transformation s'applique pour des circuits monophasés. Elle permet
+            la simplification de circuits complexes et en circuits série et/ou parallèle.</p>
+            <p align="left">&nbsp;</p>
+            <div align="center"><center><table cellSpacing="4" cellPadding="4" width="90%" border="1" bordercolorlight="#800000" bordercolordark="#800000">
+<tbody>
+              <tr>
+                <th width="50%" class="tbl1"><p align="center">transformation de <font face="Symbol">p </font>-&gt;
+                T</th>
+                <th width="50%" class="tbl1"><p align="center">transformation de T-&gt;<font face="Symbol">p</font></th>
+              </tr>
+              <tr>
+                <td width="50%"><p id="form"><font color="#800040">R<sub>a</sub> =&nbsp; R<sub>1</sub> . R<sub>2</sub>
+                <strong>/</strong> ( R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub> )</font></p>
+                <p id="form"><font color="#800040">R<sub>b</sub> =&nbsp; R<sub>1</sub> . R<sub>3</sub><strong>
+                / </strong>( R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub> )</font></p>
+                <p id="form"><font color="#800040">R<sub>c</sub>&nbsp; = R<sub>2</sub> . R<sub>3</sub> / (
+                R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub> )</font></td>
+                <td width="50%"><p id="form"><font color="#800040">R<sub>1</sub> =( R<sub>a</sub>.R<sub>b</sub>
+                + R<sub>a</sub>.R<sub>c</sub> + R<sub>b</sub>.R<sub>c</sub>) / R<sub>c</sub></font></p>
+                <p id="form"><font color="#800040">R<sub>2</sub> =( R<sub>a</sub>.R<sub>b</sub> + R<sub>a</sub>.R<sub>c</sub>
+                + R<sub>b</sub>.R<sub>c</sub>) / R<sub>b</sub></font></p>
+                <p id="form"><font color="#800040">R<sub>3</sub> =( R<sub>a</sub>.R<sub>b</sub> + R<sub>a</sub>.R<sub>c</sub>
+                + R<sub>b</sub>.R<sub>c</sub>) / R<sub>a</sub></font></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p align="left">Selon le circuit ci-dessous, on notera les résistances du
+            couplage étoile : R<sub>a</sub>, R<sub>b</sub>, R<sub>c</sub> et celles du couplage
+            triangle R<sub>1</sub> ,R<sub>2</sub>,R<sub>3</sub></p>
+            <p align="center"><img height="320" alt="transformation étoile-triangle(T-PI)" src="Pi_t.gif" width="585"></p>
+            <p align="left">&nbsp;</p>
+            <hr width="80%" color="#800000">
+            <h3 align="left">Résistances du couplage étoile (T) :</h3>
+            <form name="PIT">
+              <div align="left"><div align="center"><center><p>R<sub>a</sub> =<input onfocus="this.value=''" onchange="T_PI(PIT)" size="10" value="10" name="RA"><font face="Symbol">W&nbsp;&nbsp;&nbsp; </font>R<sub>b<font face="Symbol"> </sub>=<input onfocus="this.value=''" onchange="T_PI(PIT)" size="10" value="10" name="RB">ohms</font>&nbsp;&nbsp;&nbsp; R<sub>c</sub><font face="Symbol">= <input onfocus="this.value=''" onchange="T_PI(PIT)" size="10" value="10" name="RC">ohms</font></p>
+              </center></div><p><font face="Symbol">&nbsp;</p>
+              <h3></font>Résistances du couplage triangle (P) :<font face="Symbol"></h3>
+              <div align="center"><center><p></font>R<font face="Symbol"><sub>1 </sub>=<input onfocus="this.value=''" onchange="PI_T(PIT)" size="10" value="30" name="R1"> ohms,</font> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; R<sub>2 </sub>=<font face="Symbol"><input onfocus="this.value=''" onchange="PI_T(PIT)" size="10" value="30" name="R2">ohms,</font> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; R<sub>3 </sub>=<font face="Symbol"> <input onfocus="this.value=''" onchange="PI_T(PIT)" size="10" value="30" name="R3">W </p>
+              </center></div></div>
+            </form>
+            <p align="left"></font>modifiez à votre guise l'une des résistances, les valeurs de
+            l'autre couplage seront recalculées .</p>
+            <p align="left">&nbsp;</p>
+            <p align="left">&nbsp;</p>
+            <p align="left"><strong>Exemple d'utilisation :&nbsp;&nbsp; </strong><a href="son_electro.htm" target="titrepage"><img height="40" alt="sons.gif (1032 octets)" src="../Divers/Fond/sons.gif" width="40"></a></p>
+            <p><font face="Symbol">&nbsp;</p>
+            <p align="center"><img height="246" alt="Pi_tex.gif (3299 octets)" src="Pi_tex.gif" width="585"></p>
+            </font></div><p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><div align="center"><p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+         <td width="50%"><p class="auto-style1"><a href="../I_index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" WIDTH="96" HEIGHT="108" alt="dsdem.gif (1088 octets)"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

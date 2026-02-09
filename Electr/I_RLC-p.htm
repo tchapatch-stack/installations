@@ -1,0 +1,146 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur le monophasé</title>
+<meta NAME="description" CONTENT=" tout savoir sur le monophasé   ">
+<meta NAME="Keywords" CONTENT="Caclul de circuits mixtes">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="DS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20110816">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<script language="JavaScript">
+
+function changeC(form)
+{
+	var rad=2*Math.PI*document.rlc.f.value;
+	document.rlc.Xc.value=1000000/ (document.rlc.C.value*rad);
+	affiche(form)
+}
+
+function changePHI(form)
+{
+if (document.rlc.phis.value>1)
+{alert("aie ! Dans les lois traditionnelles de la trigonometrie, la valeur du cosinus ne peut pas atteindre une telle valeur !!?!");
+document.rlc.phis.value= Math.cos(Math.atan(document.rlc.R.value/(document.rlc.Xl.value-document.rlc.Xc.value)));
+}
+else
+	{
+if (document.rlc.phis.value<0)
+{
+alert("aie ! On admet habituellement qu'il n'est pas possible d'avoir un dephasage courant-tension compris entre 90 et 270 degres et je partage cet avis et donc te prie de bien vouloir changer cette valeur");
+document.rlc.phis.value= Math.cos(Math.atan(document.rlc.R.value/(document.rlc.Xl.value-document.rlc.Xc.value)));
+	}
+}
+}
+
+function changeL(form)
+{
+	var rad=2*Math.PI*document.rlc.f.value;
+	document.rlc.Xl.value=document.rlc.L.value*rad;
+affiche(form)
+}
+
+function changeR(form)
+{
+affiche(form)
+}
+
+function changeX(form)
+{
+	var rad=2*Math.PI*document.rlc.f.value;
+	document.rlc.L.value=document.rlc.Xl.value / rad;
+	document.rlc.C.value=1000000 /( document.rlc.Xc.value * rad);
+affiche(form)
+}
+
+function affiche(form)
+{
+U = document.rlc.U.value;
+document.rlc.Ir.value = U /document.rlc.R.value;
+document.rlc.Ixl.value = U /document.rlc.Xl.value;
+document.rlc.Ixc.value = U /document.rlc.Xc.value;
+phi =Math.atan((document.rlc.Ixl.value-document.rlc.Ixc.value) / document.rlc.Ir.value);
+document.rlc.Zp.value =document.rlc.R.value * Math.cos(phi);
+document.rlc.phis.value=Math.cos(phi);
+document.rlc.Iz.value = U / document.rlc.Zp.value;
+	document.rlc.Uz.value = document.rlc.Zp.value * document.rlc.Iz.value;
+var message ="en phase";
+if (document.rlc.Xl.value >document.rlc.Xc.value)
+message="capacitif";
+if (document.rlc.Xc.value >document.rlc.Xl.value)
+message="inductif";
+document.rlc.ind.value=message;
+}
+
+</script>
+</head>
+
+<body><table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><img src="../Divers/Fond/RLCPBT.GIF"  width="106" height="84" alt="RLCPBT.GIF (123 octets)">
+            &nbsp; Circuit RC parallèle&nbsp;&nbsp; <img src="../Divers/Fond/RLCPBT.GIF"  width="106" height="84" alt="RLCPBT.GIF (123 octets)"></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+      <tr>
+        <td width="100%" class="tbl2">&nbsp;<table>
+          <tr>
+            <td><p align="center"><font color="#000000">note : modifier en premier la fréquence ou
+            rajouter un 0 (ou .0) soit à la valeur de L ou de C soit à la valeur de <em>X</em><sub>l</sub>
+            ou de X<sub>c</sub> pour confirmer celui qui ne doit pas changer.</font> </p>
+            <form name="rlc">
+              <div align="center"><center><p><font color="#000000"><strong><em>f </em>= <input onfocus="this.select()" maxLength="7" size="7" value="50" name="f"> Hz ; <em>U</em> =<input onfocus="this.select()" maxLength="7" onchange="affiche(this.form)" size="7" value="230" name="U"> V; <em>L</em> =<input onfocus="this.select()" maxLength="9" onchange="changeL(this.form)" size="9" value="infini" name="L"> H; <em>C</em> =<input onfocus="this.select()" maxLength="9" onchange="changeC(this.form)" size="9" value="0" name="C"> *10<sup>-6</sup> F; <em>R</em> =<input onfocus="this.select()" maxLength="7" onchange="changeR(this.form)" size="7" value="100" name="R">ohms ;
+              <em>X</em><sub>l</sub> =<input onfocus="this.select()" maxLength="7" onchange="changeX(this.form)" size="7" value="infini" name="Xl">ohms
+              ; <em>X</em><sub>c</sub> =<input onfocus="this.select()" maxLength="7" onchange="changeX(this.form)" size="7" value="infini" name="Xc">ohms</strong></font></p>
+              </center></div><div align="center"><center><p><font color="#000000"><strong><input onfocus="this.select()" type="reset" maxLength="7" size="7" value="valeurs initiales" name="Reset"></strong></font></p>
+              </center></div><div align="center"><center><p><font color="#000000"><strong><em>U</em><sub>z</sub>=<em>U</em><sub>r</sub>
+              =<em>U</em><sub>Xl</sub>=<em>U</em><sub>Xc</sub>=<input onfocus="this.select()" maxLength="7" size="7" value="230" name="Uz"> V; <em>I</em><sub>z</sub> =<input onfocus="this.select()" maxLength="7" size="7" value="2.3" name="Iz"> A ; <em>I</em><sub>r</sub>
+              =<input onfocus="this.select()" maxLength="7" size="7" value="2.3" name="Ir"> A ; <em>I</em><sub>xl</sub>
+              =<input onfocus="this.select()" maxLength="7" size="7" value="0" name="Ixl"> A ;<em> I</em><sub>xc</sub>
+              =<input onfocus="this.select()" maxLength="7" size="7" value="0" name="Ixc"> A;</strong></font></p>
+              </center></div><div align="center"><center><p><font color="#000000"><strong><em>Z</em> =<input onfocus="this.select()" maxLength="7" size="7" value="100" name="Zp">ohms
+              ; cos<font face="Symbol">f</font> =<input onfocus="this.select()" maxLength="7" onchange="changePHI(this.form)" size="9" value="1" name="phis"> <input maxLength="10" size="10" name="ind"> </strong></font></p>
+              </center></div>
+            </form>
+            </td>
+          </tr>
+          <tr>
+            <td><font color="#ffffff">
+            <applet height="400" width="500" code="affiche.class">
+              <param name="_cx" value="13229">
+              <param name="_cy" value="10583">Il te manque JAVA pour tout voir
+            </applet>
+            </font></td>
+          </tr>
+        </table>
+        </td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    </div></div></td>
+  </tr>
+</table>
+<div align="center">
+
+<p align="center">&nbsp;</p>
+
+<p align="center">&nbsp;</p>
+
+<p align="center">&nbsp;</p>
+
+<p align="center">&nbsp;</p>
+</div>
+</body>
+
+
+</html>

@@ -1,0 +1,907 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title>tout savoir en installation électrique</title>
+<meta NAME="description" CONTENT="mini traité d'électricité">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 12.0">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20060715">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<script language="JavaScript">
+function voirRE (form) {
+	RomEn.BLU.value = 12*41.00 + RomEn.HP.value*0.1880 + RomEn.HC.value*0.1480
+	RomEn.BD.value = 12*11.50 + RomEn.HP.value*0.2310 + RomEn.HC.value*0.1290;
+	RomEn.BS.value = 12*6.60 +RomEn.HP.value * 0.2050 + RomEn.HC.value * 0.2050;
+	RomEn.CHA.value = 12*17.50 +RomEn.HP.value * 0.2277 + RomEn.HC.value * 0.1265;
+}
+function voir(form) {
+if (conso.Pui.value > 0 && conso.Pui.value <=3) {
+	conso.Pui.value = 3;
+	conso.OB.value = 103.08 + conso.jour.value * 0.1557 + conso.nuit.value * 0.1557	;
+	conso.ODT.value = "----";
+	conso.OBT.value = "----";
+}
+if (conso.Pui.value > 3 && conso.Pui.value <=6) {
+	conso.Pui.value = 6;
+	conso.OB.value = 127.92 + conso.jour.value * 0.1557 + conso.nuit.value * 0.1557;
+	conso.OBT.value = "----";
+	conso.ODT.value = 139.20 + conso.jour.value * 0.1798 + conso.nuit.value * 0.1344;
+	if (conso.nuit.value < 1080)
+		conso.ODT.value = 139.20 + conso.jour.value * 0.1798 + conso.nuit.value * 0.1344;
+}
+if (conso.Pui.value > 6 && conso.Pui.value <=9) {
+	conso.Pui.value = 9;
+	conso.OB.value = 152.64 + conso.jour.value * 0.1557 + conso.nuit.value * 0.1557;
+	conso.OBT.value = 169.56 + (conso.jour.value * 0.1548 + conso.nuit.value * 0.1246)*300/365 +(conso.jour.value * 0.1757 + conso.nuit.value * 0.1397)*43/365 +(conso.jour.value * 0.6389 + conso.nuit.value * 0.1491)*22/365 ;
+	conso.ODT.value = 172.08 + conso.jour.value * 0.1798 + conso.nuit.value * 0.1344;	
+	if (conso.nuit.value < 1680)
+		conso.ODT.value = 172.08 + conso.jour.value * 0.1798 + conso.nuit.value * 0.1344;
+	
+
+}
+if (conso.Pui.value > 9 && conso.Pui.value <=12) {
+	conso.Pui.value = 12;
+	conso.OB.value = 177.48 + conso.jour.value * 0.1557 + conso.nuit.value * 0.1557;
+	conso.OBT.value = 199.92 + (conso.jour.value * 0.1548 + conso.nuit.value * 0.1246)*300/365 +(conso.jour.value * 0.1757 + conso.nuit.value * 0.1397)*43/365 +(conso.jour.value * 0.6389 + conso.nuit.value * 0.1491)*22/365 ;
+	conso.ODT.value = 203.16 + conso.jour.value * 0.1798 + conso.nuit.value * 0.1344;
+	if (conso.nuit.value < 2440)
+			conso.ODT.value = 203.16 + conso.jour.value * 0.1798 + conso.nuit.value * 0.1344;
+
+}
+if (conso.Pui.value > 12 && conso.Pui.value <=15) {
+	conso.Pui.value = 15;
+	conso.OB.value = 201.48+ conso.jour.value * 0.1557 + conso.nuit.value * 0.1557;
+	conso.OBT.value = 215.64 + (conso.jour.value * 0.1548 + conso.nuit.value * 0.1246)*300/365 +(conso.jour.value * 0.1757 + conso.nuit.value * 0.1397)*43/365 +(conso.jour.value * 0.6389 + conso.nuit.value * 0.1491)*22/365;
+	conso.ODT.value = 232.56 + conso.jour.value * 0.1798 + conso.nuit.value * 0.1344;
+	if (conso.nuit.value < 3200)
+		conso.ODT.value = 232.56 + conso.jour.value * 0.1798 + conso.nuit.value * 0.1344;
+
+}
+if (conso.Pui.value > 15 && conso.Pui.value <=18) {
+	conso.Pui.value = 18;
+	conso.OB.value = 226.08 +conso.jour.value * 0.1557 + conso.nuit.value * 0.1557;
+	conso.OBT.value = 238.84 +(conso.jour.value * 0.1548 + conso.nuit.value * 0.1246)*300/365 +(conso.jour.value * 0.1757 + conso.nuit.value * 0.1397)*43/365 +(conso.jour.value * 0.6389 + conso.nuit.value * 0.1491)*22/365 ;
+	conso.ODT.value = 259.56 + conso.jour.value * 0.1798 + conso.nuit.value * 0.1344;
+	if (conso.nuit.value < 3970)
+			conso.ODT.value = 259.56 + conso.jour.value * 0.1798 + conso.nuit.value * 0.1344;
+}
+if (conso.Pui.value > 18 && conso.Pui.value <=24) {
+	conso.Pui.value = 24;
+	conso.OB.value = 279.60 + conso.jour.value * 0.1557 + conso.nuit.value * 0.1557;
+	conso.OBT.value = 345.12 + (conso.jour.value * 0.1548 + conso.nuit.value * 0.1246)*300/365 +(conso.jour.value * 0.1757 + conso.nuit.value * 0.1397)*43/365 +(conso.jour.value * 0.6389 + conso.nuit.value * 0.1491)*22/365;
+	conso.ODT.value = 320.64 + conso.jour.value * 0.1798 + conso.nuit.value * 0.1344;
+	if (conso.nuit.value < 6660)
+		conso.ODT.value = 320.64 + conso.jour.value * 0.1798 + conso.nuit.value * 0.1344;
+
+}
+if (conso.Pui.value > 24 && conso.Pui.value <=30) {
+	conso.Pui.value = 30;
+	conso.OB.value = 335.76 + conso.jour.value * 0.1557 + conso.nuit.value * 0.1557;
+	conso.OBT.value = 345.12+ (conso.jour.value * 0.1548 + conso.nuit.value * 0.1246)*300/365 +(conso.jour.value * 0.1757 + conso.nuit.value * 0.1397)*43/365 +(conso.jour.value * 0.6389 + conso.nuit.value * 0.1491)*22/365 ;
+	conso.ODT.value = 354.12 + conso.jour.value * 0.1798 + conso.nuit.value * 0.1344;
+	if (conso.nuit.value < 9350)
+		conso.ODT.value = 354.12 + conso.jour.value * 0.1798 + conso.nuit.value * 0.1344;
+
+}
+if (conso.Pui.value > 30) {
+	conso.Pui.value = 36;
+	conso.OB.value = 377.16 + conso.jour.value * 0.1557 + conso.nuit.value * 0.1557;
+	conso.OBT.value = 396 + (conso.jour.value * 0.1548 + conso.nuit.value * 0.1246)*300/365 +(conso.jour.value * 0.1757 + conso.nuit.value * 0.1397)*43/365 +(conso.jour.value * 0.6389 + conso.nuit.value * 0.1491)*22/365 ;
+	conso.ODT.value = 401.52 + conso.jour.value * 0.1798 + conso.nuit.value * 0.1344;
+	if (conso.nuit.value < 12060)
+			conso.ODT.value = 401.52 + conso.jour.value * 0.1798 + conso.nuit.value * 0.1344;
+
+}
+
+}
+</script>
+</head>
+
+<body>
+<IFRAME src="titre_installation.htm" name="zone1" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >
+.
+</IFRAME>
+<IFRAME src="../Divers/tdm.htm" name="zone2" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >
+.
+</IFRAME>
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">Installation</td>
+          </tr>
+          <tr>
+            <td class="tbl2">&nbsp;<p>Tarifs de l'énergie électrique <ul>
+              <li><a href="tarif.htm" target="_parent">EDF</a> </li>
+              <li><a href="tarif.htm#RE" target="_parent">Romande Energie</a></li>
+              <li><a href="tarif.htm#SIG" target="_parent">SIG</a></li>
+              <li><a href="tarif.htm#SEL" target="_parent">SE</a>L</li>
+            </ul>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">thèmes associés</td>
+          </tr>
+          <tr>
+            <td class="tbl2" width="10%"><ul>
+              <li><a href="production.htm" target="_parent"><span class="corps">production / consomation</span></a></li>
+            </ul>
+            <p>&nbsp;<ul>
+              <li><span class="corps"><a href="corpus_installation.htm" target="_parent">installations</a> électriques
+                - généralités</span> </li>
+            </ul>
+            <ul>
+              <li><img alt="normes.GIF (1026 octets)" src="../Divers/Fond/normes.GIF" width="32" height="36"></li>
+              <li>les <a href="NIBT/Normes_index.htm" target="_parent">normes</a>&nbsp;&nbsp; <ul>
+                  <li><a href="NIBT/OIBT.htm" target="_parent">OIBT</a></li>
+                  <li><a href="NIBT/OIBT.htm" target="_parent">PDIE</a></li>
+                </ul>
+                <p>&nbsp;</p>
+              </li>
+              <li><a href="../Apelm/Mater/Materiel.htm" target="_parent">choix du matériel</a> </li>
+            </ul>
+            <ul>
+              <li><a href="CFC.htm" target="_parent">CAN</a> </li>
+              <li><a href="../Apelm/Mater/Materiel.htm" target="_parent">matériel</a></li>
+            </ul>
+            <hr width="80%" color="#0000FF">
+            <p><a href="../Divers/grosiste.htm" target="_parent">liste des grossistes</a></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">liens sur le web</td>
+          </tr>
+          <tr>
+            <td class="tbl2" onmouseover="this.className = 'tbl2';" onmouseout="this.className = 'tbl2';" width="10%"><p align="left">&nbsp;</p>
+            <p align="center"><a href="http://electricite.aceboard.fr/226794-6773-0-tarifs.htm" target="_blank"><img src="../Divers/Fond/forum.GIF" width="32" height="36" alt="forum.GIF (957 octets)"></a></p>
+            <p align="center">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </div><hr width="50%" color="#0000FF" size="1">
+    </div><!--webbot bot="HTMLMarkup" TAG="XBOT1" endspan-- StartSpan -->
+<IFRAME src="../Divers/menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1800" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot BOT="HTMLMarkup" endspan -->
+<p>&nbsp;. </p>
+    <hr width="50%" color="#0000FF" size="1">
+    <p align="center"><a href="corpus_installation.htm" target="_parent"><img src="titre.gif" width="40" height="40" alt="titre.gif (1044 octets)"></a></td>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">généralités
+            sur la tarification</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>Les mode de facturation de l'énergie électrique
+            dépende totalement des distributeurs. En général le prix contient un abonnent et une
+            facture de la consommation électrique. Pour l'habitat seule l'énergie active (kWh) est
+            facturée alors que pour l'industrie il est possible de facturer parfois également
+            l'énergie réactive (kvarh). </p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><a name="EDF">EDF</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<h3><img alt="Fr.gif (945 octets)" src="../Divers/Fond/Fr.gif" width="40" height="29"> Pour la France : principal
+            distributeur <a name="EDF">EDF</a>.</h3>
+            <p>Edf facture selon la puissance souscrite - le prix dans ce cas est le même que
+            l'alimentation soit monophasée ou triphasée - et selon la consommation réelle
+            d'énergie . Il existe 3 systèmes différents :</p>
+            <div align="center"><center><table width="90%" border="1" bordercolorlight="#0000FF" bordercolordark="#0000FF">
+<tbody>
+              <tr>
+                <td id="tjau1" width="26%"><span class="corps">option de base</span></td>
+                <td id="tjau1" width="40%"><ul>
+                  <li><span class="corps">abonnement selon puissance souscrite (kVA) </span></li>
+                  <li><span class="corps">prix du kWh unique toute l'année </span></li>
+                </ul>
+                </td>
+                <td id="tjau1" width="34%"><span class="corps">conseillé pour les installations sans
+                appareils électriques puissants</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="26%"><span class="corps">option heures pleines / heures creuses</span></td>
+                <td id="tjau2" width="40%"><ul>
+                  <li><span class="corps">abonnement (prix un peu plus élevé qu'en option de base) pour des
+                    puissances souscrites de 6 à 36 kVA. </span></li>
+                  <li><span class="corps">8 heures par jour, généralement la nuit un prix réduit du kWh. </span></li>
+                  <li><span class="corps">16 heures par jour,&nbsp; le même prix du kWh qu'avec l'option de
+                    base. </span></li>
+                </ul>
+                </td>
+                <td id="tjau2" width="34%"><span class="corps">Conseillé pour des installations avec
+                chauffe-eau, chauffage électrique machine à laver programmable.</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="26%"><span class="corps">option tempo</span></td>
+                <td id="tjau1" width="40%"><ul>
+                  <li><span class="corps">abonnement en fonction de la puissance souscrite (dès 9 kVA) </span></li>
+                  <li><span class="corps">prix en fonction des heures et des <a href="#tempo">jours</a>
+                    d'utilsation ( 6 prix différents ( heures creuses et pleines) </span><ul>
+                      <li><span class="corps"><font color="#0000ff">bleu : 300 jours (301 les années bisextiles)</font> </span></li>
+                      <li><span class="corps">blanc : 43 jours </span></li>
+                      <li><span class="corps"><font color="#ff0000">rouge : 22 jours</font> </span></li>
+                    </ul>
+                  </li>
+                </ul>
+                <p>&nbsp;</td>
+                <td id="tjau1" width="34%"><span class="corps">Conseillé pour des installations munie
+                d'un gestionnaire et avec possibilité de diminuer considérablement ses besoins en
+                énergie électrique les jours rouges</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="26%"><span class="corps">option EJP</span></td>
+                <td id="tjau1" width="40%"><ul>
+                  <li><span class="corps">Le tarif EJP n'est plus disponible depuis fin 1998. Les clients qui
+                    en disposent peuvent le conserver ou, à tout moment et sans frais changer pour <a class="spip_in" href="http://particuliers.edf.fr/rubrique12.html">un des tarifs
+                    disponibles</a> </span></li>
+                </ul>
+                </td>
+                <td id="tjau1" width="34%">&nbsp;</td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>L'abonnement est dune durée de 1 année au minimum. </p>
+            <p>&nbsp;</p>
+            <p><strong>Tableau <a name="comparatif">comparatif</a> des prix&nbsp; en métropole</strong>
+            (<a href="Equilibrage.htm" target="_parent"> voir correspondance</a> kVA &lt;-&gt;
+            disjoncteur abonné mono ou tri ) </p>
+            <p><em>Les prix sont en Euro TTC ( offe tempo selon prix 2020)</em></p>
+            <table width="100%" border="1">
+<tbody>
+              <tr>
+                <th class="tbl1">&nbsp;</th>
+                <th colSpan="2" class="tbl1"><span class="corps">option de base </span></th>
+                <th colSpan="3" class="tbl1"><span class="corps">option&nbsp; heures pleines et creuse 
+				(bleu)</span></th>
+                <th class="tbl1">&nbsp;</th>
+                <th colSpan="3" class="tbl1"><span class="corps">option tempo</span></th>
+              </tr>
+              <tr>
+                <th class="tbl1"><span class="corps">puissance souscrite en kVA</span></th>
+                <th class="tbl1"><span class="corps">abonnement annuel</span></th>
+                <th class="tbl1"><span class="corps">prix de kWh</span></th>
+                <th class="tbl1"><span class="corps">abonnement annuel</span></th>
+                <th class="tbl1"><span class="corps">prix de kWh</span></th>
+                <th class="tbl1"><a href="#note" target="_parent"><span class="corps">kWh de nuit minimum</span></a></th>
+                <th class="tbl1"><span class="corps">abonnement annuel</span></th>
+                <th class="tbl1"><span class="corps">bleu<br>
+                </span></th>
+                <th class="tbl1"><span class="corps">blanc<br>
+                Jour / nuit</span></th>
+                <th class="tbl1"><span class="corps">rouge<br>
+                Jour / nuit</span></th>
+              </tr>
+              <tr>
+                <td id="tjau2" align="center"><span class="corps">3</span></td>
+                <td id="tjau1" align="center"><span class="corps">103.08</span></td>
+                <td id="tjau1" align="center"><span class="corps">0,1557</span></td>
+                <td id="tjau2" align="center"><span class="corps">-</span></td>
+                <td id="tjau2" align="center"><span class="corps">-</span></td>
+                <td id="tjau2" align="center"><span class="corps">-</span></td>
+                <td id="tjau1" align="center"><span class="corps">-</span></td>
+                <td align="center" bgColor="#00ffff"><span class="corps">-</span></td>
+                <td align="center" bgColor="#ffffff"><span class="corps">-</span></td>
+                <td align="center" bgColor="#ff0000"><span class="corps">-</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="center"><span class="corps">6</span></td>
+                <td id="tjau1" align="center"><span class="corps">127.92</span></td>
+                <td id="tjau1" align="center"><span class="corps">0,1557</span></td>
+                <td id="tjau2" align="center"><span class="corps">139.20</span></td>
+                <td id="tjau2" align="center" rowSpan="8"><span class="corps">jour :<br>
+                0,1798</span><p><span class="corps">nuit :<br>
+                0,1344</span></td>
+                <td id="tjau2" align="center"><span class="corps">1080 ?</span></td>
+                <td id="tjau1" align="center"><span class="corps">-</span></td>
+                <td align="center" bgColor="#00ffff"><span class="corps">-</span></td>
+                <td align="center" bgColor="#ffffff"><span class="corps">-</span></td>
+                <td align="center" bgColor="#ff0000"><span class="corps">-</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="center"><span class="corps">9</span></td>
+                <td id="tjau1" align="center"><span class="corps">152.64</span></td>
+				<td id="tjau1" align="center" rowSpan="7"><span class="corps">0,1557</span></td>
+                <td id="tjau2" align="center"><span class="corps">172.08</span></td>
+                <td id="tjau2" align="center"><span class="corps">1680 </span></td>
+                <td id="tjau1" align="center"><span class="corps">169.56</span></td>
+                <td align="center" bgColor="#00ffff" rowSpan="7"><span class="corps">jour :<br>
+                0,1548 </span><p><span class="corps">nuit :<br>
+                0,1246</span></td>
+                <td align="center" bgColor="#ffffff" rowSpan="7"><span class="corps">jour :<br>
+                0,1757 </span><p><span class="corps">nuit:<br>
+                0,1397</span></td>
+                <td align="center" bgColor="#ff0000" rowSpan="7"><span class="corps">jour :<br>
+                0,6389</span><p><span class="corps">nuit:<br>
+                0,1491</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="center"><span class="corps">12</span></td>
+                <td id="tjau1" align="center"><span class="corps">177.48</span></td>
+                <td id="tjau2" align="center"><span class="corps">203.16</span></td>
+                <td id="tjau2" align="center"><span class="corps">2440 ?</span></td>
+                <td id="tjau1" align="center"><span class="corps">199,92</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="center"><span class="corps">15</span></td>
+                <td id="tjau1" align="center"><span class="corps">201.48</span></td>
+                <td id="tjau2" align="center"><span class="corps">232.56</span></td>
+                <td id="tjau2" align="center"><span class="corps">3200 ?</span></td>
+				<td id="tjau1" align="center"><span class="corps">215,64</span></td>
+              </tr>
+       
+              <tr>
+                <td id="tjau2" align="center"><span class="corps">18</span></td>
+                <td id="tjau1" align="center"><span class="corps">226.08</span></td>
+                <td id="tjau2" align="center"><span class="corps">259.56</span></td>
+                <td id="tjau2" align="center"><span class="corps">3970 ?</span></td>
+				<td id="tjau1" align="center"><span class="corps">237.84</span></td>
+              </tr>
+           
+              <tr>
+                <td id="tjau2" align="center"><span class="corps">24</span></td>
+                <td id="tjau1" align="center"><span class="corps">279.60</span></td>
+                <td id="tjau2" align="center"><span class="corps">320.64</span></td>
+                <td id="tjau2" align="center"><span class="corps">6660 ?</span></td>
+                <td id="tjau1" align="center" rowSpan="2"><span class="corps">345.12</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="center"><span class="corps">30</span></td>
+                <td id="tjau1" align="center"><span class="corps">335.76</span></td>
+                <td id="tjau2" align="center"><span class="corps">354.12</span></td>
+                <td id="tjau2" align="center"><span class="corps">9350 ?</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="center"><span class="corps">36</span></td>
+                <td id="tjau1" align="center"><span class="corps">377.16</span></td>
+                <td id="tjau2" align="center"><span class="corps">401.52</span></td>
+                <td id="tjau2" align="center"><span class="corps">12060 ?</span></td>
+                <td id="tjau1" align="center"><span class="corps">396</span></td>
+              </tr>
+</tbody>
+            </table>
+            <p><em><a name="note">note</a> </em><ul>
+              <li><em>la colonne &quot;kWh de nuit minimum&quot; correspond à la quantité minimum
+                d'énergie à consommer de nuit en une année pour qui le système heures creuses / heures
+                pleines soit rentable pour compensser la sur taxe de l'abonnement. En dessous de cette
+                valeur il est préférable de choisir l'option de base.</em></li>
+              <li><em>ce tableau ne reprend que les principaux système de tarification ( ce n'est pas une
+                liste exaustive) voir :
+			  <a href="https://www.jechange.fr/energie/fournisseurs/edf/tarif" target="_blank">
+			  tarif EDF</a></em></li>
+            </ul>
+            <p>&nbsp;</p>
+            <p>Choisisez l'option la plus économique :</p>
+            <form name="conso">
+              <table width="100%" border="1">
+<tbody>
+                <tr>
+                  <th width="25%" class="tbl1"><span class="corps">coonsomation annuelle de jour</span></th>
+                  <th width="25%" class="tbl1"><span class="corps">consomation annuelle de nuit</span></th>
+                  <th width="25%" class="tbl1"><span class="corps">puissance sousrcite</span></th>
+                </tr>
+                <tr>
+                  <td id="tjau1" align="center" width="25%" style="height: 30px"><span class="corps">&nbsp; <input onfocus="this.select()" onchange="voir(this.form)" size="10" value="10000" name="jour">
+                  kWh</span></td>
+                  <td id="tjau1" align="center" width="25%" style="height: 30px"><span class="corps"><input onfocus="this.select()" onchange="voir(this.form)" size="10" value="10000" name="nuit">
+                  kWh</span></td>
+                  <td id="tjau1" align="center" width="25%" style="height: 30px"><span class="corps"><input onfocus="this.select()" onchange="voir(this.form)" size="10" value="9" name="Pui"> kW</span></td>
+                </tr>
+                <tr>
+                  <th align="middle" width="25%" class="tbl1"><span class="corps">prix total option de base</span></th>
+                  <th align="middle" width="25%" class="tbl1"><span class="corps">prix total option heures
+                  creuse/pleines</span></th>
+                  <th align="middle" width="25%" class="tbl1"><span class="corps">prix total option de tempo
+                  avec consomation régulière</span></th>
+                </tr>
+                <tr>
+                  <td id="tjau2" align="center" width="25%" bgColor="#ff0000"><span class="corps"><input onchange="voir(this.form)" size="10" value="2291.83" name="OB"> Euro</span></td>
+                  <td id="tjau2" align="center" width="25%" bgColor="#ff0000"><span class="corps"><input onchange="voir(this.form)" size="10" value="1937.98" name="ODT"> Euro</span></td>
+                  <td id="tjau2" align="center" width="25%" bgColor="#ff0000"><span class="corps"><input onchange="voir(this.form)" size="10" value="1272.14" name="OBT"> Euro</span></td>
+                </tr>
+</tbody>
+              </table>
+            </form>
+            <p>notes : <ul>
+              <li>dans le tarif double il n'est pas tenu compte de la valeur minimale de consomation en
+                heure de nuit. </li>
+              <li>dans le tarif bleu-blanc-rouge la répartition est faites proportionnement sans
+                recherche d'économie </li>
+            </ul>
+            <h4>Système <a name="tempo">tempo</a> avec prédiction des jours bleu, blanc ou rouge</h4>
+            <p>&nbsp; </p>
+            <IFRAME 
+name=zone1 src="https://particulier.edf.fr/fr/accueil/contrat-et-conso/options/tempo.html#/selection-bp" frameBorder=0 
+scrolling=no  height=900>
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<p>Cette page est mise à jour depuis le site EDF. Si la date
+            indiquée n'est pas celle d'aujourd'hui alors réactualisez votre page . </p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">Romande Energie
+            (<a name="RE">RE</a>)</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><h4>Pour la Suisse Romande : principal distributeur Romande
+            Energie (<a name="RE">RE</a>)</h4>
+            <p>&nbsp;</p>
+            <p>RE&nbsp; facture selon la puissance souscrite et selon la consommation réelle
+            d'énergie active (kWh) . Il existe différents&nbsp; systèmes de facturation (éaglement
+            selon la région, ici les rensiegnements concernent la zone ouest)</p>
+            <p>&nbsp;</p>
+            <div align="center"><center><table height="330" width="95%" border="1" bordercolorlight="#0000FF" bordercolordark="#0000FF">
+<tbody>
+              <tr>
+                <td width="15%" bgColor="#00ffff" height="45"><p align="center"><span class="corps">Volta
+                Simple<br>
+                <small>(ex bleu simple-BS)</small></span></td>
+                <td width="51%" bgColor="#00ffff" height="45"><ul>
+                  <li>abonnement fixe </li>
+                  <li>prix du kWh unique toute l'année </li>
+                </ul>
+                </td>
+                <td width="34%" bgColor="#00ffff" height="45"><span class="corps">appartement ou maison de
+                1 à 4 pièces</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="15%" height="162"><p align="center"><span class="corps">Vota double</span></p>
+                <p><small><span class="corps">(ex. bleu double-BD)</span></small></td>
+                <td id="tjau2" width="51%" height="162"><ul>
+                  <li>abonnement (prix un peu plus élevé qu'en BS) </li>
+                  <li>tarif&nbsp; réduit (HC) : un prix réduit du kWh. </li>
+                  <li>tarif haut (HP) un prix élevé du kWh </li>
+                </ul>
+                </td>
+                <td id="tjau2" width="34%" height="162"><span class="corps">maison jusqu'à 6 pièces </span><p>haut
+                tarif :(HP) <ul>
+                  <li>semaine : 7h00 à 20h00 </li>
+                  <li>sam. + dim : 10h00 à 13h00 et 17h00 à 20h00 </li>
+                </ul>
+                <p>le reste en bas tarif (HC)</td>
+              </tr>
+              <tr>
+                <td width="15%" bgColor="#00ffff" height="60"><p align="center"><span class="corps">Volta
+                Long<br>
+                <small>(ex bleu long-BLU)</small></span></td>
+                <td width="51%" bgColor="#00ffff" height="60"><ul>
+                  <li>abonnement (prix&nbsp; 3 fois&nbsp; plus élevé qu'en BD) </li>
+                  <li>tarif&nbsp; réduit (HC): un prix réduit du kWh. </li>
+                  <li>tarif haut (HP): un prix élevé du kWh </li>
+                </ul>
+                </td>
+                <td width="34%" bgColor="#00ffff" height="60"><span class="corps">grande propriété petit
+                commerce ou atelier</span></td>
+              </tr>
+              <tr>
+                <td width="15%" bgColor="#00ff00"><span class="corps">Votla chauffage</span><p><small><span class="corps">(ex chauffage)</span></small></td>
+                <td width="51%" bgColor="#00ff00"><ul>
+                  <li>abonnement fixe </li>
+                  <li>tarif&nbsp; réduit : un prix réduit du kWh. </li>
+                  <li>tarif haut : un prix élevé du kWh </li>
+                </ul>
+                </td>
+                <td width="34%" bgColor="#00ff00"><span class="corps">logement avec chauffage électriqu
+                edirect ou&nbsp; à accumulation</span></td>
+              </tr>
+              <tr>
+                <td width="15%" bgColor="#00ff00"><span class="corps"><small><p align="center"></small>Volta
+                puissance<small></p>
+                </small></span><p align="center"><span class="corps"><small>ex Vert moyen et </small><br>
+                <small>ex vert long</small></span></td>
+                <td width="51%" bgColor="#00ff00"><ul>
+                  <li>puissance&nbsp; ( CHF / KW)</li>
+                  <li>tarif&nbsp; réduit : un prix réduit du kWh. </li>
+                  <li>tarif haut : un prix élevé du kWh </li>
+                </ul>
+                </td>
+                <td width="34%" bgColor="#00ff00"><span class="corps">Entreprise (minimum 15 kW)</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="15%" height="60"><span class="corps">interruptible court</span></td>
+                <td id="tjau1" width="51%" height="60"><ul>
+                  <li>prix en fonction de quantité d'heures disponibles et de leur moments dans la journée
+                    &nbsp; ( 8h par jour)</li>
+                </ul>
+                </td>
+                <td id="tjau1" width="34%" height="60"><span class="corps">maison ( bleu double) avec
+                chauffe-eau (jaune)</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="15%" height="60"><span class="corps">interruptible long</span></td>
+                <td id="tjau1" width="51%" height="60"><ul>
+                  <li>prix en fonction de quantité d'heures disponibles et de leur moments dans la journée
+                    &nbsp; (20 h par jour)</li>
+                </ul>
+                </td>
+                <td id="tjau1" width="34%" height="60"><span class="corps">maison ( bleu double) avec
+                pompe à chaleur &nbsp; (jaune)</span></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p><em>note : ce tabelau ne reprend que les principaux système de
+            tarification ( ce n'est pas une liste exaustive)</em></p>
+            <p>&nbsp;</p>
+            <p><strong>Tableau comparatif des prix de la RE :</strong> ( Hors TVA - prix au
+            1.07.08&nbsp;&nbsp; )</p>
+            <p>&nbsp;</p>
+            <form name="RomEn">
+              <div align="center"><center><table width="90%" border="1" bordercolorlight="#0000FF" bordercolordark="#0000FF">
+<tbody>
+                <tr>
+                  <th colSpan="2" class="tbl1"><span class="corps">Volta simple&nbsp; - BS</span></th>
+                  <th colSpan="2" class="tbl1"><span class="corps">Volta double - BD</span></th>
+                  <th colSpan="2" class="tbl1"><span class="corps">Volta plus - BLU</span></th>
+                </tr>
+                <tr>
+                  <th class="tbl1"><span class="corps">abonnement&nbsp; mensuel</span></th>
+                  <th class="tbl1"><span class="corps">prix du kWh</span></th>
+                  <th class="tbl1"><span class="corps">abonnement mensuel</span></th>
+                  <th class="tbl1"><span class="corps">prix du kWh</span></th>
+                  <th class="tbl1"><span class="corps">abonnement mensuel</span></th>
+                  <th class="tbl1"><span class="corps">prix du kWh</span></th>
+                </tr>
+                <tr>
+                  <td align="center" bgColor="#00ffff"><span class="corps">6,60</span></td>
+                  <td align="center" bgColor="#00ffff"><span class="corps">0,2050</span></td>
+                  <td id="tjau1" align="center"><span class="corps">11,50</span></td>
+                  <td id="tjau1" align="center"><span class="corps">HP jour : 0,2310<br>
+                  HC nuit : 0,1290</span></td>
+                  <td align="center" bgColor="#00ffff"><span class="corps">41,00</span></td>
+                  <td align="center" bgColor="#00ffff"><span class="corps">HP jour : 0,1880<br>
+                  NC nuit : 0,1480</span></td>
+                </tr>
+                <tr>
+                  <th align="middle" colSpan="6" class="tbl1"><span class="corps">estimation de votre
+                  consomation mensuel en HP<input onfocus="this.select()" onchange="voirRE(this.form)" size="10" value="11500" name="HP"> kWh et en HC<input onfocus="this.select()" onchange="voirRE(this.form)" size="10" value="18000" name="HC"> kWh</span></th>
+                </tr>
+                <tr>
+                  <td align="middle" bgColor="#00ffff" colSpan="2"><span class="corps">coût annuel <input onchange="voirRE(this.form)" size="10" value="6126.70" name="BS"> CHF</span></td>
+                  <td id="tjau1" align="middle" colSpan="2"><span class="corps">coût annuel <input onchange="voirRE(this.form)" size="10" value="5116.50" name="BD"> CHF</span></td>
+                  <td align="middle" bgColor="#00ffff" colSpan="2"><blockquote>
+                    <blockquote>
+                      <p><span class="corps">coût annuel <input onchange="voirRE(this.form)" size="10" value="5318" name="BLU"> CHF</span></p>
+                    </blockquote>
+                  </blockquote>
+                  </td>
+                </tr>
+</tbody>
+              </table>
+              </center></div><p><em>modifier votre estimation de votre consomation annuel et estimer le
+              tarif le plus avantageux pour vous.</em></p>
+              <div align="center"><center><table width="90%" border="1" bordercolorlight="#0000FF" bordercolordark="#0000FF">
+<tbody>
+                <tr>
+                  <th colSpan="2"><span class="corps">Volta chauffage</span></th>
+                  <th colSpan="2"><span class="corps">jaune court</span></th>
+                  <th colSpan="2"><span class="corps">jaune long</span></th>
+                </tr>
+                <tr>
+                  <th><span class="corps">abonnement&nbsp; mensuel</span></th>
+                  <th><span class="corps">prix du kWh</span></th>
+                  <th><span class="corps">Puissance&nbsp; mensuel par kW</span></th>
+                  <th><span class="corps">prix du kWh</span></th>
+                  <th><span class="corps">Puissance&nbsp; mensuel par kW</span></th>
+                  <th><span class="corps">prix du kWh</span></th>
+                </tr>
+                <tr>
+                  <td align="center" bgColor="#00ff00"><span class="corps">17,50 </span><p><span class="corps">coût annuel <input onchange="voirRE(this.form)" size="10" value="5105.55" name="CHA">CHF</span></td>
+                  <td align="center" bgColor="#00ff00"><span class="corps">HP jour : 0,2277<br>
+                  HC nuit : 0,1265</span></td>
+                  <td id="tjau1" align="center"><span class="corps">-</span></td>
+                  <td id="tjau1" align="center"><span class="corps">0,1100</span></td>
+                  <td align="middle" bgColor="#00ff00"><div align="center"><center><p><span class="corps">-</span></td>
+                  <td align="center" bgColor="#00ff00"><div align="center"><center><p><span class="corps">0.1600</span></td>
+                </tr>
+</tbody>
+              </table>
+              </center></div>
+            </form>
+            <p align="center">note : ces prix sont donné à titre indicatif et les offres tarifaires
+            les prix pouvant varier selon la région (par exemple pour le Valais).</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h3 align="center" class="titre"><a name="SIG">Service</a>
+            industriels de Genève (SIG)</h3>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<h4><img alt="Ch.gif (908 octets)" src="../Divers/Fond/Ch.gif" width="40" height="29"> Pour la Suisse Romande : <a name="SIG">Service</a>
+            industriels de Genève (SIG)</h4>
+            <p>SIG&nbsp; facture selon la puissance souscrite et selon la consommation réelle
+            d'énergie active (kWh) . Il existe 6 systèmes différents pour les ménages:</p>
+            <div align="center"><center><table width="90%" border="1" bordercolorlight="#0000FF" bordercolordark="#0000FF">
+<tbody>
+              <tr>
+                <td width="15%" bgColor="#00ffff"><span class="corps">vitale Bleu<br>
+                100% hydrolique</span></td>
+                <td width="51%" bgColor="#00ffff"><ul>
+                  <li>prix du kWh unique toute l'année </li>
+                  <li>ou double tarif </li>
+                </ul>
+                </td>
+                <td id="tjau1" width="34%" rowSpan="4"><font face="GillSans" size="2"><p align="left">Hiver
+                : du 1er octobre au 31 mars (six mois).</p>
+                <p align="left">Eté : du 1er avril au 30 septembre (six mois).</p>
+                <p align="left">&nbsp;</p>
+                <p align="left">Heures pleines (HP) : de 7 h à 22 h du lundi au vendredi et&nbsp; de 17h
+                à 22h les samedi et dimanche</p>
+                <p align="left">&nbsp;</p>
+                <p align="left">Heures douces (HD) : toutes les heures non mentionnées sous heures
+                pleines.</font></td>
+              </tr>
+              <tr>
+                <td width="15%" bgColor="#ffff00"><span class="corps">vitale Soleil<br>
+                production solaire&nbsp; cantonale</span></td>
+                <td width="51%" bgColor="#ffff00"><ul>
+                  <li>prix du kWh unique toute l'année </li>
+                  <li>ou double tarif </li>
+                </ul>
+                </td>
+              </tr>
+              <tr>
+                <td width="15%" bgColor="#00ff00"><span class="corps">vitale Vert<br>
+                min 2.5 % renouvlable +hydro</span></td>
+                <td width="51%" bgColor="#00ff00"><ul>
+                  <li>prix du kWh unique toute l'année </li>
+                  <li>ou double tarif </li>
+                </ul>
+                </td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="15%"><span class="corps">initiale<br>
+                gaz à haut rend.</span></td>
+                <td id="tjau2" width="51%"><ul>
+                  <li>abonnement fixe </li>
+                  <li>prix du kWh unique toute l'année </li>
+                  <li>ou double tarif </li>
+                </ul>
+                </td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p><em>note : ce tabelau ne reprend que les principaux système de
+            tarification ( ce n'est pas une liste exaustive)</em></p>
+            <p><strong>Tableau comparatif des prix : ( en CHF hors TVA </strong>dernière mise à jour
+            12.2004<strong>) <a href="http://www.sig-ge.ch/noe2/nouveaux-tarifs/index.lbl" target="_blank">info SIG </a></strong></p>
+            <table width="100%" border="1">
+<tbody>
+              <tr>
+                <th colSpan="2" class="tbl1"><span class="corps"><font color="#004080">vitale Bleu</font></span></th>
+                <th colSpan="2" class="tbl1"><span class="corps">Vitale Soleil</span></th>
+                <th colSpan="2" class="tbl1"><span class="corps"><font color="#008000">vitale vert</font></span></th>
+                <th colSpan="2" class="tbl1"><span class="corps"><font color="#000000">SIG initia</font><font color="#008000">l</font></span></th>
+              </tr>
+              <tr>
+                <th class="tbl1"><span class="corps"><font color="#004080">prix du kWh<br>
+                unique</font></span></th>
+                <th class="tbl1"><span class="corps"><font color="#004080">prix du kWh<br>
+                pleines /douces</font></span></th>
+                <th class="tbl1"><span class="corps">prix du kWh<br>
+                unique</span></th>
+                <th class="tbl1"><span class="corps">prix du kWh<br>
+                pleines / creuse</span></th>
+                <th class="tbl1"><span class="corps"><font color="#008000">prix du kWh<br>
+                unique</font></span></th>
+                <th class="tbl1"><span class="corps"><font color="#008000">prix du kWh<br>
+                pleines/creuse</font></span></th>
+                <th class="tbl1"><span class="corps">prix du kWh<br>
+                unique</span></th>
+                <th class="tbl1"><span class="corps">prix du kWh<br>
+                pleines / creuse</span></th>
+              </tr>
+              <tr>
+                <td align="middle" bgColor="#00ffff"><span class="corps">0,2150</span></td>
+                <td align="middle" bgColor="#00ffff"><span class="corps">pleines :<br>
+                0,2310</span><p><span class="corps">douces:<br>
+                0,098</span></td>
+                <td id="tjau1" align="middle"><span class="corps">0,9150</span></td>
+                <td id="tjau1" align="middle"><span class="corps">pleines :<br>
+                0,9310</span><p><span class="corps">douces:<br>
+                0,7980</span></td>
+                <td align="middle" bgColor="#00ff00"><span class="corps">0,2650</span></td>
+                <td align="middle" bgColor="#00ff00"><span class="corps">pleines :<br>
+                0,2810</span><p><span class="corps">douces:<br>
+                0,1480</span></td>
+                <td id="tjau2" align="middle"><span class="corps">0,2120</span></td>
+                <td id="tjau2" align="middle"><span class="corps">pleines :<br>
+                0,2280</span><p><span class="corps">douces:<br>
+                0,0950</span></td>
+              </tr>
+</tbody>
+            </table>
+            <p>calculer votre facture :&nbsp; <a href="http://www.sig-ge.ch/noe2/simulation/index.lbl" target="_blank">ici </a></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">Service
+            Electrique de Lausanne (<a name="SEL">SEL</a> ) </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<h4><img alt="Ch.gif (908 octets)" src="../Divers/Fond/Ch.gif" width="40" height="29"> Pour la Suisse Romande : Service
+            Electrique de Lausanne (<a name="SEL">SEL</a> ) </h4>
+            <p>SEL&nbsp; facture selon la puissance souscrite et selon la consommation réelle
+            d'énergie active (kWh) . Il existe 3 systèmes différents :</p>
+            <div align="center"><center><table width="90%" border="1" bordercolorlight="#0000FF" bordercolordark="#0000FF">
+<tbody>
+              <tr>
+                <td id="tjau1"><span class="corps">tarif 101</span></td>
+                <td id="tjau1"><ul>
+                  <li>prix du kWh de base jusqu'à 4000 kWh/ an </li>
+                  <li>surtaxe pour les kWh supplémentaires </li>
+                  <li>surtaxe pour les kvarh suplémentaire </li>
+                </ul>
+                </td>
+                <td id="tjau1"><font face="GillSans" size="2"><p align="left"></font>fusible max 80
+                ampères</td>
+              </tr>
+              <tr>
+                <td id="tjau2"><span class="corps">tarif 102</span></td>
+                <td id="tjau2"><ul>
+                  <li>abonnement fixe </li>
+                  <li>double tarif dont deux prix hauts&nbsp; différent si &gt; 4000 kWh/an </li>
+                </ul>
+                </td>
+                <td id="tjau2"><p class="corps">fusible max 80 ampères<br>
+                haut tarif :(HT) <ul>
+                  <li>semaine : 6h00 à 22h00 </li>
+                  <li>samedi : 6h00 à 12h30 </li>
+                </ul>
+                <p>le reste en bas tarif</td>
+              </tr>
+              <tr>
+                <td id="tjau1"><span class="corps">tarif 103</span></td>
+                <td id="tjau1"><ul>
+                  <li>abonnement fixe </li>
+                </ul>
+                <ul>
+                  <li>double tarif à prix variable été / hivers </li>
+                  <li>facture mensuelle&nbsp; de la pointe : 12.-- / kW </li>
+                </ul>
+                </td>
+                <td id="tjau1"><p class="corps">fusible max 100 ampères<br>
+                haut tarif :(HT) <ul>
+                  <li>semaine : 6h00 à 22h00 </li>
+                  <li>samedi : 6h00 à 12h30 </li>
+                </ul>
+                <p>le reste en bas tarif</p>
+                <p>hivers : 15 oct-&gt; 15 avril&nbsp; sinon été</td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p><em>note : ce tabelau ne reprend que les principaux système de
+            tarification ( ce n'est pas une liste exaustive)</em></p>
+            <p><strong>Tableau comparatif des prix : ( en CHF hors TVA</strong> dernière mise à jour
+            12.2004<strong>)</strong></p>
+            <table width="100%" border="1">
+<tbody>
+              <tr>
+                <th class="tbl1"><span class="corps"><font color="#004080">tarif 101 ( sans abonnement)</font></span></th>
+                <th colSpan="3" class="tbl1"><span class="corps">tarif 102</span></th>
+                <th colSpan="3" class="tbl1"><span class="corps"><font color="#008000">tarif 103</font></span></th>
+              </tr>
+              <tr>
+                <th class="tbl1"><span class="corps"><font color="#004080">prix du kWh<br>
+                HT</font></span></th>
+                <th class="tbl1"><span class="corps">abonnement mensuel</span></th>
+                <th class="tbl1"><span class="corps">prix du kWh<br>
+                HT</span></th>
+                <th class="tbl1"><span class="corps">prix du kWh<br>
+                BT</span></th>
+                <th class="tbl1"><span class="corps"><font color="#008000">abonnement mensuel</font></span></th>
+                <th class="tbl1"><span class="corps"><font color="#008000">prix du kWh<br>
+                HT</font></span></th>
+                <th class="tbl1"><span class="corps"><font color="#008000">prix du kWh<br>
+                BT</font></span></th>
+              </tr>
+              <tr>
+                <td align="center" bgColor="#00ffff" class="corps">jusqu'à 4000 kwh/an:<br>
+                0,245 <p>puis&nbsp; :<br>
+                0,275</p>
+                <p>+ les kvarh<br>
+                0,04</td>
+                <td id="tjau1" align="center" class="corps">6,00</td>
+                <td id="tjau1" align="center" class="corps">jusqu'à 4000 kwh/an:<br>
+                0,245 <p>puis :0,275</td>
+                <td id="tjau1" align="center" class="corps">0,14 <p>+ les kvarh<br>
+                0,04</td>
+                <td align="center" bgColor="#00ff00" class="corps">15.-- <p>+ pointe <br>
+                12,00 <br>
+                le kW</td>
+                <td align="center" bgColor="#00ff00" class="corps">hivers :<br>
+                0,245 <p>été :<br>
+                0,18</td>
+                <td align="center" bgColor="#00ff00" class="corps">hivers :<br>
+                0,14 <p>été:<br>
+                0,11</p>
+                <p>+ les kvarh<br>
+                0,04</td>
+              </tr>
+</tbody>
+            </table>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><a href="corpus_installation.htm" target="_parent"><img src="../Divers/Fond/titre.gif" width="40" height="40" alt="titre.gif (1044 octets)"></a></td>
+        <td width="50%"><p align="right"><a href="../index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" width="40" height="40" alt="dsdem.gif (1088 octets)"></a> </td>
+      </tr>
+    </table>
+    </center></div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

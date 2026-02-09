@@ -1,0 +1,477 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> en savoir un peu plus ..</title>
+<meta NAME="description" CONTENT=" en savoir un peu plus">
+<meta NAME="Keywords"
+CONTENT="nombre complexe, vecteurs, condensateur, transformteur, nombre, nom,">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 12.0">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20060805">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<script Langage="JavaScript">
+function vecteurspr(form) //PR
+{
+	angle = form.Vang.value *2*Math.PI / 360
+	form.Vx.value= form.Vam.value * Math.cos(angle);
+	form.Vy.value= form.Vam.value * Math.sin(angle);
+}
+function vecteursrp(form) //RP
+	{
+form.Vang.value = Math.atan (form.Vy .value/ form.Vx.value)
+if (form.Vx.value <0)
+	form.Vang.value = form.Vang.value - Math.PI;
+form.Vam.value = form.Vx.value/Math.cos(form.Vang.value);
+form.Vang.value = form.Vang.value * 360 /(2*Math.PI);
+if (form.Vang.value<0)
+	form.Vang.value = form.Vang.value -1 + 361;
+}
+</script>
+</head>
+
+<body><IFRAME src="titre_math.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0"
+    cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5"
+        width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">Math ++</td>
+          </tr>
+          <tr>
+            <td class="tbl2"><p align="left">&nbsp;</p>
+            <p align="left">&nbsp;</p>
+            <p align="left"><a href="Complexe1.htm" target="_parent">nombres complexes</a></p>
+            <ul>
+              <li>introduction -&gt; </li>
+              <li><a href="#2" target="_parent">immaginaire</a> </li>
+              <li>&nbsp; <a href="#3" target="_parent">R-&gt;P , P-&gt;R</a></li>
+              <li><a href="#4" target="_parent">add &amp; soustr.</a></li>
+              <li><a href="#5" target="_parent">mult. &amp; divi.</a></li>
+            </ul>
+            <p align="left"><a href="Log1.htm" target="_parent">Les logarithmes </a></p>
+            <ul>
+              <li>estimation d'un log sans machine </li>
+              <li>extraire n'importe quelle racine de n'importe quel nombre - sans machine </li>
+            </ul>
+            <p align="left"><a href="vecteur1.htm" target="_parent">calcul vetoriel</a></p>
+            <p>&nbsp;<ul>
+              <li>addition / soustraction </li>
+              <li>produit / quotient </li>
+            </ul>
+            <p align="left">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1"
+    width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5"
+        width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">thèmes associés</td>
+          </tr>
+          <tr>
+            <td class="tbl2" onmouseover="this.className = 'tbl2';"
+            onmouseout="this.className = 'tbl2';" width="10%">&nbsp;<p>c<a href="../../Magnb/champlus.htm"
+            target="_parent">alcul de l'amplitude du champ tournant triphasé</a></p>
+            <p>&nbsp;</p>
+            <p>Comment dit-on<a href="Nombre.htm" target="_parent"> les grands nombres ?</a> </p>
+            <p>et les très <a href="Nombre2.htm" target="_parent">grands nombres ?</a></p>
+            <p>&nbsp;<p>diaporama sur la résolution par le
+			<a href="../../cours/trigo.ppt" target="_blank">cercle unitaire</a></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1"
+    width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5"
+        width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">liens sur le web</td>
+          </tr>
+          <tr>
+            <td class="tbl2" onmouseover="this.className = 'tbl2';"
+            onmouseout="this.className = 'tbl2';" width="10%">-</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </div><hr width="50%" color="#0000FF" size="1">
+    </div><!--webbot bot="HTMLMarkup" startspan TAG="XBOT1" endspan-- -->
+<IFRAME src="../menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1700" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot
+    bot="HTMLMarkup" endspan -->
+<p>&nbsp;. </p>
+    <hr width="50%" color="#0000FF" size="1">
+    <p align="center"><a target="_parent" href="Math.htm"><img src="../Fond/titre.gif"
+    alt="titre.gif (1044 octets)" width="40" height="40"></a></td>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table
+    class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5"
+        cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">introduction
+            aux nombres complexes : leçon <a name="1">1</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left">&nbsp;</p>
+            <h3 align="left">introduction</h3>
+            <h3 align="left"><br>
+            Un nombre complexe est composé d'une partie réelle (axe x) et d'une partie imaginaire
+            (axe y)</h3>
+            <p align="left">Les nombres complexes sont très utilisés en électricité. Il permette
+            de définir une amplitude et un angle de déphasage en même temps.</p>
+            <p align="left">La technique de calcul des nombres comlexes est très similaire à celle
+            des<a href="vecteur1.htm" target="_parent"> vecteurs</a>.</p>
+            <p align="left">Un nombre comlexe peut prendre 2 notations différentes :</p>
+            <div align="center"><center><table cellSpacing="4" cellPadding="4" width="100%" border="1">
+<TBODY>
+              <tr>
+                <td width="50%"><p align="center"><em>notation polaire</em></p>
+                <p align="center"><u><strong>V</strong> </u>= amplitude . e<sup> j angle </sup></p>
+                <p align="center">exemple :<em> <u><strong>S</strong></em> </u>= <em>S</em>&nbsp; e<sup> j
+                phi</sup></p>
+                <p align="center"><img alt="Vectphi.gif (2103 octets)" src="Vectphi.gif" width="312"
+                height="212"></td>
+                <td width="50%"><p align="center"><em>notation complexe</em></p>
+                <p align="center"><u><strong>V</strong></u> = (Vx + jVy)</p>
+                <p align="center">exemple . <em><u><strong>S</strong></u></em> = (<em>P</em> + j<em>Q</em>)</p>
+                <p align="center"><img alt="Vectima.gif (2251 octets)" src="Vectima.gif" width="312"
+                height="212"></td>
+              </tr>
+</TBODY>
+            </table>
+            </center></div><p align="left">note : Il existe d'autres types de notations. Par exemple :
+            le j peut être remplacé par un i. </p>
+            <p align="left"><a href="#2" target="_parent">leçon 2</a> </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p>.</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%"
+    cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5"
+        cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">introduction
+            aux nombres complexes : leçon<a name="2"> 2</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left">&nbsp;</p>
+            <h3 align="left">le nombre imaginaire:</h3>
+            <p align="left">Dans les mathématiques traditionnelles, les nombres sont regroupés en
+            familles : </p>
+            <ul>
+              <li>les Entiers (positifs et négatifs : 3) </li>
+              <li>les fractions ( 3/7) </li>
+              <li>les irrationnelles ( <font face="Symbol">p</font>, 2<sup>0,5</sup>&nbsp; ) </li>
+              <li>etc.. </li>
+            </ul>
+            <p align="left">Toutefois avec ces nombres, il est impossible de calculer une racine
+            carrée d'un nombre négatif (-2<sup>0,5</sup> , -142<sup>0,5</sup>). </p>
+            <p align="left">On a donc imaginé un nombre qui se situe sur un autre axe que les nombres
+            réels. </p>
+            <p align="left">&nbsp;</p>
+            <p align="left">L'unité de ce nombre est&nbsp; <strong>i</strong> (ou <strong>j</strong>)
+            et vaut <strong>(-1)<sup>0,5</sup></strong>&nbsp;&nbsp; ( racine carrée de -1).</p>
+            <p align="left">&nbsp;</p>
+            <p align="left">(-16)<sup>0,5</sup> étant égale à (-1*16)<sup>0,5</sup> = -1<sup>0,5</sup>
+            * 16<sup>0,5</sup> cela nous donne donc :&nbsp; 4 * i&nbsp; noté 4i ou 4j ou j4... Ce
+            nombre est purement imaginaire.&nbsp;&nbsp;&nbsp; Il est superposé à l'axe imaginaire.</p>
+            <p align="left">&nbsp;</p>
+            <p align="left">Dans la pratique, il est plus courant qu'un nombre soit composé d'une
+            partie réelle et d'une partie imaginaire. Cela devient donc un nombre complexe. (
+            un&nbsp; nombre à deux dimensions selon illustration de la <a href="#1" target="_parent">leçon1</a>)&nbsp;&nbsp;.</p>
+            <p align="left">&nbsp;</p>
+            <p align="left">Il est bon de savoir que </p>
+            <ul>
+              <li>3i + 6i = 9i ( normal..) </li>
+              <li>4i * 5 = 20i (normal..) </li>
+              <li>i * i = -1 ( le carré de la racine de -1 = -1) </li>
+              <li>i<sup>3 </sup>= -i; ( -1 * i) </li>
+              <li>i<sup>4</sup> = 1 ( -1 * -1), on constate que le nombre obtenu tourne dans le plan
+                formé par l'axe des réels ( X) et des imaginaires (Y). </li>
+            </ul>
+            <p><br>
+            <a href="#3" target="_parent">leçon 3 </a></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p>.</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%"
+    cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5"
+        cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">introduction
+            aux nombres complexes : leçon<a name="3"> 3</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><h3 align="left"><small>passer d'une notation à l'autre</small></h3>
+            <div align="center"><center><table cellSpacing="4" cellPadding="4" width="100%" border="1"
+            bordercolorlight="#0000FF" bordercolordark="#0000FF">
+<TBODY>
+              <tr>
+                <td width="50%"><p align="center"><em>notation polaire -&gt; rectangle</em></p>
+                <p align="center"><sup>Vréel&nbsp; = | V| . cos angle </sup></p>
+                <p align="center"><sup>Vimaginaire= | V| . sin angle </sup></p>
+                <p align="center">exemple :P = |S| .cos phi , Q = |S| . sin phi</p>
+                <p align="center"><em>note : on parle aussi de S cis phi</em></p>
+                <p align="center">&nbsp;</p>
+                <p align="center">&nbsp;</td>
+                <td width="50%"><p align="center"><em>notation rectangulaire-&gt; polaire</em></p>
+                <p align="center">|V| = ( Vr<sup>2</sup> + Vi<sup>2</sup>)<sup>0,5</sup> </p>
+                <p align="center">angle = arctangente Vi/Vr +k*<font face="Symbol">p</font>
+                [rad]&nbsp;&nbsp; </p>
+                <p align="center">exemple :|S| = ( P<sup>2</sup> + Q<sup>2</sup>)<sup>0,5</sup> </p>
+                <p align="center">angle = arctangente Q/P +k*<font face="Symbol">p</font></p>
+                <p align="center">&nbsp;</td>
+              </tr>
+              <tr>
+                <td width="50%"><p align="center"><strong>utilisation de la machine à calculer : P -&gt;
+                R</strong></p>
+                <div align="center"><center><table cellSpacing="4" cellPadding="4" width="100%" border="1">
+<TBODY>
+                  <tr>
+                    <td width="50%"><p align="center"><strong>Casio</strong></p>
+                    <p align="center">entrez l'amplitude</p>
+                    <p align="center">P -&gt; R</p>
+                    <p align="center">entrez l'angle</p>
+                    <p align="center">= (affiche Réel)</p>
+                    <p align="center">X-&gt;Y (affiche imaginaire)</td>
+                    <td width="50%"><p align="center"><strong>TI</strong></p>
+                    <p align="center">entrez l'amplitude</p>
+                    <p align="center">X-&gt;Y</p>
+                    <p align="center">entrez l'angle</p>
+                    <p align="center">P-&gt;R (affiche Réel)</p>
+                    <p align="center">X-&gt;Y (affiche imaginaire)</td>
+                  </tr>
+</TBODY>
+                </table>
+                </center></div></td>
+                <td width="50%"><p align="center"><strong>utilisation de la machine à calculer : R -&gt;
+                P</strong></p>
+                <div align="center"><center><table cellSpacing="4" cellPadding="4" width="100%" border="1">
+<TBODY>
+                  <tr>
+                    <td width="50%"><p align="center"><strong>Casio</strong></p>
+                    <p align="center">entrez Réel</p>
+                    <p align="center">R -&gt; P</p>
+                    <p align="center">entrez imaginaire</p>
+                    <p align="center">= (affiche amplitude)</p>
+                    <p align="center">X-&gt;Y (affiche angle)</td>
+                    <td width="50%"><p align="center"><strong>TI</strong></p>
+                    <p align="center">entrez Réel</p>
+                    <p align="center">X-&gt;Y</p>
+                    <p align="center">entrez imaginaire</p>
+                    <p align="center">R-&gt;P (affiche amplitude)</p>
+                    <p align="center">X-&gt;Y (affiche angle)</td>
+                  </tr>
+</TBODY>
+                </table>
+                </center></div></td>
+              </tr>
+</TBODY>
+            </table>
+            </center></div><p>&nbsp;</p>
+            <form name="Vecteur">
+              <p>notation rectangulaire :Réel : Vr =<input onchange="vecteursrp(this.form)" value="10"
+              name="Vx" size="20">&nbsp; imaginaire :Vi =<input onchange="vecteursrp(this.form)"
+              value="10" name="Vy" size="20"> </p>
+              <div align="left"><p>notation polaire :&nbsp;&nbsp;&nbsp;&nbsp;
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |V| =<input
+              onchange="vecteurspr(this.form)" value="14.14" name="Vam" size="20"> angle =
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <input
+              onchange="vecteurspr(this.form)" value="45" name="Vang" size="20">degrés </p>
+              </div>
+            </form>
+            <p><em>modifiez un ou plusieur valeur, l'autre notation sera mise à jour automatiquement
+            (<small>cliquer une fois hors du champ text)</small></em><br>
+            </p>
+            <p><a href="#4" target="_parent">leçon 4</a></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p>.</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%"
+    cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5"
+        cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">introduction
+            aux nombres complexes : leçon <a name="4">4</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><form name="complexe">
+              <div align="left"><p>&nbsp;</p>
+              </div><div align="left"><h3><big>opérations d'addition :</big></h3>
+              </div><div align="left"><p>Pour additionner des nombres complexes, il faut additionner les
+              valeurs réelles et les valeurs imaginaires :</p>
+              </div><div align="center"><center><p><font color="#FF0000"><u><strong>A</strong></u> = a +
+              bi;&nbsp;&nbsp;&nbsp; <u><strong>B</strong></u> = c + di;&nbsp;&nbsp;&nbsp; <u><strong>A</strong></u>
+              + <u><strong>B</strong></u> = a+c&nbsp;&nbsp;&nbsp;&nbsp; + i(b+d)</font></p>
+              </center></div><div align="left"><p>&nbsp;</p>
+              </div><div align="left"><p>exemples :<u><strong><em>I</em></strong></u><sub>1</sub><u><strong>
+              </strong></u>= 3 + 5i;&nbsp;&nbsp;&nbsp;&nbsp; <u><strong><em>I</em></strong></u><sub>2 </sub>=
+              9 + 2i&nbsp; ;&nbsp;&nbsp;&nbsp; <u><strong><em>I</em></strong></u><sub>1</sub><u><strong>
+              </strong></u>+<u><strong> <em>I</em></strong></u><sub>2</sub> = 3+9&nbsp; + i(5+2)&nbsp; =
+              12 + 7i</p>
+              </div><div align="left"><p><u><strong><em>I</em></strong></u><sub>n</sub><big>= -(</big><u><strong><em>I</em></strong></u><sub>1</sub>
+              + <u><strong><em>I</em></strong></u><sub>2</sub> + <u><strong><em>I</em></strong></u><sub>3</sub>)</p>
+              </div><div align="left"><p>avec<u><strong><em>&nbsp; I</em></strong></u><sub>1</sub>= 10i
+              ; <u><strong><em>I</em></strong></u><sub>2</sub><small> </small>= 8,66 - 5i; <u><strong><em>I</em></strong></u><sub>3</sub>=
+              -8.66 - 5i<small> ( courant triphasé 10A en phase avec les tensions)</small></p>
+              </div><div align="left"><p><u><strong><em>I</em></strong></u><sub>n</sub> = 8,66 - 8.66 +
+              i ( 10-5-5) = <strong>0+0i&nbsp;&nbsp; </strong></p>
+              </div><div align="left"><p>&nbsp;</p>
+              </div><div align="left"><p>&nbsp;</p>
+              </div><hr width="80%" color="#0000FF">
+              <div align="left"><h3><big>opérations de soustraction :</big></h3>
+              </div><div align="left"><p>Pour soustraire deux nombres complexes, il faut soustraire les
+              valeurs réelles et les valeurs imaginaires :</p>
+              </div><div align="center"><center><p><font color="#FF0000"><u><strong>A</strong></u> = a +
+              bi;&nbsp;&nbsp;&nbsp; <u><strong>B</strong></u> = c + di;&nbsp;&nbsp;&nbsp; <u><strong>A</strong></u>
+              -<u> <strong>B</strong> </u>= a-c&nbsp;&nbsp;&nbsp;&nbsp; +&nbsp;&nbsp; i(b-d)</font></p>
+              </center></div><div align="center"><center><p>&nbsp;</p>
+              </center></div><div align="left"><p>exemples : <u><strong>F1 </strong></u>= 3 + 5i;
+              &nbsp;&nbsp;&nbsp;&nbsp; <u><strong>F2 </strong></u>= 9 - 2i&nbsp; ;&nbsp;&nbsp;&nbsp; <u><strong>F1
+              </strong></u>-<u><strong> F2</strong></u> = 3-9&nbsp; + i(5+2)&nbsp; = -6 + 7i</p>
+              </div><div align="left"><p><u><strong><em>U</em></strong></u><sub>ph1</sub> = 230 i,
+              &nbsp;&nbsp;&nbsp; <u><strong><em>U</em></strong></u><sub>ph2</sub> = 200 -115 i;
+              &nbsp;&nbsp;&nbsp;&nbsp; <em><u><strong>U</strong></u></em><sub>12</sub> = <u><strong><em>U</em></strong></u><sub>ph1</sub>
+              -<u><strong><em>U</em></strong></u><sub>ph2</sub> = -200&nbsp; + 230 +115i = -200 + 345 i
+              [= 398 e<sup>j120</sup>]</p>
+              </div><div align="left"><p>&nbsp;</p>
+              </div><div align="center"><center><p><u><strong>N</strong></u>1 = <input
+              onchange="form.X.value = form.Vx.value-form.Wx.value" size="4" value="10" name="Vx"> + i <input
+              onchange="form.Y.value = form.Vy.value-form.Wy.value" size="4" value="10" name="Vy">
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+              - <u><strong>N</strong></u>2 = <input
+              onchange="form.X.value = form.Vx.value-form.Wx.value" size="4" value="10" name="Wx">&nbsp;
+              + i <input onchange="form.Y.value = form.Vy.value-form.Wy.value" size="4" value="10"
+              name="Wy">
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+              = &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <input size="4" value="20" name="X">&nbsp;&nbsp;
+              + i <input size="4" value="20" name="Y"> </p>
+              </center></div><div align="left"><p>&nbsp;</p>
+              </div><div align="left"><p><a href="#5" target="_parent">leçon 5 </a></p>
+              </div><div align="center"><center><p>&nbsp;</p>
+              </center></div>
+            </form>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p>.</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%"
+    cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5"
+        cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">introduction
+            aux nombres complexes : leçon <a name="5">5</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left">&nbsp;</p>
+            <h3 align="left"><big>opérations de multiplication</big></h3>
+            <p align="left">Pour multiplier des nombres complexes, il faut faire le produit des
+            amplitudes et la somme des angles :</p>
+            <p align="center"><font color="#FF0000"><u><strong>A</strong></u> = = |A| e<sup>jphi1</sup>;&nbsp;&nbsp;&nbsp;
+            <u><strong>B</strong></u> = |B| e<sup>jphi2</sup>;&nbsp;&nbsp;&nbsp; <u><strong>A</strong></u>
+            * <u><strong>B</strong></u> = |A|*|B| e<sup>jphi1 + phi2</sup></font></p>
+            <p align="left">&nbsp;</p>
+            <p align="left">exemples :<em> <u><strong>I </strong></u></em>= 10 e<sup>j30</sup>
+            &nbsp;&nbsp;&nbsp;&nbsp; <em><u><strong>U </strong></u></em>= 230 e<sup>j0</sup>&nbsp; ;
+            &nbsp; <em>&nbsp; <strong><u>S </u></strong>= <strong><u>I </u></strong>*<u><strong> U</strong></u></em>
+            == 10*230 e<sup>j0+30</sup>= 2300 e<sup>j30</sup></p>
+            <p align="left">&nbsp;&nbsp; <em>&nbsp; (donc S = 1991 + 1150i&nbsp;&nbsp;&nbsp; ,
+            &nbsp;&nbsp;&nbsp; soit P = 1991 [W] et Q = 1150 [var] )</em></p>
+            <p align="left">&nbsp;</p>
+            <p align="left"><strong>seconde méthode :</strong></p>
+            <p align="center"><font color="#FF0000"><u><strong>A</strong></u> = a +
+            bi;&nbsp;&nbsp;&nbsp; <u><strong>B</strong></u> = c + di;&nbsp;&nbsp;&nbsp; <u><strong>A</strong></u>
+            *<u> <strong>B</strong> </u>= ( a +bi) * ( c+ di) = ac + adi + bci +bdi<sup>2</sup>
+            =&nbsp;&nbsp; ac-bd&nbsp; + i(ad + bc)</font></p>
+            <p align="left"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <small><em>note : i<sup>2</sup> = -1</em></small></p>
+            <p align="left"><em><u><strong>I</strong></u></em> = 8,66 + 5i;&nbsp;&nbsp;&nbsp; <em><u><strong>U</strong></u></em>
+            = 230 + 0i;&nbsp;&nbsp;&nbsp; <em><u><strong>S </strong></u>= <u><strong>I</strong></u> *<u>
+            <strong>U</strong> </u></em>= (8,66 *230 - 5* 0) + ( 8,66*0 + 5 * 230)i = 1991 + 1150i</p>
+            <p align="left">&nbsp;</p>
+            <p align="left">&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p align="left">&nbsp;</p>
+            <h3 align="left"><big>opérations de division :</big></h3>
+            <p align="left">Pour diviser deux nombres complexes, il faut faire le quotient amplitude
+            et la différence des angles</p>
+            <p align="center"><font color="#FF0000"><u><strong>A</strong></u> = = |A| e<sup>jphi1</sup>;&nbsp;&nbsp;&nbsp;
+            <u><strong>B</strong></u> = |B| e<sup>jphi2</sup>;&nbsp;&nbsp;&nbsp; <u><strong>A</strong></u>
+            / <u><strong>B</strong></u> = |A| / |B| e<sup>jphi1 - phi2</sup></font></p>
+            <p align="left">&nbsp;</p>
+            <p align="left">exemples : <u><strong><em>I</em> </strong></u>= 10 e<sup>j60</sup>
+            &nbsp;&nbsp;&nbsp;&nbsp; <em><u><strong>U </strong></u></em>= 230 e<sup>j0</sup>&nbsp; ;
+            &nbsp;&nbsp; <em><strong><u>Z </u></strong>= <u><strong>U </strong></u>/<u><strong> I</strong></u>
+            </em>= 230 / 10 e<sup>j0-60</sup>= 23 e<sup>j-60</sup></p>
+            <p align="left">&nbsp;</p>
+            <p align="left">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p>..</p>
+    <div align="center"><div align="center"><center><table border="0" cellspacing="5"
+    width="100%">
+      <tr>
+        <td width="50%"><a href="Math.htm" target="_parent"><img src="../Fond/titre.gif"
+        alt="titre.gif (1044 octets)" width="40" height="40"></a></td>
+   <td width="50%"><p align="right"><a href="../../index.htm" target="_parent"><img
+        src="../Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" width="40" height="40"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

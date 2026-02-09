@@ -1,0 +1,95 @@
+<html>
+
+<head>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<meta NAME="Author" CONTENT="dS_de_M">
+<meta NAME="description"
+CONTENT="&#03;questionaire sur les directives pour les installations de t?l?communication - CH">
+<meta NAME="Keywords" CONTENT="DIT, questionnaire, exercice">
+<title>Question 29</title>
+<meta NAME="GENERATOR" CONTENT="dS_de_M">
+</head>
+<body>
+<IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >
+.
+</IFRAME>
+<IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >
+.
+</IFRAME>
+<script LANGUAGE="JavaScript">
+
+var nombre_faute="0"
+var champ = "Non, c'est pas cela.." + "\r"
+function compare (form1)
+{
+	
+// si la rŽponse est juste :
+	if (form1.reponse.selectedIndex==1)
+	{
+		nombre_faute = "0";
+form1.resultat.value = "j'crois qu'oui"
+nouvel=window.open("Qdit30.htm","_self","status=yes, toolbar=yes,location=yes, directories=yes, menubar=no, scrollbars=no, resizable=yes, width=40,height=40"); 
+	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "voir le glossaire";
+		form1.resultat.value = champ;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ+ "\r" + "le glossaire peut t'aider ";
+				form1.resultat.value = champ;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ+ "\r" + "p. 1 ...";
+							form1.resultat.value = champ;
+						}
+						else
+						{		
+			alert("Tu dois tout recommencer, car tu as fait trop de fautes");
+			// window.close();
+	nouvel=window.open("Qdit1.htm","_self","status=yes, toolbar=yes,location=yes, directories=yes, menubar=no, scrollbars=no, resizable=yes, width=40,height=40"); 
+
+						}
+					}						
+				}
+	}
+}
+</script>
+
+
+<h1>Mesures de protetcion</h1>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+      Que veut dire CEM ? </p>
+      <p>c'doit être:</p>
+      <div align="center"><center><p><br>
+      <select NAME="reponse" SIZE="6" onChange="compare(this.form)">
+        <option>comment éloigner les mouches </option>
+        <option>compatibilité électromagnétique </option>
+        <option>comptabilité électromécanique</option>
+        <option>centre europeen du magnétisme </option>
+        <option>commission sur les exigences d'installations magnétique </option>
+        <option>Concept de mise à terre </option>
+      </select></p>
+      </center></div><div align="center"><center><p><input TYPE="button"
+      VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      </center></div><p>Et voilà ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="50"></textarea></p>
+    </form>
+    </td>
+    <td><img SRC="Qdit29.gif" WIDTH="300" HEIGHT="300"> </td>
+  </tr>
+</table>
+</body>
+</html>

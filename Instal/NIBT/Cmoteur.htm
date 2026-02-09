@@ -1,0 +1,67 @@
+<html>
+
+<head>
+<meta NAME="Keywords" CONTENT="CH-NIBT 2000, ordonnances sur les installations à basse tension">
+<meta NAME="description" CONTENT="TOUT CE QUE VOUS VOULIEZ SAVOIR SUR La NIBT 2K SANS JAMAIS OSER LE DEMANDER">
+<base target="second">
+<title>les joies des moteurs</title>
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+<script language="JavaScript">
+
+function calcul(form) {
+Iadm = Math.pow (((Math.pow(form.Ia.value,2)*form.ta.value +Math.pow(form.In.value,2)*form.tb.value)/form.T.value),0.5)
+deci = Iadm - Math.floor(Iadm)
+	if (deci > 0.4999)
+			Iadm = Math.ceil(Iadm);
+		else
+			Iadm = Math.floor(Iadm);
+form.In2.value = Iadm
+}
+</script>
+
+
+<body>
+<div align="center">
+
+<h3 align="left">Calcul de l'intensité d'un moteur en marche discontinue</h3>
+
+<p align="left">Mode de fonctionnement : </p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%"><img src="image/moteur.jpg" alt="moteur.jpg (6910 octets)" WIDTH="400" HEIGHT="220"></td>
+    <td width="50%">I<sub>a</sub>&nbsp; : courant de démarrage<br>
+    I<sub>n</sub> : courant nominal <br>
+    I<sub>n</sub>' : courant &quot;efficace&quot; (échauffement)<p>t<sub>a</sub> : durée du
+    démarrage<br>
+    t<sub>b</sub> : durée de fonctionnement nominal<br>
+    t<sub>e</sub> : durée de fonctionnement ( t<sub>a</sub> + t<sub>b</sub>)</p>
+    <p>T : durée du cycle</td>
+  </tr>
+</table>
+</center></div>
+
+<p align="left">formule pour déterminer la courant correspondant à la même contrainte
+thermique des conducteurs :</p>
+<em>
+
+<p></em><span class="evid">&nbsp; I<sub>n</sub> '&nbsp; = ( (I<sub>A</sub><sup>2</sup> . t<sub>A</sub>
++ I<sub>n</sub><sup>2</sup> . I<sub>B</sub>)&nbsp; /&nbsp; T )<sup>0,5&nbsp; </sup></span></p>
+</div>
+
+<p>modifiez les valeurs proposées et le courant</p>
+
+<form>
+  <p>I<sub>a</sub> = <input type="text" name="Ia" value="450" size="3" onchange="calcul(this.form)">[A];&nbsp;&nbsp; t<sub>a</sub> = <input type="text" name="ta" value="5" size="3" onchange="calcul(this.form)">[s];&nbsp;&nbsp; I<sub>n</sub> = <input type="text" name="In" value="72" size="3" onchange="calcul(this.form)">[A];&nbsp;&nbsp; t<sub>b</sub>
+  = <input type="text" name="tb" value="895" size="3" onchange="calcul(this.form)">[s]; T = <input type="text" name="T" value="1800" size="3" onchange="calcul(this.form)">[s]; =&gt;
+  &nbsp;&nbsp; </p>
+  <div align="center"><center><p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>I<sub>n</sub>'
+  = <input type="text" name="In2" value="56" size="3">[A]</b> </p>
+  </center></div>
+</form>
+
+<p>&nbsp;</p>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<html>
+
+<head>
+<title>Test Java</title>
+<link rel="stylesheet" Type="Text/css" href="../../Electr/Code11s.css">
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body><p>exemples d'applet Java pour faire des rectangles</p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%">i<span class="code">mport java.applet.Applet;<br>
+    import java.awt.*;<br>
+    <br>
+    public class </span><span class="var">formes</span><span class="code"> extends Applet {<br>
+    &nbsp;&nbsp;&nbsp; public void paint (Graphics</span><span class="var"> g</span><span class="code">)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp; int base = 10;<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.setColor (Color.</span><span class="var">red</span><span class="code">); // couleur d'affichage rouge<br>
+    &nbsp;&nbsp;&nbsp;</span><span class="var"> g</span><span class="code">.drawRect(</span><span class="var">base</span><span class="code">,</span><span class="var">base</span><span class="code">,</span><span class="var">base*30</span><span class="code">,</span><span class="var">base*30</span><span class="code">); </span>// rectangle 300*300<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; //2�me rectangle<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.drawRoundRect(</span><span class="var">base+10,base+10,base*28,base*28,base*2,base*3</span><span class="code">);</span>
+    //coin arrondi<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // 3�me rectangle<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.setColor (Color.</span><strong><span class="var">blue</span></strong><span class="code">); </span>// couleur d'affichage bleu<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;</span><span class="var"> g</span><span class="code">.fillRect(</span><span class="var">base+20,base+20,base*26,base*26</span><span class="code">);</span> // plein<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // 4�me rectangle<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.setColor (Color.</span><strong><span class="var">yellow</span></strong><span class="code">);</span> // couleur d'affichage bleu<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.fillRoundRect(</span><span class="var">base+30,base+30,base*24,base*24,base*4,base*4</span><span class="code">);</span>
+    // plein arrondi<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // bouton 1 et 2<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.setColor (Color.</span><strong><span class="var">gray</span></strong><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; boolean </span><span class="var">presse</span><span class="code"> =
+    false;<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.draw3DRect(</span><span class="var">base+40,50,5*base,3*base,<strong>presse</strong></span><span class="code">); </span>//
+    gauche<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">presse</span><span class="code"> = true;<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.draw3DRect(</span><span class="var">11*base,50,5*base,3*base,<strong>presse</strong></span><span class="code">); </span>//
+    droite<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // bouton 3 et 4)<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.setColor (Color.</span><strong><span class="var">pink</span></strong><span class="code">); </span>//couleur de remplissage<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.fill3DRect(</span><span class="var">5*base,90,5*base,3*base,<strong>true</strong></span><span class="code">); </span>//
+    trace un bouton relev�<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.fill3DRect(</span><span class="var">11*base,90,5*base,3*base,<strong>false</strong></span><span class="code">); </span>//
+    trace un bouton relev�<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // efface une zone <span class="code"><br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.clearRect(</span><span class="var">5*base,13*base,30*base,2*base</span><span class="code">);<br>
+    </span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // d�place une zone <span class="code"><br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.copyArea(</span><span class="var">base</span><span class="code">,</span><span class="var">base</span><span class="code">,</span><span class="var">50,50,50,150</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }</span></td>
+    <td width="50%">
+    <applet code="formes.class" width="320" height="320">
+installes donc JAVA !    </applet>
+    </td>
+  </tr>
+</table>
+</center></div><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%"><p class="auto-style1"><a href="../../I_index.htm"><img src="../../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

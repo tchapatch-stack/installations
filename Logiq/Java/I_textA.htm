@@ -1,0 +1,57 @@
+<html>
+
+<head>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 12.0">
+<meta NAME="Keywords" CONTENT="zone texte, TextArea, Java,Applet">
+<meta NAME="description" CONTENT="TOUT CE QUE VOUS VOULIEZ SAVOIR sur les zones textes en Applet Java SANS JAMAIS OSER LE DEMANDER">
+<meta NAME="auteur" CONTENT="dS_de_M/2002">
+<title>les joies des TextArea en Java Applet</title>
+<link rel="stylesheet" Type="Text/css" href="../../Electr/Code11s.css">
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body><h3>exemple de traitement des zones textes en Java</h3>
+<div align="center"><center>
+
+<table border="2" width="100%">
+  <tr>
+    <td width="79%"><span class="code">import java.awt.*;<br>
+    import java.applet.*;<br>
+    <br>
+    public class </span><span class="var">TextA</span><span class="code"> extends Applet {<br>
+    String </span><span class="var">affiche</span><span class="code"> = &quot;</span><span class="var">modifie ce texte...</span><span class="code">&quot;;<br>
+    String </span><span class="var">affiche2</span><span class="code"> = &quot;</span><span class="var">0</span><span class="code">&quot;;<br>
+    <strong>TextArea</strong> </span><span class="var">Champ1</span><span class="code"> = new
+    TextArea (&quot;</span><span class="var">champ 1</span><span class="code">&quot;, </span><span class="var">3</span><span class="code">,</span><span class="var"> 9</span><span class="code">);<br>
+    <br>
+    &nbsp;&nbsp;&nbsp; public void init(){<br>
+    &nbsp;&nbsp;&nbsp; <strong>add</strong> (</span><span class="var">Champ1</span><span class="code">);<br>
+    <br>
+    &nbsp;&nbsp;&nbsp; } <br>
+    &nbsp;&nbsp;&nbsp; public void paint(Graphics g)<br>
+    &nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; g.drawString(</span><span class="var">affiche</span><span class="code">, </span><span class="var">10</span><span class="code">, </span><span class="var">130</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">affiche2</span><span class="code">=</span><span class="var">Champ1</span><span class="code"><strong>.getText()</strong>;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; g.drawString(</span><span class="var">affiche2</span><span class="code">, </span><span class="var">10</span><span class="code">, </span><span class="var">150</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }&nbsp;&nbsp;&nbsp; </span></td>
+    <td width="24%"><p align="center">
+    <applet width="250" height="200" code="TextA.class">
+    </applet>
+    </td>
+  </tr>
+</table>
+</center></div><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%"><p class="auto-style1"><a href="../../I_index.htm"><img src="../../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

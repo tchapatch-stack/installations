@@ -1,0 +1,2074 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="../code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur les normes électriques françaises </title>
+<meta NAME="description" CONTENT="norme électrique française ">
+<meta NAME="Keywords" CONTENT="bande, fréquences, télévision, radio">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20060629">
+<meta NAME="Identifier-URL" CONTENT="http://www.epsic.ch/">
+<meta NAME="revisit-after" CONTENT="days">
+<base target="principal">
+<script LANGUAGE="JavaScript" FPTYPE="dynamicanimation">
+<!--
+  // If you want to change this script, you must also make the following
+  // changes so that FrontPage will not overwrite your new script.
+  // In the script tag, change type="dynamicanimation" to type="mydynamicanimation"
+  // In the first script statement, change "dynamicanimation" to "mydynamicanimation"
+  // Throughout the HTML content, change dynamicanimation= to mydynamicanimation=
+  // Change function dynAnimation to function mydynAnimation
+  // In the body tag, change onload="dynAnimation()" to onload="mydynAnimation()"
+  dynamicanimAttr = "dynamicanimation"
+  animateElements = new Array()
+  currentElement = 0
+  speed = 0
+  stepsZoom = 8
+  stepsWord = 8
+  stepsFly = 12
+  stepsSpiral = 16
+  steps = stepsZoom
+  step = 0
+  outString = ""
+  function dynAnimation()
+  {
+    var ms = navigator.appVersion.indexOf("MSIE")
+    ie4 = (ms>0) && (parseInt(navigator.appVersion.substring(ms+5, ms+6)) >= 4)
+    if(!ie4)
+    {
+      if((navigator.appName == "Netscape") &&
+         (parseInt(navigator.appVersion.substring(0, 1)) >= 4))
+      {
+        for (index=document.layers.length-1; index >= 0; index--)
+        {
+            layer=document.layers[index]
+            if (layer.left==10000)
+                layer.left=0
+        }
+      }
+      return
+    }
+    for (index=document.all.length-1; index >= document.body.sourceIndex; index--)
+    {
+      el = document.all[index]
+      animation = el.getAttribute(dynamicanimAttr, false)
+      if(null != animation)
+      {
+        if(animation == "dropWord" || animation == "flyTopRightWord" || animation == "flyBottomRightWord")
+        {
+          ih = el.innerHTML
+          outString = ""
+          i1 = 0
+          iend = ih.length
+          while(true)
+          {
+            i2 = startWord(ih, i1)
+            if(i2 == -1)
+              i2 = iend
+            outWord(ih, i1, i2, false, "")
+            if(i2 == iend)
+              break
+            i1 = i2
+            i2 = endWord(ih, i1)
+            if(i2 == -1)
+              i2 = iend
+            outWord(ih, i1, i2, true, animation)
+            if(i2 == iend)
+              break
+            i1 = i2
+          }
+          document.all[index].innerHTML = outString
+          document.all[index].style.posLeft = 0
+          document.all[index].setAttribute(dynamicanimAttr, null)
+        }
+        if(animation == "zoomIn" || animation == "zoomOut")
+        {
+          ih = el.innerHTML
+          outString = "<SPAN " + dynamicanimAttr + "=\"" + animation + "\" style=\"position: relative; left: 10000;\">"
+          outString += ih
+          outString += "</SPAN>"
+          document.all[index].innerHTML = outString
+          document.all[index].style.posLeft = 0
+          document.all[index].setAttribute(dynamicanimAttr, null)
+        }
+      }
+    }
+    i = 0
+    for (index=document.body.sourceIndex; index < document.all.length; index++)
+    {
+      el = document.all[index]
+      animation = el.getAttribute(dynamicanimAttr, false)
+      if (null != animation)
+      {
+        if(animation == "flyLeft")
+        {
+          el.style.posLeft = 10000-offsetLeft(el)-el.offsetWidth
+          el.style.posTop = 0
+        }
+        else if(animation == "flyRight")
+        {
+          el.style.posLeft = 10000-offsetLeft(el)+document.body.offsetWidth
+          el.style.posTop = 0
+        }
+        else if(animation == "flyTop" || animation == "dropWord")
+        {
+          el.style.posLeft = 0
+          el.style.posTop = document.body.scrollTop-offsetTop(el)-el.offsetHeight
+        }
+        else if(animation == "flyBottom")
+        {
+          el.style.posLeft = 0
+          el.style.posTop = document.body.scrollTop-offsetTop(el)+document.body.offsetHeight
+        }
+        else if(animation == "flyTopLeft")
+        {
+          el.style.posLeft = 10000-offsetLeft(el)-el.offsetWidth
+          el.style.posTop = document.body.scrollTop-offsetTop(el)-el.offsetHeight
+        }
+        else if(animation == "flyTopRight" || animation == "flyTopRightWord")
+        {
+          el.style.posLeft = 10000-offsetLeft(el)+document.body.offsetWidth
+          el.style.posTop = document.body.scrollTop-offsetTop(el)-el.offsetHeight
+        }
+        else if(animation == "flyBottomLeft")
+        {
+          el.style.posLeft = 10000-offsetLeft(el)-el.offsetWidth
+          el.style.posTop = document.body.scrollTop-offsetTop(el)+document.body.offsetHeight
+        }
+        else if(animation == "flyBottomRight" || animation == "flyBottomRightWord")
+        {
+          el.style.posLeft = 10000-offsetLeft(el)+document.body.offsetWidth
+          el.style.posTop = document.body.scrollTop-offsetTop(el)+document.body.offsetHeight
+        }
+        else if(animation == "spiral")
+        {
+          el.style.posLeft = 10000-offsetLeft(el)-el.offsetWidth
+          el.style.posTop = document.body.scrollTop-offsetTop(el)-el.offsetHeight
+        }
+        else if(animation == "zoomIn")
+        {
+          el.style.posLeft = 10000
+          el.style.posTop = 0
+        }
+        else if(animation == "zoomOut")
+        {
+          el.style.posLeft = 10000
+          el.style.posTop = 0
+        }
+        else
+        {
+          el.style.posLeft = 10000-offsetLeft(el)-el.offsetWidth
+          el.style.posTop = 0
+        }
+        el.initLeft = el.style.posLeft
+        el.initTop = el.style.posTop
+        animateElements[i++] = el
+      }
+    }
+    window.setTimeout("animate();", speed)
+  }
+  function offsetLeft(el)
+  {
+    x = el.offsetLeft
+    for (e = el.offsetParent; e; e = e.offsetParent)
+      x += e.offsetLeft;
+    return x
+  } 
+  function offsetTop(el)
+  {
+    y = el.offsetTop
+    for (e = el.offsetParent; e; e = e.offsetParent)
+      y += e.offsetTop;
+    return y
+  } 
+  function startWord(ih, i)
+  {
+    for(tag = false; i < ih.length; i++)
+    {
+      c = ih.charAt(i)
+      if(c == '<')
+        tag = true
+      if(!tag)
+        return i
+      if(c == '>')
+        tag = false
+    }
+    return -1
+  }
+  function endWord(ih, i)
+  {
+    nonSpace = false
+    space = false
+    while(i < ih.length)
+    {
+      c = ih.charAt(i)
+      if(c != ' ')
+        nonSpace = true
+      if(nonSpace && c == ' ')
+        space = true
+      if(c == '<')
+        return i
+      if(space && c != ' ')
+        return i
+      i++
+    }
+    return -1
+  }
+  function outWord(ih, i1, i2, dyn, anim)
+  {
+    if(dyn)
+      outString += "<SPAN " + dynamicanimAttr + "=\"" + anim + "\" style=\"position: relative; left: 10000;\">"
+    outString += ih.substring(i1, i2)
+    if(dyn)
+      outString += "</SPAN>"
+  }
+  function animate()
+  {
+    el = animateElements[currentElement]
+    animation = el.getAttribute(dynamicanimAttr, false)
+    step++
+    if(animation == "spiral")
+    {
+      steps = stepsSpiral
+      v = step/steps
+      rf = 1.0 - v
+      t = v * 2.0*Math.PI
+      rx = Math.max(Math.abs(el.initLeft), 200)
+      ry = Math.max(Math.abs(el.initTop),  200)
+      el.style.posLeft = Math.ceil(-rf*Math.cos(t)*rx)
+      el.style.posTop  = Math.ceil(-rf*Math.sin(t)*ry)
+    }
+    else if(animation == "zoomIn")
+    {
+      steps = stepsZoom
+      el.style.fontSize = Math.ceil(50+50*step/steps) + "%"
+      el.style.posLeft = 0
+    }
+    else if(animation == "zoomOut")
+    {
+      steps = stepsZoom
+      el.style.fontSize = Math.ceil(100+200*(steps-step)/steps) + "%"
+      el.style.posLeft = 0
+    }
+    else
+    {
+      steps = stepsFly
+      if(animation == "dropWord" || animation == "flyTopRightWord" || animation == "flyBottomRightWord")
+        steps = stepsWord
+      dl = el.initLeft / steps
+      dt = el.initTop  / steps
+      el.style.posLeft = el.style.posLeft - dl
+      el.style.posTop = el.style.posTop - dt
+    }
+    if (step >= steps) 
+    {
+      el.style.posLeft = 0
+      el.style.posTop = 0
+      currentElement++
+      step = 0
+    }
+    if(currentElement < animateElements.length)
+      window.setTimeout("animate();", speed)
+  }
+//-->
+</script></head>
+
+<body onload="dynAnimation()">
+
+<IFRAME src="../titre_norme.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >
+.
+</IFRAME>
+<IFRAME src="../../../Divers/tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >
+.
+</IFRAME>
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">courant fort</td>
+          </tr>
+          <tr>
+            <td class="tbl2">&nbsp;<p>normes :<ul>
+              <li><a href="../FR_gener.htm" target="corpus">NF-C 15-100</a></li>
+            </ul>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">thèmes associés</td>
+          </tr>
+          <tr>
+            <td class="tbl2" width="10%">&nbsp;<p><a href="../BE_gener.htm" target="corpus">norme</a> BE</p>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p>CH :</p>
+            <p>&nbsp;<ul>
+              <li><a href="../Nibtfra.htm" target="_parent">norme</a></li>
+              <li><a href="../../../Instal\PDIE/Pdie.htm" target="corpus">PDIE</a> </li>
+              <li><a href="../OIBT.htm" target="corpus">OIBT</a></li>
+            </ul>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p><a href="../Normes_index.htm" target="corpus">normes</a> TV</p>
+            <a href="../../TV/Bande.htm" target="corpus"><p></a>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">liens sur le web</td>
+          </tr>
+          <tr>
+            <td class="tbl2" width="10%">ch : <ul>
+              <li><a href="http://www.esti.ch/f/2esti.htm" target="_blank">ifcf</a> ( esti) </li>
+              <li><a href="http://www.electrosuisse.ch/" target="_blank">Electrosuisse</a> </li>
+              <li><a href="http://www.avce-lausanne.ch/index.php" target="_blank">AVCE</a> </li>
+            </ul>
+            <p><a href="http://www.ute-fr.com/FR/" target="_blank">UTE</a> (FR)</p>
+            <p><a href="http://www.bec-ceb.be/" target="_blank">BEC-CEB</a> ( BE)</p>
+            <p><a href="http://www.aib-vincotte.com/Frontmodules/FR/home.asp?lang=FR" target="_blank">Vinçotte</a>
+            (BE)</p>
+            <p>&nbsp;</p>
+            <p><a href="http://www.iec.ch/tiss/directives.htm" target="_blank">CEI</a> :</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </div><hr width="50%" color="#0000FF" size="1">
+    </div><!--webbot bot="HTMLMarkup" TAG="XBOT1" endspan-- StartSpan -->
+<IFRAME src="../../../Divers/menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1700" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot BOT="HTMLMarkup" endspan -->
+<p>&nbsp;. </p>
+    <hr width="50%" color="#0000FF" size="1">
+    <p align="center"><a href="../Normes_index.htm" target="corpus"><img src="titre.gif" alt="titre.gif (1044 octets)" width="40" height="40"></a></td>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h1 align="center" class="titre">influences
+            externes AD - présence d'eau</h1>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>&nbsp;</p>
+            <table cellSpacing="1" width="100%" border="1">
+<tbody>
+              <tr>
+                <td><span class="corps"><img height="29" alt="Fr.gif (945 octets)" src="Fr.gif" width="40">
+                <font color="#0000ff">en bleu les spécificité françaises </font></span></td>
+                <td dynamicanimation="flyBottomRight" style="position: relative !important; left: 10000 !important"><span class="corps"><font color="#000000">en noir identique NIBT2000 et NF C15-100<br>
+                note a référence CEI 60721-3-n est resprise dans la NF C 20-003-n</font></span></td>
+                <td><span class="corps"><img height="29" alt="Ch.gif (908 octets)" src="Ch.gif" width="40">
+                <font color="#ff0000">en rouge les spécificités suisses </font></span></td>
+              </tr>
+</tbody>
+            </table>
+            <p><span class="corps">pour les référence CEI -catégories voir <a href="../Nibt2k_3.htm#3.3.2" target="_self">3.3.2</a>&nbsp;&nbsp;&nbsp; <a href="../Nibt2k_5.htm#5.1.1.2" target="_self">RETOUR</a></span></p>
+            <p>&nbsp;</p>
+            <p><b>&nbsp;</p>
+            <p><span class="corps"><font color="#ff0000">5.1.2.2.4.1&nbsp; / </font><font color="#0000ff">512.2.1 </font><font color="#000000">Température ambiante (AA) </font></b><font color="#0000ff">Pour la mise en &#156;uvre des câbles, se reporter au <a href="../c15-100_5.htm#T52D">tableau 52D.</a></font></span></p>
+            <p><span class="corps">AA - <a href="t5122.htm#AB" target="V2">AB</a> -<a href="t5122.htm#AC" target="_self">AC</a> -<a href="t5122.htm#AD" target="_self">AD</a> - <a href="t5122.htm#AE" target="_self">AE</a> - <a href="t5122.htm#AF" target="_self">AF</a> -
+            <a href="t5122.htm#AG" target="_self">AG</a> -<a href="t5122.htm#AH" target="_self">AH</a>
+            -<a href="t5122.htm#AJ" target="_self">AJ</a> -<a href="t5122.htm#AK" target="_self">AK</a>
+            - <a href="t5122.htm#AL" target="_self">AL</a> - <a href="t5122.htm#AM" target="_self">AM</a>
+            - <a href="t5122.htm#AN" target="_self">AN</a> -<a href="t5122.htm#AP" target="_self">AP</a>-
+            <a href="t5122.htm#AQ" target="_self">AQ</a> - <a href="t5122.htm#AR" target="_self">AR</a>
+            - <a href="t5122.htm#AS" target="_self">AS</a> -<a href="t5122.htm#BA" target="_self">BA</a>
+            - <a href="t5122.htm#BB" target="_self">BB</a> -<a href="t5122.htm#BC" target="_self">BC</a>
+            -<a href="t5122.htm#BD" target="_self">BD</a> -<a href="t5122.htm#BE" target="_self">BE</a>
+            -<a href="t5122.htm#CA" target="_self">CA</a> -<a href="t5122.htm#CB" target="_self">CB</a></span></p>
+            <table borderColor="#935B00" height="502" cellSpacing="1" cellPadding="2" width="100%" border="1">
+<tbody>
+              <tr>
+                <td id="tgri" width="47" height="32"><p align="center"><span class="corps"><a name="AA">Code</a></span></td>
+                <td id="tgri" width="118" colSpan="2" height="32"><p align="center"><span class="corps">Influences
+                externes</span></td>
+                <td id="tgri" width="389" height="32"><p align="center"><span class="corps">Caractéristiques
+                requises pour le choix et la mise en oeuvre des matériels</span></td>
+                <td id="tgri" width="389" height="32"><span class="corps"><font color="#0000ff">Application
+                et exemples</font></span></td>
+                <td id="tgri" width="389" height="32"><span class="corps">références </span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="47" height="32"><p align="center"><span class="corps">A</span></td>
+                <td id="tgri" width="515" colSpan="3" height="32"><p align="center"><span class="corps">Conditions
+                d'environnement</span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="47" height="32"><p align="center"><span class="corps">AA</span></td>
+                <td id="tgri" width="515" colSpan="3" height="32"><b><p align="center"><span class="corps">Température
+                ambiante</span></b></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="47" height="62"><p align="center"><span class="corps">AA1</span></td>
+                <td id="tjau2" width="52" height="62"><p align="center"><span class="corps">-60 °C</span></td>
+                <td id="tjau2" width="58" height="62"><p align="center"><span class="corps">+5 °C</span></td>
+                <td id="tjau2" width="389" height="62"><p align="left"><span class="corps"><font color="#ff0000">Matériel en exécution spéciale ou disposition appropriée du matériel.</font><br>
+                <font color="#0000ff">En outre, si la température est inférieure à - 25 °C, des
+                précautions spéciales sont à prendre - par exemple calorifugeage, fixation rigide,
+                protection mécanique.</font></span></td>
+                <td id="tjau2" width="389" height="62"><p align="left"><span class="corps"><font color="#0000ff">La classe AA1 correspond à des conditions spéciales, telles qu'enceintes
+                frigorifiques de congélation.</font></span></td>
+                <td id="tjau2" width="389" height="62"><span class="corps">Comprend la plage de
+                température de la classe 3K8 de la CEI 60721-3-3 <font color="#0000ff">ou de la NF
+                20-003-3</font>, la température supérieure de l'air étant limitée à +5 °C. Partie de
+                la plage de température de la classe 4K4 de la CEI 60721-3-4 <font color="#0000ff">ou de
+                la NF 20-003-4</font>, la température inférieure de l'air étant limitée à -60°C et
+                la température supérieure de l'air à +5 °C.</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="47" height="41"><p align="center"><span class="corps">AA2</span></td>
+                <td id="tjau1" width="52" height="41"><p align="center"><span class="corps">-40 °C</span></td>
+                <td id="tjau1" width="58" height="41"><p align="center"><span class="corps">+5 °C</span></td>
+                <td id="tjau1" width="389" height="41"><p align="left"><span class="corps"><font color="#ff0000">Les conditions peuvent être complétées par des mesures pouvant être
+                rendues nécessaires, p. ex. graissage spécial.</font><br>
+                <font color="#0000ff">Matériel spécialement étudié ou dispositions appropriées.*<br>
+                En outre, si la température est inférieure à - 25 °C, des précautions spéciales sont
+                à prendre - par exemple calorifugeage, fixation rigide, protection mécanique.</font></span></td>
+                <td id="tjau1" width="389" height="41"><span class="corps"><font color="#0000ff">La classe
+                AA2 correspond à des conditions spéciales, telles qu'enceintes frigorifiques de
+                congélation.</font></span></td>
+                <td id="tjau1" width="389" height="41"><span class="corps">Partie de la plage de
+                température de la classe 3K7 de la CEI 60721-3-3, la température supérieure de l'air
+                étant limitée à +5 °C. Comprend partie de la plage de température de la classe 4K3 de
+                la CEI 60721-3-4, la température supérieure de l'air étant limitée à +5 °C.</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="47" height="30"><p align="center"><span class="corps">AA3</span></td>
+                <td id="tjau2" width="52" height="30"><p align="center"><span class="corps">-25 °C</span></td>
+                <td id="tjau2" width="58" height="30"><p align="center"><span class="corps">+5 °C</span></td>
+                <td id="tjau2" width="389" height="30"><span class="corps"><font color="#0000ff">Matériel
+                spécialement étudié ou dispositions appropriées.* Lorsque la température est
+                inférieure à - 10 °C, les canalisations comportant une enveloppe isolante ou une gaine
+                de polychlorure de vinyle (V) ne peuvent être ni manipulées ni soumises à des efforts
+                mécaniques.</font></span></td>
+                <td id="tjau2" width="389" height="30"><span class="corps"></span></td>
+                <td id="tjau2" width="389" height="30"><span class="corps">Partie de la plage de
+                température de la classe 3K6 de la CEI 60721-3-3<font color="#0000ff">ou de la NF
+                20-003-3</font>, la température supérieure de l'air étant limitée à +5 °C. Comprend
+                la plage de température de la classe 4K1 de la CEI 60721-3-4<font color="#0000ff"> ou de
+                la NF 20-003-4</font>, la température supérieure de l'air étant limitée à +5 °C.</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="47" height="46"><p align="center"><span class="corps">AA4</span></td>
+                <td id="tjau1" width="52" height="46"><p align="center"><span class="corps">-5 °C</span></td>
+                <td id="tjau1" width="58" height="46"><p align="center"><span class="corps">+40 °C</span></td>
+                <td id="tjau1" width="389" height="46"><p align="left"><span class="corps"><font color="#ff0000">Normal (des mesures spéciales peuvent être nécessaires dans des cas
+                particuliers) </font></span></p>
+                <p align="left"><span class="corps"><font color="#0000ff">Normal</font></span></td>
+                <td id="tjau1" width="389" height="46"><font color="#0000ff"><i><p align="left"></i><span class="corps">En général, les installations situées à l'intérieur des bâtiments
+                correspondent à la classe AA4 (température ambiante comprise entre - 5 °C et + 40 °C).</span></font></td>
+                <td id="tjau1" width="389" height="46"><span class="corps">Partie de la plage de
+                température de la classe 3K5 de la CEI 60721-3-3<font color="#0000ff"> ou de la NF
+                20-003-3</font>, la température supérieure de l'air étant limitée à +40 °C.</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="47" height="30"><p align="center"><span class="corps">AA5 </span></td>
+                <td id="tjau2" width="52" height="30"><p align="center"><span class="corps">+5 °C </span></td>
+                <td id="tjau2" width="58" height="30"><p align="center"><span class="corps">+40 °C </span></td>
+                <td id="tjau2" width="389" height="30"><p align="left"><span class="corps"><font color="#ff0000">Normal</font> &nbsp; / <font color="#0000ff">Normal</font></span></td>
+                <td id="tjau2" width="389" height="30"><span class="corps"></span></td>
+                <td id="tjau2" width="389" height="30"><span class="corps">Identique à la plage de
+                température de la classe 3K3 de la CEI 60721-3-3</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="47" height="39"><p align="center"><span class="corps">AA6 </span></td>
+                <td id="tjau1" width="52" height="39"><p align="center"><span class="corps">+5 °C </span></td>
+                <td id="tjau1" width="58" height="39"><p align="center"><span class="corps">+60 °C </span></td>
+                <td id="tjau1" width="389" height="39"><p align="left"><span class="corps"><font color="#0000ff">Matériel spécialement étudié ou dispositions appropriées.*</font></span></td>
+                <td id="tjau1" width="389" height="39"><span class="corps"></span></td>
+                <td id="tjau1" width="389" height="39"><span class="corps">Partie de la plage de
+                température de la classe 3K7 de la CEI 60721-3-3, la température inférieure de l'air
+                étant limitée à +5 °C et la température supérieure de l'air à +60 °C. Comprend la
+                plage de température de la classe 4K4 de la CEI 60721-3-4, la plage inférieure de
+                température étant limitée à +5 °C. </span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="47" height="32"><p align="center"><span class="corps">AA7 </span></td>
+                <td id="tjau2" width="52" height="32"><p align="center"><span class="corps">-25 °C </span></td>
+                <td id="tjau2" width="58" height="32"><p align="center"><span class="corps">+55 °C </span></td>
+                <td id="tjau2" width="389" height="32"><p align="left"><span class="corps"><font color="#ff0000">Matériel en exécution spéciale ou disposition appropriée du matériel.</font><br>
+                <font color="#0000ff">Matériel spécialement étudié ou dispositions appropriées.*</font><br>
+                <font color="#0000ff">Lorsque la température est inférieure à - 10 °C, les
+                canalisations comportant une enveloppe isolante ou une gaine de polychlorure de vinyle (V)
+                ne peuvent être ni manipulées ni soumises à des efforts mécaniques.</font></span></td>
+                <td id="tjau2" width="389" height="32"><span class="corps"></span></td>
+                <td id="tjau2" width="389" height="32"><span class="corps">Identique à la plage de
+                température de la classe 3K6 de la CEI 60721-3-3<font color="#0000ff"> ou de la NF
+                20-003-3</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="47" height="38"><p align="center"><span class="corps">AA8 </span></td>
+                <td id="tjau1" width="52" height="38"><p align="center"><span class="corps">-50 °C </span></td>
+                <td id="tjau1" width="58" height="38"><p align="center"><span class="corps">+40 °C </span></td>
+                <td id="tjau1" width="389" height="38"><p align="left"><span class="corps"><font color="#ff0000">Les conditions peuvent être complétées par des mesures pouvant être
+                rendues nécessaires, p. ex. graissage spécial. </font><font color="#0000ff">Matériel
+                spécialement étudié ou dispositions appropriées.*<br>
+                En outre, si la température est inférieure à - 25 °C, des précautions spéciales sont
+                à prendre - par exemple calorifugeage, fixation rigide, protection mécanique.</font></span></td>
+                <td id="tjau1" width="389" height="38"><span class="corps"></span></td>
+                <td id="tjau1" width="389" height="38"><span class="corps">Identique à la plage de
+                température de la classe 4K3 de la CEI 60721-3-4</span></td>
+              </tr>
+</tbody>
+            </table>
+            <p><span class="corps"><em>remarques :</em> </span><ul>
+              <li><span class="corps"><em>Les classes de température ambiante ne sont utilisées que
+                lorsque l'humidité de l'air n'a aucune influence.</em> </span></li>
+              <li><span class="corps"><em>Ces températures moyennes pour une durée de 24 heures ne
+                doivent pas dépasser les limites inférieure et supérieure de plus de 5&nbsp;°C</em> </span></li>
+              <li><span class="corps"><em>La combinaison de 2 plages de température peut s'avérer
+                nécessaire pour décrire quelques conditions d'environnement. Une attention particulière
+                doit être portée aux installations électriques exposées aux effets de la température
+                en dehors des plages évoquées.</em> </span></li>
+            </ul>
+            <p>&nbsp;</p>
+            <p><span class="corps">retour <a href="../Nibt2k_5.htm#5.1.2.2" target="_self">NIBT 2000 </a>/<a href="../c15-100_5.htm#T51A">NF C15-100</a> </span></p>
+            <p><span class="corps"><b><font color="#ff0000">5.1.2.2.4.2&nbsp; / </font><font color="#0000ff">512.2.2 </font></b></span></p>
+            <p><span class="corps"><a href="#AA">AA</a> - <a href="t5122.htm#AB" target="_self">AB</a>
+            -<a href="t5122.htm#AC" target="_self">AC</a> -<a href="t5122.htm#AD" target="_self">AD</a>
+            - <a href="t5122.htm#AE" target="_self">AE</a> - <a href="t5122.htm#AF" target="_self">AF</a>
+            - <a href="t5122.htm#AG" target="_self">AG</a> -<a href="t5122.htm#AH" target="_self">AH</a>
+            -<a href="t5122.htm#AJ" target="_self">AJ</a> -<a href="t5122.htm#AK" target="_self">AK</a>
+            - <a href="t5122.htm#AL" target="_self">AL</a> - <a href="t5122.htm#AM" target="_self">AM</a>
+            - <a href="t5122.htm#AN" target="_self">AN</a> -<a href="t5122.htm#AP" target="_self">AP</a>-
+            <a href="t5122.htm#AQ" target="_self">AQ</a> - <a href="t5122.htm#AR" target="_self">AR</a>
+            - <a href="t5122.htm#AS" target="_self">AS</a> -<a href="t5122.htm#BA" target="_self">BA</a>
+            - <a href="t5122.htm#BB" target="_self">BB</a> -<a href="t5122.htm#BC" target="_self">BC</a>
+            -<a href="t5122.htm#BD" target="_self">BD</a> -<a href="t5122.htm#BE" target="_self">BE</a>
+            -<a href="t5122.htm#CA" target="_self">CA</a> -<a href="t5122.htm#CB" target="_self">CB</a></span></p>
+            <table borderColor="#5B5B00" cellSpacing="1" cellPadding="2" width="100%" border="1">
+<tbody>
+              <tr>
+                <td id="tgri"><p align="center"><span class="corps"><a name="AB">Code</a></span></td>
+                <td id="tgri" colSpan="6"><p align="center"><span class="corps">Influences externes</span></td>
+                <td id="tgri"><p align="center"><span class="corps">Caractéristiques requises pour le
+                choix et la mise en oeuvre des matériels</span></td>
+                <td id="tgri"><span class="corps">Applications et exemples</span></td>
+                <td id="tgri"><span class="corps">référence</span></td>
+              </tr>
+              <tr>
+                <td id="tgri"><p align="center"><span class="corps">AB</span></td>
+                <td id="tgri" colSpan="7"><p align="center"><span class="corps">Conditions d'environnement
+                climatiques (conditions ambiantes) (influence combinée de l'humidité de l'air) </span></td>
+              </tr>
+              <tr>
+                <td id="tgri">&nbsp;</td>
+                <td id="tgri" colSpan="2"><p align="center"><span class="corps">Température de l'air
+                [°C]</span></td>
+                <td id="tgri" colSpan="2"><p align="center"><span class="corps">Humidité relative de
+                l'air [%]</span></td>
+                <td id="tgri" colSpan="3"><p align="center"><span class="corps">Humidité absolue de l'air
+                [g/m <sup>3</sup>] </span></td>
+              </tr>
+              <tr>
+                <td id="tgri">&nbsp;</td>
+                <td id="tgri"><p align="center"><span class="corps">a) basse </span></td>
+                <td id="tgri"><p align="center"><span class="corps">b)haute </span></td>
+                <td id="tgri"><p align="center"><span class="corps">c) faible </span></td>
+                <td id="tgri"><p align="center"><span class="corps">d) forte </span></td>
+                <td id="tgri"><p align="center"><span class="corps">e) faible </span></td>
+                <td id="tgri"><p align="center"><span class="corps">f) forte </span></td>
+                <td id="tgri">&nbsp;</td>
+                <td id="tgri">&nbsp;</td>
+                <td id="tgri">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau2"><p align="center"><span class="corps"><a href="I332b.gif" target="_blank"><em>AB1
+                </em></a></span></td>
+                <td id="tjau2"><p align="center"><span class="corps">-60 <br>
+                <font color="#0000ff">frigorifique</font></span></td>
+                <td id="tjau2"><p align="center"><span class="corps">+5 </span></td>
+                <td id="tjau2"><p align="center"><span class="corps">3 </span></td>
+                <td id="tjau2"><p align="center"><span class="corps">100 </span></td>
+                <td id="tjau2"><p align="center"><span class="corps">0,003 </span></td>
+                <td id="tjau2"><p align="center"><span class="corps">7 </span></td>
+                <td id="tjau2"><p align="left"><span class="corps"><font color="#ff0000">Dispositions ou
+                exécutions doivent être choisies de manière appropriée <sup>2)</sup><br>
+                </font><font color="#0000ff">Emplacements intérieurs et extérieurs avec des
+                températures ambiantes&nbsp; extrêmement froides.</font></span></td>
+                <td id="tjau2"><p align="left"><span class="corps"><font color="#0000ff">Des dispositions
+                particulières doivent être prises.</font></span></td>
+                <td id="tjau2"><span class="corps">Comprend la plage de température de la classe 3K8 de
+                la NF C 20-003-3, la température supérieure de l&#146;air étant limitée à + 5 °C.<br>
+                Partie de la plage de température de la classe 4K4 de la NF C 20-003-4, la température
+                inférieure de l&#146;air étant limitée à &#150; 60 °C et la température supérieure
+                de l&#146;air à + 5 °C.</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1"><p align="center"><span class="corps"><a href="I332c.gif" target="_blank">AB2
+                </a></span></td>
+                <td id="tjau1"><p align="center"><span class="corps">-40 <br>
+                <font color="#0000ff">très froide</font></span></td>
+                <td id="tjau1"><p align="center"><span class="corps">+5 </span></td>
+                <td id="tjau1"><p align="center"><span class="corps">10 </span></td>
+                <td id="tjau1"><p align="center"><span class="corps">100 </span></td>
+                <td id="tjau1"><p align="center"><span class="corps">0,1 </span></td>
+                <td id="tjau1"><p align="center"><span class="corps">7 </span></td>
+                <td id="tjau1"><p align="left"><span class="corps"><font color="#ff0000">Dispositions ou
+                exécutions doivent être choisies de manière appropriée<sup>2)</sup><br>
+                </font><font color="#0000ff">Des dispositions particulières doivent être prises.</font></span></td>
+                <td id="tjau1"><span class="corps"><font color="#0000ff">Emplacements intérieurs et
+                extérieurs avec des températures ambiantes froides. </font></span></td>
+                <td id="tjau1"><span class="corps">Partie de la plage de température de la classe 3K7 de
+                la NF C 20-003-3, la température supérieure de l&#146;air étant limitée à + 5 °C.</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="35" height="28"><p align="center"><span class="corps"><a href="I332d.gif" target="_blank">AB3</a> </span></td>
+                <td id="tjau2" width="40" height="28"><p align="center"><span class="corps"><font color="#ff0000">-25 </font><br>
+                <font color="#0000ff">-5 <br>
+                froide</font></span></td>
+                <td id="tjau2" width="46" height="28"><p align="center"><span class="corps">+5 </span></td>
+                <td id="tjau2" width="36" height="28"><p align="center"><span class="corps">10 </span></td>
+                <td id="tjau2" width="53" height="28"><p align="center"><span class="corps">100 </span></td>
+                <td id="tjau2" width="42" height="28"><p align="center"><span class="corps">0,5 </span></td>
+                <td id="tjau2" width="44" height="28"><p align="center"><span class="corps">7 </span></td>
+                <td id="tjau2" width="135" height="28"><p align="left"><span class="corps"><font color="#ff0000">Dispositions ou exécutions doivent être choisies de manière appropriée<sup>2)</sup><br>
+                </font><font color="#0000ff">Des dispositions particulières doivent être prises.</font></span></td>
+                <td id="tjau2" width="96" height="28"><p align="left"><span class="corps"><font color="#0000ff">Emplacements intérieurs et extérieurs avec des températures ambiantes
+                froides.</font></span></td>
+                <td id="tjau2" width="152" height="28"><span class="corps"><font color="#000000">Partie de
+                la plage de température de la classe 3K6 de la CEI 60721-3-3, la température supérieure
+                de l'air étant limitée à +5 °C. Comprend la plage de température de la classe 4K1 de
+                la CEI 60721-3-4, la température supérieure de l'air étant limitée à +5 °C.</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="35" height="28"><p align="center"><span class="corps"><a href="I332e.gif" target="_blank">AB4</a> </span></td>
+                <td id="tjau1" width="40" height="28"><p align="center"><span class="corps">-5 <br>
+                <font color="#0000ff">tempérée</font></span></td>
+                <td id="tjau1" width="46" height="28"><p align="center"><span class="corps">+40 </span></td>
+                <td id="tjau1" width="36" height="28"><p align="center"><span class="corps">5 </span></td>
+                <td id="tjau1" width="53" height="28"><p align="center"><span class="corps">95 </span></td>
+                <td id="tjau1" width="42" height="28"><p align="center"><span class="corps">1 </span></td>
+                <td id="tjau1" width="44" height="28"><p align="center"><span class="corps">29 </span></td>
+                <td id="tjau1" width="135" height="28"><p align="left"><span class="corps"><font color="#ff0000">Normal<sup>1)</sup> <br>
+                </font><font color="#0000ff">Normal</font></span></td>
+                <td id="tjau1" width="96" height="28"><p align="left"><span class="corps"><font color="#0000ff">Emplacements abrités sans contrôle de la température et de
+                l&#146;humidité. Un chauffage peut être utilisé pour augmenter la température
+                ambiante.</font>. </span></td>
+                <td id="tjau1" width="152" height="28"><span class="corps"><font color="#000000">Identique
+                à la plage de température de la classe 3K5 de la CEI 60721-3-3, la température
+                supérieure de l'air étant limitée à +40 °C.</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="35" height="32"><p align="center"><span class="corps"><a href="I332f.gif" target="_blank">AB5</a> </span></td>
+                <td id="tjau2" width="40" height="32"><p align="center"><span class="corps">+5<br>
+                <font color="#0000ff">chaude</font> </span></td>
+                <td id="tjau2" width="46" height="32"><p align="center"><span class="corps">+40 </span></td>
+                <td id="tjau2" width="36" height="32"><p align="center"><span class="corps">5 </span></td>
+                <td id="tjau2" width="53" height="32"><p align="center"><span class="corps">85 </span></td>
+                <td id="tjau2" width="42" height="32"><p align="center"><span class="corps">1 </span></td>
+                <td id="tjau2" width="44" height="32"><p align="center"><span class="corps">25 </span></td>
+                <td id="tjau2" width="135" height="32"><p align="left"><span class="corps"><font color="#ff0000">Dispositions ou exécutions doivent être choisies de manière appropriée<sup>2)</sup></font><br>
+                <font color="#0000ff">Normal</font></span></td>
+                <td id="tjau2" width="96" height="32"><p align="left"><span class="corps"><font color="#0000ff">Emplacements abrités dont la température est contrôlée.</font></span></td>
+                <td id="tjau2" width="152" height="32"><span class="corps"><font color="#000000">Identique
+                à la plage de température de la classe 3K3 de la CEI 60721-3-3</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="35" height="34"><p align="center"><span class="corps"><a href="I332g.gif" target="_blank">AB6</a> </span></td>
+                <td id="tjau1" width="40" height="34"><p align="center"><span class="corps">+5<br>
+                <font color="#0000ff">très chaude</font></span></td>
+                <td id="tjau1" width="46" height="34"><p align="center"><span class="corps">+60 </span></td>
+                <td id="tjau1" width="36" height="34"><p align="center"><span class="corps">10 </span></td>
+                <td id="tjau1" width="53" height="34"><p align="center"><span class="corps">100 </span></td>
+                <td id="tjau1" width="42" height="34"><p align="center"><span class="corps">1 </span></td>
+                <td id="tjau1" width="44" height="34"><p align="center"><span class="corps">35 </span></td>
+                <td id="tjau1" width="135" height="34"><p align="left"><span class="corps"><font color="#ff0000">Dispositions ou exécutions doivent être choisies de manière appropriée<sup>2)</sup></font></span></p>
+                <p align="left"><span class="corps"><font color="#0000ff">Des dispositions particulières
+                doivent être prises.</font></span></td>
+                <td id="tjau1" width="96" height="34"><p align="left"><span class="corps">E<font color="#0000ff">mplacements intérieurs et extérieurs avec des températures ambiantes
+                extrêmement chaudes.<br>
+                L&#146;influence de températures ambiantes froides est empêchée. Les rayonnements
+                solaires peuvent se produire.</font></span></td>
+                <td id="tjau1" width="152" height="34"><span class="corps"><font color="#000000">Partie de
+                la plage de température de la classe 3K7 de la CEI 60721-3-3, la température inférieure
+                de l'air étant limitée à +5 °C et la température supérieure de l'air à +60 °C.
+                Comprend la plage de température de la classe 4K4 de la CEI 60721-3-4, la plage
+                inférieure de température étant limitée à +5 °C. </font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="35" height="31"><p align="center"><span class="corps"><a href="I332h.gif">AB7</a> </span></td>
+                <td id="tjau2" width="40" height="31"><p align="center"><span class="corps">-25 <font color="#0000ff">extérieur abrité</font></span></td>
+                <td id="tjau2" width="46" height="31"><p align="center"><span class="corps">+55 </span></td>
+                <td id="tjau2" width="36" height="31"><p align="center"><span class="corps">10 </span></td>
+                <td id="tjau2" width="53" height="31"><p align="center"><span class="corps">100 </span></td>
+                <td id="tjau2" width="42" height="31"><p align="center"><span class="corps">0,5 </span></td>
+                <td id="tjau2" width="44" height="31"><p align="center"><span class="corps">29 </span></td>
+                <td id="tjau2" width="135" height="31"><p align="left"><span class="corps"><font color="#ff0000">Dispositions ou exécutions doivent être choisies de manière appropriée<sup>2)</sup>
+                <br>
+                </font><font color="#0000ff">Des dispositions particulières doivent être prises.</font></span></td>
+                <td id="tjau2" width="96" height="31"><p align="left"><span class="corps"><font color="#0000ff">Emplacements intérieurs et abrités sans contrôle de la température et
+                de l&#146;humidité; ils peuvent avoir des ouvertures vers l&#146;extérieur et être
+                soumis aux rayonnements solaires.</font></span></td>
+                <td id="tjau2" width="152" height="31"><span class="corps"><font color="#000000">Identique
+                à la plage de température de la classe 3K6 de la CEI 60721-3-3</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="35" height="28"><p align="center"><span class="corps">AB8 </span></td>
+                <td id="tjau1" width="40" height="28"><p align="center"><span class="corps">-50 <br>
+                <font color="#0000ff">extérieur non protégé</font></span></td>
+                <td id="tjau1" width="46" height="28"><p align="center"><span class="corps">+40 </span></td>
+                <td id="tjau1" width="36" height="28"><p align="center"><span class="corps">15 </span></td>
+                <td id="tjau1" width="53" height="28"><p align="center"><span class="corps">100 </span></td>
+                <td id="tjau1" width="42" height="28"><p align="center"><span class="corps">0,04 </span></td>
+                <td id="tjau1" width="44" height="28"><p align="center"><span class="corps">36 </span></td>
+                <td id="tjau1" width="135" height="28"><p align="left"><span class="corps"><font color="#ff0000">Dispositions ou exécutions doivent être choisies de manière appropriée<sup>2)</sup></font><br>
+                <font color="#0000ff">Des dispositions particulières doivent être prises.</font></span></td>
+                <td id="tjau1" width="96" height="28"><p align="left"><span class="corps"><font color="#0000a0">Emplacements extérieurs et non protégés, avec des températures froides
+                et chaudes.</font></span></td>
+                <td id="tjau1"><span class="corps"><font color="#000000">Identique à la plage de
+                température de la classe 4K3 de la CEI 60721-3-4</font></span></td>
+              </tr>
+</tbody>
+            </table>
+            <p align="left"><span class="corps"><font color="#ff0000">1) Cela signifie que le
+            matériel normal peut être utilisé de façon sûre sous les influences externes. </font></span></p>
+            <p align="left"><span class="corps"><font color="#ff0000">2) Cela signifie que des mesures
+            ou dispositions spéciales devraient être prises, comme p. ex. des matériels
+            spécialement conçus.</font></span></p>
+            <p align="left"><span class="corps">remarques :</span></p>
+            <ul>
+              <li><span class="corps">Toutes les valeurs données ont des valeurs maximales ou des valeurs
+                limites; la probabilité que ces valeurs soient dépassées vers le bas ou le haut est
+                faible. Les valeurs basses et les valeurs élevées de l'humidité relative de l'air sont
+                limitées par les valeurs basses et les valeurs élevées de l'humidité absolue de l'air
+                à tel point que, par exemple, les valeurs limites données des grandeurs d'influence
+                (paramètres) des conditions d'environnement (a) et (c) ou (b) et (d) n'apparaissent pas
+                simultanément. Pour cette raison, les E+C contiennent des climatogrammes qui indiquent
+                les influences réciproques de la température de l'air, de l'humidité relative et de
+                l'humidité absolue de l'air pour les classes climatiques </span></li>
+              <li><span class="corps">Les locaux (zones) dans lesquels l'humidité relative de l'air est
+                généralement inférieure à<font color="#800000"> 75 % sont considérés comme secs</font>
+                (par exemple les salles de séjour, les cuisines et les salles de bains dans les
+                appartements, les caves et ateliers chauffés et aérés). Il ne se forme pas de
+                condensation dans un environnement sec. </span></li>
+              <li><span class="corps">Les locaux (zones) dans lesquels l'humidité relative de l'air est
+                généralement comprise entre<font color="#800000"> 75 et 90 % sont considérés comme
+                humides</font> (par exemple les grandes cuisines, les salles de bains à but industriel ou
+                artisanal, les caves humides, les entrepôts frigorifiques). Dans un environnement humide,
+                l'humidité de l'air provoque des grosses gouttes lorsque la température superficielle
+                d'un objet est nettement inférieure à la température ambiante. </span></li>
+              <li><span class="corps">Les locaux (zones) dans lesquels l'humidité relative de l'air est
+                généralement supérieure à <font color="#800000">90 % sont considérés comme mouillés</font>
+                (par exemple les piscines et les blanchisseries, les caves viticoles, les halles de lavage
+                de voitures, les boucheries, les serres ou les locaux dans lesquels les parois et les sols
+                sont lavés au jet). De la condensation se forme dans un environnement mouillé lorsque la
+                température superficielle d'un objet n'est que légèrement inférieure à la
+                température ambiante.&nbsp; </span></li>
+            </ul>
+            <p><span class="corps">retour <a href="../Nibt2k_5.htm#5.1.2.2" target="_self">NIBT 2000 </a>/<a href="../c15-100_5.htm#T51A">NF C15-100</a> </span></p>
+            <p><span class="corps"><b><font color="#ff0000">5.1.2.2.4.3&nbsp; / </font><font color="#0000ff">512.2.3</font></b></span></p>
+            <p><span class="corps"><a href="#AA">AA</a> - <a href="t5122.htm#AB" target="_self">AB</a>
+            -<a href="t5122.htm#AC" target="_self">AC</a> -<a href="t5122.htm#AD" target="_self">AD</a>
+            - <a href="t5122.htm#AE" target="_self">AE</a> - <a href="t5122.htm#AF" target="_self">AF</a>
+            - <a href="t5122.htm#AG" target="_self">AG</a> -<a href="t5122.htm#AH" target="_self">AH</a>
+            -<a href="t5122.htm#AJ" target="_self">AJ</a> -<a href="t5122.htm#AK" target="_self">AK</a>
+            - <a href="t5122.htm#AL" target="_self">AL</a> - <a href="t5122.htm#AM" target="_self">AM</a>
+            - <a href="t5122.htm#AN" target="_self">AN</a> -<a href="t5122.htm#AP" target="_self">AP</a>-
+            <a href="t5122.htm#AQ" target="_self">AQ</a> - <a href="t5122.htm#AR" target="_self">AR</a>
+            - <a href="t5122.htm#AS" target="_self">AS</a> -<a href="t5122.htm#BA" target="_self">BA</a>
+            - <a href="t5122.htm#BB" target="_self">BB</a> -<a href="t5122.htm#BC" target="_self">BC</a>
+            -<a href="t5122.htm#BD" target="_self">BD</a> -<a href="t5122.htm#BE" target="_self">BE</a>
+            -<a href="t5122.htm#CA" target="_self">CA</a> -<a href="t5122.htm#CB" target="_self">CB</a></span></p>
+            <table borderColor="#245E00" cellSpacing="1" cellPadding="2" width="100%" border="1">
+<tbody>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps">Code</span></td>
+                <td id="tgri" width="153"><p align="center"><span class="corps">Influences externes</span></td>
+                <td id="tgri" width="185"><p align="center"><span class="corps">Caractéristiques requises
+                pour le choix et la mise en oeuvre des matériels</span></td>
+                <td id="tgri" width="180"><span class="corps">Application et exemples</span></td>
+                <td id="tgri" width="173"><span class="corps">référence</span></td>
+              </tr>
+              <tr>
+                <td width="28"><span class="corps">AC1</span></td>
+                <td id="tjau2" width="153"><p align="center"><span class="corps">£ 2000 m<font color="#0000ff"> ( basse)</font></span></td>
+                <td id="tjau2" width="185"><span class="corps"><font color="#ff0000">Normal<sup>1)</sup>&nbsp;
+                </font><font color="#0000ff">Normal</font></span></td>
+                <td id="tjau2" width="180"><p align="left">&nbsp;</td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AC2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">&gt; 2000 m <font color="#0000ff">(haute)</font></span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#0000ff">Peut
+                nécessiter des précautions spéciales telles qu&#146;application de facteurs de
+                déclassement ( </font><font color="#ff0000">de réduction</font><font color="#0000ff">)<br>
+                </font><font color="#000000"><i>Pour certaines catégories de matériels, des mesures
+                spéciales peuvent être nécessaires à partir de 1000 m d&#146;altitude.</i></font></span></td>
+                <td id="tjau1" width="180"><span class="corps">&nbsp; </span><p>&nbsp;</p>
+                <p align="left">&nbsp;</td>
+                <td id="tjau1" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="AD">AD</a> </span></td>
+                <td width="715" bgColor="#c0c0c0" colSpan="4"><span class="corps"><b><font color="#ff0000">5.1.2.2&nbsp;
+                / </font><font color="#0000ff">512.2.4</font> Présence d'eau</b>&nbsp; <font color="#0000ff"><i>Les différents degrés de protection correspondent à des essais dont
+                les modalités sont définies par la norme NF C 20-010.<br>
+                Les canalisations préfabriquées et les systèmes de goulottes ou de conduits sont
+                caractérisés par leur degré IP.<br>
+                Les moulures, plinthes et chambranles en bois autorisés seulement en rénovation dans les
+                monuments historiques ne peuvent être utilisés que dans les conditions AD1.<br>
+                Pour la mise en oeuvre des câbles, se reporter au <a href="../c15-100_5.htm#T52D">tableau
+                52D.</a></i></font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AD1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">La possibilité de
+                présence d'eau est négligeable</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">IP X0
+                </font></span></td>
+                <td id="tjau2" width="180"><p align="left"><span class="corps">Environnements dans
+                lesquels les parois ne présentent généralement pas de traces d&#146;humidité, mais qui
+                peuvent en présenter pendant de courtes périodes, par exemple sous forme de buée, et
+                qui sèchent rapidement grâce à une bonne aération.</span></td>
+                <td id="tjau2" width="173"><span class="corps">60721-3-4 classe 4Z6</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AD2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Gouttes d'eau :<br>
+                <font color="#0000ff">possibilité dechutes verticales de gouttes d'eau</font></span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#000000">IP
+                X1&nbsp; </font><font color="#0000ff">ou IPX2 </font><br>
+                <font color="#0000ff">L'appareillage pour installations domestiques et analogues, conforme
+                aux normes le concernant, peut être utilisé dans les installations domestiques dans les
+                conditions AD2.</font></span></td>
+                <td id="tjau1" width="180"><span class="corps">Environnements dans lesquels
+                l&#146;humidité se condense occasionnellement sous forme de gouttes d&#146;eau ou qui
+                sont remplis occasionnellement de vapeur d&#146;eau.</span></td>
+                <td id="tjau1" width="173"><span class="corps">60721-3-3 classe 3Z7</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AD3 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Aspersion d'eau :<br>
+                <font color="#000000">Possibilité d&#146;eau tombant &quot;en pluie&quot; dans une
+                direction formant avec la verticale un angle au plus égal à 60°.</font></span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">IP X3
+                </font></span></td>
+                <td id="tjau2" width="180"><span class="corps">Environnements dans lesquels l&#146;eau
+                ruisselle sur les murs ou le sol.</span></td>
+                <td id="tjau2" width="173"><span class="corps">60721-3-3 classe 3Z8 60721-3-4 classe 4Z7</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AD4 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Projections d'eau :<br>
+                Possibilité de projections d&#146;eau dans toutes les directions.</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#000000">IP X4
+                </font></span></td>
+                <td id="tjau1" width="180"><span class="corps">Environnements exposés aux projections
+                d&#146;eau; il en est ainsi pour certains appareils d&#146;éclairage, des armoires de
+                chantier installés à l&#146;extérieur.</span></td>
+                <td id="tjau1" width="173"><span class="corps">60721-3-3 classe 3Z9 60721-3-4 classe 4Z7</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AD5 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Jets d'eau : <br>
+                Possibilité de jets d&#146;eau dans toutes les directions.</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">IP X5
+                </font></span></td>
+                <td id="tjau2" width="180"><span class="corps">Environnements couramment lavés à
+                l&#146;aide de jets (cours, aires de lavage de véhicules).</span></td>
+                <td id="tjau2" width="173"><span class="corps">60721-3-3 classe 3Z10 60721-3-4 classe 4Z8</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AD6 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Paquets d'eau :<br>
+                Possibilité de vagues d&#146;eau.</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#000000">IP X6
+                </font></span></td>
+                <td id="tjau1" width="180"><span class="corps">Environnements situés en bord de mer, tels
+                que jetées, plages, quais.</span></td>
+                <td id="tjau1" width="173"><span class="corps">60721-3-4 classe 4Z9 </span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AD7 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Immersion :<br>
+                Possibilité de recouvrement intermittent, partiel ou total, d&#146;eau.</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">IP X7
+                </font><br>
+                <font color="#0000ff">Les câbles RVFV, FR-N1, XDV, H07BB, BN et RN-F peuvent être
+                utilisés. Toutefois, leur durée 'immersion cumulée ne doit pas être supérieure à
+                deux mois par an.</font></span></td>
+                <td id="tjau2" width="180"><span class="corps">Environnements susceptibles d&#146;être
+                inondés et où l&#146;eau peut s&#146;élever à moins de 150 mm au-dessus du point le
+                plus élevé du matériel, la partie la plus basse du matériel étant au plus à 1 m en
+                dessous de la surface de l&#146;eau.</span></td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AD8 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Submersion :<br>
+                Possibilité de recouvrement d&#146;eau de façon permanente.</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#000000">IP X8
+                <br>
+                </font><font color="#0000ff">Les câbles RGPFV, H07RN8-F ou présentant une étanchéité
+                équivalente pour pouvoir être immergés peuvent être utilisés.</font></span></td>
+                <td id="tjau1" width="180"><span class="corps">Bassins d&#146;eau (tels que piscines) où
+                le matériel électrique est totalement recouvert d&#146;eau et de façon permanente sous
+                une pression supérieure à 0,1 bar.</span></td>
+                <td id="tjau1" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="AE">AE</a> </span></td>
+                <td width="715" bgColor="#c0c0c0" colSpan="4"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2&nbsp; / </font><font color="#0000ff">512.2.5 </font>Présence de
+                corps solides</b> <br>
+                <font color="#0000ff">Les différents degrés de protection correspondant à des essais
+                dont les modalités sont définies dans la norme NF C 20-010. <br>
+                Les canalisations préfabriquées et les systèmes de goulottes ou de conduits sont
+                caractérisés par leur degré IP. Pour la mise en &#156;uvre des câbles, se reporter au <a href="../c15-100_5.htm#T52D">tableau 52D.</a></font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AE1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Négligeable :<br>
+                Aucune quantité appréciable de poussières ou de corps étrangers n&#146;existe.</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">IP 0X
+                voir également section 4.1.2</font><br>
+                <font color="#0000ff">IP2X ou IPXXB</font><br>
+                <font color="#0000ff">Dans les conditions AE1, en principe aucune protection contre la
+                pénétration des corps solides n'est nécessaire et le degré de protection IP0X est
+                suffisant, mais du point de vue de la protection contre les contacts directs, un degré de
+                protection au moins égal à IP2X ou IPXXB est imposé (voir <font color="#ff8100">annexe
+                A </font>de la partie 4-41), sauf dans les conditions BA4 et BA5.</font></span></p>
+                <p align="left"><span class="corps"><font color="#ff0000"><br>
+                </font></span></td>
+                <td id="tjau2" width="180"><span class="corps"><font color="#0000ff">La classe AE1 se
+                rencontre dans les installations domestiques ou celles dans lesquelles ne sont pas
+                manipulés de petits objets.</font></span></td>
+                <td id="tjau2" width="173"><span class="corps">60721-3-3 classe 3S1 60721-3-4 classe 4S1</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AE2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Petis objets (2,5 mm) :<br>
+                Présence de corps solides dont la plus petite dimension est au moins égale à 2,5 mm.</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#000000">IP 3X</font><font color="#ff0000"> voir également section 4.1.2 &nbsp; </font></span></td>
+                <td id="tjau1" width="180"><span class="corps"><font color="#ff0000">Outils et petits
+                objets dont la plus petite dimension est au moins égale à 2,5 mm.</font><br>
+                <font color="#0000ff">La classe AE2 correspond à des applications industrielles :<br>
+                Des outils et petits objets sont des exemples de corps solides dont la plus petite
+                dimension est au moins égale à 2,5 mm,<br>
+                Dans les conditions, il peut exister de la poussière, mais celle-ci est telle qu'elle n'a
+                pas d'influence sur les matériels électriques.</font><br>
+                </span></td>
+                <td id="tjau1" width="173"><span class="corps">60721-3-3 classe 3S2 60721-3-4 classe 4S2</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AE3 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Très petits objets (1 mm)
+                :<br>
+                Présence de corps solides dont la plus petite dimension est au moins égale à 1 mm.<font color="#ff0000"> <b>Remarque</b> Dans les cas AE2 et AE3, il peut y avoir présence de
+                poussières, mais elle n'a pas d'influence sur les matériels électriques </font></span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">IP 4X</font><font color="#ff0000"> voir également section 4.1.2 </font></span></td>
+                <td id="tjau2" width="180"><span class="corps"><font color="#ff0000">Fils dont la plus
+                petite dimension est au moins égale à 1 mm.</font><br>
+                <font color="#0000ff">La classe AE3 correspond à des applications industrielles : des
+                fils sont des exemples de corps solides dont la plus petite dimension est au moins égale
+                à 1 mm.<br>
+                Dans les conditions, il peut exister de la poussière, mais celle-ci est telle qu'elle n'a
+                pas d'influence sur les matériels électriques.</font></span></td>
+                <td id="tjau2" width="173"><span class="corps">60721-3-3 classe 3S3 60721-3-4 classe 4S3</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AE4 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Faible poussière,
+                quantité de poussière insignifiante :<br>
+                <font color="#ff0000">Présence de poussière en quantité petite.</font></span></td>
+                <td id="tjau1" width="185"><span class="corps"><font color="#000000">IP 5X, si la
+                pénétration de poussière n'est pas dangereuse pour le fonctionnement du matériel. <br>
+                </font><font color="#0000ff">IP 6X, si la poussière ne doit pas pénétrer dans le
+                matériel. </font><font color="#000000"><br>
+                </font></span></td>
+                <td id="tjau1" width="180"><span class="corps"><font color="#ff0000">10 &lt; Présence £
+                35 mg/m<sup>2</sup> par jour </font></span></td>
+                <td id="tjau1" width="173"><span class="corps">60721-3-3 classe 3S2 60721-3-4 classe 4S2<br>
+                <font color="#0000ff">NF C20-003-3 classe 3S3<br>
+                NF C20-003-4 classe 4S3</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps"><font color="#ff0000">AE5 </font></span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps"><font color="#ff0000">Moyenne
+                quantité de poussière :<br>
+                Présence de poussière en quantité moyenne. </font></span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">IP
+                6X, si la poussière ne doit pas pénétrer dans le matériel. </font></span></td>
+                <td id="tjau2" width="180"><span class="corps"><font color="#ff0000">35 &lt; Présence £
+                350 mg/m<sup>2</sup> par jour </font></span></td>
+                <td id="tjau2" width="173"><span class="corps"><font color="#ff0000">60721-3-3 classe 3S3
+                60721-3-4 classe 4S3</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps"><font color="#ff0000">AE6 </font></span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps"><font color="#ff0000">Importante
+                quantité de poussière :<br>
+                Présence de poussière en quantité importante. </font></span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">IP 6X
+                </font></span></td>
+                <td id="tjau1" width="180"><span class="corps"><font color="#ff0000">350 &lt; Présence £
+                1000 mg/m<sup>2 </sup>par jour </font></span></td>
+                <td id="tjau1" width="173"><span class="corps"><font color="#ff0000">60721-3-3 classe 4S3
+                60721-3-4 classe 4S4</font></span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="AF">AF</a> </span></td>
+                <td width="715" bgColor="#c0c0c0" colSpan="4"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2.4.4&nbsp; / </font><font color="#0000ff">512.2.6 </font>Présence
+                de substances corrosives ou polluantes</b> <br>
+                <i><font color="#0000ff">Pour la mise en &#156;uvre des câbles, se reporter au </font><a href="../c15-100_5.htm#T52D"><font color="#ff8100">tableau 52D</font><font color="#0000ff">.</font></a></i></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AF1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Négligeable :<br>
+                La quantité ou la nature des agents corrosifs ou polluants est sans influence.</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">Normal
+                <sup>1)</sup></font></span></td>
+                <td id="tjau2" width="180">&nbsp;</td>
+                <td id="tjau2" width="173"><span class="corps">60721-3-3 classe 3C1 60721-3-4 classe 4C1</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AF2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Atmosphérique :<br>
+                Présence appréciable d&#146;agents corrosifs ou polluants d&#146;origine atmosphérique.<br>
+                </span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#000000">Suivant
+                genre de substances (p. ex. conformité à l'essai au brouillard salin selon </font><font color="#ff0000">CEI 68-2-11</font><font color="#0000ff">NF C 20-702 : essai Ka</font><font color="#ff0000">, Basic environmental testing procedures, Part 2, Tests; Test Ka: Salt
+                Mist) </font><br>
+                <font color="#0000ff">Peuvent être notamment utilisés :</font><br>
+                <font color="#0000ff">- des câbles comportant extérieurement une gaine en polychlorure
+                de vinyle (V) ou enpolychloroprène (N) ;<br>
+                <font color="#0000ff">- </font>les conduits CSA, IRL, ICA, ICTA et ICTL ; <br>
+                <font color="#0000ff">- </font>les chemins de câbles, tablettes, échelles à câbles et
+                goulottes en PVC.</font></span></td>
+                <td id="tjau1" width="180"><span class="corps">Installations placées au voisinage des
+                bords de mer ou à proximité d&#146;établissements industriels produisant
+                d&#146;importantes pollutions atmosphériques, tels qu&#146;industries chimiques,
+                cimenteries. Ces pollutions proviennent notamment de la production de poussières
+                abrasives, isolantes ou conductrices.</span></td>
+                <td id="tjau1" width="173"><span class="corps">60721-3-3 classe 3C2 60721-3-4 classe 4C2</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AF3 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Fortuit et intermittent :<br>
+                Des actions intermittentes ou accidentelles de certains produits chimiques corrosifs ou
+                polluants d&#146;usage courant peuvent se produire.</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">Protection
+                contre la corrosion correspondant à la norme sur le matériel <br>
+                </font></span></p>
+                <p>&nbsp;</p>
+                <p align="left"><span class="corps">contact avec les matériels électriques,</span></p>
+                <p align="left"><span class="corps">de telles conditions se rencontrent</span></p>
+                <p align="left"><span class="corps">dans les laboratoires d&#146;usines ou</span></p>
+                <p align="left"><span class="corps">autres ou dans les locaux où l&#146;on</span></p>
+                <p align="left"><span class="corps">manipule des hydrocarbures.<br>
+                <font color="#0000ff">Les enveloppes en matériaux ferreux non protégés ou en caoutchouc
+                naturel ne conviennent pas.<br>
+                Des enveloppes en matière plastiqueconviennent généralement.<br>
+                Peuvent être notamment utilisés :<br>
+                <font color="#0000ff">- </font>des câbles comportant extérieurement une gaine en
+                polychlorure de vinyle (V) ou en polychloroprène (N) ;<br>
+                <font color="#0000ff">- </font>les conduits CSA, IRL, ICA, ICTA et ICTL ;<br>
+                <font color="#0000ff">- </font>les chemins de câbles, tablettes,&nbsp; échelles à
+                câbles et goulottes en PVC.</font></span></td>
+                <td id="tjau2" width="180"><span class="corps">Locaux où l&#146;on manipule certains
+                produits chimiques en petites quantités et où ces produits ne peuvent venir
+                qu&#146;accidentellement en contact avec les matériels électriques, de telles conditions
+                se rencontrent dans les laboratoires d&#146;usines ou autres ou dans les locaux où
+                l&#146;on utilise des hydrocarbures <font color="#ff0000">(chaufferies, garages, etc.).</font></span></td>
+                <td id="tjau2" width="173"><span class="corps">60721-3-3 classe 3C3 60721-3-4 classe 4C3</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AF4 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Permanent :<br>
+                Une action permanente de produits chimiques corrosifs ou polluants en quantités notables
+                peut se produire.</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#000000">Exécution
+                spéciale du matériel correspondant au genre de substances <br>
+                </font><font color="#0000ff">Il est nécessaire de préciser la nature de l'agent chimique
+                pour permettre au constructeur de définir le type de protection de son matériel.<br>
+                La protection peut être assurée par des peintures spéciales, par des revêtements ou
+                des traitements de surface appropriés ou le choix du matériel.</font></span></td>
+                <td id="tjau1" width="180"><span class="corps">Industrie chimique par exemple<br>
+                <font color="#0000ff">Certains établissements agricoles, par exemple porcheries ou
+                laiteries. Locaux techniques de piscines.</font></span></td>
+                <td id="tjau1" width="173"><span class="corps">60721-3-3 classe 3C4 60721-3-4 classe 4C4</span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28">&nbsp;</td>
+                <td id="tgri" width="346" colSpan="2"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2&nbsp; / </font><font color="#0000ff">512.2.7</font>Contraintes
+                mécaniques (conditions mécaniques ambiantes)</b> </span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="AG">AG</a> </span></td>
+                <td width="715" bgColor="#c0c0c0" colSpan="4"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2&nbsp; / </font><font color="#0000ff">512.2.7.1</font> Coups, chocs</b>
+                <br>
+                <font color="#0000ff"><i>Les différents degrés de protection correspondent à des essais
+                dont les modalités sont définies par la norme NF C 20-015, la tenue aux impacts
+                mécaniques dans cette norme correspondant au terme de choc dans l'installation. <br>
+                Pour la mise en &#156;uvre des câbles, se reporter au <a href="../c15-100_5.htm#T52D"><font color="#ff8100">tableau 52D</font>.</a></i></font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AG1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Contraintes faibles <font color="#0000ff">Environnements pouvant être soumis à des chocs d'énergie au plus égale
+                à 0,2 J.</font></span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">Normal
+                <sup>1)</sup><em>p. ex. appareils domestiques et matériels analogues</em> <br>
+                </font><font color="#0000ff">IK 02 Les lampes nues peuvent être admises.</font></span></td>
+                <td id="tjau2" width="180"><span class="corps">Installation&nbsp; domestiques et analogues</span></td>
+                <td id="tjau2" width="173"><span class="corps">60721-3-3 classes 3M1/3M2/3M360721-3-4
+                classes 4M1/4M2/4M3</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AG2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Contraintes moyennes <br>
+                <font color="#0000ff">Environnements pouvant être soumis à des chocs d'énergie au plus
+                égale à 0,2 J.</font></span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">Si
+                applicable, matériels à usage industriel ou protection renforcée <br>
+                </font><font color="#0000ff">IK 07</font></span></td>
+                <td id="tjau1" width="180"><span class="corps">Conditions industrielles habituelles <font color="#0000ff">ou analogue</font>.<font color="#ff0000"> Les corps de scènes présentent
+                des conditions analogues</font></span></td>
+                <td id="tjau1" width="173"><span class="corps">60721-3-3 classes 3M4/3M5/3M660721-3-4
+                classes 4M4/4M5/4M6</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AG3 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Contraintes importantes <br>
+                <font color="#0000ff">Environnements pouvant être soumis à des chocs d'énergie au plus
+                égale à 5 J.</font></span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">Protection
+                renforcée <br>
+                </font><font color="#0000ff">IK 08</font></span></td>
+                <td id="tjau2" width="180"><span class="corps">Conditions industrielles sévères <font color="#0000ff">ou analogue</font></span></td>
+                <td id="tjau2" width="173"><span class="corps">60721-3-3 classes 3M7/3M860721-3-4 classes
+                4M7/4M8</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><span class="corps"><font color="#0000ff">AG4</font></span></td>
+                <td id="tjau2" width="153"><span class="corps"><font color="#0000ff">très importante<br>
+                Environnements pouvant être soumis à des chocs d'énergie au plus égale à 20 J.</font></span></td>
+                <td id="tjau2" width="185"><span class="corps"><font color="#0000ff">IK 10</font></span></td>
+                <td id="tjau2" width="180"><span class="corps"><font color="#0000ff">Installation
+                industriels très sévères ou analogue</font></span></td>
+                <td id="tjau2" width="173"><span class="corps">-</span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="AH">AH</a> </span></td>
+                <td width="715" bgColor="#c0c0c0" colSpan="4"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2&nbsp; / </font><font color="#0000ff">512.2.7.2</font>&nbsp;
+                Vibrations</b> <br>
+                <font color="#0000ff"><i>Pour la mise en &#156;uvre des câbles, se reporter au <a href="../c15-100_5.htm#T52D"><font color="#ff8100">tableau 52D</font>.</a></i></font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AH1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Vibrations faibles <br>
+                <font color="#0000ff">Les effets des vibrations peuvent être négligés dans la plupart
+                des cas.</font></span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">Normal<sup>1)</sup><br>
+                </font><font color="#0000ff">Installation&nbsp; domestiques et analogues</font></span></td>
+                <td id="tjau2" width="180"><span class="corps">Installations à usages domestiques et
+                analogues,<font color="#ff0000"> où les effets des vibrations peuvent être négligés
+                dans la plupart des cas</font></span></td>
+                <td id="tjau2" width="173"><span class="corps">60721-3-3 classes 3M1/3M2/3M3 60721-3-4
+                classes 4M1/4M2/4M3</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AH2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Vibrations moyennes <font color="#0000ff">Vibrations de fréquences comprises entre 10 et 50 Hz et d'amplitude au
+                plus égale à 0,15 mm.<i><br>
+                </i></font></span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">Matériel
+                en exécution spéciale ou dispositions spéciales <br>
+                </font><font color="#0000ff">Matériels industriel :<br>
+                Une attention particulière doit être portée aux connections à des matériels soumis à
+                ou générant des vibrations. Des mesures locales peuvent être adoptées, telles que
+                câbles souples.</font></span></td>
+                <td id="tjau1" width="180"><span class="corps">Conditions industrielles habituelles</span></td>
+                <td id="tjau1" width="173"><span class="corps">60721-3-3 classes 3M4/3M5/3M660721-3-4
+                classes 4M4/4M5/4M6</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AH3 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Vibrations importantes <br>
+                <font color="#0000ff">Vibrations de fréquences comprises entre 10 et 150 Hz et
+                d'amplitude au plus égale à 0,35 mm.</font><br>
+                </span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps">Matériels spécialement
+                étudiés ou dispositions spéciales.<br>
+                <font color="#0000ff">Une attention particulière doit être portée aux connections à
+                des matériels soumis à ou générant des vibrations. Des mesures locales peuvent être
+                adoptées, telles que câbles souples. Seuls peuvent être utilisés des câbles souples
+                ou des conducteurs souples posés dans des conduits souples CSA<i>.</i></font></span></td>
+                <td id="tjau2" width="180"><span class="corps">Installations industrielles soumises à des
+                conditions sévères</span></td>
+                <td id="tjau2" width="173"><span class="corps">60721-3-3 classes 3M7/3M860721-3-4 classes
+                4M7/4M8</span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="AJ">AJ</a> </span></td>
+                <td id="tgri" width="715" colSpan="4"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2.4.5&nbsp; / </font><font color="#0000ff">512.2.7.3 </font>Autres
+                contraintes mécaniques</b> <br>
+                <font color="#000000">En préparation </font></span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="AK">AK</a> </span></td>
+                <td id="tgri" width="346" colSpan="2"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2&nbsp; / </font><font color="#0000ff">512.2.8 </font>Présence de
+                flore ou de moisissures</b> <br>
+                <font color="#0000ff"><i>Pour la mise en &#156;uvre des câbles, se reporter au <a href="../c15-100_5.htm#T52D"><font color="#ff8100">tableau 52D</font>.</a></i></font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AK1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Négligeable :<br>
+                Absence de risques nuisibles dus à la flore ou aux moisissures</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">Normal<sup>1</font><font color="#ff0000">)</font></sup></span></td>
+                <td id="tjau2" width="180">&nbsp;</td>
+                <td id="tjau2" width="173"><span class="corps">60721-3-3 classe 3B160721-3-4 classe 4B1</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AK2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Danger :<br>
+                Risques nuisibles dus à la flore ou aux moisissures</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#000000">Protections
+                spéciales telles que par ex.: <br>
+                &nbsp;&nbsp; - un degré de protection IP augmenté (voir <a href="t5122.htm#AE" target="_self">AE</a>)<br>
+                &nbsp;&nbsp;&nbsp; -un matériel spécial ou un enduit de protection spécial des
+                enveloppes <br>
+                &nbsp;&nbsp; - des dispositions pour tenir éloigné la flore d'un local ou d'une place </font></span></td>
+                <td id="tjau1" width="180"><span class="corps">Les risques dépendent des conditions
+                locales et de la nature de la flore. On peut distinguer suivant que le risque est dû au
+                développement nuisible de la végétation ou à son abondance</span></td>
+                <td id="tjau1" width="173"><span class="corps">AK60721-3-3 classe 3B160721-3-4 classe 4B1</span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="AL">AL</a> </span></td>
+                <td id="tgri" width="715" colSpan="4"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2&nbsp; / </font><font color="#0000ff">512.2.9 </font>Présence de
+                faune (animaux)</b> <br>
+                <font color="#0000ff"><i>Pour la mise en &#156;uvre des câbles, se reporter au <a href="../c15-100_5.htm#T52D"><font color="#ff8100">tableau 52D</font>.</a></i></font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AL1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Négligeable :<br>
+                Absence de risques nuisibles dus à la faune</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">Normal<sup>1</font><font color="#ff0000">)</font></sup></span></td>
+                <td id="tjau2" width="180">&nbsp;</td>
+                <td id="tjau2" width="173"><span class="corps">NF C 20-0003-3 classe 3B1<br>
+                NF C 20-003-4 classe 4B1</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AL2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Danger : <br>
+                Risques nuisibles dus à la faune (insectes, oiseaux, petits animaux)</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#000000">La
+                protection peut comporter: <br>
+                &nbsp;&nbsp; - un mode de protection approprié contre les corps étrangers solides (voir
+                AE) <br>
+                &nbsp;&nbsp; - une résistance mécanique suffisante <br>
+                &nbsp;&nbsp; - des dispositions pour tenir éloigné la faune d'un local ou d'une place
+                (p.ex. nettoyage particulier, emploi de pesticide) </font><font color="#ff0000"><br>
+                &nbsp;&nbsp; - un matériel spécial ou <br>
+                &nbsp;&nbsp; - un enduit de protection spéciale des enveloppes <br>
+                </font><font color="#0000ff">S'il existe un risque dû à la présence de rongeurs, il
+                peut être fait usage de câbles comportant un revêtement métallique avec gaine
+                d'étanchéité ou des systèmes de conduits métalliques étanches. Sinon une protection
+                appropriée est à prévoir.</font></span></td>
+                <td id="tjau1" width="180"><span class="corps">&nbsp; </span><p><span class="corps">Les
+                risques dépendent de la nature de la faune. On peut ainsi distinguer : </span><ul>
+                  <li><span class="corps">les dangers dus à des insectes en quantités nuisibles ou de nature
+                    agressive </span></li>
+                  <li><span class="corps">la présence de petits animaux ou d'oiseaux en quantités nuisibles
+                    ou de nature agressive </span></li>
+                </ul>
+                </td>
+                <td id="tjau1" width="173"><span class="corps">&nbsp; </span><p><span class="corps">60721-3-3
+                classe 3B2 </span></p>
+                <p><span class="corps">60721-3-4 classe 4B2</span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="AM">AM</a> </span></td>
+                <td width="715" bgColor="#c0c0c0" colSpan="4"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2.4.6&nbsp; / </font><font color="#0000ff">512.2.10 </font>Influences
+                électromagnétiques, électrostatiques ou ionisantes</b> <br>
+                <font color="#0000ff">L'immunité aux influences électromagnétiques est définie soit
+                dans les normes génériques relatives à l'immunité (série de normes NF EN 50082), soit
+                dans les normes de produits. (Pour la mise en &#156;uvre des matériels, voir <font color="#ff8100"><a href="../c15-100_4.htm#444">444</a></font>).</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps"><font color="#ff0000">AM1 </font></span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps"><font color="#ff0000">Négligeable
+                </font></span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">Normal<sup>1)</sup></font></span></td>
+                <td id="tjau2" width="180"><span class="corps"><font color="#ff0000">Absence d'effets
+                nuisibles dus à des courants vagabonds, des radiations électromagnétiques, des
+                influences électrostatiques, des rayonnements ionisants ou des courants induits</font></span></td>
+                <td id="tjau2" width="173" rowSpan="6">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps"><font color="#ff0000">AM2 </font></span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps"><font color="#ff0000">Courants
+                vagabonds </font></span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">Protection
+                spéciale telle que: <br>
+                &nbsp;&nbsp; - isolation appropriée<br>
+                &nbsp;&nbsp; - revêtements protecteurs spéciaux<br>
+                &nbsp;&nbsp;&nbsp; - protection cathodique </font></span></td>
+                <td id="tjau1" width="180"><span class="corps"><font color="#ff0000">Présence nuisible de
+                courants vagabonds</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps"><font color="#ff0000">AM3 </font></span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps"><font color="#ff0000">Influences
+                électromagnétiques </font></span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">Protection
+                spéciale telle que: <br>
+                &nbsp; - éloignement des sources de rayonnement<br>
+                &nbsp; - interposition d'écrans </font></span></td>
+                <td id="tjau2" width="180"><span class="corps"><font color="#ff0000">Présence nuisible de
+                radiations électromagnétiques</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps"><font color="#ff0000">AM4 </font></span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps"><font color="#ff0000">Influences
+                ionisantes </font></span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">enveloppes
+                en matières spéciales </font></span></td>
+                <td id="tjau1" width="180"><span class="corps"><font color="#ff0000">Présence nuisible de
+                rayonnements ionisants</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps"><font color="#ff0000">AM5 </font></span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps"><font color="#ff0000">Influences
+                électrostatiques </font></span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">Protection
+                spéciale telle que: <br>
+                &nbsp;&nbsp; - isolation appropriée de l'emplacement<br>
+                &nbsp;&nbsp; -l iaisons équipotentielles supplémentaires </font></span></td>
+                <td id="tjau2" width="180"><span class="corps"><font color="#ff0000">Présence nuisible de
+                champs électrostatiques</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps"><font color="#ff0000">AM6 </font></span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps"><font color="#ff0000">Effet
+                inductif </font></span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">Protection
+                spéciale telle que: <br>
+                - éloignement des sources de courants inducteurs <br>
+                - mise en place d'écrans (blindage) </font></span></td>
+                <td id="tjau1" width="180"><span class="corps"><font color="#ff0000">Présence nuisible de
+                courants induits</font></span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="AN">AN</a> </span></td>
+                <td id="tgri" width="346" colSpan="2"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2&nbsp; / </font><font color="#0000ff">512.2.11</font> Rayonnement
+                solaire</b> </span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AN1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Faible </span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">Normal<sup>1</font><font color="#ff0000">)</font></sup></span></td>
+                <td id="tjau2" width="180"><span class="corps">Intensité ± 500 W/m2 </span></td>
+                <td id="tjau2" width="173"><span class="corps">60721-3-3</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AN2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps"><font color="#ff0000">Moyen</font>&nbsp;
+                <font color="#0000ff">Faible</font></span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">Dispositions
+                ou exécutions doivent être choisies de manière appropriée<sup>2)</sup><br>
+                </font><font color="#0000ff">Normal<sup>1</sup></font></span></td>
+                <td id="tjau1" width="180"><span class="corps">500 &lt; intensité ± 700 W/m2</span></td>
+                <td id="tjau1" width="173"><span class="corps">60721-3-3</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AN3 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Elevé <font color="#0000ff">Significatif</font></span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">Dispositions
+                ou exécutions doivent être choisies de manière appropriée<sup>2)</sup>.<br>
+                De telles dispositions ou exécutions peuvent être: <br>
+                &nbsp;&nbsp; - emploi de matériaux résistants au rayonnement ultraviolet <br>
+                &nbsp;&nbsp; - enduit de couleurs spécials&nbsp; <br>
+                &nbsp;&nbsp; - interposition d'écrans (blindage) <br>
+                </font><font color="#0000ff">Un facteur de correction égal à 0,85 peut être pris pour
+                le calcul des courants admissibles. Il est souvent possible de soustraire les câbles à
+                l'action des rayons solaires par l'interposition, par exemple, d'auvents judicieusement
+                inclinés. <br>
+                On veillera toutefois à ce que ceci&nbsp; n'entraîne pas de confinement de l'air autour
+                des câbles.</font></span></td>
+                <td id="tjau2" width="180"><span class="corps">700 &lt; intensité ± 1 120 W/m2</span></td>
+                <td id="tjau2" width="173"><span class="corps">60721-3-4</span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="AP">AP</a> </span></td>
+                <td width="715" bgColor="#c0c0c0" colSpan="4"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2.4.7&nbsp; / </font><font color="#0000ff">512.2.12</font> Effets
+                sismiques</b> <br>
+                1 gal = 1 cm/s2<br>
+                La valeur caractéristique (S) des effets sismiques, exprimée en gal, est obtenue en
+                multipliant l'accélération sismique g par un facteur dépendant de la hauteur du
+                bâtiment au-dessus du sol et dont la valeur est de :<br>
+                - 2,0 jusqu'au 3e étage,<br>
+                - 3,0 du 4e au 8e étage,&lt;<br>
+                - 4,0 au-dessus du 8e étage. <br>
+                Les vibrations qui peuvent provoquer la destruction du bâtiment ne font pas partie de la
+                classification. <br>
+                Les fréquences ne sont pas prises en considération dans la classification; toutefois, si
+                l&#146;onde sismique entre en résonance avec le bâtiment, les effets sismiques doivent
+                être considérés. En général, les fréquences d&#146;accélération sismiques sont
+                comprises entre 0Hz et 10Hz. (NF P 06013)</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AP1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Négligeables :<br>
+                Accélération &lt;=30 Gal</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">Normal<sup>1</font><font color="#ff0000">)</font></sup></span></td>
+                <td id="tjau2" width="180"><span class="corps">1 Gal = 1 cm/s2</span></td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AP2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Faibles :<br>
+                30 &lt; accélération &lt;= 300 Gal</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">En
+                préparation </font></span></td>
+                <td id="tjau1" width="180">&nbsp;</td>
+                <td id="tjau1" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AP3 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Moyens :<br>
+                300 &lt; accélération &lt;= 600 Gal</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">En
+                préparation </font></span></td>
+                <td id="tjau2" width="180">&nbsp;</td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AP4 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Importants : <br>
+                600 &lt; accélération</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">En
+                préparation </font></span></td>
+                <td id="tjau1" width="361" colSpan="2"><span class="corps"><font color="#ff0000">Les
+                vibrations qui peuvent provoquer la destruction du bâtiment ne font pas partie de la
+                classification. Les fréquences ne sont pas prises en considération dans la
+                classification: toutefois, si l'onde sismique entre en résonance avec le bâtiment, les
+                effets sismiques doivent être considérés. En général, les fréquences
+                d'accélération sismiques sont comprises entre 0 Hz et 10 Hz.</font><br>
+                <font color="#0000ff">Dans la mesure où l'installation concernée est soumise aux règles
+                parasismiques (PS 1969), il convient de renforcer la fixation des matériels électriques
+                :<br>
+                &nbsp;&nbsp; - tableaux électriques (par exemple fixation au génie civil par
+                l'intermédiaire de rails noyés dans le béton de la dalle du local dans lequel ils sont
+                implantés) ;<br>
+                &nbsp;&nbsp; - canalisations électriques, notamment chemins de câbles (par exemple
+                utilisation de pendards en double U ou augmentation du nombre de supports et du diamètre
+                de leurs fixations) ;<br>
+                &nbsp;&nbsp; - autres matériels électriques, notamment luminaire.</font></span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="AQ">AQ</a> </span></td>
+                <td width="715" bgColor="#c0c0c0" colSpan="4"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2&nbsp; / </font><font color="#0000ff">512.2.13</font> Foudre</b> <b>niveau
+                kéraunique (Nk), densité de foudroiement (Ng) (AQ)</b><br>
+                <font color="#0000ff"><i>Le niveau kéraunique Nk est le nombre de jours par an où l'on
+                entend le tonnerre.<br>
+                La densité de foudroiement Ng est égale au nombre de coups de foudre au sol par an et
+                par km².</i></font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AQ1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Négligeable :<br>
+                Nk &lt;= 25 jours/an <font color="#0000ff">Ng &lt;=2,5</font></span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">Normal<sup>1)</sup></font></span></td>
+                <td id="tjau2" width="180">&nbsp;</td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AQ2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Effet indirect :<br>
+                Nk &gt; 25 jours par an. <br>
+                <font color="#0000ff">Ng &gt;2,5</font><br>
+                Risques provenant du réseau d'alimentation (<a href="http://denis_epsic/epsicnet/Instal\NIBT\nibt2k_3.htm#foudre" target="_self">voir pour la France</a>)</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">Mesures
+                selon section 4.4.3 de la CEI 60364 <br>
+                </font><font color="#0000ff">Une méthode d'analyse du risque est donnée dans les normes
+                UTE C 15-443</font></span></td>
+                <td id="tjau1" width="180"><span class="corps">Installations alimentées par des lignes
+                aériennes </span></td>
+                <td id="tjau1" width="173"><span class="corps"><font color="#0000ff">UTE C 15-443</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AQ3 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Effet direct :<br>
+                Risques provenant de l'exposition des matériels <font color="#ff0000">qui sont placés en
+                plein air sans protection</font></span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">Si
+                une protection contre la foudre est nécessaire, elle doit être exécutée conformément</font><br>
+                <font color="#ff0000">-&nbsp; à la publication CEI 1024-1. <br>
+                </font><font color="#0000ff">- aux normes en vigueur<br>
+                Une méthode d'analyse du risque est donnée dans les normes NF C 17-100 et NF C 17-102.</font></span></td>
+                <td id="tjau2" width="180"><span class="corps">Parties d'installations situées à
+                l'extérieur des bâtiments. Les cas AQ2 et AQ3 se rencontrent dans les régions
+                particulièrement exposées aux effets de la foudre</span></td>
+                <td id="tjau2" width="173"><span class="corps"><font color="#0000ff">NF C 17-100<br>
+                NF C 17-102.</font></span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="AR">AR</a> </span></td>
+                <td id="tgri" width="346" colSpan="2"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2&nbsp; / </font><font color="#0000ff">512.2.14 </font>Mouvements de
+                l'air</b> </span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AR1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Faibles :<br>
+                vitesse &lt;= 1 [m/s]</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">Normal<sup>1)</sup></font></span></td>
+                <td id="tjau2" width="180">&nbsp;</td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AR2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Moyens :<br>
+                1 &lt; vitesse &lt;= 5 [m/s] </span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#000000">Dispositions
+                ou exécutions doivent être choisies de manière appropriée<sup>2)</sup></font></span></td>
+                <td id="tjau1" width="180">&nbsp;</td>
+                <td id="tjau1" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AR3 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Forts :<br>
+                5 &lt; vitesse &lt;= 10 [m/s]</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">Dispositions
+                ou exécutions doivent être choisies de manière appropriée<sup>2)</sup></font></span></td>
+                <td id="tjau2" width="180">&nbsp;</td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><b><p align="center"><span class="corps"><a name="AS">AS</a></b> </span></td>
+                <td id="tgri" width="346" colSpan="2"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2&nbsp; / </font><font color="#0000ff">512.2.15</font> Vent</b> </span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AS1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Faible :<br>
+                vitesse &lt;= 20 m/s</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">Normal<sup>1)</sup></font></span></td>
+                <td id="tjau2" width="180">&nbsp;</td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">AS2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Moyen :<br>
+                30 &lt; vitesse &lt;= 30 m/s </span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#000000">Dispositions
+                ou exécutions doivent être choisies de manière appropriée<sup>2)</sup></font></span></td>
+                <td id="tjau1" width="180">&nbsp;</td>
+                <td id="tjau1" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">AS3 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Fort :<br>
+                30 &lt; vitesse &lt;= 50 m/s</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">Dispositions
+                ou exécutions doivent être choisies de manière appropriée<sup>2)</sup> <br>
+                </font><font color="#0000ff">La protection contre les effets du vent&nbsp; est obtenue par
+                une fixation appropriée du matériel en fonction des efforts exercés par le vent sur le
+                matériel.<br>
+                Ces conditions intéressent essentiellement les lignes aériennes (voir<a href="../c15-100_5.htm#529"> <font color="#ff8100">529.7</font></a>).</font></span></td>
+                <td id="tjau2" width="180">&nbsp;</td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps">B </span></td>
+                <td id="tgri" width="346" colSpan="2"><b><p align="left"><span class="corps">Utilisation</b>
+                </span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="BA">BA</a> </span></td>
+                <td id="tgri" width="346" colSpan="2"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2.4.8&nbsp; / </font><font color="#0000ff">512.2.16</font>
+                Compétence des personnes</b> </span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">BA1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Personnes ordinaires :<br>
+                Personnes non averties</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">Normal<sup>1</font><font color="#ff0000">)</font></sup></span></td>
+                <td id="tjau2" width="180">&nbsp;</td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">BA2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Enfants :<br>
+                Enfants dans des locaux qui leur sont destinés. <b>Remarque</b> Cette classe ne
+                s&#146;applique pas nécessairement aux habitations familiales.</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#000000">Matériels
+                avec degré de protection supérieur à IP 2X</font><font color="#ff0000">. </font><font color="#0000ff">ou IPXXC </font><font color="#000000">Matériels avec une température
+                supérieure à 80 °C (60 °C pour crèches et locaux analogues) ne doivent pas être
+                accessibles. </font><font color="#0000ff"><br>
+                Les socles de prise de courant, les interrupteurs et autres appareillages installés dans
+                les locaux accessibles aux enfants sont situés à au moins 1,20 m au-dessus du sol fini</font></span></td>
+                <td id="tjau1" width="180"><span class="corps">Crêches, <font color="#0000ff">écoles
+                maternelles, jardins d'enfants</font></span></td>
+                <td id="tjau1" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">BA3 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Handicapés :<br>
+                Personnes ne disposant pas de toutes leurs capacités physiques ou intellectuelles <font color="#ff0000">(malades, vieillards)</font></span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">Suivant
+                la nature de l'infirmité </font><font color="#0000ff">Inaccessibilité des matériels
+                dont les températures des surfaces accessibles sont supérieures à 60 °C. La hauteur
+                des organes de man&#156;uvre est limitée à 1,30 m. </font><br>
+                <font color="#0000ff">Il est recommandé de mettre en &#156;uvre les boutons et
+                interrupteurs électriques à une hauteur maximale de 1,30 m et les socles de prise de
+                courant à une hauteur comprise entre 0,40 m et 1,30 m.</font></span></td>
+                <td id="tjau2" width="180"><span class="corps">Hospices, asiles, <font color="#0000ff">centres
+                spécialisés.</font></span></td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">BA4 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Personnes averties .<br>
+                (<font color="#ff0000">personnes instruites</font>) :<br>
+                Personnes suffisamment informées ou surveillées par des personnes qualifiées pour leur
+                permettre d&#146;éviter les dangers que peut présenter l&#146;électricité (agents
+                d&#146;entretien ou d&#146;exploitation).</span></td>
+                <td id="tjau1" width="185"><span class="corps"><font color="#000000">Matériels non
+                protégés contre les contacts directs, admis seulement dans des emplacements affectés à
+                un service électrique pouvant être fermés, qui ne sont accessibles qu'à des personnes
+                dûment autorisées. </font></span></td>
+                <td id="tjau1" width="180"><span class="corps">Locaux de service électrique <font color="#0000ff">fermés</font></span></td>
+                <td id="tjau1" width="173"><span class="corps"><font color="#0000ff">voir <a href="../c15-100_4.htm#C41">annexe C</a> de la partie 4-41<br>
+                publication UTE C18-510</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">BA5 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Personnes qualifiées:<br>
+                Personnes ayant des connaissances techniques ou une expérience suffisante pour leur
+                permettre d&#146;éviter les dangers que peut présenter l&#146;électricité (ingénieurs
+                et techniciens).<br>
+                (<font color="#ff0000"> personnes compétentes</font>) </span></td>
+                <td id="tjau2" width="185"><span class="corps"><font color="#000000">Matériels non
+                protégés contre les contacts directs, admis seulement dans des emplacements affectés à
+                un service électrique pouvant être fermés, qui ne sont accessibles qu'à des personnes
+                dûment autorisées. </font></span></td>
+                <td id="tjau2" width="180"><span class="corps">Locaux de service électrique fermés</span></td>
+                <td id="tjau2" width="173"><span class="corps"><font color="#0000ff">publication UTE
+                C18-510</font></span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="BB">BB</a> </span></td>
+                <td id="tgri" width="715" colSpan="4"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2&nbsp; / </font><font color="#0000ff">512.2.17</font> Résistance
+                électrique du corps humain</b> <font color="#ff0000">(En préparation) <br>
+                </font><font color="#0000ff">Pour la mise en &#156;uvre des canalisations, se reporter aux
+                tableaux <font color="#ff8100"><a href="../c15-100_5.htm#T52D">52D</a> </font>et <font color="#ff8100"><a href="../c15-100_5.htm#T52E">52E</a></font>.</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><span class="corps">BB1</span></td>
+                <td id="tjau1" width="153"><span class="corps">normal : <br>
+                Normale. conditions sèches ou humides</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#0000ff">normal
+                </font></span></p>
+                <p align="left">&nbsp;</td>
+                <td id="tjau1" width="180"><span class="corps"><font color="#0000ff">Circonstances dans
+                lesquelles la peau est sèche ou humide, le sol présente une résistance importante, les
+                personnes portant des chaussures se trouvent dans des locaux (ou emplacements) secs ou
+                humides.</font></span></td>
+                <td id="tjau1" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><span class="corps">BB2</span></td>
+                <td id="tjau2" width="153"><span class="corps">faible :<br>
+                Conditions mouillées</span></td>
+                <td id="tjau2" width="185"><span class="corps"><font color="#0000ff">Canalisations de la
+                classe II ou câbles avec revêtement métallique mis à la terre.<br>
+                La tension limite conventionnelle est prise égale à 50 V en courant alternatif.</font></span></td>
+                <td id="tjau2" width="180"><span class="corps"><font color="#0000ff">Circonstances dans
+                lesquelles la peau est mouillée, le sol présente une résistance faible, et les
+                personnes se trouvent dans des locaux (ou emplacements) mouillés et il n'est pas tenu
+                compte du port de chaussures.</font></span></td>
+                <td id="tjau2" width="173"><span class="corps"><a href="../c15-100_4.htm#412"><font color="#0000ff">412.2</font></a></span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><span class="corps">BB3</span></td>
+                <td id="tjau1" width="153"><span class="corps">très faible : <br>
+                Conditions immergées</span></td>
+                <td id="tjau1" width="185"><span class="corps"><font color="#0000ff">Article <a href="../c15-100_701.htm#701">701</a>.<br>
+                Article <a href="../c15-100_701.htm#702">702</a>.<br>
+                Canalisations de classe II.</font></span></td>
+                <td id="tjau1" width="180"><span class="corps"><font color="#0000ff">Circonstances dans
+                lesquelles les personnes sont immergées dans l'eau (résistance de la peau nulle,
+                résistance des parois du local ou de l'emplacement nulle). <br>
+                Locaux contenant une baignoire ou une douche, piscines.</font></span></td>
+                <td id="tjau1" width="173"><span class="corps"><a href="../c15-100_4.htm#412"><font color="#0000ff">412.2</font></a></span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="BC">BC</a> </span></td>
+                <td id="tgri" width="715" colSpan="4"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2&nbsp; / </font><font color="#0000ff">512.2.18</font> Liaison des
+                personnes avec le potentiel de terre</b> <br>
+                <font color="#0000ff">Les classes de matériel, définies dans la norme NF C 20-030
+                concernant la protection contre les chocs électriques, sont rappelées en 237.<i><br>
+                </i>Pour la mise en &#156;uvre des canalisations, se reporter aux tableaux <font color="#ff8100"><a href="../c15-100_5.htm#T52D">52D</a> </font>et <font color="#ff8100"><a href="../c15-100_5.htm#T52E">52E</a></font>.</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="189" colSpan="2" rowSpan="2">&nbsp;</td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">Classes
+                de protection du matériel selon CEI 536 </font></span></td>
+                <td id="tjau2" width="180">&nbsp;</td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">0I&nbsp;&nbsp;&nbsp;&nbsp;
+                I&nbsp;&nbsp;&nbsp; II&nbsp;&nbsp;&nbsp; III </font></span></td>
+                <td id="tjau2" width="180">&nbsp;</td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">BC1 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Aucune :<br>
+                Personnes se trouvant dans des emplacements non conducteurs</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">A&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                Y&nbsp;&nbsp; A &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A </font></span></td>
+                <td id="tjau1" width="180"><span class="corps"><font color="#ff0000">Locaux (ou
+                emplacements) non conducteurs<br>
+                </font><font color="#0000ff">Emplacements pratiquement inexistants et non considérés en
+                pratique.</font></span></td>
+                <td id="tjau1" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">BC2 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Rare :<br>
+                Personnes ne se trouvant pas dans les conditions habituelles en contact avec des
+                éléments conducteurs ou ne se tenant pas sur des surfaces conductrices</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">A&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                A&nbsp;&nbsp;&nbsp;&nbsp; A &nbsp;&nbsp;&nbsp;&nbsp; A </font></span></td>
+                <td id="tjau2" width="180"><span class="corps"><font color="#0000ff">Emplacements rares</font></span></td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">BC3 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Fréquente :<br>
+                Personnes se trouvant fréquemment en contact avec des éléments conducteurs ou se tenant
+                sur des surfaces conductrices</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">X&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                A&nbsp;&nbsp;&nbsp;&nbsp; A &nbsp;&nbsp;&nbsp;&nbsp; A </font></span></td>
+                <td id="tjau1" width="180"><span class="corps"><font color="#ff0000">Locaux présentant de
+                nombreux ou d'importants éléments conducteurs</font><br>
+                <font color="#0000ff">Locaux courants</font></span></td>
+                <td id="tjau1" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">BC4 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Permanente :<br>
+                Personnes se trouvant en contact permanent avec des parois métalliques et pour lesquelles
+                les possibilités d'interrompre les contacts sont limitées</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">En
+                préparation </font></span></p>
+                <p align="left"><span class="corps"><font color="#0000ff">partie <a href="../c15-100_706.htm#706">7-706</a></font></span></td>
+                <td id="tjau2" width="180"><span class="corps">Enceintes métalliques telles que
+                chaudières, cuves<br>
+                <font color="#0000ff">Emplacements où la liberté de mouvement est restreinte, par
+                exemple vides sanitaires, fosses.</font></span></td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28" rowSpan="2">&nbsp;</td>
+                <td id="tjau2" width="153"><span class="corps">A matériel autorisé </span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">X
+                matériel interdit </font></span></td>
+                <td id="tjau2" width="180">&nbsp;</td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="346" colSpan="2"><p align="left"><span class="corps">Y autorisé
+                lors d'utilisation avec classe de protection 0 </span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="BD">BD</a> </span></td>
+                <td id="tgri" width="346" colSpan="2"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2.4.9&nbsp; / </font><font color="#0000ff">512.2.19</font>
+                Conditions d'évacuation en cas de danger</b> </span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">BD1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Normales:<br>
+                Densité d'occupation faible, conditions d'évacuation faciles </span></td>
+                <td id="tjau2" width="185"><span class="corps"><font color="#ff0000">Normal<sup>1)</sup></font></span></td>
+                <td id="tjau2" width="361" colSpan="2"><span class="corps">Bâtiments à usage
+                d'habitation de hauteur normale ou faible<br>
+                <font color="#0000ff">Les conditions BD1 ne nécessitent, ni une conception particulière
+                de l'installation, ni un choix spécifique des matériels.</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">BD2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Difficiles :<br>
+                Densité d'occupation faible, conditions d'évacuation difficiles </span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">Matériels
+                constitués de matériaux retardant la propagation de la flamme et le développement des
+                fumées et des gaz toxiques.</font></span></p>
+                <p align="left"><span class="corps"><font color="#ff0000">Exigences spéciales en
+                préparation. </font></span></td>
+                <td id="tjau1" width="180"><span class="corps">Immeubles de grande hauteur</span></td>
+                <td id="tjau1" width="173" rowSpan="3"><p align="left"><span class="corps"><font color="#0000ff">Les conditions BD2, BD3 et BD4 qui nécessitent un choix de matériels
+                spécifiques et une conception et une mise en &#156;uvre particulières des installations
+                se rencontrent principalement dans les Etablissements Recevant du Public (ERP) et les
+                Immeubles de Grande Hauteur (IGH) (*).</font></span></p>
+                <p align="left"><span class="corps"><font color="#0000ff">Le règlement de sécurité des
+                ERP et celui des IGH, rédigés par le Ministère de l'Intérieur contiennent les
+                dispositions à respecter.<br>
+                Peuvent être concernés également certains immeubles d'habitation faisant l'objet de
+                l'arrêté du 31 janvier 1986 du Ministère chargé de la construction. <br>
+                (*)Selon l'article R.122.2 du Code de la construction et de l'habitation, constitue un
+                immeuble de grande hauteur, tout corps de bâtiment dont le plancher bas du dernier niveau
+                est situé, par rapport au niveau du sol le plus haut utilisable pour les engins des
+                services publics de secours et de lutte contre l'incendie:<br>
+                &nbsp; - à plus de 50 mètres pour les immeubles à usage d'habitation ;<br>
+                &nbsp;&nbsp; - à plus de 28 mètres pour les autres immeubles.</font> </span></p>
+                <p align="left"><span class="corps"><font color="#0000ff">C12-201 et C 12-061</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">BD3 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Encombrées :<br>
+                Densité d'occupation importante, conditions d'évacuation faciles </span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">Matériels
+                constitués de matériaux retardant la propagation de la flamme et le développement des
+                fumées et des gaz toxiques.</font></span></p>
+                <p align="left"><span class="corps"><font color="#ff0000">Exigences spéciales en
+                préparation. </font></span></td>
+                <td id="tjau2" width="180"><span class="corps">Locaux recevant du public (théâtres,
+                cinémas, grands magasins, etc.)</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">BD4 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Difficiles et encombrées :<br>
+                Densité d'occupation importante, conditions d'évacuation difficiles </span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">Matériels
+                constitués de matériaux retardant la propagation de la flamme et le développement des
+                fumées et des gaz toxiques.</font></span></p>
+                <p align="left"><span class="corps"><font color="#ff0000">Exigences spéciales en
+                préparation. </font></span></td>
+                <td id="tjau1" width="180"><span class="corps">Immeubles de grande hauteur recevant du
+                public (hôtels, hôpitaux, etc.)</span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="BE">BE</a> </span></td>
+                <td id="tgri" width="346" colSpan="2"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2.4.10&nbsp; / </font><font color="#0000ff">512.2.20</font> Nature
+                des matières traitées ou entreposées</b> </span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">BE1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Risques négligeables </span></td>
+                <td id="tjau2" width="185"><span class="corps"><font color="#000000">Normal<sup>1</font><font color="#ff0000">)</font></sup></span></td>
+                <td id="tjau2" width="180">&nbsp;</td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">BE2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Risques d'incendie :<br>
+                Traitement, fabrication ou stockage de matières inflammables, y compris la présence de
+                poussière</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">Matériels
+                constitués de matériaux retardant la propagation de la flamme. Disposition et exécution
+                telles qu'une élévation significative de température ou une étincelle à l'intérieur
+                des matériels électriques ne puisse provoquer un incendie. </font><br>
+                <font color="#0000ff">Pour le choix du matériel voir <a href="../c15-100_4.htm#422">422.1</a></font></span></td>
+                <td id="tjau1" width="180"><span class="corps">grange, menuiserie, fabriques de papier,<font color="#ff0000"> bloc scène<br>
+                </font><font color="#0000ff">Certains textes réglementaires signalent, de façon non
+                exhaustive, des locaux ou emplacements à risques d'incendie, locaux ou emplacements ne
+                correspondant pas toujours à la définition de la classe d'influence BE2.<br>
+                C'est le cas du règlement de sécurité dans les établissements recevant du public,
+                émanant du Ministère de l'intérieur, et de la réglementation du Ministère du Travail
+                relative à la prévention des incendies.</font></span></td>
+                <td id="tjau1" width="173"><span class="corps">&nbsp; </span><p><span class="corps">NIBT <a href="../Nibt2k_4.htm#4.2" target="_self">4.2</a>, <a href="../Nibt2k_4.htm#4.8" target="_self">4.8</a>,<a href="../Nibt2k_5.htm#5.1" target="_self">5.1</a></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">BE3 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Risques d'explosion :<br>
+                Traitement ou stockage de matières explosives ou ayant un point d'éclair bas, y compris
+                la présence de poussières explosives</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">Suivant
+                exigence de CEI/TC 31 «Matériel électrique pour atmosphères explosives»<br>
+                (voir CEI 60079) <br>
+                </font><font color="#0000ff">La Directive 1999/92/CE du 16/12/99 définit les zones et les
+                catégories de matériels à utiliser selon ces zones. Le Décret 96.1010 du 19/11/96
+                définit les spécifications auxquelles doivent satisfaire les différentes catégories.</font></span></td>
+                <td id="tjau2" width="180"><span class="corps">raffineries, dépôts d'hydrocarbures, <font color="#0000ff">silos et des industrie</font></span></td>
+                <td id="tjau2" width="173"><span class="corps">NIBT <a href="../Nibt2k_7.htm#7" target="_self">7</a></span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps"><font color="#000000">BE4 </font></span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps"><font color="#000000">Risques
+                de contamination :<br>
+                Présence d'aliments, produits pharmaceutiques et analogues sans protection</font></span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#000000">Dispositions
+                appropriées telles que: <br>
+                &nbsp;&nbsp; - protection empêchant la chute de bris de lampes ou d'autres parties
+                fragiles </font><font color="#ff0000"><br>
+                &nbsp;</font><font color="#000000">&nbsp; - écrans contre les radiations nuisibles telles
+                que rayonnements ultraviolet ou infrarouge<br>
+                </font><font color="#0000ff">Le risque dû au bris n'est à prendre en compte qu'à partir
+                des conditions AG2.</font></span></p>
+                <p align="left">&nbsp;</td>
+                <td id="tjau1" width="180"><span class="corps"><font color="#000000">Industries
+                alimentaires, cuisine.</font><font color="#ff0000"> Certaines précautions peuvent être
+                nécessaires pour éviter qu'en cas de défaut, les produits traités ne soient
+                contaminés par les matériels électriques, par exemple bris de lampes</font></span></td>
+                <td id="tjau1" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><strong>C</strong> </span></td>
+                <td id="tgri" width="153"><p align="left"><span class="corps"><strong>Construction des
+                bâtiments</strong> </span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="CA">CA</a> </span></td>
+                <td id="tgri" width="715" colSpan="4"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2&nbsp; / </font><font color="#0000ff">512.2.21 </font>Matériaux de
+                construction</b> <br>
+                <font color="#0000ff">Pour la mise en &#156;uvre des canalisations, se reporter aux
+                tableaux <font color="#ff8100"><a href="../c15-100_5.htm#T52D">52D</a> </font>et <font color="#ff8100"><a href="../c15-100_5.htm#T52E">52E</a></font>.</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">CA1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Incombustible </span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">Normal<sup>1</font><font color="#ff0000">)</font></sup></span></td>
+                <td id="tjau2" width="180">&nbsp;</td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">CA2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Combustible :<br>
+                Bâtiments construits principalement en matériaux combustibles</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">En
+                préparation <br>
+                </font><font color="#0000ff">La protection est assurée dans les conditions indiquées en<a href="../c15-100_4.htm#422"> 422.4.</a><br>
+                Seuls les câbles classés C1 ou C2 sont mis en &#156;uvre. <br>
+                Seuls les conduits, les goulottes, les chemins de câbles non-propagateurs de la flamme
+                sont mis en &#156;uvre.</font></span></td>
+                <td id="tjau1" width="180"><span class="corps">Bâtiments en bois</span></td>
+                <td id="tjau1" width="173"><span class="corps"><font color="#ff0000">NIBT </font><a href="../Nibt2k_4.htm#4.2" target="_self">4.2</a></span></td>
+              </tr>
+              <tr>
+                <td id="tgri" width="28"><p align="center"><span class="corps"><a name="CB">CB</a> </span></td>
+                <td id="tgri" width="715" colSpan="4"><b><p align="left"><span class="corps"><font color="#ff0000">5.1.2.2&nbsp; / </font><font color="#0000ff">512.2.22</font> Structure des
+                bâtiments</b> <br>
+                <font color="#0000ff">Pour la mise en &#156;uvre des canalisations, se reporter aux
+                tableaux <font color="#ff8100"><a href="../c15-100_5.htm#T52D">52D</a> </font>et <font color="#ff8100"><a href="../c15-100_5.htm#T52E">52E</a></font>.</font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">CB1 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Risques négligeables </span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#000000">Normal</font><font color="#ff0000"> 1) </font></span></td>
+                <td id="tjau2" width="180">&nbsp;</td>
+                <td id="tjau2" width="173">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">CB2 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Propagation du feu :<br>
+                Bâtiments dont la forme et les dimensions facilitent la propagation d'incendie (par
+                exemple, effet de cheminée)</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#000000">Matériels
+                constitués de matériaux retardant la propagation d'un incendie, y compris un incendie
+                non provoqué par une installation électrique. Barrières coupe-feu.</font><br>
+                <font color="#ff0000"><b>Remarque<br>
+                </b>Des détecteurs incendies peuvent être prévus. <br>
+                </font><font color="#0000ff">Se reporter aux textes réglementaires relatifs à la
+                sécurité incendie.<br>
+                Dans les conditions CB2, la protection est assurée comme indiqué en <a href="../c15-100_4.htm#422">422.4.</a></font></span></td>
+                <td id="tjau1" width="180"><span class="corps">Immeubles de grande hauteur. Systèmes de
+                ventilation forcée</span></td>
+                <td id="tjau1" width="173"><span class="corps"><font color="#0000ff">C12-201 et C12-061<br>
+                C15-100 <a href="../c15-100_5.htm#527">527.2</a></font><a href="http://denis_epsic/epsicnet/Instal\NIBT/Nibt2k_4.htm#4.2" target="_self"> </span><p></a><span class="corps"><font color="#ff0000">NIBT <a href="../Nibt2k_4.htm#4.2" target="_self">4.2</a>, <a href="../Nibt2k_5.htm#5.2" target="_self">5.2</a></font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" width="28"><p align="center"><span class="corps">CB3 </span></td>
+                <td id="tjau2" width="153"><p align="left"><span class="corps">Mouvements :<br>
+                Risques dus à des mouvements de structure (par exemple, déplacements entre parties
+                différentes d'un bâtiment ou du bâtiment et du sol, tassement des terrains et des
+                fondations des bâtiments)</span></td>
+                <td id="tjau2" width="185"><p align="left"><span class="corps"><font color="#ff0000">Joint
+                de dilatation ou d'expansion aux canalisations électriques <br>
+                </font><font color="#0000ff">Des joints de dilatation ou d'expansion doivent être prévus
+                aux endroits du bâtiment où des déformations sont possibles.</font></span></td>
+                <td id="tjau2" width="180"><span class="corps">Bâtiments de grande longueur ou construits
+                sur des terrains non stabilisés</span></td>
+                <td id="tjau2" width="173"><span class="corps"><font color="#ff0000">Joints de dilatation
+                et d'expansion, NIBT <a href="../Nibt2k_5.htm#5.2" target="_self">5.2</a></font></span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="28"><p align="center"><span class="corps">CB4 </span></td>
+                <td id="tjau1" width="153"><p align="left"><span class="corps">Flexibles ou instables :<br>
+                Constructions fragiles ou pouvant être soumises à des mouvements (tels que des
+                oscillations)</span></td>
+                <td id="tjau1" width="185"><p align="left"><span class="corps"><font color="#ff0000">En
+                préparation <br>
+                </font><font color="#0000ff">Il est fait usage de câbles souples ou de conducteurs
+                souples posés dans des conduits souples (CSA).</font></span></td>
+                <td id="tjau1" width="180"><span class="corps"><font color="#ff0000">Tentes, structures
+                gonflables, faux plafonds. Cloisons démontables. Installations autoporteuses<br>
+                </font><font color="#0000ff">Chapiteaux, structures gonflables.</font></span></td>
+                <td id="tjau1" width="173"><span class="corps"><font color="#ff0000">Canalisations
+                flexibles,NIBT <a href="../Nibt2k_5.htm#5.2" target="_self">5.2</a></font></span></td>
+              </tr>
+</tbody>
+            </table>
+            <p align="left"><span class="corps"><font color="#ff0000">1) Cela signifie que le
+            matériel normal peut être utilisé de façon sûre sous les influences externes. <br>
+            2) Cela signifie que des mesures ou dispositions spéciales devraient être prises, comme
+            p. ex. des matériels spécialement conçus. </font></span></p>
+            <p>&nbsp;</p>
+            <p><a href="#AA">AA</a> - <a href="t5122.htm#AB" target="_self">AB</a> -<a href="t5122.htm#AC" target="_self">AC</a> -<a href="t5122.htm#AD" target="_self">AD</a> - <a href="t5122.htm#AE" target="_self">AE</a> - <a href="t5122.htm#AF" target="_self">AF</a> -
+            <a href="t5122.htm#AG" target="_self">AG</a> -<a href="t5122.htm#AH" target="_self">AH</a>
+            -<a href="t5122.htm#AJ" target="_self">AJ</a> -<a href="t5122.htm#AK" target="_self">AK</a>
+            - <a href="t5122.htm#AL" target="_self">AL</a> - <a href="t5122.htm#AM" target="_self">AM</a>
+            - <a href="t5122.htm#AN" target="_self">AN</a> -<a href="t5122.htm#AP" target="_self">AP</a>-
+            <a href="t5122.htm#AQ" target="_self">AQ</a> - <a href="t5122.htm#AR" target="_self">AR</a>
+            - <a href="t5122.htm#AS" target="_self">AS</a> -<a href="t5122.htm#BA" target="_self">BA</a>
+            - <a href="t5122.htm#BB" target="_self">BB</a> -<a href="t5122.htm#BC" target="_self">BC</a>
+            -<a href="t5122.htm#BD" target="_self">BD</a> -<a href="t5122.htm#BE" target="_self">BE</a>
+            -<a href="t5122.htm#CA" target="_self">CA</a> -<a href="t5122.htm#CB" target="_self">CB</a></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="33%"><a href="../Normes_index.htm" target="corpus"><img src="titre.gif" alt="titre.gif (1044 octets)" width="40" height="40"></a></td>
+        <td width="33%"></td>
+        <td width="33%"><p align="right"><a href="../../../index.htm" target="_parent"><img src="../../../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" width="40" height="40"></a></td>
+      </tr>
+    </table>
+    </center></div></td>
+  </tr>
+</table>
+</body>
+<script language="JavaScript"> <!--
+function click()
+{
+if (event.button==2)
+{
+alert('dS_de_M vous remercie pour votre visite');
+}
+}
+document.onmousedown=click
+//-->
+</script>
+
+</html>

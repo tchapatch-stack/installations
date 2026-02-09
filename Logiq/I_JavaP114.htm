@@ -1,0 +1,485 @@
+<html>
+
+<head>
+<title>Javadoc</title>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<meta NAME="CREATION_DATE" CONTENT="20110902">
+<meta NAME="GENERATOR" CONTENT="dS_de_Mo">
+<meta NAME="description" CONTENT="description du langage Java application 1.1.4 avec exemples, 
+cours Java pour t&#142;l&#142;maticiens">
+<meta NAME="Keywords" CONTENT="description,langage, Java application 1.1.4 ">
+<link rel="stylesheet" Type="Text/css" href="../Electr/Code11s.css">
+</head>
+
+<body><h1 ALIGN="CENTER"><a NAME="TITRE"></a>Java - Application (java 1.1.4) </h1>
+
+<p>Une application Java est un programme de gestion de donn&#65533;es comme tant 
+d'autre. Elle doit pouvoir faire appel &#65533; d'autres classes de la bibliot&#65533;que 
+fournie.</p>
+
+<p>Une classe doit &#65533;tre &#65533;crite avec un traitement de texte (document.java) puis 
+compil&#65533;e - Mac : tirer le fichier sur l'ic&#65533;ne du compilateur; PC : ex&#65533;cuter la 
+commande
+<i>javac document.java </i>depuis le r&#65533;pertoir contenant Javac . Le document 
+compil&#65533; portera le m&#65533;me nom que le fichier source mais avec l'extension <b>
+.CLASS</b>.Pour cr&#65533;er des classes, il faut avoir un compilateur, alors que les 
+bibloth&#65533;ques sont fournies avec le quit de d&#65533;velloppemet.</p>
+
+<p>Pour lancer l'application, il s'uffit de faire un double clic sur son ic&#65533;ne ( 
+&#65533;ventuellement mettre &#65533; jour l'Autoexe).</p>
+
+<blockquote>
+  <table BORDER="0" CELLPADDING="1" WIDTH="100%">
+    <tr>
+      <td><ul>
+        <li><a HREF="#INTRO">Introduction</a> <p>&nbsp;</p>
+        </li>
+        <li><a HREF="#VARA">les variables</a> </li>
+      </ul>
+      <h5>textes:</h5>
+      <ul>
+        <li><a HREF="#TEXTE">inscrire du texte</a> ( dessiner du texte) <ul>
+            <li><a HREF="#FONT">fontes</a> </li>
+            <li><a HREF="#COUL">couleur</a> </li>
+          </ul>
+        </li>
+      </ul>
+      <p>&nbsp;<ul>
+        <li><a HREF="#PARAM">passage de param&#65533;tres</a> </li>
+        <li><a HREF="#COMMENT">commentaires</a> </li>
+      </ul>
+      </td>
+      <td><h4>dessins</h4>
+      <ul>
+        <li><a HREF="#LIGN">dessine des lignes :</a> <p>&nbsp;</p>
+        </li>
+        <li>formes: <ul>
+            <li><a HREF="#RECT">rectangle</a> </li>
+            <li><a HREF="#RECTR">rectangle</a> &#65533; coin arrondi </li>
+            <li><a HREF="#DRECTV">rectangle</a> en relief </li>
+            <li><a HREF="#DRECT">rectangle</a> plein en relief <p>&nbsp;</p>
+            </li>
+          </ul>
+        </li>
+        <li><a HREF="#COUR">dessine des polygones (courbes - sinus)</a> </li>
+        <li><a HREF="#OVAL">divers</a> - oval, arc -(exemples) <p>&nbsp;</p>
+        </li>
+        <li><a HREF="#RAFR">rafra&#65533;chissement</a> du graphique </li>
+      </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><h4>cr&#65533;ation de conr&#65533;les</h4>
+      <ul>
+        <li><a HREF="#LABE">Etiquettes</a> - texte sur une ligne - (Label) </li>
+        <li><a HREF="#CHAM">Champs texte</a> - un rectangle pour entrer un texte 
+		- (TextField) </li>
+        <li><a HREF="#ZONE1">zone de texte</a> - idem champ texte mais sur 
+		plusieurs lignes - (TextArea) </li>
+        <li><a HREF="#CASE">cases &#65533; cocher</a> - bouton radio - (Checkbox) </li>
+        <li><a HREF="#BOUT">boutons d'option</a> - bouton radio mais un seul 
+		actif par groupe - (CheckboxGroup) </li>
+        <li><a HREF="#LISTD">Listes d&#65533;roulantes</a> - choix d'une option parmis 
+		plusieurs dont une seule est visible &quot;au repos&quot; (Choice) </li>
+        <li><a HREF="../index.htm#ZLIST">zones de listes</a> -choix d'options 
+		parmis plusieurs dont plusieurs sont visibles &quot;au repos&quot; (List) </li>
+        <li><a HREF="../index.htm#BOUTC">Boutons de commande</a> - (Button) </li>
+      </ul>
+      </td>
+      <td><h4>gestion des &#65533;v&#65533;nements de contr&#65533;les </h4>
+      <blockquote>
+        <p>&nbsp;</p>
+      </blockquote>
+      <ul>
+        <li><a HREF="#ECASE">case &#65533; cocher</a> - s&#65533;lection de boutons radio </li>
+        <li><a HREF="#EBOUT">bouton d'option</a> - s&#65533;lection d'un bouton radio </li>
+        <li><a HREF="#ECHOI">liste d&#65533;roulante</a> - s&#65533;lection d'une option dans 
+		une liste dont seul la premi&#65533;re option est visible </li>
+        <li><a HREF="#ELISTD">Zone de liste</a>s - s&#65533;lection d'options dans une 
+		liste dont plusieurs options sont visibles </li>
+        <li><a HREF="#EBOUTC">bouton de commande</a> </li>
+      </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><h4>Souris</h4>
+      <ul>
+        <li><a HREF="#SOUR1">enfoncement du bouton de la souris</a> </li>
+        <li><a HREF="#SOUR2">rel&#65533;chement de la souris</a> </li>
+        <li><a HREF="#SOUR3">entr&#65533;e dans la zone graphique</a> </li>
+        <li><a HREF="#SOUR4">Sortie de la zone graphique</a> </li>
+        <li><a HREF="#SOUR5">d&#65533;placement de la souris</a> </li>
+        <li><a HREF="#SOUR6">d&#65533;placement avec bouton de gauche enfonc&#65533;</a> </li>
+      </ul>
+      </td>
+      <td><h4>Application dans une fen&#65533;tre</h4>
+      <ul>
+        <li><a HREF="#AINTRO">introduction</a> </li>
+        <li><a HREF="#GESTION">gestion de la fen&#65533;tre</a> </li>
+        <li><a HREF="../index.htm#MENU">menu</a> - affichage </li>
+        <li><a HREF="#GMENU">menu</a> - gestion des commandes </li>
+      </ul>
+      <p>&nbsp; </td>
+    </tr>
+  </table>
+</blockquote>
+
+<hr>
+
+<p><font COLOR="#0000AF">rubriques de <a HREF="../index.htm">dS_de_M</a> ou <a HREF="#TITRE">
+d&#65533;but de ce</a> document ou voir <a HREF="Javads.htm">Java - introduction</a> ou 
+voir <a HREF="JavaS.htm">JavaScript </a>ou voir Java Applet<a HREF="JavaA.htm"> 
+1.0.2</a> ou <a HREF="JavaA114.htm">1.1.4</a> ou voir Java Application <a HREF="JavaP.htm">
+1.0.2</a> </font></p>
+
+<hr>
+
+<hr>
+
+<p><b><i><font COLOR="#000000"><a NAME="INTRO"></a>
+</font></i>
+
+<p>Introduction :</b> </p>
+
+<p>Pour cr&#65533;er une Application, il faut un &#65533;diteur de texte (m&#65533;me rudimentaire). 
+Il faut une compilateur et un peu de patience.</p>
+
+<p>Le document initial doit avoir l'expention <font COLOR="#AF0000">.java </font></p>
+
+<p><font COLOR="#000000">Pour le compiler :</font></p>
+
+<blockquote>
+  <p><font COLOR="#000000">Sur mac: tirer l'ic&#65533;ne du document xxx.java sur celle 
+  du compilateur est c'est d&#65533;j&#65533; fini.</font></p>
+  <p>&nbsp;</p>
+  <p><font COLOR="#000000">Pour Windows: faire appel aux commande dos, trouver 
+  le fichier dans lequel se trouve le compilateur</font></p>
+  <p><font COLOR="#000000">(par exemple : </font><font COLOR="#00AF00">
+  c:\Javadoc\jdk1.1.4\</font><font COLOR="#AF0000">bin</font><font COLOR="#000000"> 
+  )</font></p>
+  <p><font COLOR="#000000">depuis cet endroit, s'il vous reste du temps, envoyer 
+  la commande suivant (il est pr&#65533;f&#65533;rable de mettre le document </font><font COLOR="#AF0000">
+  .java</font><font COLOR="#000000"> dans le bin, sinon il faut entrer son 
+  adresse compl&#65533;te et prier - puis eventuellement quand m&#65533;me mettre le document 
+  dans le bin...)</font></p>
+  <p><font COLOR="#AF0000">javac</font><font COLOR="#000000"> </font><font COLOR="#00AF00">
+  nom_doc</font><font COLOR="#AF0000">.java</font> </p>
+  <p>&nbsp;</p>
+</blockquote>
+
+<p><font COLOR="#000000">Apr&#65533;s cette op&#65533;ration, il y deux possibilit&#65533;s:</font></p>
+
+<blockquote>
+  <p><font COLOR="#000000">a) Il y a quelque(s) erreur(s) de programmations (cas 
+  le plus fr&#65533;quent) : corriger les premi&#65533;res erreurs (inutile de vouloir toutes 
+  les rechercher) et recommencer la tentative de compilation.</font></p>
+  <p>&nbsp;</p>
+  <p><font COLOR="#000000">b) Il arrive parfois que le compilateur vous informe 
+  que tout c'est bien pass&#65533; ( ce qui veut dire qu'il n'y pas d'erreur de 
+  syntaxe, mais pas que votre programme est juste ...). Dans ce cas vous 
+  trouverez un nouveau document </font><font COLOR="#00AF00">nom_doc</font><font COLOR="#AF0000">.class</font> </p>
+</blockquote>
+
+<p><font COLOR="#000000">C'est ce fichier qui sera utile pour l'execution de 
+votre programme. Mais ne jeter pas le </font><font COLOR="#AF0000">.java</font><font COLOR="#000000"> 
+trop vite, car il se peut que vous vouliez une fois faire une modification de 
+votre programme.</font></p>
+
+<p>&nbsp;</p>
+
+<p><font COLOR="#000000">Les fichiers que vous cr&#65533;ez vont obligatoirement faire 
+appel &#65533; d'autres classes d&#65533;j&#65533; existante (fournie avec Java). Donc votre document 
+doit avoir ce type de codes:</font></p>
+
+<p><font COLOR="#000000">Les classes auront la structure suivante:</font></p>
+
+<p><font COLOR="#AF0000">public class </font><font COLOR="#00AF00">NOM_JUSTE</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">{</font></p>
+  <p><font COLOR="#AF0000">public static void main (String args[])</font><font COLOR="#000000"> 
+  // il faut une fonction &quot;main&quot; pour d&#65533;marrer l'application</font></p>
+  <blockquote>
+    <p><font COLOR="#AF0000">{</font></p>
+    <p><font COLOR="#AF0000">bla,bla;</font></p>
+    <p><font COLOR="#AF0000">}</font></p>
+  </blockquote>
+</blockquote>
+
+<p><font COLOR="#AF0000">fonctions et instructions</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">}</font></p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+</blockquote>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td>d&#65533;finition d'une classe avec ou sans passage de param&#65533;tres </td>
+    <td><p ALIGN="CENTER">commentaires : </td>
+  </tr>
+  <tr>
+    <td><font COLOR="#AF0000">public class </font><font COLOR="#00AF00">Courant</font><p><font COLOR="#AF0000">
+	{</font></p>
+    <p><font COLOR="#AF0000">double</font><font COLOR="#00AF00"> tension</font><font COLOR="#AF0000">;</font></p>
+    <p><font COLOR="#AF0000">double</font><font COLOR="#00AF00"> impedance;</font></p>
+    <p><font COLOR="#AF0000">public</font><font COLOR="#00AF00"> Courant</font><font COLOR="#AF0000">()</font></p>
+    <blockquote>
+      <p><font COLOR="#AF0000">{</font></p>
+      <p><b><font COLOR="#00AF00">tension</font></b><font COLOR="#AF0000"> = </font><font COLOR="#00AF00">
+	  230</font><font COLOR="#AF0000">;</font> </p>
+      <p><b><font COLOR="#00AF00">impedance</font></b><font COLOR="#AF0000"> = </font><font COLOR="#00AF00">
+	  23</font><font COLOR="#AF0000">;</font> </p>
+      <p><font COLOR="#AF0000">}</font></p>
+    </blockquote>
+    <p><font COLOR="#AF0000">public</font><font COLOR="#00AF00"> Courant</font><font COLOR="#AF0000">(double </font><font COLOR="#00AF00">
+	t</font><font COLOR="#AF0000">, double </font><font COLOR="#00AF00">i</font><font COLOR="#AF0000">)</font> </p>
+    <blockquote>
+      <p><font COLOR="#AF0000">{</font></p>
+      <p><b><font COLOR="#00AF00">tension</font></b><font COLOR="#AF0000"> =<b> <font COLOR="#00AF00">
+	  t</font></b><font COLOR="#AF0000">;
+      <p><b><font COLOR="#00AF00">impedance</font></b><font COLOR="#AF0000"> = </font><b><font COLOR="#00AF00">
+	  i</font></b><font COLOR="#AF0000">;</font> </p>
+      <p><font COLOR="#AF0000">}</font></p>
+    
+    <p><font COLOR="#AF0000">static public </font><font COLOR="#00AF00"><b>
+	double</b> CalculI</font><font COLOR="#AF0000">()</font></p>
+    <blockquote>
+      <p><font COLOR="#AF0000">{</font></p>
+      <p><font COLOR="#AF0000">return </font><b><font COLOR="#00AF00">tension</font></b><font COLOR="#AF0000"> 
+	  / </font><b><font COLOR="#00AF00">impedance</font></b><font COLOR="#AF0000">;</font> </p>
+      <p><font COLOR="#AF0000">}</font></p>
+    </blockquote>
+    <p><font COLOR="#AF0000">}</font> </td>
+    <td>nom de la classe<p>marque le d&#65533;but de la classe</p>
+    <p><font COLOR="#000000">d&#65533;clare une variable double : tension</font></p>
+    <p><font COLOR="#000000">d&#65533;clare une variable double : impedance</font></p>
+    <p><font COLOR="#000000">d&#65533;fini une fonction sans param&#65533;tre : Courant()</font></p>
+    <p><font COLOR="#000000">ouvre la fonction Courant()</font> </p>
+    <p><font COLOR="#000000">initiale la valeur de la variable tension &#65533; 230</font></p>
+    <p><font COLOR="#000000">initiale la valeur de la variable impedance &#65533; 23</font></p>
+    <p><font COLOR="#000000">ferme la fonction Courant()</font> </p>
+    <p><font COLOR="#000000">d&#65533;fini une fonction avec param&#65533;tre -double: 
+	Courant(t,i)</font></p>
+    <p><font COLOR="#000000">ouvre la fonction Courant(t,i)</font></p>
+    <p><font COLOR="#000000">initiale la valeur de la variable tension &#65533; la 
+	valeur de t</font></p>
+    <p><font COLOR="#000000">initiale la valeur de la variable impedance &#65533; la 
+	valeur de i</font></p>
+    <p><font COLOR="#000000">ferme la fonction Courant(t,i)</font></p>
+    <p><font COLOR="#000000">d&#65533;fini la fonction de calcul : CalculI()</font></p>
+    <p><font COLOR="#000000">ouvre la fonction CalculI()</font> </p>
+    <p><font COLOR="#000000">calcul la valeur &#65533; retourner</font></p>
+    <p><font COLOR="#000000">ferme la foction CalculI()</font> </p>
+    <p><font COLOR="#000000">ferme la classe Courant</font> </td>
+  </tr>
+</table>
+
+<p>&nbsp;</p>
+
+<p>Le programme appellant serait :</p>
+
+<p><font COLOR="#AF0000">import java.awt.*;</font></p>
+
+<p><font COLOR="#AF0000">import </font><b><font COLOR="#00AF00">Courant</font></b><font COLOR="#AF0000">;</font> </p>
+
+<p><font COLOR="#AF0000">public class </font><font COLOR="#00AF00">Pour_voir</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">{</font></p>
+  <p><font COLOR="#00AF00"><b>Courant</b> Circuit1</font><font COLOR="#AF0000"> 
+  = new </font><b><font COLOR="#00AF00">Courant </font></b><font COLOR="#AF0000">
+  (); </font><font COLOR="#000000">// d&#65533;finit un objet Courant (sans param&#65533;tre) 
+  de la classe Courant</font></p>
+  <p><font COLOR="#00AF00">double reponse1</font><font COLOR="#AF0000">= </font><b><font COLOR="#00AF00">
+  Circuit1</font></b><font COLOR="#AF0000">.</font><b><font COLOR="#00AF00">CalculI</font></b><font COLOR="#AF0000">();</font><font COLOR="#000000">// 
+  re&#65533;oit en retour la valeur 230/23 soit reponse1 contient le double 10</font></p>
+  <p><font COLOR="#00AF00"><b>Courant</b> Circuit2</font><font COLOR="#AF0000"> 
+  = new </font><b><font COLOR="#00AF00">Courant </font></b><font COLOR="#AF0000">
+  (</font><font COLOR="#00AF00">111</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">37</font><font COLOR="#AF0000">); </font><font COLOR="#000000">
+  // d&#65533;finit un objet Courant (avec param&#65533;tre) de la classe Courant</font></p>
+  <p><font COLOR="#00AF00">double reponse2</font><font COLOR="#AF0000">= </font><b><font COLOR="#00AF00">
+  Circuit2</font></b><font COLOR="#AF0000">.</font><b><font COLOR="#00AF00">CalculI</font></b><font COLOR="#AF0000">();</font><font COLOR="#000000">// 
+  re&#65533;oit en retour la valeur 111/37 soit reponse2 contient le double 3</font></p>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<hr>
+
+<p><font COLOR="#0000AF">rubriques de <a HREF="../index.htm">dS_de_M</a> ou <a HREF="#TITRE">
+d&#65533;but de ce</a> document ou voir <a HREF="Javads.htm">Java - introduction</a> ou 
+voir <a HREF="JavaS.htm">JavaScript </a>ou voir Java Applet<a HREF="JavaA.htm"> 
+1.0.2</a> ou <a HREF="JavaA114.htm">1.1.4</a> ou voir Java Application <a HREF="JavaP.htm">
+1.0.2</a> </font></p>
+
+<hr>
+
+<p>&nbsp;</p>
+
+<hr>
+
+<p><b><i><font COLOR="#000000"><a NAME="VARG"></a></p>
+</font></i>
+
+<p>Les variables :</b> </p>
+
+<p>Les variables seront d&#65533;clar&#65533;es diff&#65533;remment si elle sont employ&#65533;es dans une 
+Applet ou un script. Le nom d'une variable doit toujours commencer par une 
+lettre (toutefois il peut contenir des chiffres, des $ ou des _ dans la site de 
+son nom, </p>
+
+<p>ex. <font COLOR="#00AF00">c_est_mon_nom_24 </font>est juste ma<font COLOR="#000000">is 
+pas</font><font COLOR="#00AF00"> c'est mon nom</font>)</p>
+
+<p>Pour le d&#65533;tail de diff&#65533;rent type de variable, voir &quot;variables&quot; dans le 
+document JAVA.</p>
+
+<p><b>Dur&#65533;e de vie :</b> la dur&#65533;e de vie d'une variable est celle de la partie 
+de programme dans laquelle elle est d&#65533;clar&#65533;e :</p>
+
+<blockquote>
+  <table BORDER="0" CELLPADDING="1" WIDTH="100%">
+    <tr>
+      <td width="4">1) </td>
+      <td>si elle est d&#65533;clar&#65533;e dans une classe : elle contient la m&#65533;me valeur 
+	  (si inchang&#65533;e par le programme) durant toute l'utilisation de cette 
+	  classe. </td>
+    </tr>
+    <tr>
+      <td>2) </td>
+      <td>si elle est d&#65533;clar&#65533;e dans une fonction : elle contient la m&#65533;me valeur 
+	  (si inchang&#65533;e par une instruction) durant toute l'utilisation de cette 
+	  fonction. </td>
+    </tr>
+    <tr>
+      <td>3) </td>
+      <td>si elle est d&#65533;clar&#65533;e dans une boucle : elle contient la m&#65533;me valeur 
+	  (si inchang&#65533;e par une instruction) durant toute l'utilisation de cette 
+	  boucle ( par exemple un compteur n'a pas besoin d'&#65533;tre d&#65533;fini dans la 
+	  fonction). </td>
+    </tr>
+    <tr>
+      <td>4) </td>
+      <td>si elle est d&#65533;clar&#65533;e dans une ligne d'instruction : elle contient la 
+	  m&#65533;me valeur (si inchang&#65533;e par l' instruction) durant toute l'utilisation 
+	  de cette ligne ( dans ce cas, il s'agit surtout d'une erreur de 
+	  programmation). </td>
+    </tr>
+  </table>
+</blockquote>
+
+<p>Donc des variables diff&#65533;rentes de nom identique peuvent coexister sans 
+probl&#65533;me dans une m&#65533;me classe ou une m&#65533;me fonction.</p>
+
+<p><b>D&#65533;clarartions des variables: </b>pour d&#65533;clarer une variable, il faut 
+indiquer son type avant son nom (il existe quelques exeptions, mais il reste 
+plus clair de quand m&#65533;me les d&#65533;clarer par leur type)</p>
+
+<p>exemples:</p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">type</font> <font COLOR="#00AF00">nom_variable</font> <font COLOR="#AF0000">
+  =</font> <font COLOR="#00AF00">valeur</font> </p>
+  <p><font COLOR="#AF0000">long</font> <font COLOR="#00AF00">
+  nombre_long_en_octal</font> <font COLOR="#AF0000">=</font> <font COLOR="#00AF00">
+  0634</font><font COLOR="#AF0000">;</font><font COLOR="#00AF00"> //</font><i> 
+  nombre entier exprim&#65533; en octal </i></p>
+  <p><font COLOR="#AF0000">double</font> <font COLOR="#00AF00">Nombre64bits</font> <font COLOR="#AF0000">
+  = </font><font COLOR="#00AF00">34.6788</font><font COLOR="#AF0000">;</font>
+  </p>
+  <p><font COLOR="#AF0000">float</font> <font COLOR="#00AF00">nombre32bits</font> <font COLOR="#AF0000">
+  =</font><font COLOR="#00AF00">123.56</font><font COLOR="#AF0000">f; </font><font COLOR="#00AF00">
+  // </font><i>Si l'on ne repr&#65533;cise pas qu'il est float il y aura une erreur car 
+  Java suppose que le nombre avec virgule est en double</i></p>
+  <p><font COLOR="#AF0000">for (var </font><font COLOR="#00AF00">compteur</font> <font COLOR="#AF0000">
+  =</font><font COLOR="#00AF00"> 0</font><font COLOR="#AF0000">; </font><b><font COLOR="#00AF00">
+  compteur</font></b> <font COLOR="#00AF00">&lt;10</font><font COLOR="#AF0000">;</font> <font COLOR="#00AF00"><b>
+  compteur</b>++</font><font COLOR="#AF0000">)</font><i><font COLOR="#000000"> 
+  // compteur n'existe que dans cette boucle</font></i></p>
+  <p><font COLOR="#AF0000">char </font><font COLOR="#00AF00">caract$</font><font COLOR="#AF0000"> 
+  ; //</font> <i>d&#65533;finit une variable contenant un caract&#65533;re sans affectation de 
+  valeur</i></p>
+  <p><font COLOR="#AF0000">char</font> <font COLOR="#00AF00">return$</font><font COLOR="#AF0000"> 
+  ='</font><font COLOR="#00AF00"> \r</font><font COLOR="#AF0000">'; //</font>
+  <i>d&#65533;finit une variable contenant un caract&#65533;re avec affectation d'un code</i></p>
+  <p><font COLOR="#AF0000">char </font><font COLOR="#00AF00">tabulation$</font> <font COLOR="#AF0000">
+  ='</font><font COLOR="#00AF00"> \u0009</font><font COLOR="#AF0000">'; //</font><i>d&#65533;finit 
+  un caract&#65533;re UNicode (avec JDK 1.1)</i></p>
+  <p><font COLOR="#AF0000">int</font> <font COLOR="#00AF00">valeur1</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">valeur2</font><font COLOR="#AF0000">;</font>
+  </p>
+  <p><font COLOR="#AF0000">string </font><font COLOR="#00AF00">Tableauchaine</font> <font COLOR="#AF0000">
+  []; //</font> <i>tableau de cha&#65533;nes</i> </p>
+  <p><font COLOR="#AF0000">double [] </font><font COLOR="#00AF00">tableau1</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">tableau2</font><font COLOR="#AF0000">; 
+  //</font>
+  <i>les [] peuvent &#65533;tre plac&#65533;s avant ou apr&#65533;s le nom de la variable</i></p>
+</blockquote>
+
+<hr>
+
+<p><b><i><font COLOR="#000000"><a NAME="TEXTE"></a></p>
+</font></i>
+
+<p>Les textes :</b> </p>
+
+<p>Dans les Applet les textes sont des dessins de lettres. Nous avons besoin de 
+la m&#65533;thode<b> drawString()</b>:</p>
+
+<p ALIGN="CENTER"><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.drawString(&quot;</font><font COLOR="#00AF00">texte</font><font COLOR="#AF0000">&quot;</font><font COLOR="#000000">ou</font><font COLOR="#AF0000"> 
+string </font><font COLOR="#00AF00">chaine</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">int 
+X</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">int Y</font><font COLOR="#AF0000">);</font></p>
+
+<p>exemple :</p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">import java.awt.*;</font></p>
+  <p><font COLOR="#AF0000">public class </font><font COLOR="#00AF00">VOIRTEXTE</font></p>
+  <p><font COLOR="#AF0000">{</font></p>
+  <blockquote>
+    <p><font COLOR="#AF0000">public void paint (graphics </font><b><font COLOR="#00AF00">
+	g</font></b><font COLOR="#AF0000">)</font> </p>
+    <p><font COLOR="#AF0000">{</font></p>
+    <blockquote>
+      <p><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.drawString(&quot;</font><font COLOR="#00AF00">ouf, 
+	  &#65533;a marche</font><font COLOR="#AF0000">&quot;,</font><font COLOR="#00AF00">10</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">20</font><font COLOR="#AF0000">); </font><font COLOR="#000000">
+	  // affiche le &quot;texte&quot; &#65533; 10 du bord G et &#65533; 20 du haut</font></p>
+    </blockquote>
+    <p><font COLOR="#AF0000">}</font></p>
+  </blockquote>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<hr>
+
+<p><a NAME="FONT"></a>Gestion des <b>Fontes</b></p>
+
+<p>constructeur (m&#65533;thode de la classe java.awt.Font) de l'objet Font:</p>
+
+<p><font COLOR="#AF0000">public <b>Font</b> (String nom, Font.style, int taille)</font></p>
+
+<p><font SIZE="2">note : style =&gt; .BOLD, .ITALIC, . PLAIN</font> </p>
+
+<blockquote>
+  <p><i><font COLOR="#AF0000">F<b>ont </b></font><font COLOR="#00AF00">police12 
+  = </font><font COLOR="#AF0000"><b>new Font </b>(&quot;</font><font COLOR="#00AF00">Helvetica&quot;</font><font COLOR="#AF0000">, </font><font COLOR="#00AF00">
+  Font.BOLD</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00"> 36</font><font COLOR="#AF0000">); </font>
+  // initialise une fonte appell&#65533; Police12</i></p>
+  <p><i><font COLOR="#AF0000"><b>g.setFont </b>(</font><font COLOR="#00AF00">police12</font><font COLOR="#AF0000">);</i> </font><i>
+  // affecte la fonte police12 &#65533; la m&#65533;thode drawString()</i></p>
+</blockquote>
+
+<hr>
+
+<hr>
+
+<p><a NAME="COUL"></a>Gestion des <b>Couleurs d'affichage</b></p>
+
+<p>constructeur (m&#65533;thode de la classe java.awt.Color) de l'objet Color</p>
+
+<p><font COLOR="#AF0000">public <b>Color</b> (int r, int g, int b) </font><font COLOR="#000000">
+// (valeur de 1 &#65533; 256 pour le rouge, vert, bleu)</font></p>
+</body>
+</html>

@@ -1,0 +1,31 @@
+
+body {font-family: Times New Roman; font-size: 12; background-image:url('../Fond.jpg')}
+A:link {font-style: normal; text-decoration: none; color: rgb(200,100,0);}
+A:visited {font-style: normal; text-decoration: none; color: rgb(200,100,100);}
+A:active {color: rgb(200,255,100); font-style: italic;  text-decoration: blink,}
+A:hover   {text-decoration: none;  font-family: Times New Roman; color: #ff0000;}
+
+H1{ font-family: Times New Roman; font-size: 16pt; font-style: normal; font-variant: small-caps; text-align: center }
+H2 { font-family: Times New Roman; font-size: 14; font-style: normal; font-variant: normal; text-align: center }
+H3{ font-family: Times New Roman; font-size: 14; font-style: normal; font-variant: small-caps }
+H4{ font-family: Times New Roman; font-size: 14; font-style: italic; text-align: left }
+P { font-family: Times New Roman; font-size: 12 }
+	#CH{ font-family: Times New Roman, Times; font-size: 12; font-weight: normal; font-style: normal; color: rgb(255,0,0) }
+	#vect  { font-family: EU Arrow, Arial;vecteur; font-size: 14; color: rgb(0,0,255); font-style: italic }
+	#symb { font-family: symbol; font-size: 14; color: rgb(0,0,255)}
+	#form {  background-position: center; font-size: 12;text-align: center; color: rgb(0,0,255); font-weight: bold }
+TH { font-family: Arial; font-size: 12; font-weight: bold; background-color: rgb(200,100,100); line-height: 20px ; border: medium none rgb(128,128,128); font-weight: bold; font-style: italic; text-align: center; vertical-align: middle  }
+TD 	{  font-family: Times New Roman; font-size: 12;}
+	#help{  font-family: Times New Roman; font-size: 12; background-image:  }
+	#tjau1{ background-color: rgb(255,255,0);}
+	#tjau2{ background-color: rgb(255,255,153);}
+	#tgri{ background-color: rgb(192,192,192);}
+.bleu { font-weight: bold; color: rgb(0,0,255)}
+.evid { font-weight: bold;  background-color: rgb(0,255,0); color: rgb(0,0,255)}
+.sym { font-family: Symbol, Times; font-size: 14;}
+.sev { font-family: SymbSEVTTi; font-size: 14;}
+.gra {font-weight: bold}
+.ind { vertical-align: sub  }
+.exp { vertical-align: super }
+
+

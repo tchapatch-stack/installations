@@ -1,0 +1,91 @@
+<html>
+<head>
+ <meta NAME="Generator" CONTENT="dS_de_M sur mac">
+<meta NAME="Author" CONTENT="dS_de_M">
+<meta NAME="description" CONTENT="&#03;questionaire sur les directives pour les installations de t?l?communication - CH">
+<meta NAME="Keywords" CONTENT="DIT, questionnaire, exercice">
+  <title>Question 42</title> 
+ <meta NAME="GENERATOR" CONTENT="dS_de_M"> 
+
+</head>
+<body>
+<IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >
+.
+</IFRAME>
+<IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >
+.
+</IFRAME>
+<script LANGUAGE="JavaScript">
+
+var nombre_faute="0"
+var champ = "Non, c'est pas cela.." + "\r"
+function compare (form1)
+{
+	
+// si la réponse est juste :
+	if (form1.reponse.value=="3T" || form1.reponse.value=="3 T" ||form1.reponse.value=="3t" || form1.reponse.value=="3 t")
+	{
+		nombre_faute = "0";
+form1.resultat.value = "oui, c'est bien";
+nouvel=window.open("Qdit43.htm","_self","status=yes, toolbar=yes,location=yes, directories=yes, menubar=no, scrollbars=no, resizable=yes, width=40,height=40"); 
+	}
+	else
+// si la réponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "non";
+		form1.resultat.value = champ;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ+ "\r" + "pas de renvoi de ligne";
+				form1.resultat.value = champ;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ+ "\r" + "donc terminal"+"dernier indice...";
+							form1.resultat.value = champ;
+						}
+						else
+						{		
+			alert("Tu dois tout recommencer, car tu as fait trop de fautes");
+			// window.close();
+	nouvel=window.open("Qdit1.htm","_self","status=yes, toolbar=yes,location=yes, directories=yes, menubar=no, scrollbars=no, resizable=yes, width=40,height=40"); 
+
+						}
+					}						
+				}
+	}
+}
+</script>
+
+<h1>mise ‡ terre</h1>
+<table>
+<tr>
+<td>
+<form NAME="form1">
+<br>
+Indiquez la position de raccordement au caisson 
+<br>
+ <input TYPE="text" NAME="reponse" SIZE="10"><font size="-1">entrez 1T pour pos. 1 terminal,, 1G pour 1 gauche et 1D pour la position 1 droite</font><p>
+<input TYPE="button" VALUE="ce doit Ítre juste" ONCLICK="compare(this.form)">
+
+<p>
+Et voil‡ ce que j'en pense :
+<br>
+<p>
+<textarea NAME="resultat" ROWS="4" COLS="50"></textarea><p>
+
+</form>
+</td>
+<td>
+<img SRC="Qdit42.gif" WIDTH="300" HEIGHT="300">
+</td></tr></table>
+
+
+</body>
+</html>
+

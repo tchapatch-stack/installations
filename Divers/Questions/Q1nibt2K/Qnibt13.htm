@@ -1,0 +1,83 @@
+<html>
+
+<head>
+<title>Question 13</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "NEIN," + "\r"+"relire la partie technique"+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute == 10)
+	{	window.open ("Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if (form1.reponse.value=="25000" || form1.reponse.value=="25 000"|| form1.reponse.value=="25'000"|| form1.reponse.value=="25000mV" )
+	{
+	window.open ("Qnibt14.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "voir dans la NIBT";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "on a déjà fait c'te question!!";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "relire la donnée (mV)";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "voir F 2.8.3";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h1>Mesure pour la protection des personnes </h1>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+      Indiquez dans le rectangle<br>
+      la valeur maximale (en mV) de la tension AC de défaut admissible dans le cas de condition de service particulières (par exemple en V1 de local avec douche) </p>
+      <p><input TYPE="text" NAME="reponse" SIZE="10" onfocus="this.value=''"> [mV]</p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute à cette question : <textarea NAME="nfautes" ROWS="1" COLS="3"></textarea>
+      </p>
+    </form>
+    </td>
+    <td><img SRC="../Q1nibt2K/Qnibt1.gif" WIDTH="242" HEIGHT="144"> </td>
+  </tr>
+</table>
+</body>
+</html>

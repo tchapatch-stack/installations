@@ -1,0 +1,415 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur le triphasé</title>
+<meta NAME="description" CONTENT=" tout savoir sur le triphasé   ">
+<meta NAME="Keywords" CONTENT="MAGNETISME, triphasé, étoile, triangle, puissance, energie,
+ champ tournant">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="DS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20110816">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body><table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><a name="UTRI">tension
+            de phase en triphasé</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>Les tensions disponibles sont en Europe de 400 V entre
+            deux conducteurs polaires (L1, L2, L3) et de 230 V (soit 3<sup>0,5</sup> fois plus petite)
+            entre chacun des conducteurs polaires et le neutre (ou le conducteur de protection - terre
+            qui est mis au même potentiel). Le déphasage entre les tensions est de 120 degrés -
+            voir ci-dessous - et la fréquence de 50 Hz (soit 50 tours par seconde).</p>
+            <p><br>
+            Les tensions d'alimentations - ou composé (L1-L2, L2-L3, L3-L1) - sont notées<em> <strong><font color="#0000FF">U</em> (<em>U</em><sub>1</sub>, <em>U</em><sub>2</sub>, <em>U</em><sub>3</sub>).</font></strong><br>
+            Les tensions simples, aux bornes des impédances constituant les récepteurs triphasés
+            (qu'ils soient raccordés en étoile ou en triangle) sont notées <font color="#0000FF"><strong><em>U</em><sub>ph</sub>
+            (<em>U</em><sub>ph1</sub>, <em>U</em><sub>ph2</sub>, <em>U</em><sub>ph3</sub>)</strong></font>.</p>
+            <p>
+            <canvas id ="canvAC3" width ="800" height = "400">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<script>
+
+var retour;
+var canvAC3 = document.getElementById('canvAC3');
+var contextAC3 = canvAC3.getContext('2d');
+
+window.requestAnimFrame = (function(){
+   return window.requestAnimationFrame || // La forme standardisée
+   window.webkitRequestAnimationFrame || // Pour Chrome et Safari
+   window.mozRequestAnimationFrame || //Pour Firefox 
+   window.oRequestAnimationFrame  || // Pour Opera 
+   window.msRequestAnimationFrame || // Pour Internet Explorer
+   function(callback){ // Dans le cas où le navigateur n'est pas un des précédents.
+     window.setTimeout(callback, 1000 / 60); 
+   };
+})();  
+
+var Ox = 200;
+var Oy = 200;
+var angle = 0;
+var phi1 = Math.PI*4/3;
+var phi2 = Math.PI*2/3;
+var phi=0;
+
+function animate(){
+contextAC3.clearRect(0, 0, canvAC3.width, canvAC3.height);
+contextAC3.beginPath();
+
+	contextAC3.lineWidth  = 1;
+	contextAC3.strokeStyle =  "rgb(180,18,180)"; // axe
+	contextAC3.beginPath();
+
+contextAC3.moveTo( 355, 50);
+contextAC3.lineTo( 360, 40) ;
+contextAC3.lineTo( 365, 50) 
+contextAC3.moveTo( 360, 40);
+contextAC3.lineTo( 360, 360) ;
+contextAC3.moveTo( 360, 200);
+contextAC3.lineTo( 790, 200) ;
+contextAC3.moveTo( 780, 205);
+contextAC3.lineTo( 790, 200) ;
+contextAC3.lineTo( 780, 195) ;
+contextAC3.stroke();
+contextAC3.fillStyle  = "rgba(255,128,0,1)";
+contextAC3.font = "14pt Times, Arial";
+contextAC3.textAlign = "center";
+contextAC3.fillText("Ûph1",Ox-150 * Math.sin(angle-Math.PI/2),Oy - 150 * Math.sin(angle));
+contextAC3.fillStyle  = "rgba(0,0,0,1)";	
+contextAC3.fillText("Ûph2",Ox-150 * Math.sin(angle+phi1-Math.PI/2),Oy - 150 * Math.sin(angle+phi1));
+contextAC3.fillStyle  = "rgba(180,180,180,1)";
+contextAC3.fillText("Ûph3",Ox-150 * Math.sin(angle+phi2-Math.PI/2),Oy - 150 * Math.sin(angle+phi2));
+contextAC3.fillStyle  = "rgba(180,18,180,1)";
+contextAC3.font = "12pt	 Times, Arial";
+contextAC3.fillText("U [V]",330,70);
+contextAC3.fillText(" t[s]",786,219	);
+contextAC3.fillText("1/f = T",576,219	);
+contextAC3.fillText("2.PI.f [°]",771,190	);
+contextAC3.fillText("120°",432,190	);
+contextAC3.fillText("240°",504,190	);
+contextAC3.fillText("360°",576,190	);
+contextAC3.beginPath();
+contextAC3.strokeStyle ="rgba(255,128,0,1)"; // vecteur Uph1
+contextAC3.moveTo(Ox,Oy);  
+contextAC3.lineTo(Ox-140 * Math.sin(angle-Math.PI/2),Oy - 140 * Math.sin(angle));
+contextAC3.lineTo((Ox-140 *Math.sin(angle-Math.PI/2	))+10*Math.cos(angle+8*Math.PI/9),(Oy - 140 * Math.sin(angle))-10*Math.sin(angle+8*Math.PI/9)); 
+contextAC3.lineTo(Ox-140 * Math.sin(angle-Math.PI/2),Oy - 140 * Math.sin(angle));
+contextAC3.lineTo((Ox-140 *Math.sin(angle-Math.PI/2	))+10*Math.cos(angle+10*Math.PI/9),(Oy - 140 * Math.sin(angle))-10*Math.sin(angle+10*Math.PI/9)); 
+contextAC3.stroke();
+contextAC3.beginPath();
+contextAC3.strokeStyle ="rgba(0,0,0,1)";  // vecteur Uph2
+contextAC3.moveTo(Ox,Oy);  
+contextAC3.lineTo(Ox-140 * Math.sin(angle+phi1-Math.PI/2),Oy - 140 * Math.sin(angle+phi1));
+contextAC3.lineTo((Ox-140 *Math.sin(angle+phi1-Math.PI/2	))+10*Math.cos(angle+phi1+8*Math.PI/9),(Oy - 140 * Math.sin(angle+phi1))-10*Math.sin(angle+phi1+8*Math.PI/9)); 
+contextAC3.lineTo(Ox-140 * Math.sin(angle+phi1-Math.PI/2),Oy - 140 * Math.sin(angle+phi1));
+contextAC3.lineTo((Ox-140 *Math.sin(angle+phi1-Math.PI/2	))+10*Math.cos(angle+phi1+10*Math.PI/9),(Oy - 140 * Math.sin(angle+phi1))-10*Math.sin(angle+phi1+10*Math.PI/9)); 
+contextAC3.stroke();
+contextAC3.beginPath();
+contextAC3.strokeStyle ="rgba(180,180,180,1)";  // vecteur Uph3
+contextAC3.moveTo(Ox,Oy);  
+contextAC3.lineTo(Ox-140 * Math.sin(angle+phi2-Math.PI/2),Oy - 140 * Math.sin(angle+phi2));
+contextAC3.lineTo((Ox-140 *Math.sin(angle+phi2-Math.PI/2	))+10*Math.cos(angle+phi2+8*Math.PI/9),(Oy - 140 * Math.sin(angle+phi2))-10*Math.sin(angle+phi2+8*Math.PI/9)); 
+contextAC3.lineTo(Ox-140 * Math.sin(angle+phi2-Math.PI/2),Oy - 140 * Math.sin(angle+phi2));
+contextAC3.lineTo((Ox-140 *Math.sin(angle+phi2-Math.PI/2	))+10*Math.cos(angle+phi2+10*Math.PI/9),(Oy - 140 * Math.sin(angle+phi2))-10*Math.sin(angle+phi2+10*Math.PI/9)); 
+
+contextAC3.stroke();
+
+var i=0
+var AxeX=360;
+var AxeY=200 ;
+var pasX=AxeX;
+var pasY=AxeY;
+contextAC3.strokeStyle ="rgba(255,128,0,1)"; // sinusiode Uph1
+contextAC3.beginPath();
+contextAC3.moveTo(pasX,pasY);
+
+for (i=0;i<12.56;i+=0.03) {
+	pasX +=1;
+	pasY = Oy-140* Math.sin(i);
+	contextAC3.lineTo(pasX,pasY);	
+} 
+contextAC3.stroke();
+contextAC3.beginPath();
+AxeX=360;
+AxeY=200 ;
+pasX=AxeX;
+pasY=AxeY;
+if (angle> Math.PI*4){
+	angle=angle-4*Math.PI;}
+contextAC3.arc(AxeX + angle/0.03	,Oy - 140 * Math.sin(angle),3,0,2*Math.PI,0); // valeur instantanée Uph1
+contextAC3.stroke();
+contextAC3.font = "12pt Times, Arial";
+contextAC3.fillStyle ="rgba(255,128,0,1)";
+		contextAC3.textAlign = "left";
+		contextAC3.fillText("uph1",AxeX + angle/0.03 + 5	,Oy - 140 * Math.sin(angle) + 10);
+AxeX=360;
+AxeY=200 ;
+pasX=AxeX;
+pasY=AxeY;
+contextAC3.strokeStyle ="rgba(0,0,0,1)"; // sinusiode Uph2
+contextAC3.beginPath();
+contextAC3.moveTo(pasX,pasY);
+for (i=0;i<12.56;i+=0.03) {
+	pasX +=1;
+	pasY = Oy-140* Math.sin(i+phi1);
+	contextAC3.lineTo(pasX,pasY);	
+} 
+contextAC3.stroke();
+contextAC3.font = "12pt Times, Arial";
+contextAC3.fillStyle ="rgba(0,0,0,1)";
+		contextAC3.textAlign = "left";
+		contextAC3.fillText("uph2",AxeX + angle/0.03 + 5	,Oy - 140 * Math.sin(angle+phi1) + 10);	
+contextAC3.beginPath();
+AxeX=360;
+AxeY=200 ;
+pasX=AxeX;
+pasY=AxeY;
+if (angle> Math.PI*4){
+	angle=angle-4*Math.PI;}
+contextAC3.arc(AxeX + angle/0.03	,Oy - 140 * Math.sin(angle+phi1),3,0,2*Math.PI,0);
+contextAC3.stroke();
+AxeX=360;
+AxeY=200 ;
+pasX=AxeX;
+pasY=AxeY;
+contextAC3.strokeStyle ="rgba(180,180,180,1)"; // sinusiode Uph3
+contextAC3.beginPath();
+contextAC3.moveTo(pasX,pasY);
+for (i=0;i<12.56;i+=0.03) {
+	pasX +=1;
+	pasY = Oy-140* Math.sin(i+phi2);
+	contextAC3.lineTo(pasX,pasY);	
+} 
+contextAC3.stroke();
+contextAC3.font = "12pt Times, Arial";
+contextAC3.fillStyle ="rgba(180,180,180,1)"
+		contextAC3.textAlign = "left";
+		contextAC3.fillText("uph3",AxeX + angle/0.03 + 5	,Oy - 140 * Math.sin(angle+phi2) + 10);	
+contextAC3.beginPath();
+AxeX=360;
+AxeY=200 ;
+pasX=AxeX;
+pasY=AxeY;
+if (angle> Math.PI*4){
+	angle=angle-4*Math.PI;}
+contextAC3.arc(AxeX + angle/0.03	,Oy - 140 * Math.sin(angle+phi2),3,0,2*Math.PI,0);
+
+contextAC3.stroke();
+angle = angle +0.03;
+
+ 
+   window.requestAnimFrame(function() {  animate()  });
+ };
+ animate(); 
+      </script>
+			
+            </p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><b><a name="TOILE">Couplage étoile :</a> <a name="TOILE"></a></b></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left">&nbsp;</p>
+            <p align="left">&nbsp;</p>
+            <div align="center"><center><table cellPadding="2" width="100%" border="1">
+<tbody>
+              <tr>
+                <td width="57%"><span class="corps">La plus part des couplages déséquilibrés
+                (équilibré= même courant et même angle de déphasage); se font en étoile.</span><p align="left">&nbsp;</p>
+                <p align="left">Si le couplage est équilibré, il n' a pas besoin de conducteur neutre.</p>
+                <p align="left">&nbsp;</p>
+                <p align="left">La tension <em>U</em> est la différence de potentiel entre deux tensions
+                de phase donc <em>U</em> vaut la différence vectorielle (géométrique) entre deux
+                tension de phase. Ce qui nous donne </p>
+                <p align="center"><big><font color="#0000ff"><strong><em>U</em> = <em>U</em><sub>ph</sub>
+                . 3<sup>0,5</sup></strong></font></big></p>
+                <p align="left"><br>
+                le courant de ligne est égale au courant de phase (traversant l'impédance) donc:</p>
+                <p align="center"><font color="#FF0000"><big><strong><em>I</em> =<em>I</em><sub>ph</sub></strong></big></font></p>
+                <p align="left">&nbsp;</p>
+                <p align="left">sur le réseau : <em>U</em> = 400 [V]&nbsp; et <font color="#000000"><em>U</em><sub>ph</sub>
+                = 230 [V ]</font></td>
+                <td width="43%"><p align="center"><img alt="Etoile.gif (3527 octets)" src="../Instal/Schema/Etoile.gif" WIDTH="306" HEIGHT="331"></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p><a href="I_Etoile.htm" target="_parent">en savoir plus sur le couplage
+            étoile </a></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><b><a name="
+TRIA">couplage triangle</a> </b></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left">&nbsp;</p>
+            <div align="center"><center><table cellPadding="2" width="100%" border="1">
+<tbody>
+              <tr>
+                <td width="56%"><p align="left">Ce type de couplage est utilisé pour des récepteurs
+                équilibrés.</p>
+                <p align="left"><br>
+                La tension <em>U</em> est la même que la tension de phase les relations sont les
+                suivantes; </p>
+                <p align="center"><big><br>
+                <font color="#0000ff"><strong><em>U</em> =<em>U</em><sub>ph</sub></strong></font></big></p>
+                <p align="center"><big><strong><font color="#0000ff"><br>
+                </font><font color="#FF0000"><em>I</em> =<em>I</em><sub>ph</sub> . 3<sup>0,5</sup> </font></strong></big></td>
+                <td width="44%"><p align="center"><img alt="Triangle.gif (2963 octets)" src="../Instal/Schema/Triangle.gif" WIDTH="231" HEIGHT="205"></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p align="left"><small><em>note : une puissance une demi =&gt;&nbsp; racine
+            carré.</em></small><br>
+            </p>
+            <p align="left"><a href="I_triangle.htm" target="_parent">en savoir plus sur le couplage
+            triangle </a></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><a name="PUITRI">Les puissances en triphasé</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>Dans les coupages triphasés, la puissance<a href="I_Ett.htm#PUISP" target="_parent"> active</a> totale est égale à la somme des
+            puissances de chaque <a href="I_Ett.htm#IMPE" target="_parent">impédance </a>.</p>
+            <p align="center"><font color="#008000"><big><b><em>P</em> = <em>P</em><sub>1</sub>+<em>P</em><sub>2</sub>+<em>
+            P</em><sub>3</sub></b></big></font></p>
+            <p><br>
+            Dans les couplages équilibrés (<em>Z</em><sub>1</sub> = Z<sub>2</sub> = Z<sub>3</sub>;
+            cos <font face="Symbol">f</font><sub>1</sub> = cos&nbsp; <font face="Symbol">f</font><sub>2</sub>
+            = cos&nbsp; <font face="Symbol">f</font><sub> 3</sub>), les calculs se simplifient:</p>
+            <table width="775" border="0">
+<tbody>
+              <tr>
+                <td width="94"><p align="right"><span class="corps"><font color="#008000"><b><em>P</em> =3
+                . <em>P</em><sub>1</sub></b></font></span></td>
+                <td align="middle" width="148"><span class="corps"><font color="#008000"><b>= 3 . <em>U</em><sub>r</sub>
+                .<em> I</em><sub>r</sub> </b></font></span></td>
+                <td align="middle" width="223"><span class="corps"><font color="#008000"><b>= 3<sup>0,5</sup>
+                . <em>U</em> .<em> I</em>&nbsp; . cos</b> <font face="Symbol">f</font></font></span></td>
+                <td width="294"><span class="corps"><font color="#008000"><b>= <em>S</em> . cos</b> </font><font color="#008000" face="Symbol">f</font></span></td>
+              </tr>
+              <tr>
+                <td width="94"><p align="right"><span class="corps"><font color="#008000"><b><em>Q </em>=
+                3 . <em>Q</em><sub>1</sub></b></font></span></td>
+                <td align="middle" width="148"><span class="corps"><font color="#008000"><b>= 3 . <em>U</em><sub>x</sub>
+                . <em>I</em><sub>x</sub> </b></font></span></td>
+                <td align="middle" width="223"><span class="corps"><font color="#008000"><b>=<em> </em>3<sup>0,5</sup>
+                . <em>U</em> .<em> I</em>&nbsp; . sin</b> </font><font color="#008000" face="Symbol">f</font></span></td>
+                <td width="294"><span class="corps"><b><font color="#008000"><em>= S</em> sin </font></b><font color="#008000" face="Symbol">f</font></span></td>
+              </tr>
+              <tr>
+                <td width="94"><p align="right"><span class="corps"><font color="#008000"><b><em>S </em>=
+                3 . <em>S</em><sub>1</sub></b></font></span></td>
+                <td align="middle" width="148"><span class="corps"><font color="#008000"><b>= 3 . <em>U</em><sub>ph</sub>
+                . <em>I</em><sub>ph</sub></b></font></span></td>
+                <td align="middle" width="223"><font color="#008000"><span class="corps">&nbsp; <b>= 3<sup>0,5</sup>
+                . <em>U</em> .<em> I</em>&nbsp; </b></span></font></td>
+                <td width="294"><span class="corps"><font color="#0000ff">&nbsp; </font>Pythagore ou
+                trigonométrie</span></td>
+              </tr>
+</tbody>
+            </table>
+            <p>&nbsp;<ul>
+              <li><a href="I_Ett.htm#PUISP" target="_parent">la puissance active</a> = la somme arithmétique
+                des puissances actives : <font color="#008000"><em>P </em>=<em> P</em><sub>1</sub>+<em>P</em><sub>2</sub>+
+                <em>P</em><sub>3</sub></font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [W] </li>
+              <li><a href="I_Ett.htm#PUISQ" target="_parent">la puissance réactive</a> = la somme
+                algébrique des puissances réactives : <font color="#008000"><em>Q</em> = <em>Q</em><sub>1</sub>±
+                <em>Q</em><sub>2</sub> ±<em> Q</em><sub>3</sub></font>&nbsp; [var] (on admettra
+                conventionnelement que si la puissance réactive est inductive son signe est positif et si
+                elle est <strong>capacitif</strong> son signe est <strong>négatif</strong>) </li>
+              <li><a href="I_Ett.htm#PUISS" target="_parent">la puissance apparente</a> = la somme
+                géométrique des puissances apparentes : addition vectorielle.&nbsp;&nbsp; [VA]<br>
+              </li>
+            </ul>
+            <p><em>note: Pour des équivalentes,
+            le couplage triangle est trois fois plus puissant.</em></p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <h3><br>
+            panne en triangle: </h3>
+            <ul>
+              <li>Si un fusible fond dans un couplage triangle, sa puissance divisée par 2. </li>
+              <li>Si une impédance est rompue la puissance n'est plus que des 2/3.</li>
+            </ul>
+            <p><br>
+            </p>
+            <h3><b><i>panne en étoile avec neutre</i></b>:</h3>
+            <ul>
+              <li>Si un fusible fond dans un couplage étoile avec neutre, sa puissance n'est plus que des
+                2/3. </li>
+              <li>Si une impédance est rompue la puissance n'est plus que des 2/3.<br>
+              </li>
+            </ul>
+            <h3>panne en étoile sans neutre:</h3>
+            <ul>
+              <li>Si un fusible fond dans un couplage étoile sans neutre, sa puissance divisée par 2. </li>
+              <li>Si une impédance est rompue la puissance n'est plus que des 2/3.<br>
+              </li>
+            </ul>
+            <p>&nbsp;</p>
+            <font size="2"><p></font>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <div align="center"><p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%" class="auto-style1"><p><a href="../I_index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" WIDTH="96" HEIGHT="108"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+</html>

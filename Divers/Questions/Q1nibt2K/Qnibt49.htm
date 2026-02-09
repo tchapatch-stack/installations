@@ -1,0 +1,94 @@
+<html>
+
+<head>
+<title>Question 49</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"montres-moi c'que tu sais.."+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute >= 5)
+	{window.open ("../Q2nibt2K/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if (form1.reponse.selectedIndex==4)
+	{
+		form1.nfautes.value = "";
+	window.open ("Qnibt50.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "j'sais mais j'dis pas";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "voir chapitre 5";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "voir 5.2";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "voir art. 5.1.4.3.2 au chapitre 5.2.1.1.3 p14";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h2>Choix et mise en oeuvres des matériels électriques</h2>
+<font COLOR="white">
+
+<table>
+  <tr>
+    <td><img src="embout.jpg" width="455" height="341" alt="embout.jpg (24931 octets)"> </td>
+    <td><form NAME="form1">
+      <p><br>
+      Quelle est la couleur de l'embout d'un fil PEN ?<br>
+      <select NAME="reponse" SIZE="4">
+        <option>vert</option>
+        <option>jaune-vert</option>
+        <option>vert-et-jaune</option>
+        <option>bleu foncé</option>
+        <option>bleu clair / bleu</option>
+        <option>bleu clair</option>
+        <option>j.-v avec ambout</option>
+        <option>jaune</option>
+      </select></p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que MOI, j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute à cette question : <textarea NAME="nfautes" ROWS="1" COLS="3"></textarea>
+      </p>
+    </form>
+    </td>
+  </tr>
+</table>
+</font>
+</body>
+</html>

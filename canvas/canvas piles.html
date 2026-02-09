@@ -1,0 +1,197 @@
+<html>
+
+<head>
+<meta content="text/html; charset=windows-1252" http-equiv="Content-Type"></meta>
+</head>
+
+	<body>
+		<canvas
+			width = "900";
+			height = "430";
+			style="border : 2px solid black;"
+			id = "pile"
+		>
+			Autorise Canvas
+		</canvas>
+
+<p>Tension à vide du générateur : Uo =<input type="text" value="1.5" size="3" id="Uo" onChange="calcul()" onfocus="Uo.select()"> [V]
+, résistance interne du générateur : Ri =<input type="text" value="0.1" size="3" id="Ri" onChange="calcul()" onfocus="this.select()"> [ohm]
+, résistance raccordée : R =<input type="text" value="2" size="3" id="R2" onChange="calcul()" onfocus="this.select()"> [ohm]
+		<script>
+			var cvs1 = document.getElementById("pile");
+			var ctx = cvs1.getContext("2d");
+			var Ox=10; // origine x de la zone à traçer
+			var Oy=20; // origine y de la zone à traçer
+			var U0;
+			var Ri;
+			var R2;
+			var Icc;
+			var Ui;
+			var I;
+			var U;
+			calcul();
+			
+
+function calcul() {	
+ctx.textAlign ="left";ctx.textBaseline = "middle";
+	ctx.clearRect(0,0,900,500); // efface
+	ctx.fillStyle="#D2D2D1";
+	ctx.fillRect(Ox,Oy,400,400);
+  
+    U0 =  document.getElementById('Uo').value;
+	Ri= document.getElementById('Ri').value;
+	R2= document.getElementById('R2').value;
+	I = 0.01*Math.round(100*U0/(Ri*1+R2*1));
+	U = 0.01*Math.round(100*R2*I);	
+	Icc = 0.01*Math.round(100*U0/Ri);
+	Ui = 0.01*Math.round(100*(U0-U));
+			
+			//                    ******   Ciruit  ***********
+			ctx.lineWidth   = "1";
+			ctx.strokeStyle = "black";
+			ctx.strokeRect(550,100,250,200);
+			
+			//R variable
+			ctx.fillStyle = "white";
+			ctx.fillRect(793,170,15,30);
+			ctx.strokeStyle = "black";
+			ctx.strokeRect(793,170,15,30);
+			
+			//RI
+			ctx.fillStyle = "white";
+			ctx.fillRect(543,210,15,30);
+			ctx.strokeStyle = "black";
+			ctx.strokeRect(543,210,15,30);
+			
+			//Alimentation
+			ctx.beginPath();
+			ctx.arc(550,150,30,0,(Math.PI/180)*360); // alim
+			ctx.stroke();
+			ctx.beginPath();
+			ctx.arc(700,100,4,0,(Math.PI/180)*360); // +
+			ctx.stroke();
+			ctx.beginPath();
+			ctx.arc(700,300,4,0,(Math.PI/180)*360);  // -
+			ctx.stroke();
+			ctx.fillStyle  = "black";
+			ctx.font = "20pt Times, Arial";
+			ctx.fillText ("+",692,87);
+			ctx.fillText ("-",695,315);
+			ctx.fillStyle  = "blue"; // flèche de tension
+			ctx.strokeStyle = "blue";
+			ctx.beginPath();
+ctx.moveTo( 700,290);//  flèche U
+ctx.lineTo( 700,110);
+ctx.stroke();
+ctx.moveTo(696,284); // points flèche U
+ctx.lineTo(700,292);
+ctx.lineTo(704,284);
+ctx.fill();
+ctx.font = "14pt Times, Arial";
+ctx.fillText ("U = ",710,200);
+ctx.fillText (U+" [V]",710,220);
+ctx.moveTo(590,105);//  flèche Uo
+ctx.lineTo(590,200);
+ctx.stroke();
+ctx.moveTo(586,196); // points flèche U0
+ctx.lineTo(590,202);
+ctx.lineTo(594,196);
+ctx.fill();
+ctx.fillText ("U0 = ",600,140);
+ctx.fillText (U0+" [V]",600,160);
+ctx.moveTo(590,205);//  flèche Ui
+ctx.lineTo(590,295);
+ctx.stroke();
+ctx.moveTo(586,210); // points flèche Ui
+ctx.lineTo(590,203);
+ctx.lineTo(594,210);
+ctx.fill();
+ctx.fillText ("Ui = ",600,240);
+ctx.fillText (Ui+" [V]",600,260);
+ctx.stroke();
+ctx.fillStyle  = "red"; // flèche de courant
+ctx.strokeStyle = "red";
+ctx.beginPath();
+ctx.moveTo(656,294); // points flèche Ui
+ctx.lineTo(644,300);
+ctx.lineTo(656,306);
+ctx.fill();
+ctx.fillText ("Io = I = Ii = "+I+" [A]",600,340);
+			
+			//RI
+			ctx.fillStyle  = "black";
+			ctx.font = "20pt Times, Arial";
+			ctx.fillText ("Ri",500,235);
+			
+			//R variable
+			ctx.fillStyle  = "black";
+			ctx.font = "20pt Times, Arial";
+			ctx.fillText ("R",820,190);
+			
+			// **************** U = f(I) ***********
+ 
+
+ctx.strokeStyle = "black";
+ctx.fillStyle = "black";
+ctx.beginPath();
+ctx.moveTo(Ox+20,Oy+10); // axe vertical
+ctx.lineTo( Ox+20,Oy+355);
+ctx.stroke();
+ctx.beginPath();
+ctx.lineTo( Ox+15,Oy+350);// axe horizontale
+ctx.lineTo( Ox+380,Oy+350);
+ctx.stroke();
+ctx.beginPath();
+ctx.moveTo( Ox+16,Oy+16); // flèches axes
+ctx.lineTo( Ox+20,Oy+9);
+ctx.lineTo( Ox+24,Oy+16);
+ctx.fill();
+ctx.beginPath();
+ctx.moveTo(Ox+374,Oy+346); 
+ctx.lineTo(Ox+381,Oy+350);
+ctx.lineTo(Ox+374,Oy+354);
+ctx.fill();
+ctx.textBaseline = "top";
+ctx.strokeStyle = "blue";
+ctx.fillStyle = "blue";
+ctx.font ="9pt Arial, Times";
+ctx.textAlign ="right";
+ctx.fillText ("Uo",Ox+19,Oy+20);   // affiche les U
+ctx.textAlign ="left";
+ctx.fillText (U0+"[V]",Ox+25,Oy+20);
+ctx.font ="9pt Arial, Times";
+
+if (I > Icc/2) {
+ctx.textAlign ="right";
+    ctx.fillText ("U ="+U+" [V]",Ox+10+Math.round(330/Icc*I),Oy+20+Math.round(320/U0*Ui)+Math.round(160/U0*U));
+} else {
+	ctx.textAlign ="left";
+   ctx.fillText ("U ="+U+" [V]",Ox+30+Math.round(330/Icc*I),Oy+20+Math.round(320/U0*Ui)+Math.round(160/U0*U));
+}
+
+ctx.textAlign ="left";
+ctx.fillText ("Ui = "+Ui+ "[V]",Ox+30+Math.round(330/Icc*I),Oy+20+Math.round(160/U0*Ui));//
+ctx.fillStyle = "red";
+ctx.textAlign ="center";
+ctx.font =  "9pt Times, Arial"; // affiche les I
+ctx.textBaseline = "top";
+ctx.fillText ("Icc = "+Icc+" [A]",Ox+330,Oy+352);
+ctx.textAlign ="center";
+ctx.fillText ("I = "+ I,Ox+20+Math.round(330/Icc*I),Oy+363);
+
+ctx.beginPath();
+ctx.moveTo(Ox+20,Oy+30);
+ctx.lineTo(Ox+350,Oy+350);
+ctx.stroke();
+ctx.strokeStyle = "red";
+ctx.beginPath();
+ctx.moveTo(Ox+20+Math.round(330/Icc*I),Oy+350);
+ctx.lineTo(Ox+20+Math.round(330/Icc*I),Oy+30);
+ctx.stroke();
+ }// fin calcul
+		</script>
+			
+			
+			
+	</body>
+</html>

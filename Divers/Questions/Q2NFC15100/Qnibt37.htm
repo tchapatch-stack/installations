@@ -1,0 +1,89 @@
+<html>
+
+<head>
+<title>Question 37</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"A toi de jouer.. "+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute == 5)
+	{window.open ("../Q1NFC15100/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if (form1.reponse.selectedIndex==5)
+	{window.open ("Qnibt39.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "c'est un concuit orange !!";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "voir 52X";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "voir 529.X";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "529.1";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h2>Et encore une question de câble :</h2>
+
+<table>
+  <tr>
+    <td><img src="../Q2nibt2k/Qnibt32.gif" WIDTH="163" HEIGHT="119"> <p><img src="../Q2nibt2k/Qnibt37.gif" width="374"
+    height="170" alt="Qnibt37.gif (24609 octets)"></td>
+    <td><form NAME="form1">
+      <p><br>
+      quelle est la caractéristique d'emploi de ce type de tube ? <br>
+      <select NAME="reponse" SIZE="6">
+        <option>montage apparent sur du béton </option>
+        <option>montageapparent sur du bois </option>
+        <option>montage apparent sur du fer </option>
+        <option>montage apparent sur isolation thermique </option>
+        <option>montage encastrée dans vide de construction </option>
+        <option>montage encatré dans matériaux incombustible </option>
+      </select></p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que j'en pense :<font COLOR="white"><a HREF="Qnibt1.htm"> R</a>etour à la
+      première question</font> <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute à cette question : <textarea NAME="nfautes" ROWS="1" COLS="3"></textarea>
+      </p>
+    </form>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

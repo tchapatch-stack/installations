@@ -1,0 +1,512 @@
+<html>
+
+<head><script language="JavaScript">
+
+var In;
+var Imax;
+var If;
+
+function calculIn(form)
+{
+In = form.T1.value;
+voirA3f (In)
+form.T2.value=Amin;// section 
+form.T3.value=Imax;// Imax
+form.T4.value=If;//Ifusible
+voirA2f (In)
+form.T22.value=Amin2;// section 
+form.T23.value=Imax2;// Imax
+form.T24.value=If2;//Ifusible
+}
+function voirA3f (In)
+{
+if (In <=13.5 )
+	{
+	Amin =1.5;
+	Imax=13.5;
+	If=13;
+	}
+if (In >13.5 && In<= 18 )
+	{
+	Amin =2.5;
+	Imax=18;
+	If=16;
+	}
+if (In >18 && In <= 24 )
+	{
+	Amin =4;
+	Imax=24;
+	If=25;
+	}		
+if (In >24 && In<= 31 )
+	{
+	Amin =6;
+	Imax=31;
+	If=32;
+	}
+if (In >31 && In<= 42 )
+	{
+	Amin =10;
+	Imax=42;
+	If=40;
+	}
+if (In >42 && In<= 56 )
+	{
+	Amin =16;
+	Imax=56;
+	If=50;
+	}
+if (In >56 && In<= 73 )
+	{
+	Amin =25;
+	Imax=73;
+	If=63;
+	}
+if (In>73 && In<= 89)
+	{
+	Amin =35;
+	Imax=89;
+	If=80;
+	}
+if (In>89 && In<=108 )
+	{
+	Amin =50;
+	Imax=108;
+	If=100;
+	}
+if (In>108 && In<= 136)
+	{
+	Amin =70;
+	Imax=136;
+	If=125;
+	}
+if (In>136 && In<= 164)
+	{
+	Amin =95;
+	Imax=164;
+	If=160;
+	}
+if (In>164 && In<=188 )
+	{
+	Amin =120;
+	Imax=188;
+	If="???";
+	}
+if (In>188 && In<= 216)
+	{
+	Amin =150;
+	Imax=188;
+	If=200;
+	}
+if (In>216 && In<= 245)
+	{
+	Amin =185;
+	Imax=216;
+	If=250;
+	}
+if (In>245 && In<=286 )
+	{
+	Amin =240;
+	Imax=286;
+	If="??";
+	}
+if (In>286 && In<= 328)
+	{
+	Amin =300;
+	Imax=328;
+	If=315;
+	}
+if (In>328 )
+	{
+	Amin="In/2";
+	Imax="-";
+	If="revoir";
+	}
+return Amin;
+return Imax;
+return If;
+}
+function voirA2f (In)
+{
+if (In <=14.5 )
+	{
+	Amin2=1.5;
+	Imax2=14.5;
+	If2=13;
+	}
+if (In >14.5 && In<= 19.5 )
+	{
+	Amin2=2.5;
+	Imax2=19.5;
+	If2=16;
+	}
+if (In >19.5 && In <= 26 )
+	{
+	Amin2=4;
+	Imax2=26;
+	If2=25;
+	}		
+if (In >26 && In<= 34 )
+	{
+	Amin2=6;
+	Imax2=34;
+	If2=32;
+	}
+if (In >34 && In<= 46 )
+	{
+	Amin2=10;
+	Imax2=46;
+	If2=40;
+	}
+if (In >46 && In<= 61 )
+	{
+	Amin2=16;
+	Imax2=61;
+	If2=50;
+	}
+if (In >61 && In<= 80 )
+	{
+	Amin2=25;
+	Imax2=80;
+	If2=63;
+	}
+if (In>80 && In<= 99)
+	{
+	Amin2=35;
+	Imax2=99;
+	If2=80;
+	}
+if (In>99 && In<=119 )
+	{
+	Amin2=50;
+	Imax2=119;
+	If2=100;
+	}
+if (In>119 && In<= 151)
+	{
+	Amin2=70;
+	Imax2=151;
+	If2=125;
+	}
+if (In>151 && In<= 182)
+	{
+	Amin2=95;
+	Imax2=182;
+	If2=160;
+	}
+if (In>182 && In<=210 )
+	{
+	Amin2=120;
+	Imax2=210;
+	If2="???";
+	}
+if (In>210 && In<= 240)
+	{
+	Amin2=150;
+	Imax2=240;
+	If2=200;
+	}
+if (In>240 && In<= 273)
+	{
+	Amin2=185;
+	Imax2=273;
+	If2=250;
+	}
+if (In>273 && In<=320 )
+	{
+	Amin2=240;
+	Imax2=320;
+	If2="??";
+	}
+if (In>320 && In<= 367)
+	{
+	Amin2=300;
+	Imax2=367;
+	If2=315;
+	}
+if (In>328 )
+	{
+	Amin2="In/2";
+	Imax2="-";
+	If2="revoir";
+	}
+return Amin2;
+return Imax2;
+return If2;
+}
+
+</script>
+
+<base target="principal">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+<title>temps de fusion des coupe-surintensité</title>
+</head>
+
+<body>
+
+<h3>temps de fusion des coupes-surintensité</h3>
+
+<p>courant provocant un déclenchement assuré en :</p>
+
+<p>En noir : 5s , (max. admis lors de l'alimentation de récepteur fixe non transportable
+en cas de court-circuit) <br>
+<font color="#FF0000">en rouge&nbsp; 0,4 s ( max. admis lors de l'alimentation de prise ou
+d'app. transportable conducteur)</font><br>
+<font color="#0000FF">en bleu&nbsp; en 0,1 s</font></p>
+<div align="center"><center>
+
+<table border="1" width="100%">
+  <tr>
+    <th align="center">I<sub>n</sub> du c.-s. :</th>
+    <th width="2%" align="center">10 </th>
+    <th width="4%" align="center">16</th>
+    <th width="4%" align="center">20</th>
+    <th width="4%" align="center">25</th>
+    <th width="4%" align="center">35</th>
+    <th width="4%" align="center">40</th>
+    <th width="4%" align="center">50</th>
+    <th width="4%" align="center">60</th>
+    <th width="4%" align="center">80</th>
+    <th width="4%" align="center">100</th>
+    <th width="4%" align="center">125</th>
+    <th width="4%" align="center">160</th>
+    <th width="4%" align="center">200</th>
+  </tr>
+  <tr>
+    <th>fusible rapide</th>
+    <td width="2%" align="center">22<br>
+    <font color="#FF0000">33<br>
+    </font><font color="#0000FF">50</font></td>
+    <td width="4%" align="center">35<br>
+    <font color="#FF0000">65<br>
+    </font><font color="#0000FF">93</font></td>
+    <td width="4%" align="center">50<br>
+    <font color="#FF0000">73<br>
+    </font><font color="#0000FF">110</font></td>
+    <td width="4%" align="center">65<br>
+    <font color="#FF0000">120<br>
+    </font><font color="#0000FF">180</font></td>
+    <td width="4%" align="center">93<br>
+    <font color="#FF0000">130<br>
+    </font><font color="#0000FF">230</font></td>
+    <td width="4%" align="center">120<br>
+    <font color="#FF0000">200<br>
+    </font><font color="#0000FF">300</font></td>
+    <td width="4%" align="center">130<br>
+    <font color="#FF0000">230<br>
+    </font><font color="#0000FF">350</font></td>
+    <td width="4%" align="center">200<br>
+    <font color="#FF0000">330<br>
+    </font><font color="#0000FF">510</font></td>
+    <td width="4%" align="center">260<br>
+    <font color="#FF0000">410<br>
+    </font><font color="#0000FF">620</font></td>
+    <td width="4%" align="center">330<br>
+    <font color="#FF0000">600<br>
+    </font><font color="#0000FF">900</font></td>
+    <td width="4%" align="center">430<br>
+    <font color="#FF0000">800<br>
+    </font><font color="#0000FF">1100</font></td>
+    <td width="4%" align="center">630<br>
+    <font color="#FF0000">1100<br>
+    </font><font color="#0000FF">1300</font></td>
+    <td width="4%" align="center">750<br>
+    <font color="#FF0000">1200<br>
+    </font><font color="#0000FF">1900</font></td>
+  </tr>
+  <tr>
+    <th>fusible lent</th>
+    <td width="2%" align="center">37<br>
+    <font color="#FF0000">62<br>
+    </font><font color="#0000FF">93</font></td>
+    <td width="4%" align="center">53<br>
+    <font color="#FF0000">100<br>
+    </font><font color="#0000FF">130</font></td>
+    <td width="4%" align="center">78<br>
+    <font color="#FF0000">120<br>
+    </font><font color="#0000FF">170</font></td>
+    <td width="4%" align="center">100<br>
+    <font color="#FF0000">180<br>
+    </font><font color="#0000FF">240</font></td>
+    <td width="4%" align="center">130<br>
+    <font color="#FF0000">250<br>
+    </font><font color="#0000FF">400</font></td>
+    <td width="4%" align="center">160<br>
+    <font color="#FF0000">330<br>
+    </font><font color="#0000FF">550</font></td>
+    <td width="4%" align="center">210<br>
+    <font color="#FF0000">380<br>
+    </font><font color="#0000FF">570</font></td>
+    <td width="4%" align="center">300<br>
+    <font color="#FF0000">610<br>
+    </font><font color="#0000FF">920</font></td>
+    <td width="4%" align="center">400<br>
+    <font color="#FF0000">830<br>
+    </font><font color="#0000FF">2000</font></td>
+    <td width="4%" align="center">520<br>
+    <font color="#FF0000">1100<br>
+    </font><font color="#0000FF">1600</font></td>
+    <td width="4%" align="center">630<br>
+    <font color="#FF0000">1200<br>
+    </font><font color="#0000FF">2000</font></td>
+    <td width="4%" align="center">830<br>
+    <font color="#FF0000">1500<br>
+    </font><font color="#0000FF">2400</font></td>
+    <td width="4%" align="center">1000<br>
+    <font color="#FF0000">2000<br>
+    </font><font color="#0000FF">3000</font></td>
+  </tr>
+  <tr>
+    <th>disjonteur B</th>
+    <td width="2%" align="center">45<br>
+    <font color="#FF0000">50<br>
+    </font><font color="#0000FF">50</font></td>
+    <td width="4%" align="center">72<br>
+    <font color="#FF0000">80<br>
+    </font><font color="#0000FF">80</font></td>
+    <td width="4%" align="center">90<br>
+    <font color="#FF0000">100<br>
+    </font><font color="#0000FF">100</font></td>
+    <td width="4%" align="center">115<br>
+    <font color="#FF0000">125<br>
+    </font><font color="#0000FF">125</font></td>
+    <td width="4%" align="center">157<br>
+    <font color="#FF0000">175<br>
+    </font><font color="#0000FF">175</font></td>
+    <td width="4%" align="center">180<br>
+    <font color="#FF0000">200<br>
+    </font><font color="#0000FF">200</font></td>
+    <td width="4%" align="center">225<br>
+    <font color="#FF0000">250<br>
+    </font><font color="#0000FF">250</font></td>
+    <td width="4%" align="center">270<br>
+    <font color="#FF0000">300<br>
+    </font><font color="#0000FF">300</font></td>
+    <td width="4%" align="center">360<br>
+    <font color="#FF0000">400<br>
+    </font><font color="#0000FF">400</font></td>
+    <td width="4%" align="center">450<br>
+    <font color="#FF0000">500<br>
+    </font><font color="#0000FF">500</font></td>
+    <td width="4%" align="center">565<br>
+    <font color="#FF0000">625<br>
+    </font><font color="#0000FF">625</font></td>
+    <td width="4%" align="center">720<br>
+    <font color="#FF0000">800<br>
+    </font><font color="#0000FF">800</font></td>
+    <td width="4%" align="center">900<br>
+    <font color="#FF0000">1000<br>
+    </font><font color="#0000FF">1000</font></td>
+  </tr>
+  <tr>
+    <th>disjonteur C</th>
+    <td width="2%" align="center">60<br>
+    <font color="#FF0000">100<br>
+    </font><font color="#0000FF">100</font></td>
+    <td width="4%" align="center">96<br>
+    <font color="#FF0000">160<br>
+    </font><font color="#0000FF">160</font></td>
+    <td width="4%" align="center">120<br>
+    <font color="#FF0000">200<br>
+    </font><font color="#0000FF">200</font></td>
+    <td width="4%" align="center">150<br>
+    <font color="#FF0000">250<br>
+    </font><font color="#0000FF">250</font></td>
+    <td width="4%" align="center">210<br>
+    <font color="#FF0000">350<br>
+    </font><font color="#0000FF">350</font></td>
+    <td width="4%" align="center">240<br>
+    <font color="#FF0000">400<br>
+    </font><font color="#0000FF">400</font></td>
+    <td width="4%" align="center">300<br>
+    <font color="#FF0000">500<br>
+    </font><font color="#0000FF">500</font></td>
+    <td width="4%" align="center">360<br>
+    <font color="#FF0000">600<br>
+    </font><font color="#0000FF">600</font></td>
+    <td width="4%" align="center">480<br>
+    <font color="#FF0000">800<br>
+    </font><font color="#0000FF">800</font></td>
+    <td width="4%" align="center">600<br>
+    <font color="#FF0000">1000<br>
+    </font><font color="#0000FF">1000</font></td>
+    <td width="4%" align="center">750<br>
+    <font color="#FF0000">1250<br>
+    </font><font color="#0000FF">1250</font></td>
+    <td width="4%" align="center">960<br>
+    <font color="#FF0000">1600<br>
+    </font><font color="#0000FF">1600</font></td>
+    <td width="4%" align="center">1200<br>
+    <font color="#FF0000">2000<br>
+    </font><font color="#0000FF">2000</font></td>
+  </tr>
+  <tr>
+    <th>disjonteur D</th>
+    <td width="2%" align="center">40<br>
+    <font color="#FF0000">200<br>
+    </font><font color="#0000FF">200</font></td>
+    <td width="4%" align="center">64<br>
+    <font color="#FF0000">320<br>
+    </font><font color="#0000FF">320</font></td>
+    <td width="4%" align="center">80<br>
+    <font color="#FF0000">400<br>
+    </font><font color="#0000FF">400</font></td>
+    <td width="4%" align="center">100<br>
+    <font color="#FF0000">500<br>
+    </font><font color="#0000FF">500</font></td>
+    <td width="4%" align="center">140<br>
+    <font color="#FF0000">700<br>
+    </font><font color="#0000FF">700</font></td>
+    <td width="4%" align="center">160<br>
+    <font color="#FF0000">800<br>
+    </font><font color="#0000FF">800</font></td>
+    <td width="4%" align="center">200<br>
+    <font color="#FF0000">1000<br>
+    </font><font color="#0000FF">1000</font></td>
+    <td width="4%" align="center">240<br>
+    <font color="#FF0000">1200<br>
+    </font><font color="#0000FF">1200</font></td>
+    <td width="4%" align="center">320<br>
+    <font color="#FF0000">1600<br>
+    </font><font color="#0000FF">1600</font></td>
+    <td width="4%" align="center">400<br>
+    <font color="#FF0000">2000<br>
+    </font><font color="#0000FF">2000</font></td>
+    <td width="4%" align="center">500<br>
+    <font color="#FF0000">2500<br>
+    </font><font color="#0000FF">2500</font></td>
+    <td width="4%" align="center">640<br>
+    <font color="#FF0000">3200<br>
+    </font><font color="#0000FF">3200</font></td>
+    <td width="4%" align="center">800<br>
+    <font color="#FF0000">4000<br>
+    </font><font color="#0000FF">4000</font></td>
+  </tr>
+</table>
+</center></div>
+
+<p>Les valeurs noires s'utilisent lorsque l'on ne protège une installation que contre les
+courants de court-circuit ( par exemple un chauffe-eau raccordé en &quot;direct&quot;).
+Il faut que la coupure ai lieu en moins de 5 seconde et en plus vérifier que dans ce cas
+la coupure du coupe-circuit ait lieu avant l'endommagement de la ligne (<a href="cDim_IK.htm">calcul du temps</a> avec mesure du I<sub>k</sub>)</p>
+
+<p><font color="#FF0000">Si la ligne présente un risque de surcharge (moteurs, prises) la
+coupure de l'installation en cas de court-cirucit doit avoir lieu dans les 400 ms (
+valeurs rouges).</font></p>
+
+<p><font color="#0000FF">Les valeurs en bleu n'ont été mise ici que pour donner
+&nbsp; une indication supplémentaire au cas ou par exemple une ligne résiste pendant 0,2
+seconde à un courant de court-circuit de 400 A avant d'être détériorée. S'il s'agit
+d'un fusible lent 35 A, la coupure a lieu avant donc l'installation est correct, par
+contre s'il s'agit d'un dosjoncteur B 35 A l'installation n'est pas correct.</font></p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%"><a href="Nibtfra.htm" target="_parent"><img src="../../Divers/Fond/titre.gif" alt="titre.gif (1044 octets)" WIDTH="40" HEIGHT="40"></a></td>
+    <td width="50%"><a href="../../index.htm" target="_parent"><img src="../../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" align="right" WIDTH="40" HEIGHT="40"></a></td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

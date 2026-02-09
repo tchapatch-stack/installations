@@ -1,0 +1,84 @@
+<html>
+
+<head>
+<title>Question 34</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"voir chapitre 5 !!"+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = form1.nfautes.value;
+	if (nombre_faute >= 16)
+	{window.open ("../Q2nibt2K/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if (parseInt(form1.reponse.value)==6 )
+	{
+	window.open ("Qnibt35.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "méthode de réf : A2 ";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "fusible 50 A"+"\n";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "voir 5.2.3.1.1.15.5"+"\n";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + " ou 5.2.3.1.1.12.2";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body TEXT="black" LINK="white" VLINK="white" ALINK="white"BGCOLOR="white"><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h2>dimensionnement des conducteurs</h2>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+    Quelle est la section minimum en mm<sup>2</sup> <br>
+	des conducteurs d'une ligne monophasée<br> traversée par un courant de 47 [A]<br> (mode de pose : câble Tdc dans un conduit dans laine de pierre)<p>
+      <input TYPE="text" NAME="reponse" SIZE="10" value="combien ?" onfocus="this.value=''">mm<sup>2</sup></p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>max.: 4 essais : <textarea NAME="nfautes" ROWS="1" COLS="10"></textarea>
+      </p>
+    </form>
+    </td>
+    <td><img SRC="../q1nibt2k/Qnibt11.gif" WIDTH="267" HEIGHT="264"> </td>
+  </tr>
+</table>
+
+</body>
+</html>

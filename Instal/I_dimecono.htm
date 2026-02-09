@@ -1,0 +1,928 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="../Electr/code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title>tout savoir en installation électrique</title>
+<meta NAME="description" CONTENT="mini traité d'électricité">
+<meta NAME="AUTHOR" CONTENT="ds_de_Mo">
+<meta NAME="GENERATOR" CONTENT="ds_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20110914">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<script language="JavaScript"> 
+
+function voir (form)  {
+form.Wn.value=form.Pn.value * form.dureenom.value / 1000;
+form.prixtotnom.value = form.Wn.value * form.prixKWh.value;
+form.Anom2.value=form.Anom.value;
+form.Pr1M.value=form.Pn.value;
+form.Pr3M.value=form.Pn.value;
+form.tr1M.value=form.dureenom.value;
+form.tr3M.value=form.dureenom.value;
+form.P2r1M.value=form.Pn.value;
+form.P2r3M.value=form.Pn.value;
+form.t2r1M.value=form.dureenom.value;
+form.t2r3M.value=form.dureenom.value;
+
+
+//          calcul de la résistance d'un fil
+R1fil20 = 0.0175 * form.longueur.value / form.Anom2.value;   // résistance 1 longueur de fil 
+Z2T1 = 230 * 230  * form.cos.value / form.Pn.value;           // impédance de l'app mono
+Z2T3 = 230 * 230 * form.cos.value * 3 /  form.Pn.value;      // impédance étanle d'un app. tri
+
+
+
+//   calcul du courant pour thermique mono haut 
+ImonoT = 230/(2*R1fil20 + Z2T1);
+choixA = form.Anom.value;
+voirIadm (form);         // calcul de Iadm1 et Iadm3
+diff = 10;
+
+while (diff > 0.001)  {   // calcul de résistance à chaud en B1
+	TR12= 30 + 40/Iadm1 * ImonoT ; // à chaud pour mono
+	R1fil70 = R1fil20*(1 + 0.004 * (TR12-20));   // chaud
+	ImonoT2 = 230/(2*R1fil70 + Z2T1);        // I à chaud               
+	if (ImonoT > ImonoT2) 
+		diff = ImonoT /ImonoT2 - 1 ;
+	if (ImonoT < ImonoT2) 
+		diff = 1 - ImonoT /ImonoT2;
+	ImonoT = ImonoT2;
+}
+
+form.Ir1T.value = ImonoT2;                                      // I réel
+form.Tr1T.value = TR12;                                         // température des fils
+form.Pr1T.value = ImonoT2 * ImonoT2 * Z2T1  * form.cos.value                    // puissance réelle en W
+form.tr1T.value = 1000 * form.Wn.value /form.Pr1T.value         // temps d'utilisation
+form.Cr1T.value = form.tr1T.value * form.prixKWh.value  * ImonoT2 * ImonoT2 * R1fil70 /1000 // prix total  
+
+
+
+                    //   calcul du courant pour moteur mono haut
+ImonoT = 230/(2*R1fil20 + Z2T1);
+diff = 10;
+while (diff > 0.0001)  {   // calcul de résistance à chaud en B1
+	TR12= 30 + 40/Iadm1 * ImonoT ; // à chaud pour mono
+	R1fil70 = R1fil20*(1 + 0.004 * (TR12-20));   // chaud
+	ImonoT2 = 230/(2*R1fil70 + Z2T1);        // I à chaud               
+    Z2T1 = (230 - ImonoT2*2*R1fil70)*(230 -ImonoT2*2*R1fil70)*form.cos.value / form.Pn.value;
+	if (ImonoT > ImonoT2) 
+		diff = ImonoT /ImonoT2 - 1 ;
+	if (ImonoT < ImonoT2) 
+		diff = 1 - ImonoT /ImonoT2;
+	ImonoT = ImonoT2;
+}
+form.Ir1M.value = ImonoT2;                                        // I réel
+form.Tr1M.value = TR12;                                             // température des fils
+//form.Pr1M.value = ImonoT2 * ImonoT2 * Z2T1  *form.cos.value                    // puissance réelle en W
+//form.tr1M.value = 1000 * form.Wn.value  /form.Pr1M.value         // temps d'utilisation
+form.Cr1M.value = form.tr1M.value * form.prixKWh.value  * ImonoT2 * ImonoT2 * R1fil70 /1000 // prix total  
+
+Z2T1 = 230 * 230  * form.cos.value / form.Pn.value;           // impédance de l'app mono
+
+
+
+
+//                                           ********calcul du courant pour thermique tri haut
+ImonoT = 230/(R1fil20 + Z2T3);
+diff = 10;
+while (diff > 0.001)  {   // calcul de résistance à chaud en B1
+	TR12= 30 + 40/Iadm3 * ImonoT ; // à chaud pour mono
+	R1fil70 = R1fil20*(1 + 0.004 * (TR12-20));   // chaud
+	ImonoT2 = 230/(R1fil70 + Z2T3);        // I à chaud               
+	if (ImonoT > ImonoT2) 
+		diff = ImonoT /ImonoT2 - 1 ;
+	if (ImonoT < ImonoT2) 
+		diff = 1 - ImonoT /ImonoT2;
+	ImonoT = ImonoT2;
+}
+form.Ir3T.value = ImonoT2;                  // I réel
+form.Tr3T.value = TR12;                     // température des fils
+form.Pr3T.value = ImonoT2 * ImonoT2 * Z2T3 * 3 * form.cos.value // puissance réelle
+form.tr3T.value = 1000 * form.Wn.value  /form.Pr3T.value         // temps d'utilisation
+form.Cr3T.value = form.tr3T.value * form.prixKWh.value * 3 * ImonoT2 * ImonoT2 * R1fil70 /1000 //
+
+
+
+                     //    *******************calcul du courant pour moteur tri haut
+ImonoT = 230/(R1fil20 + Z2T3);
+diff = 10;
+while (diff > 0.0001)  {   // calcul de résistance à chaud en B1
+	TR12= 30 + 40/Iadm3 * ImonoT ; // à chaud pour mono
+	R1fil70 = R1fil20*(1 + 0.004 * (TR12-20));   // chaud
+	ImonoT2 = 230/(R1fil70 + Z2T3);        // I à chaud               
+    Z2T3 = (230 - ImonoT2*R1fil70)*(230 -ImonoT2*R1fil70) * form.cos.value * 3/ form.Pn.value;
+	if (ImonoT > ImonoT2) 
+		diff = ImonoT /ImonoT2 - 1 ;
+	if (ImonoT < ImonoT2) 
+		diff = 1 - ImonoT /ImonoT2;
+	ImonoT = ImonoT2;
+}
+form.Ir3M.value = ImonoT2;                                        // I réel
+form.Tr3M.value = TR12;                                             // température des fils
+//form.Pr3M.value = ImonoT2 * ImonoT2 * Z2T3  * 3 * form.cos.value                    // puissance réelle en W
+//form.tr3M.value = 1000 * form.Wn.value  /form.Pr1M.value         // temps d'utilisation
+form.Cr3M.value = form.tr3M.value * form.prixKWh.value  * 3 * ImonoT2 * ImonoT2 * R1fil70 /1000 // prix total  
+
+Z2T3 = 230 * 230  * 3 * form.cos.value / form.Pn.value;           // impédance de l'app mono
+
+
+
+
+
+
+
+//      ........calcul du courant pour thermique mono bas...........
+R1fil20 = 0.0175 * form.longueur.value / form.Anom.value;   // résistance 1 longueur de fil 
+ImonoT = 230/(2*R1fil20 + Z2T1);
+choixA = form.A2.value
+voirIadm (form);         // calcul de Iadm1 et Iadm3
+diff = 10;
+while (diff > 0.001)  {   // calcul de résistance à chaud en B1
+	TR12= 30 + 40/Iadm1 * ImonoT ; // à chaud pour mono
+	R1fil70 = R1fil20*(1 + 0.004 * (TR12-20));   // chaud
+	ImonoT2 = 230/(2*R1fil70 + Z2T1);        // I à chaud               
+	if (ImonoT > ImonoT2) 
+		diff = ImonoT /ImonoT2 - 1 ;
+	if (ImonoT < ImonoT2) 
+		diff = 1 - ImonoT /ImonoT2;
+	ImonoT = ImonoT2;
+}
+form.I2r1T.value = ImonoT2;                  // I réel
+form.T2r1T.value = TR12;                     // température des fils
+form.P2r1T.value = ImonoT2 * ImonoT2 * Z2T1 * form.cos.value // puissance réelle
+form.t2r1T.value = 1000 * form.Wn.value  /form.P2r1T.value         // temps d'utilisation
+form.C2r1T.value = form.tr1T.value * form.prixKWh.value  * ImonoT2 * ImonoT2 * R1fil70 /1000 //
+
+
+//                             ........calcul du courant pour thermique tri bas..........
+ImonoT = 230/(R1fil20 + Z2T3);
+diff = 10;
+while (diff > 0.001)  {   // calcul de résistance à chaud en B1
+	TR12= 30 + 40/Iadm3 * ImonoT ; // à chaud pour mono
+	R1fil70 = R1fil20*(1 + 0.004 * (TR12-20));   // chaud
+	ImonoT2 = 230/(R1fil70 + Z2T3);        // I à chaud               
+	if (ImonoT > ImonoT2) 
+		diff = ImonoT /ImonoT2 - 1 ;
+	if (ImonoT < ImonoT2) 
+		diff = 1 - ImonoT /ImonoT2;
+	ImonoT = ImonoT2;
+}
+form.I2r3T.value = ImonoT2;                  // I réel
+form.T2r3T.value = TR12;                     // température des fils
+form.P2r3T.value = ImonoT2 * ImonoT2 * Z2T3 * 3 * form.cos.value // puissance réelle
+form.t2r3T.value = 1000 * form.Wn.value   /form.Pr3T.value         // temps d'utilisation
+form.C2r3T.value = form.tr3T.value * form.prixKWh.value * 3 * ImonoT2 * ImonoT2 * R1fil70 /1000 
+
+                    //           calcul du courant pour moteur mono bas
+ImonoT = 230/(2*R1fil20 + Z2T1);
+diff = 10;
+while (diff > 0.0001)  {   // calcul de résistance à chaud en B1
+	TR12= 30 + 40/Iadm1 * ImonoT ; // à chaud pour mono
+	R1fil70 = R1fil20*(1 + 0.004 * (TR12-20));   // chaud
+	ImonoT2 = 230/(2*R1fil70 + Z2T1);        // I à chaud               
+    Z2T1 = (230 - ImonoT2*2*R1fil70)*(230 -ImonoT2*2*R1fil70)*form.cos.value / form.Pn.value;
+	if (ImonoT > ImonoT2) 
+		diff = ImonoT /ImonoT2 - 1 ;
+	if (ImonoT < ImonoT2) 
+		diff = 1 - ImonoT /ImonoT2;
+	ImonoT = ImonoT2;
+}
+form.I2r1M.value = ImonoT2;                                        // I réel
+form.T2r1M.value = TR12;                                             // température des fils
+//form.P2r1M.value = ImonoT2 * ImonoT2 * Z2T1  *form.cos.value                    // puissance réelle en W
+//form.t2r1M.value = 1000 * form.Wn.value  /form.P2r1M.value         // temps d'utilisation
+form.C2r1M.value = form.t2r1M.value * form.prixKWh.value  * ImonoT2 * ImonoT2 * R1fil70 /1000 // prix total  
+
+Z2T1 = 230 * 230  * form.cos.value / form.Pn.value;           // impédance de l'app mono
+
+
+
+                     // calcul du courant pour moteur tri bas
+ImonoT = 230/(R1fil20 + Z2T3);
+diff = 10;
+while (diff > 0.0001)  {   // calcul de résistance à chaud en B1
+	TR12= 30 + 40/Iadm3 * ImonoT ; // à chaud pour mono
+	R1fil70 = R1fil20*(1 + 0.004 * (TR12-20));   // chaud
+	ImonoT2 = 230/(R1fil70 + Z2T3);        // I à chaud               
+    Z2T3 = (230 - ImonoT2*R1fil70)*(230 -ImonoT2*R1fil70) * form.cos.value * 3/ form.Pn.value;
+	if (ImonoT > ImonoT2) 
+		diff = ImonoT /ImonoT2 - 1 ;
+	if (ImonoT < ImonoT2) 
+		diff = 1 - ImonoT /ImonoT2;
+	ImonoT = ImonoT2;
+}
+form.I2r3M.value = ImonoT2;                                        // I réel
+form.T2r3M.value = TR12;                                             // température des fils
+//form.P2r3M.value = ImonoT2 * ImonoT2 * Z2T3  * 3 * form.cos.value                    // puissance réelle en W
+//form.t2r3M.value = 1000 * form.Wn.value  /form.Pr1M.value         // temps d'utilisation
+form.C2r3M.value = form.tr3M.value * form.prixKWh.value  * 3 * ImonoT2 * ImonoT2 * R1fil70 /1000 // prix total  
+
+Z2T3 = 230 * 230  * 3 * form.cos.value / form.Pn.value;           // impédance de l'app mono
+
+
+// ********** calcul de l'économie  ***** *
+
+form.E1T.value= form.Cr1T.value-form.C2r1T.value;
+form.E1M.value= form.Cr1M.value-form.C2r1M.value;
+form.E3T.value= form.Cr3T.value-form.C2r3T.value;
+form.E3M.value= form.Cr3T.value-form.C2r3M.value;
+
+}
+
+
+function voirIadm(form) {
+	if (document.dim.mr[0].checked)  { // B1
+		if (choixA=="1.5"){
+			Iadm1= 17.5;
+			Iadm3=15.5;
+		}
+		if (choixA=="2.5"){
+			Iadm1= 24;
+			Iadm3=21;
+		}
+		if (choixA=="4"){
+			Iadm1= 32;
+			Iadm3=28;
+		}
+		if (choixA=="6"){
+			Iadm1= 41;
+			Iadm3=36;
+		}
+		if (choixA=="10"){
+			Iadm1= 57;
+			Iadm3=50;
+		}
+		if (choixA=="16"){
+			Iadm1= 76;
+			Iadm3=68;
+		}
+		if (choixA=="25"){
+			Iadm1= 101;
+			Iadm3=89;
+		}
+		if (choixA=="35"){
+			Iadm1= 125;
+			Iadm3=110;
+		}
+		if (choixA=="50"){
+			Iadm1= 151;
+			Iadm3=134;
+		}
+		if (choixA=="70"){
+			Iadm1= 192;
+			Iadm3=171;
+		}
+		if (choixA=="95"){
+			Iadm1= 232;
+			Iadm3=207;
+		}
+		if (choixA=="120"){
+			Iadm1= 269;
+			Iadm3=239;
+		}
+	}	 
+	
+	if (document.dim.mr[1].checked) { // B2
+		if (choixA=="1.5"){
+			Iadm1= 16.5;
+			Iadm3=15;
+		}
+		if (choixA=="2.5"){
+			Iadm1= 23;
+			Iadm3=20;
+		}
+		if (choixA=="4"){
+			Iadm1= 30;
+			Iadm3=27;
+		}
+		if (choixA=="6"){
+			Iadm1= 38;
+			Iadm3=34;
+		}
+		if (choixA=="10"){
+			Iadm1= 52;
+			Iadm3=46;
+		}
+		if (choixA=="16"){
+			Iadm1= 69;
+			Iadm3=62;
+		}
+		if (choixA=="25"){
+			Iadm1= 90;
+			Iadm3=80;
+		}
+		if (choixA=="35"){
+			Iadm1= 111;
+			Iadm3=99;
+		}
+		if (choixA=="50"){
+			Iadm1= 133;
+			Iadm3=118;
+		}
+		if (choixA=="70"){
+			Iadm1= 168;
+			Iadm3=149;
+		}
+		if (choixA=="95"){
+			Iadm1= 201;
+			Iadm3=179;
+		}
+		if (choixA=="120"){
+			Iadm1= 232;
+			Iadm3=206;
+		}
+		if (choixA=="150"){
+			Iadm1= 269;
+			Iadm3=225;
+		}
+		if (choixA=="185"){
+			Iadm1= 306;
+			Iadm3=255;
+		}
+		if (choixA=="240"){
+			Iadm1= 362;
+			Iadm3=295;
+		}
+		if (choixA=="300"){
+			Iadm1= 417;
+			Iadm3=339;
+		}
+	}
+	if (document.dim.mr[2].checked)  { // C
+		if (choixA=="1.5"){
+			Iadm1= 19.5;
+			Iadm3=17.5;
+		}
+		if (choixA=="2.5"){
+			Iadm1= 27;
+			Iadm3=24;
+		}
+		if (choixA=="4"){
+			Iadm1= 36;
+			Iadm3=32;
+		}
+		if (choixA=="6"){
+			Iadm1= 48;
+			Iadm3=41;
+		}
+		if (choixA=="10"){
+			Iadm1= 63;
+			Iadm3=57;
+		}
+		if (choixA=="16"){
+			Iadm1= 85;
+			Iadm3=76;
+		}
+		if (choixA=="25"){
+			Iadm1= 112;
+			Iadm3=96;
+		}
+		if (choixA=="35"){
+			Iadm1= 138;
+			Iadm3=119;
+		}
+		if (choixA=="50"){
+			Iadm1= 168;
+			Iadm3=144;
+		}
+		if (choixA=="70"){
+			Iadm1= 213;
+			Iadm3=184;
+		}
+		if (choixA=="95"){
+			Iadm1= 258;
+			Iadm3=223;
+		}
+		if (choixA=="120"){
+			Iadm1= 299;
+			Iadm3=259;
+		}
+		if (choixA=="150"){
+			Iadm1= 344;
+			Iadm3=299;
+		}
+		if (choixA=="185"){
+			Iadm1= 392;
+			Iadm3=341;
+		}
+		if (choixA=="240"){
+			Iadm1= 461;
+			Iadm3=403;
+		}
+		if (choixA=="300"){
+			Iadm1= 530;
+			Iadm3=464;
+		}
+	}
+	if (document.dim.mr[3].checked)  { // A1
+		if (choixA=="1.5"){
+			Iadm1= 14.5;
+			Iadm3=13.5;
+		}
+		if (choixA=="2.5"){
+			Iadm1= 19.5;
+			Iadm3=18;
+		}
+		if (choixA=="4"){
+			Iadm1= 26;
+			Iadm3=24;
+		}
+		if (choixA=="6"){
+			Iadm1= 34;
+			Iadm3=31;
+		}
+		if (choixA=="10"){
+			Iadm1= 46;
+			Iadm3=42;
+		}
+		if (choixA=="16"){
+			Iadm1= 61;
+			Iadm3=56;
+		}
+		if (choixA=="25"){
+			Iadm1= 80;
+			Iadm3=73;
+		}
+		if (choixA=="35"){
+			Iadm1= 99;
+			Iadm3=89;
+		}
+		if (choixA=="50"){
+			Iadm1= 119;
+			Iadm3=108;
+		}
+		if (choixA=="70"){
+			Iadm1= 151;
+			Iadm3=136;
+		}
+		if (choixA=="95"){
+			Iadm1= 182;
+			Iadm3=164;
+		}
+		if (choixA=="120"){
+			Iadm1= 210;
+			Iadm3=188;
+		}
+		if (choixA=="150"){
+			Iadm1= 240;
+			Iadm3=216;
+		}
+		if (choixA=="185"){
+			Iadm1= 273;
+			Iadm3=245;
+		}
+		if (choixA=="240"){
+			Iadm1= 320;
+			Iadm3=286;
+		}
+		if (choixA=="300"){
+			Iadm1= 367;
+			Iadm3=328;
+		}
+	}
+	if (document.dim.mr[4].checked)  { // A2
+		if (choixA=="1.5"){
+			Iadm1= 14;
+			Iadm3=13;
+		}
+		if (choixA=="2.5"){
+			Iadm1= 18.5;
+			Iadm3=17.5;
+		}
+		if (choixA=="4"){
+			Iadm1= 25;
+			Iadm3=23;
+		}
+		if (choixA=="6"){
+			Iadm1= 32;
+			Iadm3=29;
+		}
+		if (choixA=="10"){
+			Iadm1= 43;
+			Iadm3=39;
+		}
+		if (choixA=="16"){
+			Iadm1= 57;
+			Iadm3=52;
+		}
+		if (choixA=="25"){
+			Iadm1= 75;
+			Iadm3=68;
+		}
+		if (choixA=="35"){
+			Iadm1= 92;
+			Iadm3=83;
+		}
+		if (choixA=="50"){
+			Iadm1= 110;
+			Iadm3=99;
+		}
+		if (choixA=="70"){
+			Iadm1= 139;
+			Iadm3=125;
+		}
+		if (choixA=="95"){
+			Iadm1= 167;
+			Iadm3=150;
+		}
+		if (choixA=="120"){
+			Iadm1= 192;
+			Iadm3=172;
+		}
+		if (choixA=="150"){
+			Iadm1= 219;
+			Iadm3=196;
+		}
+		if (choixA=="185"){
+			Iadm1= 248;
+			Iadm3=223;
+		}
+		if (choixA=="240"){
+			Iadm1= 291;
+			Iadm3=261;
+		}
+		if (choixA=="300"){
+			Iadm1= 334;
+			Iadm3=298;
+		}
+	}	 
+	
+}
+
+
+function voircos (form) {
+if (form.cos.value > 1)
+	form.cos.value = 1;
+if (form.cos.value < -1)
+	form.cos.value = -1;
+voir (form)
+}
+function voirA2(form) {
+ if (form.A2.value > 300)
+	form.A2.value=300;
+if (form.A2.value < 300 && form.A2.value > 185)
+	form.A2.value=240;
+if (form.A2.value < 185 && form.A2.value > 150)
+	form.A2.value=185;
+if (form.A2.value < 150 && form.A2.value > 120)
+	form.A2.value=150;
+if (form.A2.value < 120 && form.A2.value > 95)
+	form.A2.value=120;
+if (form.A2.value < 95 && form.A2.value > 70)
+	form.A2.value=95;
+if (form.A2.value < 70 && form.A2.value > 50)
+	form.A2.value=70;
+if (form.A2.value < 50 && form.A2.value > 35)
+	form.A2.value=50;
+if (form.A2.value < 35 && form.A2.value > 25)
+	form.A2.value=35;
+if (form.A2.value < 25 && form.A2.value > 16)
+	form.A2.value=25;
+if (form.A2.value < 16 && form.A2.value > 10)
+	form.A2.value=10;
+if (form.A2.value < 10 && form.A2.value > 6)
+	form.A2.value=10;
+if (form.A2.value < 6 && form.A2.value > 4)
+	form.A2.value=6;
+if (form.A2.value < 4 && form.A2.value > 2.5)
+	form.A2.value=4;
+if (form.A2.value < 2.5 && form.A2.value > 1.5)
+	form.A2.value=2.5;
+if (form.A2.value < 1.5)
+	form.A2.value=1.5;
+voir (form);
+}
+function voirAnom(form){  
+ if (form.Anom.value > 300)
+	form.Anom.value=300;
+if (form.Anom.value < 300 &&form.Anom.value > 185)
+	form.Anom.value=240;
+if (form.Anom.value < 185 &&form.Anom.value > 150)
+	form.Anom.value=185;
+if (form.Anom.value < 150 &&form.Anom.value > 120)
+	form.Anom.value=150;
+if (form.Anom.value < 120 &&form.Anom.value > 95)
+	form.Anom.value=120;
+if (form.Anom.value < 95 &&form.Anom.value > 70)
+	form.Anom.value=95;
+if (form.Anom.value < 70 &&form.Anom.value > 50)
+	form.Anom.value=70;
+if (form.Anom.value < 50 &&form.Anom.value > 35)
+	form.Anom.value=50;
+if (form.Anom.value < 35 &&form.Anom.value > 25)
+	form.Anom.value=35;
+if (form.Anom.value < 25 &&form.Anom.value > 16)
+	form.Anom.value=25;
+if (form.Anom.value < 16 &&form.Anom.value > 10)
+	form.Anom.value=10;
+if (form.Anom.value < 10 &&form.Anom.value > 6)
+	form.Anom.value=10;
+if (form.Anom.value < 6 &&form.Anom.value > 4)
+	form.Anom.value=6;
+if (form.Anom.value < 4 &&form.Anom.value > 2.5)
+	form.Anom.value=4;
+if (form.Anom.value < 2.5 &&form.Anom.value > 1.5)
+	form.Anom.value=2.5;
+if (form.Anom.value < 1.5)
+	form.Anom.value=1.5;
+voir (form);   
+}
+
+
+</script>
+
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+
+</head>
+
+<body>
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">Dimensionnment
+            économique des canalisatons - valeurs nominales</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><table border="1" width="90%">
+              <tr>
+                <td><span class="corps">Puissance de l'appareil&nbsp;&nbsp; </span></td>
+                <td><span class="corps"><p align="center"><input type="text" name="Pn" value="7000" size="10" onFocus="this.select()" onchange="voir(this.form)"> [W]</span></td>
+                <td rowspan="4"><span class="corps">en cas de fonctionnement aux valeurs nominales </span><p><span class="corps">la quantité d'énergie facturée serait&nbsp; de : <input type="text" name="Wn" value="9000" size="10" onchange="voir(this.form)"> [KWh]</span></p>
+                <p><span class="corps">pour un prix total de : <input type="text" name="prixtotnom" value="1500" size="10" onFocus="voir(this.form)"> euro / CHF</span></td>
+              </tr>
+              <tr>
+                <td><span class="corps">cos phi&nbsp; </span></td>
+                <td><p align="center"><input type="text" name="cos" value="1" size="10" onFocus="this.select()" onchange="voircos(this.form)"> [-]</td>
+              </tr>
+              <tr>
+                <td><span class="corps">durée totale annuelle d'utilisation :</span></td>
+                <td><p align="center"><input type="text" name="dureenom" value="1500" size="10" onFocus="this.select()" onchange="voir(this.form)"> [h]</td>
+              </tr>
+              <tr>
+                <td><span class="corps">prix unitaire de kWh :</span></td>
+                <td><p align="center"><input type="text" name="prixKWh" value="0.2" size="10" onFocus="this.select()" onchange="voir(this.form)"> euro / CHF</td>
+              </tr>
+              <tr>
+                <td><span class="corps">longueur de la ligne en m : </span></td>
+                <td><p align="center"><input type="text" name="longueur" value="30" size="10" onFocus="this.select()" onchange="voir(this.form)"> [m]</td>
+              </tr>
+              <tr>
+                <td><span class="corps">section minimum normalisée ( Cu + PVC)</span></td>
+                <td><p align="center"><input type="text" name="Anom" value="1.5" size="10" onFocus="this.select()" onchange="voirAnom(this.form)"> [mm<sup>2</sup>]</td>
+              </tr>
+            </table>
+            <p>&nbsp;</p>
+            <div align="center"><center><table border="0" width="90%">
+              <tr>
+                <td rowspan="3"><span class="corps">mode de pose de la canalisation :</span></td>
+                <td rowspan="2"><p align="right"><input type="radio" name="mr" value="B1" CHECKED ONCLICK="voir(this.form)"> </td>
+                <td><span class="corps"><font color="#0000FF">B </font></span></td>
+                <td rowspan="2"><p align="right"><input type="radio" name="mr" value="B2" ONCLICK="voir(this.form)"></td>
+                <td><span class="corps"><font color="#0000FF">B * 0,9</font></span></td>
+                <td rowspan="2"><p align="right"><input type="radio" name="mr" value="C" ONCLICK="voir(this.form)"></td>
+                <td rowspan="2"><span class="corps">C</span></td>
+                <td rowspan="2"><p align="right"><input type="radio" name="mr" value="A1" ONCLICK="voir(this.form)"></td>
+                <td><span class="corps"><font color="#0000FF">B * 0,77</font></span></td>
+                <td rowspan="2"><p align="right"><input type="radio" name="mr" value="A2" ONCLICK="voir(this.form)"></td>
+                <td><span class="corps"><font color="#0000FF">B * 0,7</font></span></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><span class="corps"><font color="#FF0000">B1</font></span></td>
+                <td><span class="corps"><font color="#FF0000">B2</font></span></td>
+                <td><span class="corps"><font color="#FF0000">A1</font></span></td>
+                <td><span class="corps"><font color="#FF0000">A2</font></span></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td colspan="2"><p align="center"><span class="corps"><small>fils tirés dans un conduit</small></span></td>
+                <td colspan="2"><p align="center"><span class="corps"><small>câble tiré dans une
+                goulotte</small></span></td>
+                <td colspan="2"><p align="center"><span class="corps"><small>sur chemin de câble perforé
+                (unicouche)</small></span></td>
+                <td colspan="2"><p align="center"><span class="corps"><small>fils tirés dans un conduit
+                enrobé d'isolation</small></span></td>
+                <td colspan="2"><p align="center"><span class="corps"><small>câble tirés dans un conduit
+                enrobé d'isolation</small></span></td>
+                <td></td>
+              </tr>
+            </table>
+            </center></div><p align="center"><font color="#0000FF">en bleu : désignation selon NF
+            C15-100</font>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <font color="#FF0000">en rouge désignation selon NIBT</font></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">Indice <a name="IK">IK </a>:</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p class="corps">&nbsp;</p>
+            <div align="center"><center><table border="1" width="95%">
+              <tr>
+                <td height="32" rowspan="2" class="titre1"><span class="corps"><strong>avec &nbsp; une
+                section &quot;normale&quot; de <input type="text" name="Anom2" value="1.5" size="4" onchange="voir(this.form)"> mm<sup>2</sup></strong></sup></span></td>
+                <td height="15" colspan="2" class="tbl1"><p align="center"><span class="corps">machine
+                &nbsp; monophasée</span></td>
+                <td colspan="2" height="15" class="tbl1"><p align="center"><span class="corps">machine
+                triphasée</span></td>
+              </tr>
+              <tr>
+                <td height="17" class="tbl1"><span class="corps">appareil thermique</span></td>
+                <td height="17" class="tbl1"><span class="corps">moteur</span></td>
+                <td height="17" class="tbl1"><span class="corps">appareil thermique</span></td>
+                <td height="17" class="tbl1"><span class="corps">moteur</span></td>
+              </tr>
+              <tr>
+                <td height="18"><span class="corps">le courant réel vaut :</span></td>
+                <td height="18"><span class="corps"><input type="text" name="Ir1T" value="0" size="4" onchange="voir(this.form)">[A]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="Ir1M" value="0" size="4" onchange="voir(this.form)">[A]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="Ir3T" value="0" size="4" onchange="voir(this.form)">[A]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="Ir3M" value="0" size="4" onchange="voir(this.form)">[A]</span></td>
+              </tr>
+              <tr>
+                <td height="18"><span class="corps">température des fils :</span></td>
+                <td height="18"><span class="corps"><input type="text" name="Tr1T" value="0" size="4" onchange="voir(this.form)">[°]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="Tr1M" value="0" size="4" onchange="voir(this.form)">[°]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="Tr3T" value="0" size="4" onchange="voir(this.form)">[°]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="Tr3M" value="0" size="4" onchange="voir(this.form)">[°]</span></td>
+              </tr>
+              <tr>
+                <td height="18"><span class="corps">la puissance réelle vaut </span></td>
+                <td height="18"><span class="corps"><input type="text" name="Pr1T" value="0" size="4" onchange="voir(this.form)">[W]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="Pr1M" value="0" size="4" onchange="voir(this.form)">[W]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="Pr3T" value="0" size="4" onchange="voir(this.form)">[W]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="Pr3M" value="0" size="4" onchange="voir(this.form)">[W]</span></td>
+              </tr>
+              <tr>
+                <td height="18"><span class="corps">le temps d'utilisation</span></td>
+                <td height="18"><span class="corps"><input type="text" name="tr1T" value="0" size="4" onchange="voir(this.form)">[h]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="tr1M" value="0" size="4" onchange="voir(this.form)">[h]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="tr3T" value="0" size="4" onchange="voir(this.form)">[h]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="tr3M" value="0" size="4" onchange="voir(this.form)">[h]</span></td>
+              </tr>
+              <tr>
+                <td height="18"><span class="corps"><strong>coût des pertes</strong></span></td>
+                <td height="18"><span class="corps"><input type="text" name="Cr1T" value="0" size="4" onchange="voir(this.form)"> Euros / CHF</span></td>
+                <td height="18"><span class="corps"><input type="text" name="Cr1M" value="0" size="4" onchange="voir(this.form)">Euros / CHF</span></td>
+                <td height="18"><span class="corps"><input type="text" name="Cr3T" value="0" size="4" onchange="voir(this.form)">Euros / CHF</span></td>
+                <td height="18"><span class="corps"><input type="text" name="Cr3M" value="0" size="4" onchange="voir(this.form)">Euros / CHF</span></td>
+              </tr>
+              <tr>
+                <td height="15"><span class="corps"></span></td>
+                <td height="15" colspan="2" class="tbl1"><p align="center"><span class="corps">machine
+                &nbsp; monophasée</span></td>
+                <td colspan="2" height="15" class="tbl1"><p align="center"><span class="corps">machine
+                triphasée</span></td>
+              </tr>
+              <tr>
+                <td height="18"><span class="corps">avec&nbsp; une section de <input type="text" name="A2" value="10" size="4" onchange="voirA2(this.form)"> mm<sup>2</sup>&nbsp; </span></td>
+                <td height="18" class="tbl1"><span class="corps">appareil thermique</span></td>
+                <td height="18" class="tbl1"><span class="corps">moteur</span></td>
+                <td height="18" class="tbl1"><span class="corps">appareil thermique</span></td>
+                <td height="18" class="tbl1"><span class="corps">moteur</span></td>
+              </tr>
+              <tr>
+                <td height="18"><span class="corps">le courant réel vaut :</span></td>
+                <td height="18"><span class="corps"><input type="text" name="I2r1T" value="0" size="4" onchange="voir(this.form)">[A]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="I2r1M" value="0" size="4" onchange="voir(this.form)">[A]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="I2r3T" value="0" size="4" onchange="voir(this.form)">[A]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="I2r3M" value="0" size="4" onchange="voir(this.form)">[A]</span></td>
+              </tr>
+              <tr>
+                <td height="18"><span class="corps">température des fils :</span></td>
+                <td height="18"><span class="corps"><input type="text" name="T2r1T" value="0" size="4" onchange="voir(this.form)">[°]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="T2r1M" value="0" size="4" onchange="voir(this.form)">[°]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="T2r3T" value="0" size="4" onchange="voir(this.form)">[°]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="T2r3M" value="0" size="4" onchange="voir(this.form)">[°]</span></td>
+              </tr>
+              <tr>
+                <td height="18"><span class="corps">la puissance réelle vaut </span></td>
+                <td height="18"><span class="corps"><input type="text" name="P2r1T" value="0" size="4" onchange="voir(this.form)">[W]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="P2r1M" value="0" size="4" onchange="voir(this.form)">[W]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="P2r3T" value="0" size="4" onchange="voir(this.form)">[W]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="P2r3M" value="0" size="4" onchange="voir(this.form)">[W]</span></td>
+              </tr>
+              <tr>
+                <td height="18"><span class="corps">le temps d'utilisation</span></td>
+                <td height="18"><span class="corps"><input type="text" name="t2r1T" value="0" size="4" onchange="voir(this.form)">[h]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="t2r1M" value="0" size="4" onchange="voir(this.form)">[h]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="t2r3T" value="0" size="4" onchange="voir(this.form)">[h]</span></td>
+                <td height="18"><span class="corps"><input type="text" name="t2r3M" value="0" size="4" onchange="voir(this.form)">[h]</span></td>
+              </tr>
+              <tr>
+                <td height="18"><span class="corps">l<strong>e coût des pertes</strong></span></td>
+                <td height="18"><span class="corps"><input type="text" name="C2r1T" value="0" size="4" onchange="voir(this.form)"> Euros / CHF</span></td>
+                <td height="18"><span class="corps"><input type="text" name="C2r1M" value="0" size="4" onchange="voir(this.form)">Euros / CHF</span></td>
+                <td height="18"><span class="corps"><input type="text" name="C2r3T" value="0" size="4" onchange="voir(this.form)">Euros / CHF</span></td>
+                <td height="18"><span class="corps"><input type="text" name="C2r3M" value="0" size="4" onchange="voir(this.form)">Euros / CHF</span></td>
+              </tr>
+              <tr>
+                <td width="125%" height="18" colspan="5"></td>
+              </tr>
+              <tr>
+                <td height="18">économie annuelle</td>
+                <td height="18"><span class="corps"><input type="text" name="E1T" value="0" size="4" onchange="voir(this.form)">Euros / CHF</span></td>
+                <td height="18"><span class="corps"><input type="text" name="E1M" value="0" size="4" onchange="voir(this.form)">Euros / CHF</span></td>
+                <td height="18"><span class="corps"><input type="text" name="E3T" value="0" size="4" onchange="voir(this.form)">Euros / CHF</span></td>
+                <td height="18"><span class="corps"><input type="text" name="E3M" value="0" size="4" onchange="voir(this.form)">Euros / CHF</span></td>
+              </tr>
+              <tr>
+                <td height="18"></td>
+                <td height="18"></td>
+                <td height="18"></td>
+                <td height="18"></td>
+                <td height="18"></td>
+              </tr>
+            </table>
+            </center></div></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">infos.</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p class="corps">Pour faire ce document, il a été pris en
+            considération<ul>
+              <li><p class="corps">la résistivité du cuivre est&nbsp; de 0,0175&nbsp; [ohms mm<sup>2</sup> /m] à 20 [°C].</p>
+              </li>
+              <li><p class="corps">la température ambiante du local est de 30 [°C]</p>
+              </li>
+              <li><p class="corps">les moteurs ne changent pas de puissance pour fonctionner ce qui
+                implique :<ul>
+                  <li><p class="corps">pas de modification de la puissance ni du temps d'utilisation</p>
+                  </li>
+                  <li><p class="corps">le courant augmente si la tension diminue </p>
+                  </li>
+                </ul>
+              </li>
+              <li><p class="corps">les appareils thermiques changent de puissance si la tension diminue ce
+                qui implique<ul>
+                  <li><p class="corps">le temps d'utilisation augmente si la puissance diminue (ce qui n'est
+                    pas toujours vrai en pratique)</p>
+                  </li>
+                  <li><p class="corps">le courant diminue si la tension diminue</p>
+                  </li>
+                </ul>
+              </li>
+              <li><p class="corps">seule la résistance de la ligne est prise en considération et non son
+                impédance</p>
+              </li>
+              <li><p class="corps">l'économie affichée ne prend pas en considération le fait que ces
+                pertes participent au chauffage des locaux quelques mois par années.</p>
+              </li>
+              <li><p class="corps">ces calculs ne sont valables que pour des circuits uniques dans leur
+                canalisation.</p>
+              </li>
+            </ul>
+            <p class="corps">&nbsp;</p>
+            <p class="corps">note : <ul>
+              <li><p class="corps">on peut également comparer la différence de perte à puissance égale
+                entre un système monophasé et un système triphasé</p>
+              </li>
+              <li><p class="corps">si la température des fils ou du câble dépasse 70°C l'installation
+                n'est pas conforme</p>
+              </li>
+            </ul>
+            <p class="corps">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="33%"><p class="auto-style1"><a href="../I_index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" width="96" height="108" alt="index iphone"></a> </td>
+      </tr>
+    </table>
+    </center></div></td>
+  </tr>
+</table>
+   </form>
+</body>
+
+</html>

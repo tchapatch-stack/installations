@@ -1,0 +1,82 @@
+<html>
+
+<head>
+<title>Question 42</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"voir protection contre les Icc"+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute == 10)
+	{window.open ("../Q1nibt2K/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if (form1.reponse.value > 3250 && form1.reponse.value < 3600)
+	{window.open ("Qnibt43.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "la section de la ligne est de 50 mm2";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+		}
+		else
+			{	
+			if (nombre_faute==2)
+				{
+				champ = champ + "la longueur 100 m"+"\n";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+			else
+				{
+					if (nombre_faute==3)
+						{		champ = champ + "il faut aussi tenir compte du facteur 0,75"+"\n";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+					else
+						{		champ = champ + "voir 4.3.4.3.2.2 p. 42";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h1>Question difficile </h1>
+
+<table>
+  <tr>
+    <td><img SRC="../Q2nibt2k/Qnibt42.gif" WIDTH="313" HEIGHT="126"> </td>
+    <td> <form NAME="form1">
+      <p><br>
+      Quelle est la valeur approximative du courant de court-circuit monophasé au bout de 50 m de ligne
+      &nbsp; (Icc au début 14kA) ? <br>
+      <input TYPE="text" onfocus="this.value=''" NAME="reponse" SIZE="10"> A</p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute à cette question : <textarea NAME="nfautes" ROWS="1" COLS="10"></textarea>
+      </p>
+    </form>
+   </tr>
+</table>
+</body>
+</html>

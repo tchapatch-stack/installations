@@ -1,0 +1,346 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur les moteurs électriques </title>
+<meta NAME="description" CONTENT=" tout savoir sur les schéma des moteurs électriques   ">
+<meta NAME="Keywords" CONTENT="moteur triphase asynchrone,universel, moteur à courant continu, explications et schemas, frein, frein">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20060824">
+<script Language="JavaScript">
+
+function voir2 (form)
+{
+var Q =form.numero.value;
+
+
+if (Q=="1")
+{
+form.rep.value="Pertes Cu , perte fer ( hysteresis et Foucault)";
+form.question.value="Comment varient les pertes cuivre ?";
+form.numero.value="2";
+}
+if (Q=="2")
+{
+form.rep.value="Elle varie au carre de l'intensite du courant electrique .";
+form.question.value="Comment varient les pertes fer ?";
+form.numero.value="3";
+}
+if (Q=="3")
+{
+form.rep.value="Les pertes fer sont constantes.";
+form.question.value="Que faire pour determiner les pertes fer ?";
+form.numero.value="4"
+}
+if (Q=="4")
+{
+form.rep.value="Il faut faire un essais a vide ( I est tres petit donc Pcu = negligeable).";
+form.question.value="Que faire pour determiner les pertes cuivre ?";
+form.numero.value="5";
+}
+if (Q=="5")
+{
+form.rep.value="Un essais en court-circuit  ( Pfer negligeables)";
+form.question.value="Dans ce cas, pourquoi le transformateur n'est-il pas detruit ?";
+form.numero.value="6";
+}
+if (Q=="6")
+{
+form.rep.value="Car on baisse la tension pour avoir des Icc = I nominal !";
+form.question.value="Qu'est-ce qu'un transformateur ideal ?";
+form.numero.value="7";
+}
+
+if (Q=="7")
+{
+form.rep.value="C'est un transformateur sans perte .";
+form.question.value="Que dire des puissances apparentes (primaire et secondaire) si ideal ?";
+form.numero.value="8";
+}
+if (Q=="8")
+{
+form.rep.value="les puissances sont identiques : S1 = S2 ";
+form.question.value="Que dire des S (primaire et secondaire) si pas ideal ?";
+form.numero.value="9";
+}
+if (Q=="9")
+{
+form.rep.value="S1 est plus grand que S2!";
+form.question.value="Que se passe-t-il si l'on augmente le nombre de spire au secondaire ?";
+form.numero.value="10";
+}
+if (Q=="10")
+{
+form.rep.value="La tension secondaire augmente";
+form.question.value="Quel est l'avantage du transformateur a fuite magnetique ?";
+form.numero.value="11";
+}
+if (Q=="11")
+{
+form.rep.value="Il supporte les court-circuit.";
+form.question.value="citez 2 applications du transformateur a fuite magnetique ! ";
+form.numero.value="12";
+}
+if (Q=="12")
+{
+form.rep.value="poste a souder, transfo de lampe a decharge";
+form.question.value="Qu'est - ce qu'un TU";
+form.numero.value="13";
+}
+if (Q=="13")
+{
+form.rep.value="transformateur de potentiel";
+form.question.value="quand utilise-t-on un TU ? ";
+form.numero.value="14";
+}
+if (Q=="14")
+{
+form.rep.value="En haute tension, pour le raccordment d'appareils de mesure (compteur)";
+form.question.value="A quoi faut-il faire attention lors du raccordement d'un TU ?";
+form.numero.value="15";
+}
+if (Q=="15")
+{
+form.rep.value="mettre des fusible au secondaire pour eviter toutes les surcharges (Icc).";
+form.question.value="Qu'est - ce qu'un TI ?";
+form.numero.value="16";
+}
+if (Q=="16")
+{
+form.rep.value="transformateur d'intensite.";
+form.question.value="quand utilise-t-on un TI ?";
+form.numero.value="17";
+}
+if (Q=="17")
+{
+form.rep.value="Pour le raccordment d'appareils de mesure (compteur)";
+form.question.value="A quoi faut-il faire attention lors du raccordement d'un TI ? ";
+form.numero.value="18";
+}
+if (Q=="18")
+{
+form.rep.value="ne jamais ouvrir le circuit secondaire,mettre boite a bornes, pas de fusible";
+form.question.value="citez les couplages utiliser dans les transformateurs triphases";
+form.numero.value="19";
+}
+if (Q=="19")
+{
+form.rep.value="etoile, triangle, zig-zag";
+form.question.value="Y a-t-il un neutre dans un couplage zig-zag ?";
+form.numero.value="20";
+}
+if (Q=="20")
+{
+form.rep.value="Oui, c'est un couplage etoile avec des demi-enroulements ";
+form.question.value="Quand utilise-t-on le couplage zig-zag ?";
+form.numero.value="21";
+}
+if (Q=="21")
+{
+form.rep.value="Lorsque le reseau (secondaire) est desequilibre ";
+form.question.value="Combien d'enroulement compte un autotransformateur ?";
+form.numero.value="22";
+}
+if (Q=="22")
+{
+form.rep.value="un seul enroulement";
+form.question.value="Qu'est qu'un transformateur de reglage ?";
+form.numero.value="23";
+}
+if (Q=="23")
+{
+form.rep.value="un transfo avec plusieurs points de sortie au secondaire ?";
+form.question.value="pourquoi ne peut-on pas utiliser un transformateur en continu ?";
+form.numero.value="24";
+}
+if (Q=="24")
+{
+form.rep.value="Il n'y a pas de variation de flux magnetique, donc pas de tension induite";
+form.question.value="Quel appareil de mesure fonctionne comme un transformateur ?";
+form.numero.value="25";
+}
+if (Q=="25")
+{
+form.rep.value="la pince ampemetrique";
+form.question.value="sur un transfo 230/12V peux-tu avoir du 230V au primaire si tu alimente en 12 V le secondaie ?";
+form.numero.value="26";
+}
+if (Q=="26")
+{
+form.rep.value="Oui";
+form.question.value="les rapports (U, N,I) sont-ils different en mono et en triphase ?";
+form.numero.value="27";
+}
+if (Q=="27")
+{
+form.rep.value="Non, si l'on prend chaque enroulement separement, (Uph, Iph, N)";
+form.question.value="Quelles sont les types d'energies utilisee, dans les transformateurs ?";
+form.numero.value="28";
+}
+if (Q=="28")
+{
+form.rep.value="electrique et magnetique";
+form.question.value="Qu'est ce qu'un transformateur de separation ?";
+form.numero.value="29";
+}
+if (Q=="29")
+{
+form.rep.value="un transfo qui n'a aucune liaison electrique entre primaire et secondaire.";
+form.question.value="C'est fini, choisi un autre questionnaire ou recommence ?";
+form.numero.value="1";
+}
+} 
+</script>
+</head>
+<body>
+<IFRAME src="titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >
+.
+</IFRAME>
+<IFRAME src="../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >
+.
+</IFRAME>
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">révision</td>
+          </tr>
+          <tr>
+            <td class="tbl2">&nbsp;<ul>
+              <li><a href="revifra.htm" target="_parent">questionnaire</a></li>
+            </ul>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">thèmes associés</td>
+          </tr>
+          <tr>
+            <td class="tbl2" width="10%">&nbsp;<ul>
+              <li><a href="Crrs.htm" target="_parent">exercices</a></li>
+            </ul>
+            <hr width="80%" color="#0000FF">
+            <p><a href="../../cours/CFC.htm" target="_parent">anciens examens CFC </a></p>
+            <hr width="80%" color="#0000FF">
+            <ul>
+              <li><p align="left"><a href="Jeux/calc1.htm" target="_parent"><span class="corps">mathématique</span></a></p>
+              </li>
+              <li><p align="left"><span class="corps"><a href="Jeux/Jeu1.htm" target="_parent">électro </a>1</span></p>
+              </li>
+              <li><p align="left"><span class="corps"><a href="Jeux/Jeu21.htm" target="_parent">électro</a>
+                2</span></p>
+              </li>
+              <li><p align="left"><span class="corps"><a href="Jeux/Aprotec/jeu.htm" target="_parent">sauvez-les
+                vite</a>!</span></p>
+              </li>
+              <li><p align="left"><a href="../../Logiq/Java/demineur.html" target="_blank"><span class="corps">démineur</span></a></p>
+              </li>
+            </ul>
+            <p align="left">&nbsp;</p>
+            <p align="center"><em>spécial <a href="controleurs.htm" target="_parent">brevets chef
+            monteur/contrôleur</a></em></p>
+            <p align="left"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">liens sur le web</td>
+          </tr>
+          <tr>
+               <td class="tbl2" width="10%"><p class="corps"><a href="http://exercices.cpnv-automation.ch/biblio.htm" target="_blank">encore des exercices</a></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </div><hr width="50%" color="#0000FF" size="1">
+    </div><!--webbot bot="HTMLMarkup" TAG="XBOT1" endspan-- StartSpan -->
+<IFRAME src="../../Divers/menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1700" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot BOT="HTMLMarkup" endspan -->
+<p>&nbsp;. </p>
+    <hr width="50%" color="#0000FF" size="1">
+    <p align="center"><a href="Corpus_jeux.htm" target="_parent"><img src="../Fond/titre.gif" width="40" height="40" alt="titre.gif (1044 octets)"></a></td>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h1 align="center" class="titre">Révision de
+            vos connaissances&nbsp; de materiaux et materiel </h1>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><font size="-1"><i><p align="left">Ci-dessous, il y une
+            réponse ( à la question précédente) et une question. Comme le questionnaire existe
+            pour que tu puisses savoir où tu en est, inutile de m'indiquer la ré ponse. Tu te la
+            gardes ta réponse. En cliquant sur &quot;voir réponse&quot;, moi je te dis ce que j'en
+            sais. Tu en fais ce que tu veux, mais ça devrait te permettre de vérifier ton savoir. Il
+            y a aussi une case qui contient le numéro de la question. Si tu veux aller plus vite (
+            sauter une partie que tu maîtrise parfaitement...) tu changes ce numéro et cliques sur
+            &quot;voir réponse&quot;... </p>
+            <p>&nbsp;</p>
+            <p></i></font>&nbsp;</p>
+            <i><font size="-1"><h3><!--START CLICKABLE IMAGEMAP--> </font><font size="1">29 questions&nbsp; : </font><font size="-1">transformateur
+            <br>
+            </h3>
+            </font></i><form>
+              <div align="center"><center><p>Et voilà ce que je pense de la question précédente : <input size="80" name="rep"> </p>
+              </center></div><div align="center"><center><p>. </p>
+              </center></div><div align="center"><center><p>Question numero <input size="10" value="1" name="numero"> </p>
+              </center></div><div align="center"><center><p><input size="80" value="Quelles sont les pertes des transformateurs ?" name="question"> </p>
+              </center></div><div align="center"><center><p><input onclick="voir2 (this.form)" type="button" value="voir la réponse" name="NOM"><br>
+              </p>
+              </center></div>
+            </form>
+            <p align="center">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><div align="center"><p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="33%"><a href="Corpus_jeux.htm" target="_parent"><img src="../Fond/titre.gif" alt="titre.gif (1044 octets)" width="40" height="40"></a></td>
+        <td width="33%">
+		</td>
+        <td width="33%"><p align="right"><a href="../../index.htm" target="_parent"><img src="../Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" width="40" height="40"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

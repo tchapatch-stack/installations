@@ -1,0 +1,136 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+</head>
+
+<body>
+  <H4>courbes mensuelles</H4>
+ </P>
+ <canvas id ="canvsol" width ="1800" height ="380">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<P><script>
+var canvsol = document.getElementById('canvsol');
+var contexsol = canvsol.getContext('2d');
+
+
+var 	janvier	=	0	; var 	CHFm1	=	0	;
+var 	fevrier	=	0	; var 	CHFm2	=	0	;
+var 	mars	=	0	; var 	CHFm3	=	0	;
+var 	avril	=	661	; var 	CHFm4	=	143	;
+var 	mai	=	0	; var 	CHFm5	=	0	;
+var 	juin	=	0	; var 	CHFm6	=	0	;
+var 	juillet	=	0	; var 	CHFm7	=	0	;
+var 	aout	=	0	; var 	CHFm8	=	0	;
+var 	septembre	=	0	; var 	CHFm9	=	0	;
+var 	octobre	=	0	; var 	CHFm10	=	0	;
+var 	novembre	=	0	; var 	CHFm11	=	0	;
+var 	decembre	=	0	; var 	CHFm12	=	0	;
+
+var valeur = [CHFm1,CHFm2,CHFm3,CHFm4,CHFm5,CHFm6,CHFm7,CHFm8,CHFm9,CHFm10,CHFm11,CHFm12];
+var energie =[janvier,fevrier,mars, avril, mai, juin, juillet, aout, septembre, octobre, novembre, decembre];
+			
+var Oxe=50; 
+var Oye=350; 
+var i;
+
+traceAM();
+
+
+function traceAM(){
+	contexsol.clearRect(0, 0, canvsol.width, canvsol.height);
+
+	contexsol.beginPath();
+	contexsol.fillStyle  = "#101010";
+	contexsol.font = "14pt Times, Arial";
+	contexsol.textAlign = "center";
+	contexsol.fillText("production PV mensuelle ",400 , Oye-280); 
+	contexsol.stroke();	
+	contexsol.beginPath();
+	contexsol.font = "8pt Times, Arial";
+	contexsol.textAlign = "center";
+	contexsol.strokeStyle  = "#000000";
+	contexsol.fillStyle  = "#000000"; 
+	contexsol.lineWidth  = 1;
+ 	contexsol.moveTo( Oxe-5, Oye);   // axe horiz
+	contexsol.lineTo( Oxe+40*12 ,Oye) ;
+	contexsol.moveTo( Oxe, Oye+5);   // axe vertical-kwh
+	contexsol.lineTo( Oxe,Oye-12*20) ;
+	contexsol.moveTo( Oxe+12*40, Oye+5);   // axe vertical-prix
+	contexsol.lineTo( Oxe + 12*40,Oye-12*20) ;
+	for (i=0; i<12;i++) {                   
+		contexsol.moveTo( Oxe+i*40, Oye-5);
+		contexsol.lineTo( Oxe+i*40 ,Oye+5);
+		contexsol.fillText(i+1,Oxe+20+i*40, Oye+13); 
+	}
+	for (i=1; i<21	;i++) {
+		contexsol.moveTo( Oxe-5, Oye-i*12); // graduation vertic kWh
+		contexsol.lineTo( Oxe+5 ,Oye-i*12);
+	}	
+	for (i=1; i<21	;i++) {
+		contexsol.moveTo( Oxe+12*40-5, Oye-i*12); // graduation vertic CHF
+		contexsol.lineTo( Oxe+ 12*40+5 ,Oye-i*12);
+	}
+	contexsol.stroke();
+	contexsol.beginPath();                // valeur kWh
+	contexsol.font = "8pt Times, Arial";
+	contexsol.textAlign = "right";
+	contexsol.strokeStyle  = "#0000FF";
+	contexsol.fillStyle  = "#0000FF";
+		for (i=1; i<21	;i++) {
+		contexsol.fillText(i*50,Oxe-6, Oye-i*12+4); 
+	}
+	contexsol.stroke();
+	contexsol.beginPath();
+	contexsol.font = "12pt Times, Arial";
+	contexsol.textAlign = "center";
+	contexsol.strokeStyle  = "#0000FF";
+	contexsol.fillStyle  = "#0000FF";
+	contexsol.fillText("kWh",Oxe, Oye-260);
+	for (i=1; i<13;i++) {
+		contexsol.fillRect(Oxe+40*i + 4, Oye,16,-energie[i]/4.16,)
+	}
+
+	contexsol.stroke();
+	contexsol.beginPath();                // valeur prix
+	contexsol.font = "8pt Times, Arial";
+	contexsol.textAlign = "left";
+	contexsol.strokeStyle  = "#FF0000";
+	contexsol.fillStyle  = "#FF0000";
+		for (i=1; i<21	;i++) {
+		contexsol.fillText(i*10,Oxe+12*40+6, Oye-i*12+4); 
+	}
+		contexsol.stroke();
+	contexsol.beginPath();                   // prix mensuel
+	contexsol.font = "12pt Times, Arial";
+	contexsol.textAlign = "center";
+	contexsol.strokeStyle  = "#FF0000";
+	contexsol.fillStyle  = "#FF0000";
+	contexsol.fillText("prix",Oxe+12*40, Oye-260);
+	for (i=1; i<13;i++) {
+		contexsol.fillRect(Oxe+40*i + 20, Oye,16,-valeur[i]*1.2,)
+	}
+	contexsol.stroke();
+	contexsol.beginPath();                // production moyenne prévue prévu
+	contexsol.font = "12pt Times, Arial";
+	contexsol.textAlign = "left";
+	contexsol.strokeStyle  = "#00A010";
+	contexsol.fillStyle  = "#00A010";
+		contexsol.moveTo( Oxe, Oye-522/4.16); // graduation vertic CHF
+		contexsol.lineTo( Oxe + 12*40 ,Oye-522/4.16);
+		contexsol.moveTo( Oxe+20, Oye+25); // graduation vertic CHF
+		contexsol.lineTo( Oxe +40 ,Oye+25);
+		contexsol.fillText("production mensuelle prévue",Oxe+50, Oye+28);
+		contexsol.stroke();
+	}
+
+	
+      </script><P>
+
+ </P>
+<P>
+</body>
+
+
+</html>

@@ -1,0 +1,99 @@
+<html>
+<head>
+ <meta NAME="Generator" CONTENT="dS_de_M sur mac">
+<meta NAME="Author" CONTENT="dS_de_M">
+<meta NAME="description" CONTENT="&#03;questionaire sur les directives pour les installations de t?l?communication - CH">
+<meta NAME="Keywords" CONTENT="DIT, questionnaire, exercice">
+  <title>Question 20</title> 
+ <meta NAME="GENERATOR" CONTENT="dS_de_M"> 
+
+</head>
+<body>
+<IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >
+.
+</IFRAME>
+<IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >
+.
+</IFRAME>
+<script LANGUAGE="JavaScript">
+
+var nombre_faute="0"
+var champ = "Non, c'est pas cela.." + "\r"
+function compare (form1)
+{
+	
+// si la réponse est juste :
+	if (form1.reponse.selectedIndex==4)
+	{
+		nombre_faute = "0";
+form1.resultat.value = "j'crois qu'oui"
+nouvel=window.open("Qdit21.htm","_self","status=yes, toolbar=yes,location=yes, directories=yes, menubar=no, scrollbars=no, resizable=yes, width=40,height=40"); 
+	}
+	else
+// si la réponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "voir les Documents";
+		form1.resultat.value = champ;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ+ "\r" + " voir la documentation de Swisscable ";
+				form1.resultat.value = champ;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ+ "\r" + "ch page 7";
+							form1.resultat.value = champ;
+						}
+						else
+						{		
+			alert("Tu dois tout recommencer, car tu as fait trop de fautes");
+			// window.close();
+	nouvel=window.open("Qdit1.htm","_self","status=yes, toolbar=yes,location=yes, directories=yes, menubar=no, scrollbars=no, resizable=yes, width=40,height=40"); 
+
+						}
+					}						
+				}
+	}
+}
+</script>
+
+<h1> C‚blo-distribution TV </h1>
+<table>
+<tr>
+<td>
+<form NAME="form1">
+<br>
+en cas d'un structure de distribution par Ètage, quelle est la grandeur de tube ‡ utiliser pour 4 appartement ?
+<br>
+c'est dans un local
+<select NAME="reponse" SIZE="6" onChange="compare(this.form)">
+<option>M16
+<option>M20
+<option>M25
+<option>M32
+<option>M40
+<option>c'est Ègal
+</select><p>
+<input TYPE="button" VALUE="ce doit Ítre juste" ONCLICK="compare(this.form)">
+
+<p>
+Et voil‡ ce que j'en pense :
+<br>
+<p>
+<textarea NAME="resultat" ROWS="4" COLS="50"></textarea><p>
+
+</form>
+</td>
+<td>
+<img SRC="Qdit17.gif" WIDTH="300" HEIGHT="300">
+</td></tr></table>
+
+
+</body>
+</html>
+

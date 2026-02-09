@@ -1,0 +1,88 @@
+<html>
+
+<head>
+<title>Passage de paramètre HTML</title>
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body><IFRAME src="../titre_logique.htm"," name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../Divers/tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+<div align="center"><center>
+
+<table border="0" width="749">
+  <tr>
+    <th width="203">Doc. HTML 1</th>
+    <th width="290">Applet</th>
+    <th width="244">Doc HTML 2</th>
+  </tr>
+  <tr>
+    <td width="203"><font COLOR="#000000" size="2">&lt;</font><font COLOR="#800080" size="2">html</font><font
+    COLOR="#000000" size="2">&gt;<br>
+    &lt;head&gt;<br>
+    &lt;title&gt;Passe paramètre 1&lt;/title&gt;<br>
+    &lt;/head&gt;<br>
+    &lt;body&gt;<br>
+    &lt;</font><font COLOR="#800080" size="2">applet </font><font COLOR="#ff0000" size="2">CODE=&quot;</font><font
+    size="2"><font COLOR="#000000"><font COLOR="#0000ff">Pass_para.class</font><font
+    COLOR="#ff0000">&quot; WIDTH=&quot;</font><font COLOR="#0000ff">300</font><font
+    COLOR="#ff0000">&quot; HEIGHT=&quot;</font></font><font COLOR="#0000ff">60</font><font
+    COLOR="#000000"><font COLOR="#ff0000">&quot;</font>&gt;<br>
+    &lt;<font COLOR="#800080">param </font><font COLOR="#ff0000">name=&quot;</font><font
+    COLOR="#0000ff">para1</font><font COLOR="#ff0000">&quot; value=&quot;</font><font
+    COLOR="#0000ff">1234</font><font COLOR="#ff0000">&quot;</font>&gt;<br>
+    &lt;<font COLOR="#800080">param </font><font COLOR="#ff0000">name=&quot;</font><font
+    COLOR="#0000ff">para2</font><font COLOR="#ff0000">&quot; value=&quot;</font><font
+    COLOR="#0000ff">1234+2=1236</font><font COLOR="#ff0000">&quot;</font>&gt;<br>
+    &lt;<font COLOR="#800080">/applet</font>&gt;<br>
+    &lt;<font COLOR="#800080">/body</font>&gt;<br>
+    &lt;<font COLOR="#800080">/html</font>&gt;</font></font></td>
+    <td width="290"><span class="code">import java.awt.*;<br>
+    import java.applet.*;<br>
+    public class</span> <span class="code">Pass_para extends Applet {<br>
+    String </span><span class="var">Import</span><span class="code">;<br>
+    String </span><span class="var">Import2</span><span class="code">;<br>
+    int </span><span class="var">importint</span><span class="code">;<br>
+    &nbsp;&nbsp;&nbsp; public void paint(Graphics g)&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Import</span><span
+    class="code"> = getParameter(&quot;</span><font COLOR="#0000ff" size="2">para1</font><span
+    class="code">&quot;);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Import2</span><span
+    class="code"> = getParameter(&quot;</span><font COLOR="#0000ff" size="2">para2</font><span
+    class="code">&quot;);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong> </span><span class="var">importint</span><span
+    class="code"> = Integer.parseInt(</span><span class="var">Import</span><span class="code">,10);</strong><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">importint</span><span
+    class="code">= </span><span class="var">importint</span><span class="code"> + 2;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>&nbsp; Import= Integer.toString(</span><span
+    class="var">importint</span><span class="code">,10); </strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; g.drawString(</span><span class="var">Import</span><span
+    class="code">, 20, 20);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; g.drawString(</span><span class="var">Import2</span><span
+    class="code">, 20, 40);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }&nbsp;&nbsp;&nbsp; </span></td>
+    <td width="244"><font COLOR="#000000" size="2">&lt;</font><font COLOR="#800080" size="2">html</font><font
+    COLOR="#000000" size="2">&gt;<br>
+    &lt;head&gt;<br>
+    &lt;title&gt;Passe paramètre 2&lt;/title&gt;<br>
+    &lt;/head&gt;<br>
+    &lt;body&gt;<br>
+    &lt;</font><font COLOR="#800080" size="2">applet </font><font COLOR="#ff0000" size="2">CODE=&quot;</font><font
+    size="2"><font COLOR="#000000"><font COLOR="#0000ff">Pass_para.class</font><font
+    COLOR="#ff0000">&quot; WIDTH=&quot;</font><font COLOR="#0000ff">300</font><font
+    COLOR="#ff0000">&quot; HEIGHT=&quot;</font></font><font COLOR="#0000ff">60</font><font
+    COLOR="#000000"><font COLOR="#ff0000">&quot;</font>&gt;<br>
+    &lt;<font COLOR="#800080">param </font><font COLOR="#ff0000">name=&quot;</font><font
+    COLOR="#0000ff">para1</font><font COLOR="#ff0000">&quot; value=&quot;</font>1</font><font
+    COLOR="#0000ff">1020</font><font COLOR="#000000"><font COLOR="#ff0000">&quot;</font>&gt;<br>
+    &lt;<font COLOR="#800080">param </font><font COLOR="#ff0000">name=&quot;</font><font
+    COLOR="#0000ff">para2</font><font COLOR="#ff0000">&quot; value=&quot;</font></font><font
+    COLOR="#0000ff">test 1 OK</font><font COLOR="#000000"><font COLOR="#ff0000">&quot;</font>&gt;<br>
+    &lt;<font COLOR="#800080">/applet</font>&gt;<br>
+    &lt;<font COLOR="#800080">/body</font>&gt;<br>
+    &lt;<font COLOR="#800080">/html</font>&gt;</font></font></td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

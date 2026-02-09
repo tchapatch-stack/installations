@@ -1,0 +1,134 @@
+<html>
+
+<head>
+<title>Test Java</title>
+<link rel="stylesheet" Type="Text/css"href="../../Electr/Code11s.css">
+</head>
+
+<body>
+<p>exemples d'applets Java pour g�rer la souris</p>
+<div align="center"><center>
+
+<table border="0" width="761" height="805">
+  <tr>
+    <td><p class="code">import java.applet.Applet;<br>
+    import java.awt.*;<br>
+    import java.awt.event.*;<br>
+    import java.awt.Graphics;<br>
+    import java.awt.<strong>event.MouseListener;</strong><br>
+    import java.awt.<strong>event.MouseEvent;</strong></p>
+    <p><br>
+    <span class="code">public class </span><span class="var">souris</span> <span class="code">extends
+    java.applet.Applet <strong>implements MouseListener,MouseMotionListener</strong><br>
+    {<br>
+    &nbsp;&nbsp;&nbsp; int</span><span class="var"> Px,Py</span>; //coordonn�es de la souris.<br>
+    &nbsp;&nbsp;&nbsp; <span class="code">String</span> <span class="var">message</span>=&quot;bouge
+    souris&quot;;<br>
+    &nbsp;&nbsp;<br>
+    &nbsp;&nbsp;&nbsp; <br>
+    &nbsp;&nbsp; <span class="code">public void init()&nbsp; {<br>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; addMouseListener(this);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; addMouseMotionListener(this);</strong><br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void paint(Graphics </span><span class="var">g</span><span class="code">)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.fillRoundRect(</span><span class="var">20,20,40,40,5,5</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.drawString(</span><span class="var">message</span><span class="code">,</span><span class="var">10,15</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    <br>
+    &nbsp;&nbsp;&nbsp; public void mousePressed(MouseEvent evt)&nbsp;&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; message=&quot;clic en dehors&quot;;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">&nbsp; Px</span><span class="code">=<strong>evt.getX</strong>();</span>//m�morise
+    le point x <span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Py</span><span class="code">=<strong>evt.getY</strong>(); </span>//m�morise le point y <span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if (</span><span class="var">Px&lt;60
+    &amp;&amp; Px &gt; 20 &amp;&amp; Py &lt;60 &amp;&amp; Py &gt;20</span><span class="code">)</span><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span class="var">message</span><span class="code">=&quot;</span><span class="var">bavo</span><span class="code">&quot;;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; repaint();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void mouseReleased(MouseEvent evt)&nbsp;&nbsp;&nbsp; {</span><br>
+    &nbsp;&nbsp;&nbsp; <span class="var">message</span><span class="code">=&quot;</span><span class="var">rel�ch�e</span><span class="code">&quot;;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; repaint();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void mouseEntered(MouseEvent evt)&nbsp;&nbsp;&nbsp; {</span><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span class="var">message</span><span class="code">=&quot;</span><span class="var">test actif</span><span class="code">&quot;;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; repaint();&nbsp;&nbsp;&nbsp; <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void mouseExited(MouseEvent evt)&nbsp;&nbsp;&nbsp;&nbsp; {</span><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span class="var">message</span><span class="code">=&quot;</span><span class="var">test fini</span><span class="code">&quot;;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; repaint();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void mouseClicked(MouseEvent evt)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void mouseMoved(MouseEvent evt)
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {</span><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span class="var">message</span><span class="code">=&quot;</span><span class="var">souris bouge</span><span class="code">&quot;;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; repaint();&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void mouseDragged(MouseEvent evt)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }&nbsp;&nbsp; <br>
+    }</span></td>
+    <td height="801" width="172">code de gauche:<p align="center">
+    <applet width="128" height="128" code="souris.class">
+    </applet>
+    </p>
+    <p align="right">code de droite :</p>
+    <p align="right">d�placez la souris en maintenant le bonton enfonc� !</p>
+    <p align="center">
+    <applet width="128" height="128" code="souris2.class">
+    </applet>
+    </td>
+    <td><p class="code">import java.applet.Applet;<br>
+    import java.awt.*;<br>
+    import java.awt.event.*;<br>
+    import java.awt.Graphics;</p>
+    <p><br>
+    <span class="code">public class </span><span class="var">souris2</span> <span class="code">extends
+    java.applet.Applet <strong>implements MouseListener,MouseMotionListener</strong><br>
+    {<br>
+    &nbsp;&nbsp;&nbsp; int</span><span class="var"> Px,Py,Px1,Py1</span>; //coordonn�es de la
+    souris.<br>
+    &nbsp;&nbsp;<br>
+    &nbsp;&nbsp;&nbsp; <br>
+    &nbsp;&nbsp; <span class="code">public void init()&nbsp; {<br>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; addMouseListener(this);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; addMouseMotionListener(this);</strong><br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void paint(Graphics </span><span class="var">g</span><span class="code">)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">..drawLine(</span><span class="var">Px,Py,Px2,Py2</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    <br>
+    &nbsp;&nbsp;&nbsp; public void mousePressed(MouseEvent evt)&nbsp;&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; message=&quot;clic en dehors&quot;;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">&nbsp; Px</span><span class="code">=<strong>evt.getX</strong>();</span>//m�morise
+    le point x <span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Py</span><span class="code">=<strong>evt.getY</strong>(); </span>//m�morise le point y <span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void mouseReleased(MouseEvent evt)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">&nbsp; Px2</span><span class="code">=<strong>evt.getX</strong>();</span>//m�morise le point x <span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Py2</span><span class="code">=<strong>evt.getY</strong>(); </span>//m�morise le point y <br>
+    <span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; repaint()<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void mouseEntered(MouseEvent evt)&nbsp;&nbsp;&nbsp; { <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void mouseExited(MouseEvent evt)&nbsp;&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void mouseClicked(MouseEvent evt)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void mouseMoved(MouseEvent evt)
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {</span><br>
+    &nbsp;&nbsp;&nbsp;<span class="code"> }<br>
+    &nbsp;&nbsp;&nbsp; public void mouseDragged(MouseEvent evt)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }&nbsp;&nbsp; <br>
+    }</span></td>
+  </tr>
+</table>
+</center></div><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%"><a href="I_JavaA131.htm#souris"><img src="../../Divers/Fond/titre.gif" alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="50%"><p align="right"><a href="../../I_index.htm"><img src="../../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

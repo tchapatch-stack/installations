@@ -1,0 +1,335 @@
+<html>
+
+<head>
+<meta content="text/html; charset=windows-1252" http-equiv="Content-Type"></meta>
+</head>
+	<body>
+	<table>
+	<TR>
+	<TD>
+	I<sub>phi1</sub> = <input type="text" value="10" id="Iph1" size ="5" onChange="MAJ()"> [A];
+	phi<sub>1</sub> = <input type="text" value="0" id="phi1" size ="5" onChange="MAJ()"> [°]; <i> (angle positif =inductif, angle négatif = capacitif)</i>	</P><P>
+	I<sub>ph2</sub> = <input type="text" value="10" id="Iph2" size ="5" onChange="MAJ()"> [A];
+	phi<sub>2</sub> = <input type="text" value="10" id="phi2" size ="5" onChange="MAJ()"> [°];	<i> (angle positif =inductif, angle négatif = capacitif)</i></P><P>
+	I<sub>ph3</sub> = <input type="text" value="10" id="Iph3" size ="5" onChange="MAJ()"> [A];
+	phi<sub>3</sub> = <input type="text" value="-10" id="phi3" size ="5" onChange="MAJ()"> [°];<i> (angle positif =inductif, angle négatif = capacitif)</i>	</P>
+	<p><i>Echelle du courant :  1 / <input type="text" value="10" id="Ech" size ="3" onChange="MAJ()">.</i>
+	</TR></TD>
+	<TR>
+	<TD>
+	
+	<canvas id ="canvTRIANGLE" width ="450" height ="450">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<P><script>
+
+
+var canvTRIANGLE = document.getElementById('canvTRIANGLE');
+var TRIANGLE = canvTRIANGLE.getContext('2d');
+
+
+var Ox = 225;
+var Oy = 225;
+var Iph1 = 10;
+var phi1 = 0;
+var Iph2 = 10;
+var phi2 = 10;
+var Iph3 = 10;
+var phi3 = -10;
+var U1 = 400;
+var Ech = 0.5; // Echelle (max 400)
+var EchI = 10; // Echelle courant (max 130)
+var phi1rad; // déphasage Uph et Iph en rad
+var phi2rad;
+var phi3rad;
+var angle;
+var AUph1 = 0; // 0  position des tension de phase
+var AUph2 =2.09;//120
+var AUph3 = 4.18; // 240
+var Ix;
+var Iy;
+
+
+var EA=0;
+
+function MAJ(){
+Iph1=document.getElementById('Iph1').value;
+phi1=document.getElementById('phi1').value;
+Iph2=document.getElementById('Iph2').value;
+phi2=document.getElementById('phi2').value;
+Iph3=document.getElementById('Iph3').value;
+phi3=document.getElementById('phi3').value;
+EchI=document.getElementById('Ech').value;
+EA=0;
+if (phi1 > 90 || phi1 <-90) {
+	phi1=0;Iph1=0; Iph2=0;Iph3=0;EA+=1;
+	
+}
+if (phi2 > 90 || phi2 <-90) {
+	phi2=0;Iph1=0; Iph2=0;Iph3=0;EA+=1;
+	
+}
+if (phi3 > 90 || phi3 <-90) {
+	phi3=0;Iph1=0; Iph2=0;Iph3=0;EA1+=1;
+}
+trace();
+} // fin MAJ
+
+function trace(){
+//EchI=300/(1*Iph1+1*Iph2+1*Iph3);
+phi1rad =  phi1*Math.PI/180;
+phi2rad =  phi2*Math.PI/180;
+phi3rad =  phi3*Math.PI/180;
+TRIANGLE.clearRect(0, 0, canvTRIANGLE.width, canvTRIANGLE.height);
+if (EA>0) {
+	TRIANGLE.beginPath(); // erreur d'angle
+	TRIANGLE.fillStyle  = "rgba(0,200,0,1)";
+	TRIANGLE.font = "16pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("il y a " + EA,Ox, Oy-150);
+	TRIANGLE.fillText("angle(s) impossible(s) !!",Ox, Oy-100);
+	TRIANGLE.fillText(" max 90°, min -90°",Ox, Oy-50);
+	TRIANGLE.stroke();
+}	
+
+
+TRIANGLE.beginPath();  //Dessine U1 
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(95,197,222,1)"
+	TRIANGLE.moveTo( Ox, Oy);
+	TRIANGLE.lineTo( Ox + U1*Ech, Oy) ;
+	angle = AUph1;
+	TRIANGLE.lineTo(Ox+U1*Ech+10*Math.cos(angle+2.79),Oy-10*Math.sin(angle+2.79)); 
+TRIANGLE.lineTo(Ox + U1*Ech, Oy)
+TRIANGLE.lineTo(Ox + U1*Ech+10*Math.cos(angle+3.49),Oy-10*Math.sin(angle+3.49));
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs U1 en bleu clair
+	TRIANGLE.fillStyle  = "rgba(95,197,222,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "right";
+	//TRIANGLE.textBaseline = "middle";;	
+	TRIANGLE.fillText("U12 = Uph1",Ox + U1*Ech+15, Oy+18);
+TRIANGLE.stroke();
+
+TRIANGLE.beginPath();  //Dessine U2 
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(95,197,222,1)"
+	angle = AUph2;
+	TRIANGLE.moveTo( Ox, Oy);
+	TRIANGLE.lineTo( Ox + U1*Ech*Math.cos(angle), Oy+ U1*Ech*Math.sin(angle)) ;
+	TRIANGLE.lineTo(Ox + U1*Ech*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ U1*Ech*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	TRIANGLE.lineTo(Ox + U1*Ech*Math.cos(angle), Oy+ U1*Ech*Math.sin(angle));
+	TRIANGLE.lineTo(Ox + U1*Ech*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ U1*Ech*Math.sin(angle)+10*Math.sin(angle+3.49));
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs U2 en bleu clair
+	TRIANGLE.fillStyle  = "rgba(95,197,222,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("U23 = Uph2",Ox + U1*Ech*Math.cos(angle)-7, Oy+ U1*Ech*Math.sin(angle)+16);
+TRIANGLE.stroke();
+
+TRIANGLE.beginPath();  //Dessine U3 
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(95,197,222,1)"
+	angle = AUph3;
+	TRIANGLE.moveTo( Ox, Oy);
+	TRIANGLE.lineTo( Ox + U1*Ech*Math.cos(angle), Oy+ U1*Ech*Math.sin(angle)) ;
+	TRIANGLE.lineTo(Ox + U1*Ech*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ U1*Ech*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	TRIANGLE.lineTo(Ox + U1*Ech*Math.cos(angle), Oy+ U1*Ech*Math.sin(angle));
+	TRIANGLE.lineTo(Ox + U1*Ech*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ U1*Ech*Math.sin(angle)+10*Math.sin(angle+3.49));
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs U2 en bleu clair
+	TRIANGLE.fillStyle  = "rgba(95,197,222,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("U31 = Uph3",Ox + U1*Ech*Math.cos(angle)-7, Oy+ U1*Ech*Math.sin(angle)-16);
+TRIANGLE.stroke();
+ 
+
+TRIANGLE.beginPath();  //Dessine Iph1 
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(250,0,0,1)"
+	angle = AUph1+phi1rad; //
+	TRIANGLE.moveTo( Ox, Oy);
+	TRIANGLE.lineTo( Ox + Iph1*EchI*Math.cos(angle), Oy+ Iph1*EchI*Math.sin(angle)) ;  // Iph1
+	TRIANGLE.lineTo(Ox + Iph1*EchI*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ Iph1*EchI*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	TRIANGLE.lineTo(Ox + Iph1*EchI*Math.cos(angle), Oy+ Iph1*EchI*Math.sin(angle));
+	TRIANGLE.lineTo(Ox + Iph1*EchI*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ Iph1*EchI*Math.sin(angle)+10*Math.sin(angle+3.49));
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs Iph1 en rouge
+	TRIANGLE.fillStyle  = "rgba(255,0,0,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("Iph1",Ox + Iph1*EchI*Math.cos(angle)-16, Oy+ Iph1*EchI*Math.sin(angle)+16);
+TRIANGLE.stroke();
+
+
+
+TRIANGLE.beginPath();  //Dessine Iph2
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(250,0,0,1)"
+	angle = AUph2+phi2rad; 
+	TRIANGLE.moveTo( Ox, Oy);
+	TRIANGLE.lineTo( Ox + Iph2*EchI*Math.cos(angle), Oy+ Iph2*EchI*Math.sin(angle)) ;  // Iph2
+	TRIANGLE.lineTo(Ox + Iph2*EchI*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ Iph2*EchI*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	TRIANGLE.lineTo(Ox + Iph2*EchI*Math.cos(angle), Oy+ Iph2*EchI*Math.sin(angle));
+	TRIANGLE.lineTo(Ox + Iph2*EchI*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ Iph2*EchI*Math.sin(angle)+10*Math.sin(angle+3.49));
+TRIANGLE.stroke();
+
+TRIANGLE.beginPath(); // note les valeurs Iph2 en rouge
+	TRIANGLE.fillStyle  = "rgba(255,0,0,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("Iph2",Ox + Iph2*EchI*Math.cos(angle)-16, Oy+ Iph2*EchI*Math.sin(angle)+16);
+TRIANGLE.stroke();
+
+
+
+
+TRIANGLE.beginPath();  //Dessine Iph3
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(250,0,0,1)"
+	angle = AUph3+phi3rad; //
+	TRIANGLE.moveTo( Ox, Oy);
+	TRIANGLE.lineTo( Ox + Iph3*EchI*Math.cos(angle), Oy+ Iph3*EchI*Math.sin(angle)) ;  // Iph3
+	TRIANGLE.lineTo(Ox + Iph3*EchI*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ Iph3*EchI*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	TRIANGLE.lineTo(Ox + Iph3*EchI*Math.cos(angle), Oy+ Iph3*EchI*Math.sin(angle));
+	TRIANGLE.lineTo(Ox + Iph3*EchI*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ Iph3*EchI*Math.sin(angle)+10*Math.sin(angle+3.49));
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs Iph3 en rouge
+	TRIANGLE.fillStyle  = "rgba(255,0,0,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("Iph3",Ox + Iph3*EchI*Math.cos(angle)-16, Oy+ Iph3*EchI*Math.sin(angle)-16);
+TRIANGLE.stroke();
+TRIANGLE.beginPath();  //Dessine Iph1-Iph2
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(180,250,100,1)"
+	angle = AUph1+phi1rad; 
+	TRIANGLE.moveTo( Ox + Iph1*EchI*Math.cos(angle), Oy+ Iph1*EchI*Math.sin(angle));
+	angle = AUph2+phi2rad;
+	TRIANGLE.lineTo( Ox + Iph1*EchI*Math.cos(AUph1+phi1rad)- Iph2*EchI*Math.cos(angle), Oy+ Iph1*EchI*Math.sin(AUph1+phi1rad)- Iph2*EchI*Math.sin(angle)) ;  // Iph2
+TRIANGLE.stroke();
+TRIANGLE.beginPath();  //Dessine I1
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(255,0,0,1)" 
+	TRIANGLE.moveTo( Ox, Oy);
+	angle = AUph2+phi2rad;
+	Ix =Iph1*EchI*Math.cos(AUph1+phi1rad)- Iph2*EchI*Math.cos(angle);
+	Iy = Iph1*EchI*Math.sin(AUph1+phi1rad)- Iph2*EchI*Math.sin(angle);
+	TRIANGLE.lineTo( Ox + Ix, Oy+ Iy) ;  // Iph2
+	if (Ix >1){
+	TRIANGLE.lineTo(Ox + Ix+10*Math.cos(Math.atan (Iy/Ix)+2.79),Oy+ Iy+10*Math.sin(Math.atan (Iy/Ix)+2.79)); 
+	TRIANGLE.lineTo(Ox + Ix, Oy+ Iy);
+	TRIANGLE.lineTo(Ox + Ix+10*Math.cos(Math.atan (Iy/Ix)+3.49),Oy+ Iy+10*Math.sin(Math.atan (Iy/Ix)+3.49));
+	}
+	if (Ix <=1){
+	TRIANGLE.lineTo(Ox + Ix-10*Math.cos(Math.atan (Iy/Ix)+2.79),Oy+ Iy-10*Math.sin(+Math.atan (Iy/Ix)+2.79)); 
+	TRIANGLE.lineTo(Ox + Ix, Oy+ Iy);
+	TRIANGLE.lineTo(Ox + Ix-10*Math.cos(+Math.atan (Iy/Ix)+3.49),Oy+ Iy-10*Math.sin(+Math.atan (Iy/Ix)+3.49));
+	}
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs I1 en rouge
+	TRIANGLE.fillStyle  = "rgba(255,0,0,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("I1",Ox + Ix+16, Oy + Iy +6);
+	TRIANGLE.fillText("I1 = env. "+ Math.round(Math.pow(Math.pow(Ix/EchI,2)+Math.pow(Iy/EchI,2),0.5)*100)/100+ "[A]",50,16);
+TRIANGLE.stroke();
+
+TRIANGLE.beginPath();  //Dessine I2
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(255,0,0,1)" 
+	TRIANGLE.moveTo( Ox, Oy);
+	angle = AUph3+phi3rad;
+	Ix =Iph2*EchI*Math.cos(AUph2+phi2rad)- Iph3*EchI*Math.cos(angle);
+	Iy = Iph2*EchI*Math.sin(AUph2+phi2rad)- Iph3*EchI*Math.sin(angle);
+	TRIANGLE.lineTo( Ox + Ix, Oy+ Iy) ;  // Iph2
+	if (Ix >1){
+	TRIANGLE.lineTo(Ox + Ix+10*Math.cos(Math.atan (Iy/Ix)+2.79),Oy+ Iy+10*Math.sin(Math.atan (Iy/Ix)+2.79)); 
+	TRIANGLE.lineTo(Ox + Ix, Oy+ Iy);
+	TRIANGLE.lineTo(Ox + Ix+10*Math.cos(Math.atan (Iy/Ix)+3.49),Oy+ Iy+10*Math.sin(Math.atan (Iy/Ix)+3.49));
+	}
+	if (Ix <=1){
+	TRIANGLE.lineTo(Ox + Ix-10*Math.cos(Math.atan (Iy/Ix)+2.79),Oy+ Iy-10*Math.sin(+Math.atan (Iy/Ix)+2.79)); 
+	TRIANGLE.lineTo(Ox + Ix, Oy+ Iy);
+	TRIANGLE.lineTo(Ox + Ix-10*Math.cos(+Math.atan (Iy/Ix)+3.49),Oy+ Iy-10*Math.sin(+Math.atan (Iy/Ix)+3.49));
+	}
+	TRIANGLE.stroke();
+	TRIANGLE.beginPath(); // note les valeurs I2 en rouge
+	TRIANGLE.fillStyle  = "rgba(255,0,0,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("I2",Ox + Ix+10, Oy + Iy +18);
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs I1 en rouge
+	TRIANGLE.fillStyle  = "rgba(255,0,0,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("I2",Ox + Ix+16, Oy + Iy +6);
+	TRIANGLE.fillText("I2 = env. "+ Math.round(Math.pow(Math.pow(Ix/EchI,2)+Math.pow(Iy/EchI,2),0.5)*100)/100+ "[A]",200,16);
+TRIANGLE.stroke();
+
+TRIANGLE.beginPath();  //Dessine I3
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(255,0,0,1)" 
+	TRIANGLE.moveTo( Ox, Oy);
+	angle = AUph1+phi1rad;
+	Ix =Iph3*EchI*Math.cos(AUph3+phi3rad)- Iph1*EchI*Math.cos(angle);
+	Iy = Iph3*EchI*Math.sin(AUph3+phi3rad)- Iph1*EchI*Math.sin(angle);
+	TRIANGLE.lineTo( Ox + Ix, Oy+ Iy) ;  // Iph2
+	if (Ix >1){
+	TRIANGLE.lineTo(Ox + Ix+10*Math.cos(Math.atan (Iy/Ix)+2.79),Oy+ Iy+10*Math.sin(Math.atan (Iy/Ix)+2.79)); 
+	TRIANGLE.lineTo(Ox + Ix, Oy+ Iy);
+	TRIANGLE.lineTo(Ox + Ix+10*Math.cos(Math.atan (Iy/Ix)+3.49),Oy+ Iy+10*Math.sin(Math.atan (Iy/Ix)+3.49));
+	}
+	if (Ix <=1){
+	TRIANGLE.lineTo(Ox + Ix-10*Math.cos(Math.atan (Iy/Ix)+2.79),Oy+ Iy-10*Math.sin(+Math.atan (Iy/Ix)+2.79)); 
+	TRIANGLE.lineTo(Ox + Ix, Oy+ Iy);
+	TRIANGLE.lineTo(Ox + Ix-10*Math.cos(+Math.atan (Iy/Ix)+3.49),Oy+ Iy-10*Math.sin(+Math.atan (Iy/Ix)+3.49));
+	}
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs I3 en rouge
+	TRIANGLE.fillStyle  = "rgba(255,0,0,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("I3",Ox + Ix+10, Oy + Iy - 10);
+TRIANGLE.stroke();
+TRIANGLE.beginPath(); // note les valeurs I3 en rouge
+	TRIANGLE.fillStyle  = "rgba(255,0,0,1)";
+	TRIANGLE.font = "12pt Times, Arial";
+	TRIANGLE.textAlign = "center";
+	TRIANGLE.fillText("I3",Ox + Ix+16, Oy + Iy +6);
+	TRIANGLE.fillText("I3 = env. "+ Math.round(Math.pow(Math.pow(Ix/EchI,2)+Math.pow(Iy/EchI,2),0.5)*100)/100+ "[A]",350,16);
+TRIANGLE.stroke();
+TRIANGLE.beginPath();  //Dessine Iph2-Iph3
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(180,250,100,1)"
+	angle = AUph2+phi2rad; 
+	TRIANGLE.moveTo( Ox + Iph2*EchI*Math.cos(angle), Oy+ Iph2*EchI*Math.sin(angle));
+	angle = AUph3+phi3rad;
+	TRIANGLE.lineTo( Ox + Iph2*EchI*Math.cos(AUph2+phi2rad)- Iph3*EchI*Math.cos(angle), Oy+ Iph2*EchI*Math.sin(AUph2+phi2rad)- Iph3*EchI*Math.sin(angle)) ;  // Iph2
+TRIANGLE.stroke();
+
+TRIANGLE.beginPath();  //Dessine Iph3-Iph1
+	TRIANGLE.lineWidth  = 2;
+	TRIANGLE.strokeStyle   = "rgba(180,250,100,1)"
+	angle = AUph3+phi3rad; 
+	TRIANGLE.moveTo( Ox + Iph3*EchI*Math.cos(angle), Oy+ Iph3*EchI*Math.sin(angle));
+	angle = AUph1+phi1rad;
+	TRIANGLE.lineTo( Ox + Iph3*EchI*Math.cos(AUph3+phi3rad)- Iph1*EchI*Math.cos(angle), Oy+ Iph3*EchI*Math.sin(AUph3+phi3rad)- Iph1*EchI*Math.sin(angle)) ;  // Iph2
+TRIANGLE.stroke();
+
+
+
+
+}
+trace();
+      </script>
+		</TD>
+</TR>
+</table>			
+			
+			
+	</body>
+</html>

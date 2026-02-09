@@ -1,0 +1,305 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur les schémas électriques </title>
+<meta NAME="description" CONTENT=" tout savoir sur les commandes lumière  ">
+<meta NAME="Keywords" CONTENT="interrupteur, schéma communtateur, va-et-vient, commun, navette">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="dS_de_mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20151105">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<meta NAME="revisit-after" CONTENT="days">
+<base target="principal">
+</head>
+
+	<body>
+		<canvas id ="canvPap" width ="520" height = "500"  onclick="voirclic(event)">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+
+<script>
+
+var retour;
+var canvPap = document.getElementById('canvPap');
+var contextPap = canvPap.getContext('2d');
+
+window.requestAnimFrame = (function(){
+   return window.requestAnimationFrame || // La forme standardisée
+   window.webkitRequestAnimationFrame || // Pour Chrome et Safari
+   window.mozRequestAnimationFrame || //Pour Firefox 
+   window.oRequestAnimationFrame  || // Pour Opera 
+   window.msRequestAnimationFrame || // Pour Internet Explorer
+   function(callback){ // Dans le cas où le navigateur n'est pas un des précédents.
+     window.setTimeout(callback, 1000 / 60); 
+   };
+})();  
+
+var Ox = 150;
+var Oy = 200;
+var pousspap = -1;
+var posX;
+var posY;
+var paspap=0;
+var bobinepap =-1;
+var Ul1="relais au repos";
+var clic =0;
+var av=0;
+var av2=0;
+
+function voirclic(event)   {
+	var XYclic = canvPap.getBoundingClientRect();
+	posX = Math.round(event.clientX- XYclic.left);
+	posY = Math.round(event.clientY - XYclic.top);
+	if (posX > 230 && posX < 280 && posY < 150 && posY > 100){
+	clic=1;
+	pousspap=1;
+	paspap=0;
+	av=0;
+	av2=0;
+	}
+if (bobinepap == 1 && pousspap ==1)
+		{bobinepap=0;}
+	if (bobinepap == -1 && pousspap ==1)
+		{bobinepap=1;}
+	if (bobinepap==0){
+		bobinepap=-1;}
+	if (bobinepap==1) {
+		Ul1="le relais reste tiré";
+	}
+	else {
+		Ul1="relais au repos";
+	}
+}
+
+	
+function animatePap(){
+contextPap.clearRect(0, 0, canvPap.width, canvPap.height);
+if (paspap> 400) {pousspap=-1;}
+contextPap.beginPath();
+contextPap.strokeStyle =  "rgba(10,10,255,1)"; // bleu
+contextPap.arc(100	,175,25,0,2*Math.PI,0); // source U
+contextPap.moveTo( 100, 151);
+contextPap.lineTo( 100, 199) ; //trait de la source
+contextPap.stroke();
+
+contextPap.beginPath();
+contextPap.lineWidth  = 2;
+contextPap.strokeStyle =  "black"; // circuit
+contextPap.beginPath();
+contextPap.moveTo( 450, 100);
+contextPap.lineTo( 450, 50) ;
+contextPap.lineTo( 100, 50);
+contextPap.lineTo( 100, 150) ;
+contextPap.moveTo( 275, 100);
+contextPap.lineTo( 275, 50) ;
+contextPap.stroke();
+contextPap.beginPath();
+contextPap.strokeStyle =  "rgba(0,0,255,1)"; // neutre
+contextPap.moveTo( 100, 200);
+contextPap.lineTo( 100, 300) ;
+contextPap.lineTo( 450, 300) ;
+contextPap.lineTo( 450, 250) ;
+contextPap.moveTo( 275, 300);
+contextPap.lineTo( 275, 250) ;
+contextPap.stroke();
+
+contextPap.beginPath();
+contextPap.strokeStyle =  "rgba(250,0,100,1)"; // 
+contextPap.moveTo( 450, 150) ;//entre contact et lampe
+contextPap.lineTo( 450, 200) ;
+contextPap.moveTo( 275, 150) ;//entre inter et bobinepap
+contextPap.lineTo( 275, 210) ;
+contextPap.stroke();
+
+if (bobinepap == -1) {
+	contextPap.beginPath();
+	contextPap.strokeStyle ="rgba(200,20,200,1)"; //contact
+	contextPap.lineWidth  = 3;
+	contextPap.moveTo( 450, 150); //contact
+	contextPap.lineTo( 430, 100) ;
+	contextPap.stroke();
+	}
+if (bobinepap == 1) {
+	contextPap.beginPath();
+	contextPap.strokeStyle ="rgba(200,20,200,1)"; //contact 1
+	contextPap.lineWidth  = 3;
+	contextPap.moveTo( 450, 100);
+	contextPap.lineTo( 450, 150) ;
+	contextPap.stroke();	
+}
+if (pousspap == -1) {
+	contextPap.beginPath();
+	contextPap.strokeStyle ="rgba(200,20,200,1)"; //inter 2
+	contextPap.lineWidth  = 3;
+	contextPap.moveTo( 255, 100); //contact
+	contextPap.lineTo( 275, 150) ;
+	contextPap.stroke();
+contextPap.beginPath();
+	contextPap.lineWidth  = 1;
+	contextPap.moveTo( 240, 140);
+	contextPap.lineTo( 235, 140) ;
+	contextPap.lineTo( 235, 110) ;
+	contextPap.lineTo( 240, 110) ;
+	contextPap.moveTo( 265, 125);
+	contextPap.lineTo( 235, 125) ;
+	contextPap.stroke();
+	}
+if (pousspap == 1) {
+	contextPap.beginPath();
+	contextPap.strokeStyle ="rgba(200,20,200,1)"; //inter 2
+	contextPap.lineWidth  = 3;
+	contextPap.moveTo( 275, 100); //contact
+	contextPap.lineTo( 275, 150) ;
+	contextPap.stroke();	
+contextPap.beginPath();
+	contextPap.lineWidth  = 1;
+	contextPap.moveTo( 250, 140);
+	contextPap.lineTo( 245, 140) ;
+	contextPap.lineTo( 245, 110) ;
+	contextPap.lineTo( 250, 110) ;
+	contextPap.moveTo( 245, 125);
+	contextPap.lineTo( 275, 125) ;
+	contextPap.stroke();
+}
+
+contextPap.beginPath();  // lampe 
+if(bobinepap==-1)        {
+	contextPap.strokeStyle ="rgba(90,90,90,1)"; 
+	}
+else       {
+	contextPap.strokeStyle ="rgba(250,250,0,1)"; 
+	}
+contextPap.arc(450,225,25,0,2*Math.PI,0); //lampe
+contextPap.moveTo( 470, 242);
+contextPap.lineTo( 430, 208) ;
+contextPap.moveTo( 470, 208);
+contextPap.lineTo( 430, 242) ;
+contextPap.rect(225,210,100,40);  // bobinepap
+contextPap.stroke();
+
+contextPap.beginPath();
+contextPap.fillStyle  = "rgba(10,10,255,1)";
+		contextPap.font = "12pt Times, Arial";
+		contextPap.textAlign = "center";
+		contextPap.fillText(Ul1,275,325);
+contextPap.stroke();
+contextPap.beginPath();
+if(bobinepap==1){
+		contextPap.strokeStyle ="rgba(250,0,0,1)"; 
+	}
+	else {
+		contextPap.strokeStyle ="rgba(250,0,0,0)"; 
+	}
+if (paspap <176) { // horizontal
+	contextPap.arc(100 + paspap,50,8,0,2*Math.PI,0);
+	contextPap.stroke();
+	contextPap.beginPath();
+	contextPap.arc(275 + paspap,50,8,0,2*Math.PI,0);
+}
+if (paspap >175 && paspap <400) { //vertical phase
+	contextPap.arc(275,-90+paspap,8,0,2*Math.PI,0);
+	contextPap.stroke();
+	contextPap.beginPath();
+	contextPap.arc(450,-90+paspap,8,0,2*Math.PI,0);
+}
+
+if (paspap > 399 && paspap <750) { // retour horizontal
+	contextPap.arc(400+450-paspap,300,8,0,2*Math.PI,0);
+}
+if (paspap > 751 && paspap <975) { // remontée
+contextPap.arc(100,1020-paspap,8,0,2*Math.PI,0);
+}
+
+if (paspap> 974 && paspap <1326) { // horizontal
+	contextPap.arc(100 + paspap -975,50,8,0,2*Math.PI,0);
+}
+if (paspap >1325 && paspap <1550) { //vertical phase
+	contextPap.arc(450,-1275+paspap,8,0,2*Math.PI,0);
+}
+contextPap.stroke();
+if (paspap>=1550) {
+ paspap=399;
+}
+if (pousspap==1 && bobinepap ==-1) {
+
+contextPap.beginPath();
+contextPap.strokeStyle ="rgba(250,0,0,1)";
+contextPap.arc(275,50+paspap,8,0,2*Math.PI,0);
+contextPap.stroke();
+if (paspap==250){
+		paspap =401;
+}
+}
+
+contextPap.beginPath();
+contextPap.fillStyle  = "rgba(0,0,0,1)";
+		contextPap.font = "14pt Times, Arial";
+		contextPap.textAlign = "center";
+		contextPap.fillText("S",220,130);
+		contextPap.fillText("K",255,200);
+		contextPap.fillText("K",405,120);
+		contextPap.fillText("H",405,220);
+contextPap.stroke();
+contextPap.beginPath();
+	contextPap.strokeStyle ="rgba(0,0,0,1)"; //symbôle pas à pas
+	contextPap.lineWidth  = 1;
+	contextPap.moveTo( 245, 240); 
+	contextPap.lineTo( 245, 230) ;
+	contextPap.lineTo( 305, 230); 
+	contextPap.lineTo( 305, 220) ;
+contextPap.stroke();
+contextPap.beginPath();
+contextPap.fillStyle  = "rgba(0,0,0,1)";
+		contextPap.font = "12pt Times, Arial";
+		contextPap.textAlign = "center";
+		contextPap.fillText("S",50,380);
+		contextPap.fillText("K",50,420);
+		contextPap.beginPath();
+	contextPap.strokeStyle ="rgba(0,0,0,1)"; //ligne chrnonogramme
+	contextPap.lineWidth  = 2;
+	contextPap.moveTo( 80, 380); //ligne S
+	contextPap.lineTo( 480, 380) ;
+	contextPap.moveTo( 80, 420); //ligne S
+	contextPap.lineTo( 480, 420) ;
+	contextPap.stroke();
+	contextPap.beginPath();
+	contextPap.fillStyle = "rgba(90,90,90,1)";  // rectangle du chronogramme
+    contextPap.fillRect(150,360,50,20);
+	contextPap.fillRect(300,360,50,20);
+	contextPap.fillRect(150,400,150,20);
+	contextPap.stroke();
+	contextPap.beginPath();
+	contextPap.strokeStyle ="rgba(0,0,0,1)"; // flèche du chronogramme
+	var x =100;
+	
+	if (pousspap==1 && bobinepap ==1 ){x=150+av2;}
+	if (pousspap==-1 && bobinepap ==1 ){
+	x=150+av2;
+	av=0;
+	if (x+150	+av2 >568){x=288}}
+	if (pousspap==1 && bobinepap !=1 ){x=300+av;av2=0}
+	contextPap.moveTo(x, 320); //ligne S
+	contextPap.lineTo(x, 345);
+	contextPap.moveTo(x-5, 340); //ligne S
+	contextPap.lineTo(x, 345);
+	contextPap.lineTo(x+5, 340);
+	contextPap.stroke();
+	av =av+0.3;
+	av2=av2+0.2;
+
+paspap = paspap + 2;
+
+ 
+ window.requestAnimFrame(function() {  animatePap()  });
+ };
+ animatePap(); 
+      </script>
+			
+			
+			
+	</body>
+</html>

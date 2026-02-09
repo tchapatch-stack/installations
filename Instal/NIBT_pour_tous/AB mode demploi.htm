@@ -1,0 +1,64 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+
+
+
+<head>
+<title>Liste de documents NNIBT / PDIE / autres</title>
+</head>
+
+  <body>
+  <p>
+Mode d'emploi.
+ <p> <p>
+<B>sur Internet: </B><p>
+ouvrir le fichier "liste NIBT.htm" <br>
+il suffit de tapper 3 lettres au minimum pour trouver une liste de document concernant votre choix
+ <p> <p>
+
+<b>Sur DropBox : </b><p>
+Ne pas supprimer ou déplacer les fichiers.  <br>
+Vous pouvez les copier-coller sans problème. <br>
+Si votre navigateur accepte les scripts JAVA : ouvrir fichier "AA liste NIBT.htm" et poursuivre normalement. <p>
+Si ce n'est pas le cas vous pouvez cherchez le document de votre choix selon le titre.  <p> <p>
+Si toutefois vous ne trouvez pas votre bonheur vous pouvez regarder dans le fichier "NIBT.js" en faisant une recherche par mot clé.  <br>
+la structure des lignes est la suivante : <p>
+i++;entree[i] = new Element("nomdu document.pdf","descriptif du document","(source)","mots clés"); <br>
+quand vous avez trouvé votre mot clé dans le descript, vous aurez le nom du document qui traite du sujet recherché à la place de "nomdu document.pdf"
+ <p>
+Exemple : <p>
+vous cherchez ce document en tapant  <i>cherch</I> <p>
+vous trouverez cette ligne: <br>
+i++;entree[i] = new Element("AB mode demploi.htm","mode d'emploi","(ndlr)","rechercher, explications"); <br>
+le document recherché est donc : AB mode demploi.htm <p> <p>
+
+<P> Pour faire une recherche par le <b>numéro NIBT</b> il faut faire commencer le numéro par N<p>
+exemple<br>
+recherche : <b> 4.2.2 </B> <br>
+donne accès à tous les documents donc "4.2.2" est inclus dans le numéro comme : 5.4.2.2;<BR>
+alors que la recherche <b> N4.2.2 </B> <br>
+ne donne accès qu'aux documents dont le numéro commence par  "4.2.2" <P><P>
+
+si vous chercher une valeur avec une <b>décimale</B>, entre le point décimal et non la virgule
+<p>
+exemple<br>
+recherche : <b> 0.05 </B> <br>
+donne accès aux documents comportant la valeur 0,05 comme référence<BR>
+alors que la recherche <b> 0,05 </B> <br>
+ne donne accès à aucun document <P><P>
+
+si vous chercher une valeur avec une <b>unité</B>, ne laissez aucun espace entre la valeur et l'unité
+<p>
+exemple<br>
+recherche : <b> 50V</B> <br>
+donne accès aux documents comportant la valeur 50 V comme référence<BR>
+alors que la recherche <b> 50 V </B> <br>
+ne permet pas de trouver l'élément réecherché <P><P>
+
+
+N'hésitez pas à me transmettre vos documents pour compléter le contenu de ce dossier ou de me faire part de vos demandes d'ajout par mail.
+ <p>
+merci
+
+
+</body></html>

@@ -1,0 +1,1065 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur les automates programmables </title>
+<meta NAME="description" CONTENT=" tout savoir sur les automates programmables">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 12.0">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20110817">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<base target="principal">
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body><table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">API</td>
+          </tr>
+          <tr>
+            <td class="tbl2">&nbsp;<p><img height="10" src="../Divers/Fond/FLECHA4.gif" width="15" border="0"><a href="#CONSTI" target="_parent">Constitution</a> des AP.</p>
+            <p><img height="10" src="../Divers/Fond/FLECHA3.gif" width="15" border="0"><a href="I_Apiliste2.htm#MODEFC" target="_parent">Mode de fonctionnement</a> </p>
+            <p><img height="10" src="../Divers/Fond/FLECHA2.gif" width="15" border="0"><a href="I_Apiliste2.htm#RACC0" target="_parent">Raccordement</a> des AP </p>
+            <p><img height="10" src="../Divers/Fond/FLECHA1.gif" width="15" border="0"><a href="I_Apiliste2.htm#MODEPRO0" target="_parent">Mode</a> de programmation</p>
+            <p><img height="10" src="../Divers/Fond/FLECHA4.gif" width="15" border="0"><a href="I_Apiliste2.htm#LOGICO" target="_parent"> logiciel </a>de programmation : </p>
+            <p><img height="10" src="../Divers/Fond/FLECHA3.gif" width="15" border="0"><a href="../Logiq/I_Logiq.htm" target="_parent">électronique numérique</a></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+	<table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">Automates
+            programmable</span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p><font>Il existe beaucoup d'AP qui ont chacun leur
+            particularité de programmation. Les plus &quot;simples&quot; ont un mode de programmation
+            pas à pas et un déroulement du programme de manière séquentielle (il faut attendre que
+            la condition soit remplie pour que le programme passe à l'instruction suivante. Nous ne
+            traiteront pas de ce genre d'AP. La gamme suivante se programme en codes à l'aide d'un
+            ordinateur ou d'un programmeur. Ceux qui acceptent la programmation par ordinateur ont ,
+            en principe, des logiciels qui permettent une programmation facilitée, donc une lecture,
+            une modification, un dépannage simplifié (ladder diagramme - symbolique américaine,
+            diagramme des flux, portes logiques, etc.).</font><br>
+            </td>
+          </tr>
+        </table>
+   <p>&nbsp; </p>
+    <table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top">
+    <p>&nbsp;</p>
+    <div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><font><a name="MODEFO">Mode</a> fonctionnement d'un AP :</font></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p><font>Quelque soit le logiciel utilisé le mode de
+            fonctionnement de l'AP est le même. A partir d'un schéma représentant une commande le
+            programmeur traduit ce schéma en un programme mis dans des mémoires. Ce programme
+            lisible par un microprocesseur contient différents éléments:</font> </p>
+            <p>&nbsp;<ul>
+              <li><font>un pas de programme, (une ligne numérotée)</font> </li>
+              <li><font>une instruction ou code (par exemple: lire l'état d'une entrée, comparer deux
+                valeurs, etc.)</font> </li>
+              <li><font>une référence (par exemple: numéro d'une sortie)</font> </li>
+            </ul>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--></p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center"><a name="CONSTI">Constitution</a> des automates programmables: </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>Toute &quot;l'intelligence&quot; de l'automate réside
+            dans son CPU (unité centrale). Elle se compose des éléments suivant: <ul>
+              <li>un microprocesseur (traitement des informations) </li>
+              <li>une horloge interne (fonction de temporisation, synchronisation des opérations) </li>
+              <li>unité de calcul (addition binaire, compteur, décompteur) </li>
+              <li>plusieurs entrée (réception des données externes) </li>
+              <li>plusieurs sortie (émission des données vers l'extérieur, - pour relais, écran,
+                imprimante) </li>
+              <li>une mémoire ROM ou EPROM (contient le système d'exploitation) </li>
+              <li>une mémoire RAM divisée en zone: </li>
+              <li>programme utilisateur (code binaire, assembleur) </li>
+              <li>données utile au programme </li>
+              <li>données utile au programmeur (programme de base, registres, drapeaux, constantes) </li>
+              <li>etc. </li>
+              <li>bus de connexion pour des modules déportés (éventuel.) </li>
+            </ul>
+            <p>&nbsp;</p>
+            <p>L'unité centrale n'est pas à même de supporter des intensités de courant telles
+            qu'il y en a au travers des bornes d'entrées et de sorties de l'AP. Elles sont donc
+            protégées des surtensions éventuelles ou de ces courants trop intenses. Pour séparer
+            électriquement le CPU du reste de l'AP, il est souvent utilisé des opto-coupleurs.</p>
+            <p>&nbsp;</p>
+            <p>Lorsqu'on fait un programme, on peut choisir un langage évolué ( Ladder, Grafcet,
+            Logigramme). Les AP ne comprenant que les langages en liste d'instructions, il faut
+            compiler votre programme (si le logiciel de programmation ne le fait pas automatiquement)
+            avant de la transférer dans l'AP.</p>
+            <p>&nbsp;</p>
+            <p>On cherche également à documenter ( joindre des commentaires) un maximum le programme
+            pour qu'une autre personne puisse le comprendre et le modifier facilement. On peut
+            également déclarer les entrées, sorties, etc.. par des nom court et/ou des textes plus
+            long - par exemple : sur la sortie O00.01 est raccordé le relais K1 sur lequel commande
+            la ventilation : O00.01 - K1 - ventilation 1.</p>
+            <p>&nbsp;</p>
+            <p>Toutes ces adjonctions au programme de base ne sont pas prises en charge par l'AP.
+            L'ordinateur va créer pour ces données des fichiers spécifiques qui resteront dans la
+            mémoire d'archivage (disque dur) de votre choix. Sans ces fichiers, un rappel de votre
+            programme de l'AP vers l'ordinateur ne donnera que la liste d'instructions et le reste des
+            données peut être considéré comme perdu</p>
+            <p><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center"><font>AUTOMATES
+            PROGRAMMABLES <a name="SUCOS">SUCOS</a> PS 306</font></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><img height="296" alt="Sucos.jpg (21437 octets)" src="Sucos.jpg" width="489" align="right"><p><font>Le SUCOS PS 306 de Klöckner Moeller
+            est un automate dérivé du PS3 (ci-contre un PS4) qui peut faire partie d'un réseau de 9
+            appareils PS 306. Chaque module comporte 16 entrées et 16 sorties 24V CC numérique, 4
+            entrées (10 bits) et 1 sortie (12 bits) analogique, 1 connecteur DIN RS 485 pour des
+            unités d'E/S supplémentaires.</font></p>
+            <p><font>Les bornes d'entrées sont notées de Ix.y et celle de sortie de Qx.y - x prend
+            la valeur affectée à l'appareil PS 306, celui de base sera noté &quot;0&quot;; et y
+            prend la valeur de la position de la borne sur l'appareil PS 306 soit une valeur de 0 à
+            15, par exemple Q 0.0 défini la première sortie sur l'appareil de base.</font></p>
+            <p><font>Pour la programmation du SUCOS PS 306, on utilise soit une console de
+            programmation ou un ordinateur personnel avec le logiciel SUCOSOFT S30-S316-F.</font></p>
+            <p><font>Le SUCOS PS 306 peut se programmer en mnémoniques (Liste d'instructions), en
+            schéma à contact ( Ladder diagramme) ou en blocs de fonction (Logigramme).</font></p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center"><a name="SESTEP"></a>AUTOMATES PROGRAMMABLES SESTEP</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p><img height="403" alt="Sestep.jpg (46100 octets)" src="Sestep.jpg" width="549" align="right">Le SESTEP 290 est un automate à structure
+            modulaire. Selon les besoins, on peut ajouter des rack pouvant contenir plusieurs modules
+            d'entrées/sorties. On peut (en option) l'équiper d'une horloge interne.<br>
+            Le nombre maximum d'entrée/sortie est de 128 - par modules de 8 entrées ou 8 sorties ou
+            de 4 entrées + 4 sorties. Le module d'alimentation doit être alimenté en 24 V continu.</p>
+            <p>&nbsp;</p>
+            <p>Il se programme en liste d'instructions LI avec un appareil de manipulation (OPI-20)
+            soit à l'aide d'un logiciel (PRS-21 pour PC) en ladder diagramme .</p>
+            <p>Chaque bloque d'entrée/sortie (modèle de base) est équipé de 8 entrées ou 8
+            sorties qui peuvent être à relais ( 2 A par sortie ou 4 A par groupe de 4 sorties)-
+            c'est à dire que l'on peut y raccorder directement des objets 230V AC. Il existe aussi
+            des modules pour E/S analogique. </p>
+            <p>La définition des entrées se fait de X1 à X8 pour le premier module d'entrée puis
+            X9 à X16 pour le second, etc. Pour les sorties, leur définition se fait de Y1 à Y8 pour
+            le premier module de sortie puis de Y9 à Y16 pour le second, etc.</p>
+            <p>&nbsp;</p>
+            <p>Le SESTEP peut mémoriser l'état d'un bit dans un marqueur défini par la lettre
+            &quot;Cnnn&quot; ( nnn représente le numéro du marqueur par exemple C21). Les mots -
+            valeur d'une temporisation, d'un compteur, etc. - sont contenus dans des registres nommés
+            &quot;Vnnn&quot; .</p>
+            <p>&nbsp;</p>
+            <p><b>ADRESSE D'OPERANDES:</b></p>
+            <table cellPadding="1" width="100%" border="1" bordercolorlight="#0000FF" bordercolordark="#0000FF">
+<tbody>
+              <tr>
+                <th class="tbl1"><span class="corps">Opérande </span></th>
+                <th class="tbl1"><span class="corps">Zone d'adressage </span></th>
+                <th class="tbl1"><span class="corps">indications </span></th>
+                <th class="tbl1"><span class="corps">code </span></th>
+                <th class="tbl1"><span class="corps">Désignation </span></th>
+              </tr>
+              <tr>
+                <td><span class="corps">Xnnn </span></td>
+                <td><span class="corps">Entrées </span></td>
+                <td><span class="corps">X001 à Xmmm (mmm = 128 - nombre de sorties) </span></td>
+                <td><span class="corps">X: </span></td>
+                <td><span class="corps">Entrée </span></td>
+              </tr>
+              <tr>
+                <td><span class="corps">Ynnn </span></td>
+                <td><span class="corps">Sorties </span></td>
+                <td><span class="corps">Y1 à Ymmm (mmm = 128 - nombre d'entrées) </span></td>
+                <td><span class="corps">S : </span></td>
+                <td><span class="corps">Sortie </span></td>
+              </tr>
+              <tr>
+                <td><span class="corps">Vnnn </span></td>
+                <td><span class="corps">Registres </span></td>
+                <td><span class="corps">V001 à V064 </span><p><span class="corps">V066 à V128</span></p>
+                <p><span class="corps">V129 à V144 </span></td>
+                <td>&nbsp;</td>
+                <td><span class="corps">compteur / tempo. </span><p><span class="corps">mémoire de mots</span></p>
+                <p><span class="corps">registres spéciaux </span></td>
+              </tr>
+              <tr>
+                <td><span class="corps">Cnnn </span></td>
+                <td><span class="corps">Marqueurs </span></td>
+                <td><span class="corps">C001 à C232 </span><p><span class="corps">C233 à C256 </span></td>
+                <td>&nbsp;</td>
+                <td><span class="corps">mémoire bit </span><p><span class="corps">marqueur spéciaux </span></td>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td><span class="corps">compteur de </span><p><span class="corps">pas </span></td>
+                <td><span class="corps">de S101 à S116 / de S801 à S816 </span></td>
+                <td>&nbsp;</td>
+                <td><span class="corps">compte 16 pas du </span><p><span class="corps">registre V1 à V8 </span></td>
+              </tr>
+</tbody>
+            </table>
+            <p>&nbsp;</p>
+            <p><font color="#0000ff"><b>Exemple de marqueurs spéciaux C</b></font> <ul>
+              <li><font color="#0000ff">C241 bit de non retenue après une opér. arith. ou de comparaison</font>
+              </li>
+              <li><font color="#0000ff">C242 bit de retenue après une opér. arith. ou de comparaison</font>
+              </li>
+              <li><font color="#0000ff">C245 toujours à 0</font> </li>
+              <li><font color="#0000ff">C246 signal carré T = 0,1 s </font></li>
+              <li><font color="#0000ff">C247 signal carré T = 0,4 s </font></li>
+              <li><font color="#0000ff">C247 signal carré T = 0,8 s </font></li>
+            </ul>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  6ème sujet les moteur tri alimenté en mono//-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center"><a name="PMC"></a>AUTOMATES
+            PROGRAMMABLES PMC 20</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>Le PMC 20 est un automate programmable pouvant gérer 80
+            entrées et 80 sorties digitales ainsi que 8 entrées et une sortie analogiques. On peut
+            (en option) l'équiper d'une horloge hebdomadaire.</p>
+            <p>&nbsp;</p>
+            <p>Il se programme en liste d'instructions LI, en ladder diagramme et schéma logique
+            (étendu avec une bibliothèque personnel) LOGSR et/ou en Grafcet.</p>
+            <p>&nbsp;</p>
+            <p>Chaque bloque d'entrée/sortie (modèle de base) est équipé de 8 entrées et 8
+            sorties (2A) et 8 éléments définissables par programmation en entrée ou en sortie
+            (0,5A). La définition des entrées se fait par &quot;I xx.yy&quot; - I pour
+            &quot;Input&quot; , xx nº paire du module (øø pour le premier) et yy pour sa place sur
+            le module. Les sorties sont définies par &quot;O zz.yy&quot; - O pour &quot;Output&quot;,
+            zz xx nº impaire du module (ø1 pour le premier) et yy pour sa place sur le module.</p>
+            <p>&nbsp;</p>
+            <p>Chaque I/O représente un bit. Un ensemble de 4 bits est appelé &quot;digit&quot;,
+            celui de 8 bits : un byte (octet) et celui de 16 bits : un Word (mot).</p>
+            <p>&nbsp;</p>
+            <p>Le PMC 20 peut mémoriser l'état d'un bit dans un drapeau défini par la lettre
+            &quot;M&quot;. Les mots sont contenus dans des registres nommés &quot;D&quot; (une valeur
+            analogique se trouve dans &quot;D 15.yy). Pour un fonctionnement en mode séquentiel, le
+            compteur de pas se nomme &quot;S&quot;.</p>
+            <p>&nbsp;</p>
+            <p><br clear="all">
+            <b>ADRESSE D'OPERANDES:</b></p>
+            <div align="center"><center><table cellPadding="1" width="90%" border="1" bordercolorlight="#0000FF" bordercolordark="#0000FF">
+<tbody>
+              <tr>
+                <th class="tbl1"><span class="corps">Opérande </span></th>
+                <th class="tbl1"><span class="corps">Zone d'adressage </span></th>
+                <th class="tbl1"><span class="corps">indications </span></th>
+              </tr>
+              <tr>
+                <td><span class="corps">I </span></td>
+                <td><span class="corps">Entrées I øø.øø - I øø.15 / I ø2.øø - I ø2.15/... I
+                1ø.15 </span></td>
+                <td><span class="corps">I : Input </span></td>
+              </tr>
+              <tr>
+                <td><span class="corps">O Sorties </span></td>
+                <td><span class="corps">O ø1.øø - O ø1.15 </span><p><span class="corps">O ø3.øø - O
+                ø3.15 / O ø5.øø - O ø5.ø7 /. O11.ø7 </span></td>
+                <td><span class="corps">O : Output </span></td>
+              </tr>
+              <tr>
+                <td><span class="corps">D Registre de données </span></td>
+                <td><span class="corps">D øø.øø - D øø.63 / D ø1.øø - D ø1.63 ... 15.63 </span><p><span class="corps">¥ Reg.D normal : D øø.øø...D 13.63</span></p>
+                <p><span class="corps">¥ Reg.D en communication : D 14.øø...D 14.63 </span></p>
+                <p><span class="corps">¥ Reg.D entrées analogique : D 15.øø...D 15.14</span></p>
+                <p><span class="corps">¥ Reg.D sorties analogiques : D 15.16</span></p>
+                <p><span class="corps">¥ Reg.D affichage : D 15 56...D 15.63 </span></td>
+                <td><span class="corps">zone de registre de </span><p><span class="corps">données avec</span></p>
+                <p><span class="corps">tâche </span></td>
+              </tr>
+              <tr>
+                <td rowSpan="2"><span class="corps">M Drapeaux </span></td>
+                <td><span class="corps">M 16.øø - M 16.15 / M 17.øø - M 17.15/..23.15 </span></td>
+                <td><span class="corps">¥ pour des tâches </span><p><span class="corps">spéciales </span></td>
+              </tr>
+              <tr>
+                <td><span class="corps">Drapeau spécial M4ø.øø - 4ø.15 </span></td>
+                <td><span class="corps">¥ voir tableau séparé </span></td>
+              </tr>
+              <tr>
+                <td><span class="corps">S Compt.de pas </span></td>
+                <td><span class="corps">S øø.øø - øø.99 / ø1.øø - ø1.99 / ...23.99 </span></td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td><span class="corps">R Registre </span></td>
+                <td><span class="corps">R ¥ R øø.øø - øø.15 / ø1.øø - ø1.15 / ...ø3.15 </span><p><span class="corps">¥ R ø4.øø - ø4.ø6 | ø5.øø - ø5.ø6 / ... 11.ø6 ø4.. ø6.. ø8..</span></p>
+                <p><span class="corps">ø5.. ø7.. ø9.. </span></td>
+                <td><span class="corps">Lire et écrire un mot </span><p><span class="corps">lire mot</span></p>
+                <p><span class="corps">écrire mot </span></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>&nbsp;</p>
+            <h3 align="left">fonctionnement de l'automate</h3>
+            <p>&nbsp;</p>
+            <p>Pour exécuter un programme l'automate procède par cycles. Il lit d'abord toutes les
+            instructions, puis exécute les opérations. Ce cycle dure de 0,5 à 5 ms selon
+            l'importance du programme</p>
+            <p>&nbsp;</p>
+            <h3>Fonctionnement de l'unité logique (LU)</h3>
+            <p>&nbsp;</p>
+            <p>Les opérations unibits se font seulement si le registre RR (registre résultat) est à
+            &quot;1&quot;. Le premier bit passe dans l'UL puis est stockée dans le RR. S'il est a
+            &quot;1&quot; l'opération logique demandée (AND, OR, etc. ) est faite avec le deuxième
+            bit. En cas d'opération avec des blocs (AB, OB) le résultat intermédiaire est mis dans
+            le MI pour la future opération logique.</p>
+            <p align="center"><img height="149" src="../Logiq/al.gif" width="484" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></p>
+            <p>.</p>
+            <p>&nbsp;</p>
+            <h3>Fonctionnement de l'unité logique et arithmétique (ALU)</h3>
+            <p>Si le RR est à &quot;1&quot; l'opération multibits est exécutée. Le principe est
+            globalement le même que pour l'LU:</p>
+            <p align="center"><img height="147" src="../Logiq/alu.gif" width="455" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></p>
+            <p>&nbsp;</p>
+            <p>Dans le cas où l'on veut qu'une opération avec registres se fasse à chaque cycle, il
+            faut mettre le contenu du RR à &quot;1&quot;. On peut le faire avec le Drapeau M4ø.øø
+            :</p>
+            <p><font color="#af0000">L M 4ø.øø (met le RR à &quot;1&quot;)</font></p>
+            <p>( le RRM aux. contient les retenues si le résultat est plus grand que ce que peut
+            contenir le RRM).</p>
+            <p>&nbsp;</p>
+            <p><font color="#0000ff"><b>Exemple de drapeaux Spéciaux M4ø.nn</b></font> <ul>
+              <li><font color="#0000ff">M4ø.øø RR sur 1 condition toujours vraie</font> </li>
+              <li><font color="#0000ff">M 4ø.ø1 à 1 au 1er cycle actif qu'au démarrage</font> </li>
+              <li><font color="#0000ff">M 4ø.ø2 cadence ø,1 s génère un signal carré</font> </li>
+              <li><font color="#0000ff">M 4ø.ø3 cadence 1,ø s génère un signal carré</font> </li>
+              <li><font color="#0000ff">M 4ø.ø4 cadence ø,ø1 s génère un signal carré</font> </li>
+              <li><font color="#0000ff">M 4ø.ø5 bit supérieur ou inférieur de RRM lors de décalage</font>
+              </li>
+            </ul>
+            <p>&nbsp;<br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><a name="MAS"></a>AUTOMATES
+            PROGRAMMABLES MAS</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p><img height="324" alt="CPU715.jpg (25164 octets)" src="CPU715.jpg" width="562" align="right">Le Système MAS est un système avec modules
+            déportés. C'est à dire que l'on place des unités (appelée CPU - par exemple CPU 715)
+            que l'on place à différents endroits dans l'installation. Ces différents modules sont
+            décentralisés ce qui évite de tirer toutes les lignes de commande à un seul endroit,
+            mais en différents lieux ce qui diminue la longueur des lignes. Pour que l'ensemble de
+            ces modules puissent communiquer entre eux (par exemple : que la sonde raccordée au
+            module du 2ème étage commande la pompe raccordée au module du sous-sol) il faut les
+            lier électriquement avec un « bus ». Le type de bus utilisé est le bus CAN à 3 fils.
+            Selon les besoins, on peut ajouter des module - CPU - pour entrées/sorties analogiques ou
+            numériques, pouvant contenir plusieurs modules d'entrées/sorties.</p>
+            <p>&nbsp;</p>
+            <p>La programmation se fait à l'aide d'un logiciel - CAP 1131 (software tournant sous
+            Windows95) et une liaison série RS232 (COM1 ou COM2). Les modules se programment soit en
+            liste d'instructions LI soit en ladder diagramme, soit en Grafcet, soit en langage
+            évolué orienté objet le C++.</p>
+            <p>&nbsp;</p>
+            <p>Un module type CPU 715 est équipé de 8 entrées ou 8 sorties. Certains modules sont
+            construit avec des sorties à relais c'est à dire que l'on peut y raccorder directement
+            des objets 230V AC.</p>
+            <p>&nbsp;</p>
+            <p>La programmation est très structurée. Chaque entrée, sortie ou constante devra être
+            nommée (par exemple: Ix_ sonde_ext) et définie (par exemple : valeur entière) avant
+            d'être employée. Toutefois on utilisera directement son nom dans le programme sans
+            s'inquiéter de sa position physique (entrée 2 du CPU 714 du rez).</p>
+            <p>&nbsp;</p>
+            <p>Lors de la programmation on peut créer librement des variables ou des constantes
+            pouvant contenir des valeurs de différents types : entier, hexadécimale, réel, réel
+            double précision, etc..</p>
+            <p>&nbsp;</p>
+            <p>Une importante bibliothèque de fonctions - temporisation, comptage, etc..- est mise à
+            disposition.</p>
+            <p>Ce programme utilise la norme <b>CEI 1131</b> qui devrait se généraliser pour la
+            programmation des automates.</p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  7ème sujet : les moteurs ioniques //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">AUTOMATES
+            PROGRAMMABLES <a name="LOGO">LOGO</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p class="corps"><img height="395" alt="Logo.jpg (22372 octets)" src="Logo.jpg" width="368" align="right">Cet automate vendu
+            par l'entreprise Siemens est prévu initialement pour de petites applications. Il a dans
+            sa version de base 6 entrées et 4 sorties. On trouve actuellement des Logo qui ont plus
+            d'entrées et de sortie (par exemple 12 entrées, 8 sorties).</p>
+            <p>&nbsp;</p>
+            <h3>Ses possibilités de raccordement sont diverses: (liste non - exaustive)</h3>
+            <p>en version 6 entrées et 4 sorties : <ul>
+              <li>alimentation et contacts 24 V - sorties transistorisées -&nbsp;&nbsp; LOGO 24 </li>
+              <li>alimentation et contacts24 V sorties à relais -
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                LOGO 24R </li>
+              <li>alimentation et contacts 24 V sorties à relais + horloge -&nbsp; LOGO 24RC </li>
+              <li>alimentation et contacts 12/24 V sorties à relais + horloge -&nbsp; LOGO 12/24RC </li>
+              <li>alimentation et contacts 230 V - sorties transistorisées - LOGO 230 </li>
+              <li>alimentation et contacts 230 V sorties à relais -
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; LOGO
+                230R </li>
+              <li>alimentation et contacts 230 V sorties à relais + horloge - LOGO 230RC. </li>
+            </ul>
+            <h3>en version 12 entrées et 8 sorties :&nbsp;&nbsp; </h3>
+            <p>&nbsp;<ul>
+              <li>alimentation et contacts 24 V - sorties transistorisées -&nbsp;&nbsp; LOGO 24 L </li>
+              <li>alimentation et contacts 24 V sorties à relais -
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                LOGO 24RL </li>
+              <li>alimentation et contacts 230 V sorties à relais -
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; LOGO
+                230RL </li>
+              <li>alimentation et contacts 230 V sorties à relais + horloge - LOGO 230RCL. </li>
+            </ul>
+            <h3>en version 12 entrée et 8 sorties + port pour bus d'interface AS (pour 4 entrées et
+            4 sorties suppl.) </h3>
+            <p>&nbsp;<ul>
+              <li>alimentation et contacts 24 V - sorties transistorisées -&nbsp;&nbsp;&nbsp;&nbsp; LOGO
+                24 LB11 </li>
+              <li>alimentation et contacts 24 V sorties à relais -
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                LOGO 24RLB11 </li>
+              <li>alimentation et contacts 230 V sorties à relais -
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                LOGO 230RLB11 </li>
+            </ul>
+            <p align="left">version à 12 entrées:</p>
+            <p align="center"><img height="328" alt="Logo_12.gif (7398 octets)" src="Logo_12.gif" width="446"></p>
+            <p align="left">version avec bus connectable :</p>
+            <p align="center"><img height="328" alt="LogoA_12.gif (7659 octets)" src="LogoA_12.gif" width="446"></p>
+            <p>&nbsp;</p>
+            <p>Avec des sorties à relais chaque contact supporte 2 ampères. L'alimentation des
+            entrées se fait avec la même tension que celle d'alimentation de l'automate.</p>
+            <p>&nbsp;</p>
+            <p>Le LOGO peut se programmer aussi avec un PC (avec les dernières version soft
+            également MAC et Linux). Toutefois si l'on ne possède pas la version 3.1 (CD) le
+            logiciel proposé (version 3.0 ou antérieure) a le mode de programmation qui est le même
+            que celui du LOGO lui-même - on actionne les touches du LOGO dessiné à l'écran (seule
+            facilité : les touches de direction du clavier sont utilisable)! Le seul réel avantage
+            est de pouvoir visualiser le programme dans son ensemble.</p>
+            <p>&nbsp;</p>
+            <p>Il faut également noter que la famille LOGO s'est agrandie avec des modules
+            d'extension: <ul>
+              <li>module de mesure de température </li>
+              <li>module TOR (4 sorties 5A / 4 entrées 24 V) </li>
+              <li>module de communication entre LOGO </li>
+            </ul>
+            <p>Le LOGO possède un affichage qui permet de visualiser</p>
+            <blockquote>
+              <p>- en mode RUN</p>
+              <blockquote>
+                <ul>
+                  <li>l'état logique des entrées </li>
+                  <li>l'état logique des sorties </li>
+                  <li>l'heure (LOGO 230RC) </li>
+                </ul>
+              </blockquote>
+            </blockquote>
+            <p>&nbsp;</p>
+            <blockquote>
+              <p>- en mode <a href="../Logiq/Plogo.htm" target="_parent">programmation</a></p>
+              <blockquote>
+                <ul>
+                  <li>le bloc en cours de programmation </li>
+                  <li>sa fonction </li>
+                  <li>sa sortie </li>
+                  <li>ses entrées </li>
+                </ul>
+              </blockquote>
+              <p>&nbsp;</p>
+              <p>- autres</p>
+              <blockquote>
+                <ul>
+                  <li>menus et sous menus </li>
+                  <li>réglage de l'horloge </li>
+                </ul>
+              </blockquote>
+            </blockquote>
+            <p><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  7ème sujet : les moteurs ioniques //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center"><a name="EIB"></a>SYSTEME
+            EIB</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <p>Le système EIB est aussi un système à bus conçu par un ensemble de fabriquants (par
+            exemple: Feller, Hager, Théalit, etc..) ce qui assure - théoriquement - qu'un produit
+            EIB d'une marque est compatible avec les produits EIB d'autres fournisseurs.</p>
+            <p>Dans le système EIB une partie de l' ''intelligence'' est dans le organes de commande
+            (poussoirs) et dans les organes commandés. En effet chacun des éléments raccordés au
+            bus doit avoir une adresse (un repère électronique qui permet de différencier chaque
+            élément raccordé au bus) distincte à programmer lors de l'installation (ce qui
+            augmente le prix du matériel installé ).</p>
+            <p>&nbsp;</p>
+            <p>La programmation se fait par PC. Le logiciel doit permettre une visualisation de chaque
+            pièce, de chaque appareil raccordé (poussoir, sonde, lampe, stores, moteurs, etc..) et
+            permettre un contrôle rapide de l'état d'une installation et une surveillance efficace.</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp; </p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center"><a name="TEBIS"></a>SYSTEME
+            TEBIS</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p class="corps"><img height="203" alt="Tebis.jpg (23229 octets)" src="Tebis.jpg" width="532" align="right">Ce système
+            d'automatisation est commercialisé par l'entreprise Hager.</p>
+            <p>&nbsp;</p>
+            <p>Ce système est un intermédiaire entre les automates programmables et le système EIB.
+            Son mode de programmation est très simplifié par rapport aux automates traditionnels, ce
+            qui convient particulièrement aux petites installations. </p>
+            <p>&nbsp;</p>
+            <p>La gamme des produits Tébis couvrent les besoins d'automatisation dans les domaines
+            suivant: <ul>
+              <li>ventilation </li>
+              <li>volets roulants, persiennes, stores </li>
+              <li>chauffage et climatisation </li>
+              <li>éclairage </li>
+            </ul>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <p>Les organes de commandes peuvent être soit des poussoirs contacts usuels ou
+            interrupteurs, soit des sondes de luminosité, température, détecteurs de fenêtre
+            ouverte, etc..</p>
+            <p>&nbsp;</p>
+            <p>Tébis est un système de bus à deux fils qui relie les différents modules entre eux.
+            Les organes de commande et les objets commandés se raccordent eux à chaque module.
+            Evidemment un organe raccordé à un module peut , via le bus, commander un objet
+            raccordé à un autre module. Pour définir le mode de fonctionnement de ce système, on
+            utilise l'expression « intelligence répartie » ce qui signifie que chaque modules
+            traitent ses entrées / sorties indépendamment des autres modules sans passer par une
+            unité centrale comme pour les automates programmables.</p>
+            <p>&nbsp;</p>
+            <p>L'architecture du réseau Tébis comprend un ligne principale sur laquelle on peut
+            raccorder 12 lignes secondaires (chacune s'appelant zone). A chaque ligne on peut
+            raccorder 64 appareils. D'autre extension sont possible pour obtenir un réseau de plus de
+            720 km et 46000 produits raccordés. </p>
+            <p>&nbsp;</p>
+            <p>Les différentes fonctions sont pour <ul>
+              <li>l'éclairage: programmation horaire, scénario , variation de l'éclairage </li>
+              <li>le chauffage : direct ou accumulation (aussi pour circulation eau chaude) </li>
+              <li>volets : contrôle des niveaux, ouv./ferm. en fonction du vent, de la lumnosité,
+                inclinaison des lamelles </li>
+              <li>gestion d'énergie: comptage, délestage, régulation, programmation horaire </li>
+            </ul>
+            <p>&nbsp;</p>
+            <p>Il est également possible d'avoir une surveillance des installations du bâtiments par
+            supervision ou télé-supervision.</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">Raccordement
+            des automates programmables</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>Il y a deux types de mode de raccordement des AP aussi
+            bien pour les entrées que pour les sorties:</p>
+            <p>&nbsp;<ul>
+              <li>les entrées supportent une tension de commande de 230V ou seulement de la basse tension
+                (24V)</li>
+              <li>les sorties acceptent un raccordement à courant fort /230 V ou seulement à la tension
+                de 24V</li>
+            </ul>
+            <p>&nbsp;</p>
+            <p>En cas de possibilité de raccordement des sorties directement sur le réseau, il faut
+            faire attention au courant max. admissible par sortie et par groupe de sortie. Si 2
+            ampères peuvent traverser chacune des bornes de sortie d'un AP, il est peut probable
+            qu'un groupe de 8 entrées supporte 16 ampères. Les sorties supportant le raccordement
+            direct au réseau est souvent appelé &quot; sortie à relais&quot;. </p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">RACCORDEMENT <a name="RACCSESTEP">SESTEP</a> 290</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p align="center"><b><img height="336" src="../Logiq/raccsestep.gif" width="458" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></b> </p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">RACCORDEMENT <a name="RACCLOGO">LOGO</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p align="center"><b><img height="306" src="../Logiq/racclogo.gif" width="481" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></b></p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">RACCORDEMENT <a name="RACCPMC">PMC</a> 20</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p align="center"><img height="348" src="../Logiq/raccpmc.gif" width="501" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">RACCORDEMENT <a name="RACCMAS">MAS</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p align="center"><img height="285" src="../Logiq/raccmas.gif" width="476" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">RACCORDEMENT <a name="RACCEIB">EIB</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p align="center"><b><img height="126" src="../Logiq/racceib.gif" width="490" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></b></p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">RACCORDEMENT <a name="RACCTEBIS">Tébis</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p align="center"><img height="199" src="../Logiq/racctebis.gif" width="509" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">.</p>
+    <p align="center">.</p>
+    <p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">Mode de
+            programmation :</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p><b><a name="LI"></a>LISTE D'INSTRUCTION:</b></p>
+            <p>&nbsp;</p>
+            <p>La programmation en liste d'instructions demande de connaître toutes les instructions
+            de l'automates que vous désirez programmer. Ce mode de programmation permet souvent des
+            exécutions de programme plus rapide.</p>
+            <p>Le programme n'a pas besoin d'être compilé.</p>
+            <p>Les instructions sont souvent différentes pour chaque fabriquant. Des tentatives de
+            normalisation sont en cours. La dernière norme est la CEI 1131. Les fabriquants qui
+            l'utilise doivent utiliser les mêmes instructions et la même syntaxe</p>
+            <p>&nbsp;</p>
+            <p>Liste partielle d'instructions :</p>
+            <p>( LOGO ne peut pas se programmer en LI)</p>
+            <p align="center"><b><img height="372" src="../Logiq/li.gif" width="509" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></b></p>
+            <p>&nbsp;</p>
+            <p>exemple comparatif de programme :</p>
+            <p align="center"><img height="142" src="../Logiq/expli.gif" width="465" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">LADDER
+            PROGRAMMATION EN <a name="LADDER">LADDER</a> DIAGRAMME ( SYMBOLIQUE AMERICAINE)</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>Le ladder diagramme est un mode de programmation
+            utilisant une symbolique beaucoup plus lisible que les codes booléen ou listes
+            d'instructions.</p>
+            <p align="center"><img height="386" src="../Logiq/logsr1.gif" width="500" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></p>
+            <p align="center"><img height="291" src="../Logiq/logo1.gif" width="488" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></p>
+            <p align="center"><img height="293" src="../Logiq/logrsr3.gif" width="493" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></p>
+            <p><a name="LOGSR">exemple</a> (PRS-21) mélange de Ladder et de Logigramme</p>
+            <p align="center"><img height="189" alt="SyA.gif (2595 octets)" src="SyA.gif" width="537"></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">PROGRAMMATION
+            EN LOGIGRAMME</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>La programmation en logigramme est une représentation en
+            portes logiques ( voir chapitre 1.1.2) du programme. Il arrive souvent que l'éditeur
+            logigramme d'un logiciel de programmation soit inclus dans l' éditeur Ladder.</p>
+            <p>On peut ainsi utiliser les deux types de programmation au sein d'un même programme ce
+            qui permet l'emploi de la bibliothèque d'éléments fonctionnels (petit sous-programmes,
+            par exemple : compteur, temporisation, etc...).</p>
+            <p>Selon le logiciel de programmation il est souvent indispensable de compiler (traduire
+            en LI) votre programme avant de le transmettre à l'automate programmable.</p>
+            <p>&nbsp;</p>
+            <p align="center"><b><img height="170" src="../Logiq/exlogsr.gif" width="476" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></b></p>
+            <p>Note: il existe beaucoup d'autres solutions pour cet exercice. L'entrée CLK compte,
+            dans V001, le nombre de fois que l'entrée passe de 0 à 1. Le RS remet le contenu du V001
+            à 0 et la sortie Q à 0. La valeur de PV est celle qui sert de référence; lorsque V001
+            contient 16 alors la sortie Q devient active. CV contient le registre qui mémorise le
+            nombre d'impulsions reçue par CLK.</p>
+            <p>Pour des commandes plus compliquées les éditeurs ont mis a disposition des
+            programmeurs des bibliothèques d'éléments fonctionnels.</p>
+            <p>par exemple :</p>
+            <p align="center">&nbsp;</p>
+            <p align="center">&nbsp;</p>
+            <p align="center"><img height="259" src="../Logiq/elfo.gif" width="360" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></p>
+            <p>exemple d'un programme mélangeant du code Ladder et EF</p>
+            <h3 align="center"><img height="148" src="../Logiq/exlorsef.gif" width="444" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></h3>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">PROGRAMMATION
+            EN <a name="GRAFCET">GRAFCET</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>L'éditeur GRA permet de programmer graphiquement des
+            commandes séquentielles. Dans le cadre de se cours, nous ne traiterons que les programmes
+            de Sélection.</p>
+            <p>L'automate peut gérer plusieurs chaîne GRA simultanément. Chaque chaîne commence
+            par un chaîne de pas de début, puis est composée de transitions et de pas avec
+            éventuellement des embranchements alternatifs ou simultanés et finalement se termine par
+            un saut à un pas de la chaîne.</p>
+            <p>Le programme devant se terminer par l'instruction EP ( End Program) il faut créer une
+            dernière chaîne qui ne contient qu'un seul pas permanent qui contient cette instruction.
+            </p>
+            <p>&nbsp;</p>
+            <p>Chaque pas ou transition doit être programmé (dans un élément appelé Loupe). Le
+            pas contient ce qu'il faut faire et la transition la condition à remplir avant que le
+            programme exécute le pas suivant.</p>
+            <p>&nbsp;</p>
+            <p align="center"><b><img height="308" src="../Logiq/gra.gif" width="479" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></b></p>
+            <p>On peut programmer les LOUPES (les pas et les transitions) soit en LI soit en
+            logigramme soit en Ladder. Une fois le programme terminé, il faut le compilé avant de le
+            transmettre au PMC.</p>
+            <p>&nbsp;</p>
+            <p>La représentation écran peut être modifiée dans le menu &quot;LAYOUT&quot;, ce qui
+            permet d'agrandir l'image et de visualiser des commentaires.</p>
+            <p>&nbsp;</p>
+            <p><font color="#00af00">exemple d'un programme :</font></p>
+            <p align="center"><img height="347" src="../Logiq/exgra.gif" width="423" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">PROGRAMMATION
+            DU <a name="PLOGO">LOGO</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>Le logo peut se programmer avec les touches de
+            programmations prévus sur les automates. Dans ce cas la programmation se fait en
+            logigramme soit&nbsp; une représentation en portes logiques et éléments fonctionnels
+            tels que compteurs, horloges, relais temporisés, relais pas à pas.</p>
+            <p>&nbsp;</p>
+            <p>On peut également utiliser des <a href="http://denis/ds/Logiq/Plogo.htm" target="_self">logiciels</a> - anciennement que PC et dans les dernières version PC Mac
+            ou linux - spécifiques pour la programmation des différents modèles. Toutes ces
+            programmations se font en logigramme.</p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">.</p>
+    <p align="center">.</p>
+    <p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">PROGRAMMATION
+            AVEC LA NORME <a name="PCEI">CEI</a> 1131</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>La programmation peut se faire soit en LI (voir chapitre
+            2.3.1) soit en ladder diagramme (voir chapitre 2.3.2) soit en logigramme (voir chapitre
+            2.3.3) soit encore en langage C++ (l'apprentissage du langage de programmation C++ n'entre
+            pas dans le cadre de ce cours). Toutefois on peut ajouter à ce qui a déjà été écrit
+            que la norme CEI 1131 défini une programmation structurée, orientée objet.</p>
+            <p>Avant de commencer l'écriture d'un programme, il faut créer sa structure, définir
+            les modules raccordés (numéroter les n&#156;uds) et comment ils sont raccordés entre
+            eux (bus) et définir les éléments qui y seront traité (entrées/sorties -
+            variables/constantes).</p>
+            <p>&nbsp;</p>
+            <p>Une tâche Task contient obligatoirement un ou plusieurs programmes POU (programmes
+            pouvant tourner individuellement).</p>
+            <p>Chaque POU a son entête EADER (déclaration des variables, constantes, I/O
+            utilisées,..)</p>
+            <p>Chaque POU a un &lt;corps&gt; BODY ( les instructions ).</p>
+            <p>Chaque BODY a ses I/O , ses variables, ses constantes,..</p>
+            <p>&nbsp;</p>
+            <p align="center"><img height="341" src="../Logiq/cei.gif" width="490" align="bottom" X-SAS-UseImageHeight X-SAS-UseImageWidth></p>
+            <p>&nbsp;</p>
+            <p>Tous ces éléments doivent être programmés avant de commencer l'édition du
+            programme </p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center">Programmation
+            des bus <a name="PEIB">EIB</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>Pour programmer un système bus EIB, il faut un logiciel
+            ( par exemple : FMTool de Levy) . Ce dernier est fourni par les différentes entreprises
+            qui fournissent du matériel EIB.</p>
+            <p>&nbsp;</p>
+            <p>Le principe est de programmer une adresse différente pour organe de commande - sonde,
+            poussoir, fin de course, interrupteur, etc... - et aussi une adresse différentes pour
+            tous les actionneurs - stores, commutation, variateurs, afficheurs, manager TV.</p>
+            <p>&nbsp;</p>
+            <p>La programmation se fait par l'emploi de bloc de fonctions, par exemple :</p>
+            <p>&nbsp;<ul>
+              <li>logiques (portes, flip-flop)</li>
+              <li>analogiques (comparateur)</li>
+              <li>mathématique ( addition, multiplication, logarithme)</li>
+              <li>réglage ( intégrateurs )</li>
+              <li>conversion de donnée</li>
+            </ul>
+            <p>&nbsp;</p>
+            <p>Le logiciel de programmation est un logiciel graphique. Le programme doit être
+            compilé avant d'être chargé dans le EIBus (module de fonction).</p>
+            <p>&nbsp;</p>
+            <p>Note : des organes de sécurité tels que détecteurs de pluie, de bris de glaces,
+            contacts de portes et fenêtre, détecteur de fumée, de fuite d'un liquide font partie de
+            la gamme EIB et peuvent facilement s'intégrer dans un concept global de surveillance.</p>
+            <p>&nbsp;</p>
+            <p>Il existe également des passerelles pour l' EIBus et le réseau téléphonique RNIS</p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">Programmation
+            du système <a name="PTEBIS">Tébis</a> </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>La première étape consiste à définir les liaisons .
+            Pour cela il faut placer le commutateur du (des) module (s) concerné (s) sur la position
+            de configuration (0...9). Ensuite il faut actionner successivement sur tous les organes de
+            commandes pour les entrées</p>
+            <p>&nbsp;</p>
+            <p>Pour la programmation, il faut sélectionner la position prog. avec le commutateur.
+            Puis, pour chaque sortie sélectionner les entrées et ensuite presse sur la touche
+            correspondant à la sortie à programmer.</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><p class="auto-style1"><a href="../I_index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" WIDTH="96" HEIGHT="108" alt="dsdem.gif (1088 octets)"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+    <p align="center">&nbsp;</td>
+  </tr>
+</table>
+</body>
+
+</html>

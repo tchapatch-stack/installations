@@ -1,0 +1,437 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> en savoir un peu plus ..</title>
+<meta NAME="description" CONTENT=" en savoir un peu plus">
+<meta NAME="Keywords"
+CONTENT="nombre complexe, vecteurs, condensateur, transformteur, nombre, nom,">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 12.0">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20060805">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<script LANGUAGE="Javascript">
+	<!--
+	var d1;	// valeur entrer & formule de calcul
+	var d2;	// valeur de text
+	
+// parametre-> calcul et afficher le résultat
+
+	function energie(form)
+       {	
+	var list1=(document.conv.sodi.selectedIndex); 
+	var list2=(document.conv.soda.selectedIndex);
+
+	if (list1==0 && list2==0) {
+	d1=(form.entree.value);
+	d2="J ";
+	ar(form);
+	}
+
+	if(list1==0 && list2==1) {
+	d1=(form.entree.value * (2.78 * (Math.pow(10,-4))));
+	d2="wh";
+	ar(form);
+	}
+
+	if(list1==0 && list2==2) {
+	d1=form.entree.value * (2.39 * (Math.pow(10,-1)));
+	d2="cal";
+	ar(form);
+	}
+
+	if(list1==0 && list2==3) {
+	d1=form.entree.value * (3.78 * (Math.pow(10,-7)));
+	d2="chh";
+	ar(form);
+	}
+
+	if(list1==1 && list2==0) {
+	d1=form.entree.value * (3.6 * (Math.pow(10,3)));
+	d2="J ";
+	ar(form);
+	}
+
+	if(list1==1 && list2==1) {
+	d1=form.entree.value;
+	d2="wh";
+	ar(form);
+	}
+
+	if(list1==1 && list2==2) {
+	d1=form.entree.value * 860 ;
+	d2="cal";
+	ar(form);
+	}
+
+	if(list1==1 && list2==3) {
+	d1=form.entree.value * (1.36 * (Math.pow(10,3))) ;
+	d2="chh";
+	ar(form);
+	}
+
+	if(list1==2 && list2==0) {
+	d1=form.entree.value * 4.190 ;
+	d2="J ";
+	ar(form);
+	}
+
+	if(list1==2 && list2==1) {
+	d1=form.entree.value * (1.16 * (Math.pow(10,-3))) ;
+	d2="wh";
+	ar(form);
+	
+	}
+
+	if(list1==2 && list2==2) {
+	d1=form.entree.value;
+	d2="cal";
+	ar(form);
+	}
+
+	if(list1==2 && list2==3) {
+	d1=form.entree.value  * (1.58 * (Math.pow(10,-6)));
+	d2="chh";
+	ar(form);
+	}
+
+	if(list1==3 && list2==0) {
+	d1=form.entree.value * (2.65 * (Math.pow(10,6)));
+	d2="J ";
+	ar(form);
+	}
+
+	if(list1==3 && list2==1) {
+	d1=form.entree.value * 736 ;
+	d2="wh";
+	ar(form);
+	}
+
+	if(list1==3 && list2==2) {
+	d1=form.entree.value * (632 * (Math.pow(10,3)));
+	d2="cal";
+	ar(form);
+	}
+
+	if(list1==3 && list2==3) {
+	d1=form.entree.value;
+	d2="chh";
+	ar(form);
+	}
+         }
+
+// fonction arrondi la réponse à4chiffres.
+	
+	function ar(form)
+         {
+	
+	text = 'Le résultat est de  ';
+
+	if(d1<(Math.pow(10,-10))){
+	form.sortie.value= "Résultat réelle  " +d1+d2;
+	}
+	
+	if(d1>=(Math.pow(10,-10)) && d1<(Math.pow(10,-9))){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,13))))/10000+"n"+d2;
+	}
+
+	if(d1>=(Math.pow(10,-9)) && d1<(Math.pow(10,-8))){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,12))))/1000+"n"+d2;
+	}
+
+	if(d1>=(Math.pow(10,-8)) && d1<(Math.pow(10,-7))){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,11))))/100+"n"+d2;
+	}
+	
+	if(d1>=(Math.pow(10,-7)) && d1<(Math.pow(10,-6))){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,10))))/10000+"u"+d2;
+	}
+
+	if(d1>=(Math.pow(10,-6)) && d1<(Math.pow(10,-5))){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,9))))/1000 +"u"+d2;
+	}
+
+	if(d1>=(Math.pow(10,-5)) && d1<(Math.pow(10,-4))){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,8))))/100 +"u"+d2;
+	}
+
+	if(d1>=(Math.pow(10,-4)) && d1<(Math.pow(10,-3))){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,7))))/10000 +"m"+d2;
+	}
+	
+	if(d1>=(Math.pow(10,-3)) && d1<(Math.pow(10,-2))){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,6))))/1000 +"m"+d2;
+	}
+
+	if(d1>=(Math.pow(10,-2)) && d1<0.1){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,5))))/100 +"m"+d2;
+	}
+	
+	if(d1>=0.1 && d1<1){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,4))))/10000 +d2;
+	}
+
+	if(d1>=1 && d1<10){
+	form.sortie.value= text+ (Math.round(d1*1000))/1000 +d2;
+	}
+
+	if(d1>=10 && d1<100){
+	form.sortie.value= text+ (Math.round(d1*100))/100 +d2;
+	}
+
+	if(d1>=100 && d1<1000){
+	form.sortie.value= text+ (Math.round(d1*10))/10 +d2;
+	}
+
+	if(d1>=1000 && d1<(Math.pow(10,4))){
+	form.sortie.value= text+ (Math.round(d1))/1000 +"k"+d2;
+	}
+
+	if(d1>=(Math.pow(10,4)) && d1<(Math.pow(10,5))){
+	form.sortie.value= text+ (Math.round(d1*0.1))/100 +"k"+d2;
+	}
+	if(d1>=(Math.pow(10,5)) && d1<(Math.pow(10,6))){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,-2))))/10 +"k"+d2;
+	}
+
+	if(d1>=(Math.pow(10,6)) && d1<(Math.pow(10,7))){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,-3))))/1000 +"M"+d2;
+	}
+
+	if(d1>=(Math.pow(10,7)) && d1<(Math.pow(10,8))){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,-4))))/100 +"M"+d2;
+	}
+
+	if(d1>=(Math.pow(10,8)) && d1<(Math.pow(10,9))){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,-5))))/10 +"M"+d2;
+	}
+
+	if(d1>=(Math.pow(10,9)) && d1<(Math.pow(10,10))){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,-6))))/1000 +"G"+d2;
+	}
+
+	if(d1>=(Math.pow(10,10)) && d1<(Math.pow(10,11))){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,-7))))/100 +"G"+d2;
+	}
+
+	if(d1>=(Math.pow(10,11)) && d1<(Math.pow(10,12))){
+	form.sortie.value= text+ (Math.round(d1*(Math.pow(10,-8))))/10 +"G"+d2;
+	}
+
+	if(d1>=(Math.pow(10,12))){
+	form.sortie.value="Résultat réelle  " + (Math.round(d1))/10 +d2;
+	}
+         }   
+
+	  
+	//-->
+	</script>
+</head>
+
+<body><IFRAME src="titre_math.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0"
+    cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5"
+        width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">Math ++</td>
+          </tr>
+          <tr>
+            <td class="tbl2"><p align="left">Modulation de :</p>
+            <ul>
+              <li><p align="left"><a href="#AM" target="_parent">amplitude</a></p>
+              </li>
+              <li><p align="left"><a href="#FM" target="_parent">fréquence</a></p>
+              </li>
+              <li><p align="left"><a href="#PSK" target="_parent">phase</a></p>
+              </li>
+            </ul>
+            <p align="left"><a href="Log1.htm" target="_parent">Les logarithmes </a></p>
+            <ul>
+              <li><p align="left">estimation d'un log sans machine</p>
+              </li>
+              <li><p align="left">extraire n'importe quelle racine de n'importe quel nombre - sans machine</p>
+              </li>
+            </ul>
+            <p align="left"><a href="vecteur1.htm" target="_parent">calcul vetoriel</a></p>
+            <ul>
+              <li><p align="left">addition / soustraction</p>
+              </li>
+              <li><p align="left">produit / quotient</p>
+              </li>
+            </ul>
+            <p align="left"><a href="Complexe1.htm" target="_parent">nombres complexes</a></p>
+            <ul>
+              <li><p align="left">addition / soustraction</p>
+              </li>
+              <li><p align="left">produit / quotient</p>
+              </li>
+            </ul>
+            <p align="left">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1"
+    width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5"
+        width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">thèmes associés</td>
+          </tr>
+          <tr>
+            <td class="tbl2" onmouseover="this.className = 'tbl2';"
+            onmouseout="this.className = 'tbl2';" width="10%">&nbsp;<p><a href="../Formu.htm"
+            target="_parent">formulaire technique</a></p>
+            <p>&nbsp;</p>
+            <p>c<a href="../../Magnb/champlus.htm" target="_parent">alcul de l'amplitude du champ
+            tournant triphasé</a></p>
+            <p>&nbsp;</p>
+            <p>Comment dit-on<a href="Nombre.htm" target="_parent"> les grands nombres ?</a> </p>
+            <p>et les très <a href="Nombre2.htm" target="_parent">grands nombres ?</a></p>
+            <p>&nbsp;<p>diaporama sur la résolution par le
+			<a href="../../cours/trigo.ppt" target="_blank">cercle unitaire</a></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1"
+    width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5"
+        width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">liens sur le web</td>
+          </tr>
+          <tr>
+            <td class="tbl2" onmouseover="this.className = 'tbl2';"
+            onmouseout="this.className = 'tbl2';" width="10%">-</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </div><hr width="50%" color="#0000FF" size="1">
+    </div><!--webbot bot="HTMLMarkup" startspan TAG="XBOT1" endspan-- -->
+<IFRAME src="../menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1700" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot
+    bot="HTMLMarkup" endspan -->
+<p>&nbsp;. </p>
+    <hr width="50%" color="#0000FF" size="1">
+    <p align="center"><a target="_parent" href="Math.htm"><img src="../Fond/titre.gif"
+    alt="titre.gif (1044 octets)" width="40" height="40"></a></td>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table
+    class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5"
+        cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><u><p align="center" class="titre"></u>CONVERSION
+            DE L'ENERGIE</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center" class="corps">&nbsp;</p>
+            <form name="conv" align="center">
+              <font color="red"><p>une valeur &nbsp;&nbsp;&nbsp;&nbsp; Unité<br>
+              <input size="12" name="entree"> &nbsp;&nbsp;&nbsp;&nbsp; <select size="1" name="sodi">
+                <option value="0" selected>[J]</option>
+                <option value="1">[Wh]</option>
+                <option value="2">[kcal]</option>
+                <option value="3">[chh]</option>
+              </select> <br>
+              <br>
+              <br>
+              <input onclick="energie(this.form)" type="button" value="CONVERTION" name="bouton"> <br>
+              <br>
+              Réponse &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Unité<br>
+              <input size="28" name="sortie"> &nbsp;&nbsp;&nbsp;&nbsp; <select size="1" name="soda">
+                <option value="0" selected>Energie de travail</option>
+                <option value="1">Energie d'électrique</option>
+                <option value="2">Energie calorifique</option>
+                <option value="3">Energie animal ch</option>
+              </select></font> </p>
+            </form>
+            <p>&nbsp;</p>
+            <div align="center"><center><table width="100%" border="0">
+<TBODY>
+              <tr>
+                <td width="33%">&nbsp;<p>merci à HANG SoDi </p>
+                <p>école technique télématique Lausanne</p>
+                <p>&nbsp;</p>
+                <hr width="80%" color="#0000FF">
+                <h3>TEP :</h3>
+                <p align="left">Dans la production d'énergie et l'utilisation d'énergie on emploie
+                souvent une unité peu habituelle : le tep (ou Mtep). Cela signifie qu'1 tep = tonne
+                d'équivalent pétrole</p>
+                <form align="center">
+                  <div align="center"><center><table width="50%" border="1" bordercolorlight="#0000FF"
+                  bordercolordark="#0000FF" height="56">
+<TBODY>
+                    <tr>
+                      <th width="33%" class="tbl1" height="16"><div align="center"><center><p>[tep] </th>
+                      <th width="33%" class="tbl1" height="16" align="center"><div align="center"><center><p>[Mj]</th>
+                      <th width="34%" class="tbl1" height="16" align="center"><div align="center"><center><p>[kWh]</th>
+                    </tr>
+                    <tr align="center">
+                      <td width="33%" align="center" height="28"><div align="left"><p><input
+                      onfocus="this.select()" onchange="Mj.value = 41855*Tep.value; kWh.value=11626*Tep.value"
+                      value="1" name="Tep" size="20"></td>
+                      <td width="33%" align="center" height="28"><div align="left"><p><input
+                      onfocus="this.select()" onchange="Tep.value = Mj.value/41855; kWh.value=Mj.value/3.6"
+                      value="41855" name="Mj" size="20"></td>
+                      <td width="34%" align="center" height="28"><div align="left"><p><input
+                      onfocus="this.select()" onchange="Tep.value = kWh.value/11626; Mj.value=kWh.value*3.6"
+                      value="11626" name="kWh" size="20"></td>
+                    </tr>
+</TBODY>
+                  </table>
+                  </center></div>
+                </form>
+                </td>
+              </tr>
+</TBODY>
+            </table>
+            </center></div></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><div align="center"><div align="center"><center><table border="0"
+    cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><a href="Math.htm" target="_parent"><img src="../Fond/titre.gif"
+        alt="titre.gif (1044 octets)" width="40" height="40"></a></td>
+          <td width="50%"><p align="right"><a href="../../index.htm" target="_parent"><img
+        src="../Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" width="40" height="40"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

@@ -1,0 +1,193 @@
+<html>
+
+<head>
+<title>Test Java</title>
+<meta NAME="Keywords" CONTENT="exemple,applet, List, choix, liste déroulante,itemlistener">
+<meta NAME="description" CONTENT="TOUT CE QUE VOUS VOULIEZ SAVOIR en JAVA SANS JAMAIS OSER LE DEMANDER">
+<meta NAME="auteur" CONTENT="dS_de_M/2002">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body><IFRAME src="../titre_logique.htm"," name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../Divers/tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<p>exemples d'applet Java pour faire des listes déroulantes &quot;List&quot;</p>
+<div align="center"><center>
+
+<table border="0" width="100%" height="1646">
+  <tr>
+    <td width="74%" height="541"><p class="code">import java.applet.Applet;<br>
+    import java.awt.*;<br>
+    import java.awt.<strong>event</strong>.*;<br>
+    <br>
+    public class <span class="var">liste</span> extends Applet implements <strong>ItemListener</strong>
+    {<br>
+    &nbsp; Label <span class="var">texte1</span> = new Label (&quot;<span class="var">Fais ton
+    choix !</span>&quot;);<br>
+    &nbsp; <strong>List</strong> <span class="var">Choix</span> = new <strong>List</strong>
+    ();<br>
+    &nbsp; String <span class="var">choisi, numero, nombre;</span><br>
+    <br>
+    &nbsp; public void init() {<strong><br>
+    &nbsp;&nbsp;&nbsp; add (<span class="var">texte1</span>); <br>
+    &nbsp;&nbsp;&nbsp; add (<span class="var">Choix</span>); <br>
+    &nbsp;&nbsp;&nbsp; <span class="var">Choix</span>.addItem(&quot;<span class="var">Choix 1</span>&quot;);<br>
+    &nbsp;&nbsp;&nbsp; <span class="var">Choix</span>.addItem(&quot;<span class="var">Choix 2</span>&quot;);<br>
+    &nbsp;&nbsp;&nbsp; <span class="var">Choix</span>.addItem(&quot;<span class="var">ajoute</span>&quot;);<br>
+    &nbsp;&nbsp;&nbsp; <span class="var">Choix</span>.addItemListener(this);</strong><br>
+    &nbsp; }<br>
+    <br>
+    &nbsp; public void <strong>itemStateChanged(ItemEvent evt</strong>)
+    &nbsp;&nbsp;&nbsp;&nbsp; // activée à chaque changement de la liste<br>
+    &nbsp;&nbsp;&nbsp; { <br>
+    &nbsp;&nbsp;&nbsp; <span class="var">choisi</span> = <span class="var">Choix</span>.<strong>getSelectedItem</strong>();<br>
+    &nbsp;&nbsp;&nbsp; if (<span class="var">choisi</span> ==&quot;<span class="var">ajoute</span>&quot;)<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span class="var">Choix</span>.<strong>addItem</strong>(&quot;<span class="var">1 en plus</span>&quot;);<br>
+    &nbsp;&nbsp;&nbsp; repaint();
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // demande un réaffichage de l'écran<br>
+    &nbsp; }<br>
+    <br>
+    &nbsp; public void paint(Graphics <span class="var">g</span>) {<br>
+    &nbsp;&nbsp;&nbsp; <span class="var">g</span>.drawString(<span class="var">choisi</span>,<span class="var">10</span>,<span class="var">100</span>);<br>
+    &nbsp;&nbsp;&nbsp; numero=&quot;<span class="var">vous avez choisi le </span>&quot;+<span class="var">Choix</span>.<strong>getSelectedIndex()</strong>;<br>
+    &nbsp;&nbsp; <span class="var">g</span>.drawString(<span class="var">numero,10,120</span>);<br>
+    &nbsp;&nbsp;&nbsp; <span class="var">nombre</span> =&quot;<span class="var">il y a </span>&quot;+<span class="var">Choix</span>.<strong>getItemCount()</strong> + &quot; <span class="var">Choix
+    possibles</span>&quot;;<br>
+    &nbsp;&nbsp;&nbsp; <span class="var">g</span>.drawString(<span class="var">nombre</span>,<span class="var">10</span>,<span class="var">140</span>);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br>
+    &nbsp; }<br>
+    }<br>
+    <br>
+    </td>
+    <td width="26%" height="541">
+    <applet width="128" height="150" code="Liste2.class">
+    </applet>
+    </td>
+  </tr>
+  <tr>
+    <td width="74%" height="1097"><span class="code">import java.awt.*;<br>
+    import java.applet.*;<br>
+    import java.awt.event.*;<br>
+    <br>
+    public class </span><span class="var">Choix</span><span class="code"> extends Applet
+    implements ItemListener {<br>
+    &nbsp;&nbsp;&nbsp; private List </span><span class="var">choix1</span><span class="code">
+    = null; <br>
+    &nbsp;&nbsp;&nbsp; private List </span><span class="var">choix2</span><span class="code">
+    = null; <br>
+    &nbsp;&nbsp;&nbsp; String </span><span class="var">message</span><span class="code">=&quot;</span><span class="var">ce que tu a choisi en haut</span><span class="code">&quot;;<br>
+    &nbsp;&nbsp;&nbsp; String </span><span class="var">message2</span><span class="code"> =
+    &quot;</span><span class="var">ce que tu a choisi en bas</span><span class="code">&quot;;<br>
+    &nbsp;&nbsp;&nbsp; public </span><span class="var">Choix</span><span class="code"> (){<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; super();<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; private List </span><span class="var">definichoix1</span><span class="code">() {
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    //</span>première liste<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if (</span><span class="var">choix1</span><span class="code"> == null) {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">choix1</span><span class="code"> = new List();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">choix1</span><span class="code">.setName(&quot;</span><span class="var">monchoix</span><span class="code">&quot;); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">choix1</span><span class="code">.addItem(&quot;</span><span class="var">oui</span><span class="code">&quot;);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    //</span> 3 choix possibles<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">choix1</span><span class="code">.addItem(&quot;</span><span class="var">non</span><span class="code">&quot;);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">choix1</span><span class="code">.addItem(&quot;</span><span class="var">possible</span><span class="code">&quot;);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">choix1</span><span class="code">.setBounds(</span><span class="var">10, 10,
+    150, 20</span><span class="code">);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    //</span> emplacement<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; return </span><span class="var">choix1</span><span class="code">; <br>
+    &nbsp;&nbsp;&nbsp; } <br>
+    &nbsp;&nbsp;&nbsp; private List </span><span class="var">definichoix2 </span><span class="code">() {
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    //</span> seconde liste<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if (</span><span class="var">choix2</span><span class="code"> == null) {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">choix2</span><span class="code"> = new List();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">choix2</span><span class="code">.setName(&quot;</span><span class="var">TON
+    CHOIX</span><span class="code">&quot;); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">choix2</span><span class="code">.addItem(&quot;</span><span class="var">JA</span><span class="code">&quot;);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">choix2</span><span class="code">.addItem(&quot;</span><span class="var">nein</span><span class="code">&quot;);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">choix2</span><span class="code">.addItem(&quot;</span><span class="var">possible</span><span class="code">&quot;);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">choix2</span><span class="code">.setBounds(</span><span class="var">10, 180,
+    150, 20</span><span class="code">); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; return </span><span class="var">choix2</span><span class="code">; <br>
+    &nbsp;&nbsp;&nbsp; } <br>
+    <br>
+    &nbsp;&nbsp;&nbsp; public void init(){<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; super.init(); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this.setName(&quot;</span><span class="var">Texte
+    4</span><span class="code">&quot;); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this.setLayout(null); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this.setSize(</span><span class="var">200, 200</span><span class="code">); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this.add(this.</span><span class="var">definichoix1</span><span class="code">(), this.</span><span class="var">definichoix1</span><span class="code">().getName());
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; //</span> mise ne place de la liste<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">choix1</span><span class="code">.addItemListener(this);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    //</span>active la&nbsp; gestion des évenements<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this.add(this.</span><span class="var">definichoix2</span><span class="code">(), this.</span><span class="var">definichoix2</span><span class="code">().getName());
+    <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">choix2</span><span class="code">.addItemListener(this);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void paint (Graphics </span><span class="var">g</span><span class="code">) {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.drawString ( </span><span class="var">message</span><span class="code">,</span><span class="var"> 10,50</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.drawString ( </span><span class="var">message2</span><span class="code">, </span><span class="var">10,150</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void itemStateChanged(ItemEvent</span><span class="var"> e</span><span class="code">) {
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    //</span> gestion des événements<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if (</span><span class="var"> e</span><span class="code">.getSource() == this.</span><span class="var">definichoix1</span><span class="code">()){
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    //</span> récupère celui qui a été modifié (ici le 1)<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; switch ( this.</span><span class="var">definichoix1</span><span class="code">().getSelectedIndex()) {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    case 0 : </span><span class="var">message</span><span class="code"> =&quot; </span><span class="var">tu as choisis le 1 donc: </span><span class="code">&quot;+ </span><span class="var">choix1</span><span class="code">.getSelectedItem();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    break;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    case 1 : </span><span class="var">message</span><span class="code"> =&quot; </span><span class="var">tu as choisis le 3 donc: </span><span class="code">: &quot;+ </span><span class="var">choix1</span><span class="code">.getSelectedItem();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    break;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    case 2 : </span><span class="var">message</span><span class="code"> =&quot; </span><span class="var">tu as choisis le 3 donc: </span><span class="code">&quot;+ </span><span class="var">choix1</span><span class="code">.getSelectedItem();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    break;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; else {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; switch (this.</span><span class="var">definichoix2</span><span class="code">().getSelectedIndex()) {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    case 0 : </span><span class="var">message2</span><span class="code"> =&quot;</span><span class="var">tu as choisis le 1 donc: </span><span class="code">&quot;+ </span><span class="var">choix2</span><span class="code">.getSelectedItem();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    break;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    case 1 : </span><span class="var">message2</span><span class="code"> =&quot;</span><span class="var">tu as choisis le 2 donc: </span><span class="code">: &quot;+ </span><span class="var">choix2</span><span class="code">.getSelectedItem();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    break;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    case 2 : </span><span class="var">message2</span><span class="code"> =&quot;</span><span class="var">tu as choisis le 2 donc: </span><span class="code">&quot;+ </span><span class="var">choix2</span><span class="code">.getSelectedItem();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    break;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; repaint();<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }</span></td>
+    <td width="26%" height="1097">
+    <applet width="200" height="500" code="Liste3.class">
+    </applet>
+    </td>
+  </tr>
+</table>
+</center></div><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%"><a href="JavaA131.htm"><img src="../../Divers/Fond/titre.gif" alt="titre.gif (1044 octets)" WIDTH="40" HEIGHT="40"></a></td>
+    <td width="50%"><p align="right"><a href="../../index.htm"><img src="../../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" WIDTH="40" HEIGHT="40"></a></td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<html>
+
+<head>
+<title>Test Java</title>
+<link rel="stylesheet" Type="Text/css" href="../../Electr/Code11s.css">
+<body><p>exemple d'applet Java pour donner un fond de couleur � une Applet</p>
+<div align="center"><center>
+
+<table border="2" width="100%">
+  <tr>
+    <td width="52%"><span class="code">import java.applet.Applet;<br>
+    import java.awt.*;<br>
+    <br>
+    public class </span><span class="var">fond1</span><span class="code"> extends Applet {
+    &nbsp;&nbsp;&nbsp; <br>
+    <br>
+    &nbsp;&nbsp;&nbsp; public void init() {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; setBackground(Color.</span><span class="var">white</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; <br>
+    &nbsp;&nbsp;&nbsp; public void paint(Graphics </span><span class="var">g</span><span class="code">)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.drawString(&quot;</span><span class="var">le fond est blanc&quot;,10,30</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }</span></td>
+    <td width="48%" bgcolor="#FFFF00"><p align="center">
+    <applet code="fond1.class" width="133" height="201" align="left">
+installes donc JAVA !    </applet>
+    </td>
+  </tr>
+  <tr>
+    <td width="52%"><span class="code">import java.applet.Applet;<br>
+    import java.awt.*;<br>
+    <br>
+    public class </span><span class="var">fond2</span><span class="code"> extends Applet {
+    &nbsp;&nbsp;&nbsp;&nbsp; <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; public void paint(Graphics </span><span class="var">g</span><span class="code">)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Image</span><span class="var"> i;</span><span class="code"> // image en fond<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i
+    = getImage(getCodeBase(),&quot;</span><span class="var">cetteimage.gi</span><span class="code">f&quot;);<br>
+    </span><span class="var">
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; g</span><span class="code">.drawImage(</span><span class="var">i,0,0,this</span><span class="code">); //</span>
+    l'image � la taille r�elle<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    }</span></td>
+    <td width="48%">
+    <applet code="fond2.class" width="270" height="251" align="left">
+installes donc JAVA !    </applet>
+    </td>
+  </tr>
+</table>
+</center></div><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%"><a href="I_JavaA131.htm#couleurF"><img src="../../Divers/Fond/titre.gif" alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="50%"><p align="right"><a href="../../I_index.htm"><img src="../../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

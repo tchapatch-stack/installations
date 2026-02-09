@@ -1,0 +1,83 @@
+<html>
+
+<head>
+<title>Question 66</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"plus qu'une question"+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute == 5)
+	{window.open ("../Q2nibt2k/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la r�ponse est juste :
+	if (form1.reponse.value== "500" )
+	{window.open ("Qnibt67.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");	}
+	else
+// si la r�ponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "chapitre 6";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "c'est du d�j� vu"+"\n";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "encore une faute ! "+"\n";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "fallait un peu mieux �couter !";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body TEXT="black" BGCOLOR="white">
+
+<h1>Contr�le</h1>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+      Quelle est la valeur minimum de la r�sistance d'isolement d'une installation 230V neuve
+      &nbsp; ?</p>
+      <p>&nbsp;<br>
+      <input TYPE="text" NAME="reponse" SIZE="10" onfocus="this.value=''"> [Kohms]</p>
+      <p>&nbsp;</p>
+      <p><input TYPE="button" VALUE="ce doit �tre juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voil� ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de fautes � cette question : <textarea NAME="nfautes" ROWS="1" COLS="10"></textarea>
+      </p>
+    </form>
+    </td>
+    <td><img src="Qnibt66.jpg" width="329" height="180" alt="Qnibt66.jpg (10169 octets)"> </td>
+  </tr>
+</table>
+</body>
+</html>

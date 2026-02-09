@@ -1,0 +1,2006 @@
+<html>
+
+<head>
+<title>vive JAVA</title>
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body><IFRAME src="titre_logique.htm"," name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../Divers/tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+<h1 ALIGN="CENTER"><a NAME="TITRE"></a>Java</h1>
+
+<p>Il y a trois fa�ons de programmer en JAVA :</p>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td width="40"><ul>
+      <li><a HREF="../Logiq/JavaS.htm">Java Script</a> </li>
+    </ul>
+    </td>
+    <td>Ensemble d'op�rations simples sur les nombres et les cha�nes de caract�res.<p>On
+    programme les scripts directement dans la page HTML </td>
+  </tr>
+  <tr>
+    <td><ul>
+      <li><a HREF="../Logiq/JavaA114.htm">Applet(Java 1.1.4)</a> </li>
+    </ul>
+    </td>
+    <td>Ensemble d'op�rations simples sur les nombres et les cha�nes de caract�res avec en
+    plus des fonctions graphiques.<p>Les Applets se programmes � part mais sont appel�s par
+    la page HTML </td>
+  </tr>
+</table>
+
+<p>&nbsp;</p>
+
+<h4><b>Dans la premi�re partie de ce documents vous pouvez consulter ce qui permet la
+programmation en Java soit :</b></h4>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"><a HREF="COURS.htm#VARG">les
+variables</a> et conversions de type
+..................................................................................................................2</p>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"><a HREF="COURS.htm#OPEG">les
+op�rateurs</a> arithm�tiques, logiques et
+d'incr�mentation...................................................................................3</p>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"><a HREF="COURS.htm#INSG">les
+instructions</a> if, for, while, continue,
+break......................................................................................................4</p>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"><a HREF="COURS.htm#OBJG">les objets</a>...........................................................................................................................................................5</p>
+
+<p ALIGN="left">&nbsp;</p>
+
+<p ALIGN="CENTER"><strong><a NAME="TITRE">JavaScript</a></strong></p>
+
+<p>Attention les codes qui suivent sont valable pour JavaScript et pas forcement pour des
+Applets.</p>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"><a HREF="COURS.htm#INTROS">Introduction</a>
+.............................................................................................................................................</p>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"><a HREF="COURS.htm#VARS">les
+variables</a> - d�claration des variables
+......................................................................................................</p>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"><a HREF="COURS.htm#FONT">fontes et
+couleurs d'affichage:</a>
+...................................................................................................................</p>
+
+<h4>dessins</h4>
+
+<p>on ne peut pas dessiner avec JavaScript</p>
+
+<h4>Les objets :</h4>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"><a HREF="COURS.htm#STRING">les
+String</a> - cha�ne de caract�res
+...........................................................................................................................</p>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"><a HREF="COURS.htm#DATE">Date</a>
+-(ann�e, mois, jours, heures, minutes et secondes)
+........................................................................................</p>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"><a HREF="COURS.htm#MATH">Math</a>
+(math�matique)
+..........................................................................................................................................</p>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"><a HREF="COURS.htm#FORM">Formulaire</a>
+..........................................................................................................................................................</p>
+
+<blockquote>
+  <table width="689" height="454">
+    <tr>
+      <td width="255" height="44"><img ALIGN="LEFT" SRC="../Divers/Fond/boutjau.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"> <a HREF="COURS.htm#TEXT">text</a> - (zone texte dans un formulaire) </td>
+      <td width="426" height="44"><input type="text" name="bt" value="ceci est un objet text" size="20">.....................................................</td>
+    </tr>
+    <tr>
+      <td width="255" height="81"><img ALIGN="LEFT" SRC="../Divers/Fond/boutjau.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"> <a HREF="COURS.htm#TEXTA">textarea</a> - (zone texte multiligne) </td>
+      <td width="426" height="81"><textarea name="bta" rows="2" COLS="15"> ceci est un objet textarea</textarea>
+      .........................................................</td>
+    </tr>
+    <tr>
+      <td width="255" height="32"><img ALIGN="LEFT" SRC="../Divers/Fond/boutjau.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"> <a HREF="COURS.htm#BOUTC">Bouton de commande</a> - (Button) </td>
+      <td width="426" height="32"><input type="button" name="b1" value="sans effet">
+      ..........................................................................</td>
+    </tr>
+    <tr>
+      <td width="255" height="40"><img ALIGN="LEFT" SRC="../Divers/Fond/boutjau.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"> <a HREF="COURS.htm#CHECK">Case � cocher</a> - (checkbox) </td>
+      <td width="426" height="40"><input type="checkbox" name="b2" checked valeur="sans effet" value="ON"> oui ou <input type="checkbox" name="bz" valeur="sans effet" value="ON"> non
+      ...................................................................</td>
+    </tr>
+    <tr>
+      <td width="255" height="40"><img ALIGN="LEFT" SRC="../Divers/Fond/boutjau.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"> <a HREF="COURS.htm#RADIO">Radio</a> - bouton radio </td>
+      <td width="426" height="40"><input type="radio" name="b3" checked value="sans effet"> oui
+      ou <input type="radio" name="b3" value="sans effet"> non
+      ..................................................................</td>
+    </tr>
+    <tr>
+      <td width="255" height="45"><img ALIGN="LEFT" SRC="../Divers/Fond/boutjau.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"> <a HREF="COURS.htm#SELECT">Select</a>- choix d'un parmis plusieurs </td>
+      <td width="426" height="45"><select name="choix" option size="1">
+      </select>qui ? <select size="1">
+        <option>quoi ? </option>
+        <option selected>comment ? </option>
+        <option>quand? </option>
+        <option>o� ? </option>
+      </select> ...................................................</td>
+    </tr>
+    <tr>
+      <td width="255" height="44"><img ALIGN="LEFT" SRC="../Divers/Fond/boutjau.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"> <a HREF="COURS.htm#PASSW">Password</a> - (Zone texte � entr�es cach�es - mot de passe) </td>
+      <td width="426" height="44"><input type="password" name="b4" value="reblut" size="20">
+      ................................................</td>
+    </tr>
+    <tr>
+      <td width="255" height="46"><img ALIGN="LEFT" SRC="../Divers/Fond/boutjau.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"> <a HREF="COURS.htm#RESET">Reset</a> - (remise � la valeur initial) </td>
+      <td width="426" height="46"><input type="reset" name="b5" value="avec effet">
+      ........................................................................</td>
+    </tr>
+    <tr>
+      <td width="255" height="46"><img ALIGN="LEFT" SRC="../Divers/Fond/boutjau.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"> <a HREF="COURS.htm#SUBMIT">Submit</a> envoi des donn�es </td>
+      <td width="426" height="46"><input type="submit" name="b5" value=" envoyer">
+      ......................................................................</td>
+    </tr>
+  </table>
+</blockquote>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"><a HREF="COURS.htm#DOCUM">Document</a>
+.....................................................................................................................................................</p>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"><a HREF="COURS.htm#NAVIG">Navigator</a>
+...............................................................................................................................................</p>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"><a HREF="COURS.htm#WINDOW">window</a>
+-
+fen�tre....................................................................................................................................</p>
+
+<blockquote>
+  <table>
+    <tr>
+      <td width="200"><img ALIGN="LEFT" SRC="../Divers/Fond/boutjau.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"> <a HREF="COURS.htm#ALERT">alerte</a> </td>
+      <td><input type="button" name="al" value="voir la bo�te" onClick="alert('FAUSSE ALERTE')">............................................................................................
+      </td>
+    </tr>
+    <tr>
+      <td width="200"><img ALIGN="LEFT" SRC="../Divers/Fond/boutjau.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"> <a HREF="COURS.htm#CONFIRM">confirm</a> </td>
+      <td><input type="button" name="al" value="voir la bo�te" onClick="confirm('presse sur OK ou ANNULER')">
+      ............................................................................................</td>
+    </tr>
+    <tr>
+      <td width="200"><img ALIGN="LEFT" SRC="../Divers/Fond/boutjau.GIF" BORDER="0" ALT="O" WIDTH="13" HEIGHT="13"> <a HREF="COURS.htm#PROMPT">prompt</a> </td>
+      <td><input type="button" name="al" value="voir la bo�te" onClick="res=promt('Comment vas-tu ?',bien)">
+      .........................................................................................................................</td>
+    </tr>
+  </table>
+</blockquote>
+
+<p><a Name="INTROS">&nbsp;</p>
+</a>
+
+<h3 ALIGN="CENTER"><b><i><a NAME="VARG"></a></i></b></h3>
+
+<h3 ALIGN="CENTER">Les variables :</h3>
+
+<p ALIGN="CENTER">Les variables seront d�clar�es diff�remment si elle sont employ�es
+dans une Applet ou un script. (voir les d�tails dans le document <a HREF="../Logiq/JavaA.htm#VARA">Applet</a>
+ou <a HREF="../Logiq/JavaS.htm#VARS">SCRIPT</a> ). Ici nous d�finirons tous les types de
+variables.</p>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td>nombres </td>
+    <td>type </td>
+    <td>cod� </td>
+    <td>plage </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td ROWSPAN="2">entiers * </td>
+    <td><b><font COLOR="#AF0000">byte</font></b> </td>
+    <td>8 bits </td>
+    <td>de -128 � 127 </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><b><font COLOR="#AF0000">short</font></b> </td>
+    <td>16 bits </td>
+    <td>de -32768 � 32767 </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>entiers </td>
+    <td><b><font COLOR="#AF0000">int</font></b> </td>
+    <td>32 bits </td>
+    <td>de -2<sup>31</sup> � 2<sup>31</sup>-1 </td>
+    <td><font COLOR="#00AF00"><b>int</b> nombre_hexa = 0x6AF2</font> </td>
+  </tr>
+  <tr>
+    <td>entiers * </td>
+    <td><b><font COLOR="#AF0000">long</font></b> </td>
+    <td>64 bits </td>
+    <td>de -2<sup>63</sup> � 2<sup>63</sup>-1 </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>r�els </td>
+    <td><b><font COLOR="#AF0000">float</font></b> </td>
+    <td>simple pr�cision (32 bits) </td>
+    <td>de -1,40239846 . 10<sup>-45</sup> � 3,4......10<sup>38</sup> </td>
+    <td><font COLOR="#00AF00"><b>float</b> f = 234,67<b>f</b>;</font> </td>
+  </tr>
+  <tr>
+    <td>entiers </td>
+    <td><b><font COLOR="#AF0000">double</font></b> </td>
+    <td>double pr�cision (64 bits) </td>
+    <td>de -4,9... . 10<sup>-324</sup><p>� 1,7......10<sup>308</sup> </td>
+    <td><font COLOR="#00AF00"><b>double</b> var=135.678<b>d</b>;</font> </td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+    <td><b><font COLOR="#AF0000">bool�ens</font></b> </td>
+    <td>1 bit </td>
+    <td>true = 0, false &gt;0 </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>caract�re </td>
+    <td><b><font COLOR="#AF0000">char</font></b> </td>
+    <td>16 bits Unicode </td>
+    <td>un seul caract�re </td>
+    <td><font COLOR="#00AF00"><b>char</b> var1='i';</font> </td>
+  </tr>
+  <tr>
+    <td>cha�ne de caract�res </td>
+    <td>objet <b><font COLOR="#AF0000">String</font></b> </td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td><font COLOR="#00AF00"><b>String</b> var2=&quot;oui&quot;;</font> </td>
+  </tr>
+  <tr>
+    <td>tableau </td>
+    <td>type <font COLOR="#AF0000">[]</font> nom_va </td>
+    <td>1 dimension </td>
+    <td>caract. ou nombre </td>
+    <td><font COLOR="#00AF00"><b>int []</b> variable3;</font> </td>
+  </tr>
+</table>
+
+<p ALIGN="RIGHT"><font SIZE="2" COLOR="#000000">* ne convient pas pour JavaScript</font></p>
+
+<p><b><font SIZE="4" COLOR="#000000">conversion de type :</font></b> </p>
+
+<p><b><font COLOR="#AF0000">eval () //</font><font COLOR="#000000"> </b>conversion
+num�rique d'une cha�ne - </font><font COLOR="#00AF00">resultat = </font><font color="#FF0000"><b>eval</b> </font><font COLOR="#00AF00">(&quot;125.7&quot;)</font></p>
+
+<p><b><font COLOR="#AF0000">patseInt () //</font><font COLOR="#000000"> </b>conversion en
+un entier d'une cha�ne en utilisant une base - </font><font COLOR="#00AF00">resultat_2 = </font><font color="#FF0000"><b>parseInt</b></font><font COLOR="#00AF00"> (&quot;125&quot;,8)</font></p>
+
+<p><b><font COLOR="#AF0000">parseFloat () //</font><font COLOR="#000000"> </b>conversion
+en un r�el d'une cha�ne - </font><font COLOR="#00AF00">resultat_3 = </font><font color="#FF0000"><b>parseFlot</b></font><font COLOR="#00AF00"> (&quot;125.7&quot;)</font></p>
+
+<p>exemple de convertion d'une cha�ne en un objet double : <br>
+<font COLOR="#AF0000">double <font COLOR="#AF0000">=</font></font><font color="#FF0000"> <font>Double.valueOf(</font>).doubleValue()</font>;</p>
+
+<h3 ALIGN="CENTER">Les op�rateurs :</h3>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td VALIGN="top" COLSPAN="3"><p ALIGN="CENTER"><b>op�rateurs arithm�tiques</b> </td>
+    <td COLSPAN="2"><p ALIGN="CENTER"><b>op�rateurs logiques</b> </td>
+    <td COLSPAN="2"><p ALIGN="CENTER"><b>op�rateurs d'incr�mentation</b> </td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">a=a+b </td>
+    <td><p ALIGN="CENTER">+= </td>
+    <td><p ALIGN="CENTER">a+=b </td>
+    <td><p ALIGN="CENTER">| </td>
+    <td><p ALIGN="CENTER">non </td>
+    <td ROWSPAN="2"><p ALIGN="CENTER">a++ </td>
+    <td ROWSPAN="2"><p ALIGN="CENTER">postincr�mentation</p>
+    <p ALIGN="CENTER">R = a* ++E </td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">a=a-b </td>
+    <td><p ALIGN="CENTER">-= </td>
+    <td><p ALIGN="CENTER">a-=b </td>
+    <td><p ALIGN="CENTER">&lt; </td>
+    <td><p ALIGN="CENTER">plus petit que... </td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+    <td><p ALIGN="CENTER">*= </td>
+    <td>&nbsp;</td>
+    <td><p ALIGN="CENTER">&gt; </td>
+    <td><p ALIGN="CENTER">plus grand que </td>
+    <td ROWSPAN="2"><p ALIGN="CENTER">++a </td>
+    <td ROWSPAN="2"><p ALIGN="CENTER">pr�incr�mentation</p>
+    <p ALIGN="CENTER">R = a* E-- </td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">a=a/b </td>
+    <td><p ALIGN="CENTER">/= </td>
+    <td><p ALIGN="CENTER">a/=b </td>
+    <td><p ALIGN="CENTER">&lt;= </td>
+    <td><p ALIGN="CENTER">plus grd ou �gal </td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">reste de la division </td>
+    <td><p ALIGN="CENTER">%= </td>
+    <td><p ALIGN="CENTER">a%=b </td>
+    <td><p ALIGN="CENTER">&gt;= </td>
+    <td><p ALIGN="CENTER">plus ptt ou �gal </td>
+    <td><p ALIGN="CENTER">a-- </td>
+    <td><p ALIGN="CENTER">post d�cr�ment. </td>
+  </tr>
+  <tr>
+    <td ROWSPAN="4"><p ALIGN="CENTER">affectation conditionnelle </td>
+    <td ROWSPAN="4"><p ALIGN="CENTER">?= </td>
+    <td ROWSPAN="4"><p ALIGN="CENTER">a=(c&lt;d)?e:f </p>
+    <p ALIGN="CENTER">a= e si c&lt;d </p>
+    <p ALIGN="CENTER">sinon a=f </td>
+    <td><p ALIGN="CENTER">!= </td>
+    <td><p ALIGN="CENTER">diff�rent </td>
+    <td><p ALIGN="CENTER">--a </td>
+    <td><p ALIGN="CENTER">pr�d�cr�ment. </td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">== </td>
+    <td><p ALIGN="CENTER">identique </td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">&amp;&amp; </td>
+    <td><p ALIGN="CENTER">ET </td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">|| </td>
+    <td><p ALIGN="CENTER">OU </td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+</table>
+<b><i>
+
+<p><a NAME="INSG"></a></p>
+</i></b>
+
+<blockquote>
+  <h3 ALIGN="CENTER">Les instructions :</h3>
+  <table BORDER="3" CELLPADDING="1" WIDTH="100%">
+    <tr>
+      <td><p ALIGN="CENTER">instruction IF </td>
+      <td><p ALIGN="CENTER">instruction for </td>
+      <td><p ALIGN="CENTER">instruction while </td>
+    </tr>
+    <tr>
+      <td><font color="#FF0000">if (</font><font color="#008000">condition<b>==</b>remplie</font><font color="#FF0000">) </font><blockquote>
+        <p><font color="#FF0000">{</font></p>
+        <p><font color="#008000">instruction_1 ;</font></p>
+        <p><font color="#008000">instruction_2</font><font color="#FF0000"> ; </font></p>
+        <p><font color="#FF0000">}</font></p>
+      </blockquote>
+      <p><font color="#FF0000">else // </font><font color="#000000">sinon (facultatif)</font><font color="#FF0000"> </font></p>
+      <blockquote>
+        <p><font color="#FF0000">{</font></p>
+        <p><font color="#008000">instruction_3 ;</font></p>
+        <p><font color="#008000">instruction_4 ; </font></p>
+        <p><font color="#FF0000">}</font></p>
+      </blockquote>
+      </td>
+      <td><font color="#FF0000">for (</font><font color="#008000">x=2;x&lt;=7;x++</font><font color="#FF0000"> ) </font><blockquote>
+        <p><font color="#FF0000">{</font></p>
+        <p><font color="#008000">instruction_1 ;</font></p>
+        <p><font color="#FF0000">}</font></p>
+      </blockquote>
+      <p><font color="#FF0000">for (</font><font color="#008000">var in objet</font><font color="#FF0000">)</font></p>
+      <p><font color="#000000">/* acc�de s�quenciellement � toutes les propri�t�s d'un
+      objet*/</font></p>
+      <blockquote>
+        <p><font color="#FF0000">{</font></p>
+        <p><font color="#008000">instruction_1 ;</font></p>
+        <p><font color="#FF0000">}</font></p>
+      </blockquote>
+      <p><font color="#FF0000">//for (;;) </font><font color="#000000">=&gt; boucle infinie </font></td>
+      <td><font color="#FF0000">while (</font><font color="#008000">test == false</font> <font color="#FF0000">)</font><blockquote>
+        <p><font color="#FF0000">{</font></p>
+        <p><font color="#008000">instruction_1</font><font color="#FF0000"> ;</font></p>
+        <p><font color="#FF0000">}</font></p>
+      </blockquote>
+      <p>// <font color="#FF0000">while</font> (1) =&gt; boucle infine</p>
+      <p><font color="#FF0000">continue</font> // interdit l'ex�cution </p>
+      <p><font color="#FF0000">break</font> // sort de la boucle</p>
+      <p><font color="#FF0000">for (</font><font color="#008000">I=0;I&lt;10;I++</font> <font color="#FF0000">)</font></p>
+      <blockquote>
+        <p><font color="#FF0000">{</font></p>
+        <p><font color="#FF0000">if (</font> <font color="#008000">I= =2</font>) // saute l'inst.
+        si I=2 </p>
+        <blockquote>
+          <p><font color="#FF0000">continue;</font></p>
+        </blockquote>
+        <p><font color="#FF0000">if </font><font color="#008000">(I=5</font>)// sort de la boucle </p>
+        <blockquote>
+          <p><font color="#FF0000">break;</font></p>
+        </blockquote>
+        <p><font color="#008000">fonction_1();</font></p>
+        <p><font color="#FF0000">}</font></p>
+      </blockquote>
+      </td>
+    </tr>
+  </table>
+  <p><b><font color="#000000">l'instruction </font><font color="#FF0000">return</font><font color="#000000"> </b>permet de renvoyer une valeur depuis une fonction</font> </p>
+  <p>....</p>
+  <p><font color="#FF0000"><b>function</b></font><font color="#008000"> circonference
+  (rayon)</font> // fonction appell�e </p>
+  <p><font color="#FF0000">{</font></p>
+  <blockquote>
+    <p><font color="#008000">rayon *= 6,28 ;</font></p>
+    <p><font color="#FF0000"><b>return</b></font><font color="#008000"> rayon//</font> <i>rayon
+    contient la valeur de la circonf�rence</i></p>
+  </blockquote>
+  <p><font color="#FF0000">}</font></p>
+  <p>....// dans une autre fonction</p>
+  <p><font color="#008000">X = 17,5;</font></p>
+  <p><font color="#008000">circonference</font> (X); // appel<font color="#000000"> la
+  fonction circonf�rence et passe la valeur de X comme rayon</font></p>
+  <p>&nbsp;</p>
+</blockquote>
+
+<h3 ALIGN="CENTER"><font color="#000000">Les objets :</font></h3>
+
+<p><font color="#000000">Java est un langage orient� objet ( instructions � points) qui
+comprend une importante biblioth�que de &quot;classes&quot; (sous-programmes) qui permet
+d'avoir relativement peu d'instruction � conna�tre.</font></p>
+
+<p>Chaque objet poss�de une ou plusieurs propri�t� (ou m�thode). Pour cr�er un objet,
+il faut utiliser l'op�rateur<b> <font color="#FF0000">New</font>.</b></p>
+
+<p><b>par exemple:</b> Une liste de personnes comprend autan d'objets &quot;personne&quot;
+qu'il y a d'employ�s:</p>
+
+<blockquote>
+  <font color="#FF0000"><blockquote>
+    <table BORDER="1" CELLPADDING="1" WIDTH="100%">
+      <tr>
+        <td><b>function </b><font color="#008000">personne (nom, prenom,AVS,salaire)</font><blockquote>
+          <p><b>{</b></p>
+          <p><b>this.</b><font color="#008000">nom=nom </p>
+          <p></font><b>this.</b><font color="#008000">prenom=nom </font></p>
+          <p><b>this.</b><font color="#008000">AVS=AVS </font></p>
+          <p><b>this</b>.<font color="#008000">salaire=salaire </font></p>
+          <p><b>}</b></p>
+        </blockquote>
+        </td>
+        <td><font color="#000000"><i>Cette fonction affecte 4 propri�t�s � un type d'objet
+        &quot;personne&quot;</i> </font></td>
+      </tr>
+    </table>
+    <table BORDER="1" CELLPADDING="1" WIDTH="100%">
+      <tr>
+        <td><font color="#008000">secr�taire = </font><b>new</b> <font color="#008000">personne
+        (&quot;Anne&quot;,&quot;Pahud&quot;,153465,4230) </font></td>
+        <td><font color="#000000"><i>ceci cr�e un objet secr�taire du type personne et affecte
+        automatiquement les valeurs des propri�t�s.</i> </font></td>
+      </tr>
+    </table>
+    <p><font color="#008000">secr�taire</font>.nom.value//<i> <font color="#000000">renvoie
+    la valeur &quot;anne&quot;.</font></i></p>
+    <p>&nbsp;</p>
+    <p><font color="#008000">secr�taire</font>.nom.value//<i> <font color="#000000">renvoie
+    la valeur &quot;anne&quot;.</font></i></p>
+    <p><b><font color="#000000">exemles 2 : -l'objet </font>math</b></font></p>
+    <p><font color="#008000">var</font><font color="#FF0000"><b> = Math.sin(</b></font> <font color="#008000">x</font><b><font color="#FF0000">) //</font> </b><i>la variable var
+    contient la valeur du sinus de l'angle x</i></p>
+    <p><font color="#008000">reponse</font><font color="#FF0000"><b> =Math.cos(</b></font><font color="#008000">x</font><b><font color="#FF0000">) //</font> </b><i>la variable reponse
+    contient la valeur du cosinus de l'angle x</i></p>
+    <p><font color="#008000">tang</font><font color="#FF0000"><b>=Math.tan(</b></font><font color="#008000">x</font><font color="#FF0000"><b>) // </b></font><font COLOR="#000000"><i>la
+    variable tang contient la valeur de la tang. de l'angle x</i></font></p>
+    <p>Toutefois, un tr�s gand nombre d'objets existent d�j� , qui sont directement
+    disponibles. Voici par exemple la description partielle de l'objet Document </p>
+    <p>&nbsp;</p>
+    <p>L'<b>objet document</b> donne ou affecte certaine valeur au document <b>:</b></p>
+    <p><font color="#FF0000">document.title</font> = &quot;<font color="#008000">coucouc</font>&quot;</p>
+    <p><font color="#FF0000">document.fgColor</font> = <font color="#008000">#000000</font></p>
+    <p><font color="#FF0000">document.bgColor</font> =<font color="#008000"> #00ff00</font></p>
+    <p><font color="#FF0000">document.write (&quot;</font><font color="#008000">cette
+    instruction est valable en JavaScript ou en Java Application</font><font color="#FF0000">&quot;)</font></p>
+    <p><font color="#FF0000">document.</font><font color="#008000">Donn�es</font><font color="#FF0000">.Action.value</font> <i>un formulaire &quot;Donn�es&quot; a �t� cr��
+    , on conna�t la valeur du contr�le Action</i></p>
+    <p><font color="#FF0000">document.forms[</font><font face="c" color="#008000">1</font><font color="#FF0000">].Action.value //</font> <font COLOR="#000000"><i>=la valeur de la
+    propri�t� du 2�me formulaire du contr�le Action</i></font></p>
+    <p>exemples:</p>
+    <p><font color="#FF0000">document.write (document.title) //</font><font COLOR="#000000"><i>
+    affiche le titre du document</i></font> </p>
+    <p><font color="#FF0000">document.write(Math.tan(</font>x <font color="#FF0000">)) //</font><font COLOR="#000000"><i> affiche la tangeante de l'angle X</i></font></p>
+    <p>&nbsp;</p>
+    <p><b>Pour d'autres objets, il faut consulter directement leurs constructions et leur
+    m�thodes dans le type de langage Java que vous utilisez.</b></p>
+  </blockquote>
+  <p>&nbsp;</p>
+</blockquote>
+
+<h3 align="center"><font color="#000000">JAVASCRIPT</font><a Name="INTROS"></h3>
+</a>
+
+<h3><font color="#000000"><a Name="INTROS">Introduction</a></font></h3>
+
+<p><font color="#000000">Le script est une suite d'instructions incluses dans le document
+HTML.</font></p>
+
+<p><font color="#000000">Il n'a pas besoin de compilateur et il est directement
+interpr�t� par le navigateur (pour des versions pas trop vieille).</font></p>
+
+<p><font color="#000000">Le script comprend au moins 1 fonction ( plac�e dans le HEAD) et
+reconnue par les marqueurs</font><font color="#FF0000"></p>
+
+<p align="center"><font color="#FF0000"><em><b>&lt;SCRIPT
+Language=&quot;JavaScript&quot;&gt;</b> </em></font></font></p>
+
+<p align="center"><font color="#000000"><em><b>.......</b></em></font></p>
+
+<p align="center"><font color="#000000"><em><b>&lt;/SCRIPT&gt;</b></em>.</font></p>
+
+<p><font color="#000000">L'appel d'une fonction se fait de la m�me fa�on avec les
+param�tres � passer entre parenth�ses.</font></p>
+
+<p><font color="#000000">exemple :</font><font color="#FF0000"></p>
+
+<p>SIZE=&quot;2&quot; <font color="#008000">&lt;HTML&gt;&lt;HEAD&gt;</font></p>
+
+<p><font color="#FF0000"><b>&lt;SCRIPT Langage=&quot;JavaScript&quot;&gt;</b></font></p>
+
+<p><font color="#FF0000">function</font> <font color="#008000">essais (var_chaine) <b>// </b></font><i><font color="#000000">fonction<b> </b>essais attend une variable de type cha�ne de caract�re</font></i></p>
+
+<blockquote>
+  <p><font color="#FF0000"><b>{</b></font></p>
+  <p><font color="#008000">instruction 1<b>;</b></font></p>
+  <p><font color="#008000"><b>...</b></font></p>
+  <p><font color="#FF0000"><b>}</b></font></p>
+</blockquote>
+
+<p><font color="#FF0000"><b>&lt;/SCRIPT&gt;</b></font></p>
+
+<p><b>SIZE=&quot;2&quot; <font color="#008000">&lt;/HEAD&gt;&lt;BODY&gt;</font></b> </p>
+
+<p><b>SIZE=&quot;2&quot; <font color="#008000">....</font></b></p>
+
+<p><font color="#FF0000"><b>&lt;SCRIPT Langage=&quot;JavaScript&quot;&gt;</b></font></p>
+
+<blockquote>
+  <p><font color="#008000">essais (&quot;�a devrait marcher&quot;) // </font><i><font color="#000000">appel la fonction essais et passe le contenu des </font></i>parenth�ses</p>
+</blockquote>
+
+<p><font color="#FF0000"><b>&lt;/SCRIPT&gt;</b></font></p>
+
+<p><b>SIZE=&quot;2&quot;&gt;...</b></font></p>
+
+<p><b>SIZE=&quot;2&quot; <font color="#008000">&lt;/BODY&gt;</font></b></p>
+<b>
+
+<p>Les variables :</b></p>
+
+<p ALIGN="CENTER">Les diff�rents type de variables sont vues dans le document principal (
+<a HREF="../Logiq/Javads.htm#VARG">J'veux les voir</a>).</p>
+
+<p>Dans les scripts, les variables doivent �tre d�finie par le mot cl� <b>var. </b>Elles
+sont soit bool�ennes, soit enti�res (base 10: <font color="#008000">nnn</font>) (base 8:
+<font color="#008000"><b>0</b>nnn</font>)(base 16: <font color="#008000"><b>0X</b>nnn</font>),
+soit r�elles soit de type cha�ne. Ces derni�res peuvent contenir des marqueurs HTML.
+Plusieurs variables peuvent �tre plac�es dans un tableau</p>
+
+<p>exemples</p>
+
+<blockquote>
+  <p><font color="#FF0000"><b>var</b></font> <font color="#008000">exemple1= 10 //</font> <i>variable
+  <strong>enti�re</strong></i></p>
+  <p><font color="#FF0000"><b>var</b></font> <font color="#008000">exemple2= 2,149 //</font>
+  <i>variable <strong>r�elle</strong></i></p>
+  <p><font color="#FF0000"><b>var</b></font> <font color="#008000">exemple3= 3 E-7 //</font>
+  <i>variable r�elle</i></p>
+  <p><font color="#FF0000"><b>var</b></font> <font color="#008000">texte1= <b>&quot;</b>ceci
+  est &lt;<b>FONT SIZE</b>=4&gt;</font> SIZE=&quot;4&quot; <font color="#008000">plac� dans</font>
+  <font color="#008000">&lt;<b>/FONT</b>&gt;une variable de type cha�ne<b>&quot;</b> </font></p>
+  <p><font color="#FF0000"><b>var</b></font> <font color="#008000">teste1= true //</font> <i>variable
+  <strong>bool�enne</strong> - en minuscule</i></p>
+  <p><font color="#FF0000"><b>var</b></font> <font color="#008000">tableau1 [0|= 13 //</font>
+  <i>variable <strong>tableau</strong> - la premi�re valeur =13</i></p>
+</blockquote>
+
+<hr>
+
+<p><a NAME="STRING"></a><b>String:</b> Les objets String (pas �gal � une variable
+cha�ne de caract�res) servent � manipuler les cha�nes de caract�res. </p>
+
+<p>d�claration :</p>
+
+<p><font color="#008000">chaine1</font> <font color="#FF0000">= &quot;</font> <font color="#008000">nom_cha�ne</font> <font color="#FF0000">&quot; </font><i>cet objet n'a
+pas besoin du constructeur <b>new</b></i></p>
+
+<p><font color="#000000">- m�thodes</font></p>
+
+<blockquote>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.big () <i>// </font><font color="#000000">idem &lt;BIG&gt;</font></i></p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.small () <i>// </font><font color="#000000">idem &lt;SMALL&gt;</font></i></p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.blink () <i>// </font><font color="#000000">idem &lt;BLINK&gt;</font></i></p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.bold () <i>// </font><font color="#000000">idem &lt;B&gt;</font></i></p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.italics () //</font><i>
+  <font color="#000000">idem &lt;I&gt;</font></i></p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.strike() <i>// </font><font color="#000000">idem &lt;STRIKE&gt; <strike>barr�</strike></font></i> </p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.fixed () <i>// </font><font color="#000000">idem &lt;TT&gt; - police non proportionnelle</font></i></p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.sub() <i>// </font><font color="#000000">idem &lt;SUB&gt; i<sub>ndice</sub></font></i> </p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.sup() <i>// </font><font color="#000000">idem &lt;SUP&gt; e<sup>xposant</sup></font></i></p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.fontcolor (&quot;</font>
+  <font color="#008000">nnnnnn</font> <font color="#FF0000">&quot;) </font><font color="#000000">ou</font> <font color="#008000">nom_cha�ne</font> <font color="#FF0000">.fontcolor
+  (</font> <font color="#008000">&quot;crimson</font> <font color="#FF0000">&quot;)</font></p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.fontsize () </font></p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.charAt (</font> <font color="#008000">n</font> <font color="#FF0000">) <i>// </font><font color="#000000">renvoie
+  le caract�re de la position n</font></i></p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.indexOf (</font> <font color="#008000">i</font> <font color="#FF0000">) //</font><i> <font color="#000000">premi�re
+  position d'une sous cha�ne</font></i></p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.lastIndexOf (</font> <font color="#008000">j</font> <font color="#FF0000">) //</font><i> <font color="#000000">derni�re
+  position d'une sous cha�ne</font></i></p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.substring(</font> <font color="#008000">i,j</font> <font color="#FF0000">) <i>// </font><font color="#000000">Extrait
+  une sous-cha�ne</font></i> </p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.anchor () <i>// </font><font color="#000000">d�signe un signet </font></i></p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.link(</font> <font color="#008000">URL</font> <font color="#FF0000">) <i>// </font><font color="#000000">lien
+  hypertexte</font></i></p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.toLowerCase() <i>// </font><font color="#000000">convertit en minuscules</font></i></p>
+  <p><font color="#008000">nom_cha�ne</font> <font color="#FF0000">.toUpperCase() <i>// </font><font color="#000000">convertit en majuscules</font></i></p>
+  <p>&nbsp;</p>
+</blockquote>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%" HEIGHT="84">
+  <tr>
+    <td><p ALIGN="CENTER">instructions JavaScript: </td>
+    <td><p ALIGN="CENTER">ex�cution du script </td>
+  </tr>
+  <tr>
+    <td><font color="#FF0000">&lt;Script Language =&quot;JavaScript&quot;&gt;</font><p><font color="#008000"><b>essai1</b></font> <font color="#FF0000">= &quot;</font> <font color="#008000">ceci est </font><font color="#FF0000">&quot;;</font> </p>
+    <p><font color="#FF0000">document.write(</font><b> <font color="#008000">essai1</font></b>
+    <font color="#FF0000">.blink());</font> </p>
+    <p><font color="#008000"><b>essai2</b></font> <font color="#FF0000">= &quot;</font> <font color="#008000">un essai </font><font color="#FF0000">&quot;;</font></p>
+    <p><font color="#FF0000">document.write(</font><b> <font color="#008000">essai2</font></b>
+    <font color="#FF0000">.bold());</font> </p>
+    <p><font color="#008000"><b>essai3</b></font> <font color="#FF0000">= &quot;</font> <font color="#008000">d'un renvoi </font><font color="#FF0000">&quot;;</font></p>
+    <p><font color="#FF0000">document.write(</font><b> <font color="#008000">essai3</font></b>
+    <font color="#FF0000">.italics());</font> </p>
+    <p><font color="#008000"><b>essai4</b></font> <font color="#FF0000">= &quot;</font> <font color="#008000">&amp;agrave; une URL : </font><font color="#FF0000">&quot;;</font></p>
+    <p><font color="#008000"><b>essai5</b></font> <font color="#FF0000">= &quot;</font> <font color="#008000">retour &amp;agrave; JavaSript </font><font color="#FF0000">&quot;;</font></p>
+    <p><font color="#008000"><b>essai6</b></font> <font color="#FF0000">=&quot;</font> <font color="#008000">javaS.htm</font> <font color="#FF0000">&quot;;</font> </p>
+    <p><font color="#FF0000">document.write(</font><b> <font color="#008000">essai4</font></b>
+    <font color="#FF0000">.fontcolor(&quot;</font> <font color="#008000">BB6600</font> <font color="#FF0000">&quot;));</font> </p>
+    <p><font color="#FF0000">document.write(</font><b> <font color="#008000">essai5</font></b>
+    <font color="#FF0000">.link(</font><b> <font color="#008000">essai6</font></b> <font color="#FF0000">)); </p>
+    </font><p><font color="#FF0000">&lt;/Script&gt;</font></td>
+    <td><script Language="JavaScript">
+essai1= "ceci est ";
+document.write(essai1.blink());
+essai2= "un essai ";
+document.write(essai2.bold());
+essai3= "d'un renvoi ";
+document.write(essai3.italics());
+essai4= "&agrave; une URL : ";
+essai5= "retour &agrave; JavaSript ";
+essai6="javaS.htm";
+document.write(essai4.fontcolor("BB6600"));
+document.write(essai5.link(essai6));
+</script> </td>
+  </tr>
+</table>
+
+<h3 ALIGN="CENTER">Les fontes</h3>
+
+<p>Pour choisir une fonte particuli�re, il faut utiliser les marqueurs HTML</p>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%" HEIGHT="84">
+  <tr>
+    <td><p ALIGN="CENTER">instructions JavaScript: </td>
+    <td><p ALIGN="CENTER">ex�cution du script </td>
+  </tr>
+  <tr>
+    <td><font color="#FF0000">document.write(&quot;</font> <font color="#008000">ceci
+    s'affiche sur une ligne&quot;&lt;P&gt;</font> <font color="#FF0000">&quot;)</font><p><font color="#FF0000">document.write(&quot;</font> <font color="#008000">et cela sur la ligne
+    suivante&quot;</font> <font color="#FF0000">)</font> </td>
+    <td><script Langage="JavaScript">
+document.write("ceci s'affiche sur une ligne <P>")
+document.write("et cela sur la ligne suivante")
+ </script> </td>
+  </tr>
+</table>
+
+<hr>
+
+<h3 ALIGN="CENTER">Les objets</h3>
+
+<p><br>
+</p>
+
+<p><a NAME="DATE"></a><b>Date:</b> Les objets &quot;date&quot; permettent d'utiliser les
+variables de temps (seconde, minute, heure, jour, mois, ann�e).</p>
+
+<p>Pour d�finir un objet date, il existe quatre constructeurs diff�rents:</p>
+
+<p><font color="#008000">date1 =</font> <font color="#FF0000">new Date ()</font> //
+compos� de toutes les variables ( seconde, minute, heure, jour, mois, ann�e)</p>
+
+<p><font color="#008000">date2 =</font> <font color="#FF0000">new Date (&quot;</font> <font color="#008000">mois, jour, ann�e, heure:minutes:secondes</font> <font color="#FF0000">&quot;)
+// </font><i>variables sous forme de cha�ne</i></p>
+
+<p><font color="#008000">date3 = </font><font color="#FF0000">new Date (</font> <font color="#008000">mois, jour, ann�e</font> <font color="#FF0000">) /</font> <font color="#008000">/ </font><i>variables sous forme d'entier</i></p>
+
+<p><font color="#008000">date4 =</font> <font color="#FF0000">new Date (</font> <font color="#008000">mois, jour, ann�e, heures, minutes, secondes</font> <font color="#FF0000">)
+//</font> <i>variables sous forme d'entier</i> </p>
+
+<p>&nbsp;</p>
+
+<p><font color="#000000">- m�thodes:</font></p>
+
+<table BORDER="1" WIDTH="759">
+  <tr>
+    <td width="226"><font color="#008000">nomdate.</font> <font color="#FF0000">getDate ()</font>
+    <font color="#008000">// </font><i><font color="#000000">jour du mois (entre 1 et 31)</font></i>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">getDay ()</font> <i><font color="#008000">// </font><font color="#000000">=jour</font></i></p>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">getHours ()</font> <i><font color="#008000">// </font><font color="#000000">=heure</font></i></p>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">getMinutes ()</font> <i><font color="#008000">// </font><font color="#000000">=minutes</font></i></p>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">getSeconds ()</font><i> <font color="#008000">// </font><font color="#000000">=secondes</font></i></p>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">getMonth ()</font> <i><font color="#008000">// </font><font color="#000000">=mois</font></i></p>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">getYear ()</font> <i><font color="#008000">// </font><font color="#000000">=ann�e</font></i></td>
+    <td width="151"><font color="#008000">nomdate.</font> <font color="#FF0000">setDate ()</font>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">setDay ()</font></p>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">setHours<i>()</i></font> </p>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">setMinutes ()</font></p>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">setSeconds ()</font></p>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">setMonth ()</font></p>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">setTime ()</font></p>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">setYear ()</font> </td>
+    <td width="364"><font color="#008000">nomdate.</font> <font color="#FF0000">getTime ()</font>
+    <i><font color="#000000">// =nombre de ms depuis 1.1.1970 0h</font></i><p><font color="#008000">nomdate.</font> <font color="#FF0000">parse (</font> <font color="#008000">autredate</font>
+    <font color="#FF0000">)</font> <font color="#008000">// </font><i><font color="#000000">=nombre
+    de ms depuis 1.1.1970 0h et autredate</font></i></p>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">toGMTSting()</font> <font color="#008000">// </font><i><font color="#000000">converti une date en cha�ne selon GMT</font></i></p>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">toLocalSting()</font> <font color="#008000">// </font><i><font color="#000000">converti une date en cha�ne selon GMT</font></i>
+    <i><font color="#000000">local</font></i></p>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">UTC (a,m,j[,h[,m[,s]]]) //</font><i>
+    <font color="#000000">conversion en temps r�el</font></i></p>
+    <p><font color="#008000">nomdate.</font> <font color="#FF0000">getTimeZoneoffset ()</font>
+    <i><font color="#000000">// d�calage en mn par rapport � GMT</font></i> </td>
+  </tr>
+</table>
+
+<table BORDER="1" WIDTH="100%">
+  <tr>
+    <td><p ALIGN="CENTER">instructions JavaScript: </td>
+    <td><p ALIGN="CENTER">ex�cution du script </td>
+  </tr>
+  <tr>
+    <td>&lt;SCRIPT LANGUAGE = &quot;JavaScript&quot;&gt;<p><font color="#FF0000">function </font><font color="#008000">affichedate</font> <font color="#FF0000">() </p>
+    <p>{ </font></p>
+    <p><font color="#008000">aujoudhui </font><font color="#FF0000">= new Date ();</font></p>
+    <p><font color="#008000">an= aujourdui</font> <font color="#FF0000">.getYear();</font></p>
+    <p><font color="#FF0000">document.write (</font> <font color="#008000">&quot;ann&amp;eacute;e
+    &quot;+an+&quot;&lt;P&gt;&quot;</font> <font color="#FF0000">);</font> </p>
+    <p><font color="#FF0000">document.write (&quot;</font> <font color="#008000">jour=</font> <font color="#FF0000">&quot;+</font> <font color="#008000">aujoudhui</font> <font color="#FF0000">.getDay()+&quot;&lt;P&gt;&quot;);</font> </p>
+    <p><font color="#FF0000">document.write ( </font><font color="#008000">aujoudhui</font> <font color="#FF0000">.getHours()+&quot;:&quot;+ </font><font color="#008000">aujoudhui</font> <font color="#FF0000">.getMinutes());</p>
+    <p>}</font> </p>
+    <p><font color="#000000">&lt;/SCRIPT&gt;</font></td>
+    <td><script LANGUAGE="JavaScript">
+aujoudhui = new Date ();
+an= aujoudhui.getYear();
+document.write ("ann&eacute;e "+an+"<P>");
+document.write ("jour="+aujoudhui.getDay()+"<P>");
+document.write (aujoudhui.getHours()+":"+ aujoudhui.getMinutes())
+
+</script> </td>
+  </tr>
+</table>
+
+<p><a NAME="MATH"></a></p>
+<b>
+
+<p>Math:</b> Les objets &quot;math&quot; contient 8 propri�t�s (constantes) et 17
+m�thodes</p>
+
+<p>P <font color="#000000">our utiliser une des constantes , utilisez la syntaxe suivante
+:</font></p>
+
+<p><font color="#FF0000">Math. propri�t� </font></p>
+
+<p>P <font color="#000000">our utiliser une des m�thodes , utilisez la syntaxe suivante :</font></p>
+
+<p><font color="#FF0000">Math. m�thode ()</font></p>
+
+<table BORDER="1" WIDTH="100%">
+  <tr>
+    <td><p ALIGN="CENTER">instructions pour les constantes JavaScript: </td>
+    <td><p ALIGN="CENTER">ex�cution du script </td>
+  </tr>
+  <tr>
+    <td><font color="#FF0000">&lt;SCRIPT LANGUAGE = &quot;JavaScript&quot;&gt; </font><p><font color="#FF0000">with (Math)</font></p>
+    <p><font color="#FF0000">{</font></p>
+    <p><font color="#FF0000">document.write( &quot;</font> <font color="#008000">E = </font><font color="#FF0000">&quot;,E)</font> </p>
+    <p><font color="#FF0000">document.write( &quot;</font> <font color="#008000">&lt;P&gt;LN10
+    = </font><font color="#FF0000">&quot;,LN10)</font></p>
+    <p><font color="#FF0000">document.write( &quot;</font> <font color="#008000">&lt;P&gt;LN2
+    = </font><font color="#FF0000">&quot;,LN2)</font></p>
+    <p><font color="#FF0000">document.write( &quot;</font> <font color="#008000">&lt;P&gt;LOG2E
+    =</font> <font color="#FF0000">&quot;,LOG2E)</font></p>
+    <p><font color="#FF0000">document.write( &quot;</font> <font color="#008000">&lt;P&gt;LOG10E=</font>
+    <font color="#FF0000">&quot;,LOG10E)</font></p>
+    <p><font color="#FF0000">document.write( &quot;</font> <font color="#008000">&lt;P&gt;PI =</font>
+    <font color="#FF0000">&quot;,PI)</font></p>
+    <p><font color="#FF0000">document.write( &quot;</font> <font color="#008000">&lt;P&gt;SQRT1_2
+    = </font><font color="#FF0000">&quot;,SQRT1_2)</font></p>
+    <p><font color="#FF0000">document.write( &quot;</font> <font color="#008000">&lt;P&gt;SQRT2
+    = </font><font color="#FF0000">&quot;,SQRT2)</font></p>
+    <p><font color="#FF0000">}</font> </p>
+    <p><font color="#000000"><!--webbot bot="HTMLMarkup" StartSpan --></SCRIPT><!--webbot BOT="HTMLMarkup" endspan --></font></td>
+    <td><script LANGUAGE="JavaScript">
+with (Math)
+{
+document.write( "E = ",E,"<BR><P>")
+document.write( "<P>LN10 = ",LN10,"<BR><P>")
+document.write( "<P>LN2 = ",LN2,"<BR><P>")
+document.write( "<P>LOG2E = ",LOG2E,"<BR><P>")
+document.write( "<P>LOG10E = ",LOG10E,"<BR><P>")
+document.write( "<P>PI = ",PI,"<BR><P>")
+document.write( "<P>SQRT1_2 = ",SQRT1_2,"<BR><P>")
+document.write( "<P>SQRT2 =  ",SQRT2,"<BR><P>")
+ }
+</script> </td>
+  </tr>
+  <tr>
+    <td><font color="#008000">&lt;FORM&gt;</font><p><font color="#000000">calcul de la valeur
+    aboslue: </font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;abs&quot;</font> <font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.abs </font><font color="#008000">(form.repon.value)&quot;&gt;&lt;P&gt;</font>
+    </p>
+    <p><font color="#000000">calcul de l'arcosinus:</font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;acos&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.acos </font><font color="#008000">(form.repon.value)&quot;&gt;&lt;P&gt;</font>
+    </p>
+    <p><font color="#000000">calcul de l'arcsinus</font> <font color="#008000">:</font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;asin&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.asin </font><font color="#008000">(form.repon.value)&quot;&gt;&lt;P&gt;</font>
+    </p>
+    <p><font color="#000000">calcul de l'arctangente: </font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;atan&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.atan </font><font color="#008000">(form.repon.value)&quot;&gt;&lt;P&gt;</font>
+    </p>
+    <p><font color="#000000">calcul du cosinus:</font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;cos&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.cos </font><font color="#008000">(form.repon.value)&quot;&gt;&lt;P&gt;</font>
+    </p>
+    <p><font color="#000000">calcul du sinus:</font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;sin&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.sin </font><font color="#008000">(form.repon.value)&quot;&gt;&lt;P&gt;</font>
+    </p>
+    <p>valeur : <font color="#008000">&lt;input Type=&quot;text&quot; value=&quot;repon&quot;
+    size = 15&quot;&gt; &lt;P&gt;</font></p>
+    <p>r�ponse: <font color="#008000">&lt;input Type=&quot;text&quot;
+    value=&quot;repon1&quot; size = 15&quot;&gt; &lt;P&gt;</font></p>
+    <p><font color="#000000">calcul de la tangente:</font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;tan&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.tan </font><font color="#008000">(form.repon.value)&quot;&gt;&lt;P&gt;</font>
+    </p>
+    <p><font color="#000000">calcul de l'entier &lt; =: </font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;ceil&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.ceil </font><font color="#008000">(form.repon.value)&quot;&gt;&lt;P&gt;</font>
+    </p>
+    <p><font color="#000000">calcul de l'entier inf &lt;= </font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;floor&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.floor </font><font color="#008000">(form.repon.value)&quot;&gt;&lt;P&gt;</font>
+    </p>
+    <p><font color="#000000">calcul de l'exponentielle </font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;exp&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.exp </font><font color="#008000">(form.repon.value)&quot;&gt;&lt;P&gt;</font>
+    </p>
+    <p><font color="#000000">calcul du log. (naturel ou n�p�rien)</font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;log&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.log </font><font color="#008000">(form.repon.value)&quot;&gt;&lt;P&gt;</font>
+    </p>
+    <p><font color="#000000">affiche le plus grand</font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;max&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.max </font><font color="#008000">(form.repon.value,
+    107)&quot;&gt;&lt;P&gt;</font></p>
+    <p><font color="#000000">affiche le plus petit</font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;min&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.min </font><font color="#008000">(form.repon.value,
+    107)&quot;&gt;&lt;P&gt;</font></p>
+    <p><font color="#000000">mise � la puissance </font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;pow&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.pow </font><font color="#008000">(form.repon.value,
+    107)&quot;&gt;&lt;P&gt;</font></p>
+    <p><font color="#000000">nombre al�atoire</font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;ranfom&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.random </font><font color="#008000">()&quot;&gt;&lt;P&gt;</font></p>
+    <p><font color="#000000">calcul l'arrondi </font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;round&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.round </font><font color="#008000">(form.repon.value)&quot;&gt;&lt;P&gt;</font>
+    </p>
+    <p><font color="#000000">calcul la racine carr�e</font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;sqrt&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.sqrt </font><font color="#008000">(form.repon.value)&quot;&gt;&lt;P&gt;</font>
+    </p>
+    <p><font color="#000000"><b>exemple :4�me racine</b></font></p>
+    <p><font color="#008000">&lt;input Type=&quot;button&quot; value=&quot;4eme&quot; </font><font color="#FF0000">ONCLICK</font> <font color="#008000">=&quot;form.repon1.value= </p>
+    <p></font><font color="#FF0000">Math.pow </font><font color="#008000">(Math.E,
+    (Math.log(form.repon.value))/4)&quot;&gt;&lt;P&gt;</font></p>
+    <p><font color="#000000">�videmment ...</font></td>
+    <td><form>
+      <p>calcul de la valeur aboslue: <input Type="button" value="abs" ONCLICK="form.repon1.value=Math.abs 
+(form.repon.value)"> </p>
+      <p>.</p>
+      <p>calcul de l'arcosinus: <input Type="button" value="acos" ONCLICK="form.repon1.value=Math.acos 
+(form.repon.value)"> </p>
+      <p>.</p>
+      <p>calcul de l'arcsinus: <input Type="button" value="asin" ONCLICK="form.repon1.value=Math.asin 
+(form.repon.value)"> </p>
+      <p>.</p>
+      <p>calcul de l'arctangente: <input Type="button" value="atan" ONCLICK="form.repon1.value=Math.atan 
+(form.repon.value)"> </p>
+      <p>.</p>
+      <p>calcul du cosinus: <input Type="button" value="cos" ONCLICK="form.repon1.value=Math.cos 
+(form.repon.value)"> </p>
+      <p>.</p>
+      <p>calcul du sinus: <input Type="button" value="sin" ONCLICK="form.repon1.value=Math.sin 
+(form.repon.value)"> </p>
+      <p>.</p>
+      <p>variable :<input TYPE="text" NAME="repon" SIZE="15"></p>
+      <p>.</p>
+      <p>r�sultat: <input TYPE="text" NAME="repon1" SIZE="15"></p>
+      <p>.</p>
+      <p>calcul de la tangente: <input Type="button" value="tan" ONCLICK="form.repon1.value=Math.tan 
+(form.repon.value)"> </p>
+      <p>.</p>
+      <p>calcul de l'entier &lt; =: <input Type="button" value="ceil" ONCLICK="form.repon1.value=Math.ceil 
+(form.repon.value)"> </p>
+      <p>.</p>
+      <p>calcul de l'entier inf &lt;= <input Type="button" value="floor" ONCLICK="form.repon1.value=Math.floor 
+(form.repon.value)"> </p>
+      <p>.</p>
+      <p>calcul de l'exponentielle <input Type="button" value="exp" ONCLICK="form.repon1.value=Math.exp 
+(form.repon.value)"> </p>
+      <p>.</p>
+      <p>calcul du log. (naturel ou n�p�rien) <input Type="button" value="log" ONCLICK="form.repon1.value=Math.log 
+(form.repon.value)"> </p>
+      <p>.</p>
+      <p>affiche le plus grand <input Type="button" value="max" ONCLICK="form.repon1.value=Math.max 
+(form.repon.value, 107)"> </p>
+      <p>.</p>
+      <p>affiche le plus petit <input Type="button" value="min" ONCLICK="form.repon1.value=Math.min 
+(form.repon.value, 107)"> </p>
+      <p>.</p>
+      <p>mise � la puissance <input Type="button" value="pow" ONCLICK="form.repon1.value=Math.pow 
+(form.repon.value, 2)"> </p>
+      <p>.</p>
+      <p>nombre al�atoire <input Type="button" value="ranfom" ONCLICK="form.repon1.value=Math.random 
+()"> </p>
+      <p>.</p>
+      <p>calcul l'arrondi <input Type="button" value="round" ONCLICK="form.repon1.value=Math.round 
+(form.repon.value)"> </p>
+      <p>.</p>
+      <p>calcul la racine carr�e <input Type="button" value="sqrt" ONCLICK="form.repon1.value=Math.sqrt 
+(form.repon.value)"> </p>
+      <p>.</p>
+      <p>exemple :4�me racine <input Type="button" value="4eme" ONCLICK="form.repon1.value=Math.pow 
+(Math.E, (Math.log(form.repon.value))/4)"> </p>
+      <p>�videmment ... </p>
+    </form>
+    </td>
+  </tr>
+</table>
+<b>
+
+<p>formulaire:</b> Les objets &quot;formulaire&quot; servent � afficher des zones de
+contr�les ( zones textes, boutons radio, cases � cocher , etc..)</p>
+
+<p>- syntaxe : <font color="#FF0000">&lt;FORM name=&quot;</font> <font color="#008000">nom_formulaire</font>
+<font color="#FF0000">&quot; TAGET=&quot;</font> <font color="#008000">dans_cette_fen�tre</font>
+<font color="#FF0000">&quot; ACTION = </font><font color="#008000">prog_a_executer</font> <font color="#FF0000">METHOD = (GET ou POST) ENCTYPE = &quot;</font> <font color="#008000">type_d'encodage</font>
+<font color="#FF0000">&quot; <b>onSubmit</b> =&quot;</font> <font color="#008000">nom_de_la_fonction</font>
+<font color="#FF0000">&quot;&gt;</font></p>
+
+<p><font color="#000000">- propri�t�s:</font></p>
+
+<blockquote>
+  <p><font color="#008000">nom_formulaire</font> <font color="#FF0000">.ACTION <i>/</font> <font color="#000000">/ correspond au param�tre ACTION</font></i></p>
+  <p><font color="#008000">nom_formulaire</font> <font color="#FF0000">.encoding <i>/</font>
+  <font color="#000000">/ correspond au param�tre ENCTYPE</font></i></p>
+  <p><font color="#008000">nom_formulaire</font> <font color="#FF0000">.method <i>/</font> <font color="#000000">/ tcorrespond au param�tre METHODE</font></i></p>
+  <p><font color="#008000">nom_formulaire</font> <font color="#FF0000">.taget <i>/</font> <font color="#000000">/ correspond au param�tre TARGET</font></i></p>
+  <p><font color="#008000">nom_formulaire</font> <font color="#FF0000">.elements[] <i>/</font>
+  <font color="#000000">/ tait r�f�rence aux contr�les du forulaire</font></i> </p>
+  <p><font color="#008000">nom_formulaire</font> <font color="#FF0000">.length <i>/</font> <font color="#000000">/ tnombre de contr�les dans le formulaire</font></i></p>
+  <p><font color="#008000">nom_formulaire</font> <font color="#FF0000">.index <i>/</font> <font color="#000000">/ num�ro du formulaire � atteindre </font></i></p>
+  <p>&nbsp;</p>
+</blockquote>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%" HEIGHT="84">
+  <tr>
+    <td><p ALIGN="CENTER">instructions JavaScript: </td>
+    <td><p ALIGN="CENTER">ex�cution du script </td>
+  </tr>
+  <tr>
+    <td><font color="#FF0000">&lt;FORM NAME = &quot;</font> <font color="#008000">testform</font>
+    <font color="#FF0000">&quot;&gt;</font><p><font color="#FF0000">&lt;input
+    type=&quot;text&quot; name=&quot;</font> <font color="#008000">bout4</font> <font color="#FF0000">&quot; size=</font> <font color="#008000">30</font> <font color="#FF0000">&gt;</font>
+    <font color="#008000">&lt;BR&gt;&lt;P&gt;</font></p>
+    <p><font color="#FF0000">&lt;input type=&quot;button&quot; name=&quot;</font> <font color="#008000">24</font> <font color="#FF0000">&quot; value=&quot;</font> <font color="#008000">clic 1</font> <font color="#FF0000">&quot; <b>ONCLICK</b> = &quot;</font> <font color="#008000">fform1</font> <font color="#FF0000">(testform)&quot;&gt;</font> <font color="#008000">&lt;BR&gt;&lt;P&gt;</font></p>
+    <p><font color="#FF0000">&lt;/FORM&gt;</font></p>
+    <p><font color="#000000">/*et le script suivant :*/</font> </p>
+    <p><font color="#FF0000">function </font><font color="#008000">fform1</font> <font color="#FF0000">(</font> <font color="#008000">form</font> <font color="#FF0000">)</font> </p>
+    <p><font color="#FF0000">{ form.</font> <font color="#008000">bout4</font> <font color="#FF0000">.value = </font><font color="#008000">&quot;il y a &quot;+</font> <font color="#FF0000">document</font> <font color="#008000">.testform</font> <font color="#FF0000">.lenght+</font> <font color="#008000">&quot;controles&quot;</font> <font color="#FF0000">}</font></p>
+    <p>&nbsp; </td>
+    <td><script LANGUAGE="JavaScript">
+function fform1(form)
+{
+ form.bout4.value = " il y a "+ document.testform.length +" controles"
+}
+
+ </script> <form NAME="testform">
+      <p><input type="text" name="bout4" size="30"><br>
+      </p>
+      <p><input type="button" name="24" value="clic 1" ONCLICK="fform1(testform)"><br>
+      </p>
+    </form>
+    </td>
+  </tr>
+</table>
+
+<p>&nbsp;</p>
+
+<p><a NAME="TEXT"></a><b>TEXT:</b> Les objets text permettent de d�finir des zones de
+texte dans les formulaires.</p>
+
+<p>- syntaxe :</p>
+
+<p><font color="#FF0000">&lt;INPUT type =&quot;<b>text</b>&quot; Name = &quot;</font> <font color="#008000">nom_text</font> <font color="#FF0000">&quot; value=&quot;</font> <font color="#008000">text_par_d�faut</font> <font color="#FF0000">&quot; [Size = </font><font color="#008000">nombre_de_ligne_visible</font> <font color="#FF0000">]</font> </p>
+
+<p><font color="#FF0000">[onBlur = &quot;</font> <font color="#008000">traitement</font> <font color="#FF0000">&quot;] </font><i><font color="#000000">appel d'une fonction
+&quot;traitement&quot; lors de la perte du focus par l'objet select</font></i></p>
+
+<p><font color="#FF0000">[onChange =&quot;</font> <font color="#008000">traitement2</font>
+<font color="#FF0000">&quot;] </font><i><font color="#000000">appel d'une fonction
+&quot;traitement2&quot; lors d'un chagement de valeur de l'objet select</font></i></p>
+
+<p><font color="#FF0000">[onfocus = &quot;</font> <font color="#008000">traitement3</font>
+<font color="#FF0000">&quot;] </font><i><font color="#000000">appel d'une fonction
+&quot;traitement3&quot; lors de la prise du focus par l'objet select</font></i></p>
+
+<p><font color="#FF0000">[onSelect = &quot;</font> <font color="#008000">traitement4</font>
+<font color="#FF0000">&quot;] </font><i><font color="#000000">appel d'une fonction
+&quot;traitement34 lors de la s�lection du texte</font></i></p>
+
+<p>&nbsp;</p>
+
+<p><font color="#000000"><i>Les termes entre paranth�ses crochets sont facultatifs</i></font></p>
+
+<p><font color="#000000">- propri�t�s de l'objet text :</font></p>
+
+<blockquote>
+  <p><font color="#008000">nom_text</font> <font color="#FF0000"><i>.</i>name<i>// </font><font color="#000000">pour conna�tre le nom de l'objet</font></i></p>
+  <p><font color="#000000">ou </font><font color="#008000">NomFormulaire</font> <font color="#FF0000">.elements[</font> <font color="#008000">N</font> <font color="#FF0000">].name
+  </font><i><font color="#000000">// rep�r� ici par sa position (-1) dans le formulaire</font></i></p>
+  <p><font color="#008000">nom_text</font> <font color="#FF0000"><i>.</i>value<i>/</font> <font color="#000000">/contenu de l'objet</font></i></p>
+  <p><font color="#008000">nom_text</font> <font color="#FF0000"><i>.</i>defaultValue<i>// </font><font color="#000000">= param�tre value de l'objet</font></i></p>
+  <p>&nbsp;</p>
+</blockquote>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td><p ALIGN="CENTER">instructions JavaScript: </td>
+    <td><p ALIGN="CENTER">ex�cution du script </td>
+  </tr>
+  <tr>
+    <td><font color="#FF0000">&lt;FORM NAME=</font> <font color="#008000">essaitext</font> <font color="#FF0000">&gt;</font> <p><font color="#008000">j'aime JavaScript </font><font color="#FF0000">&lt;P&gt;</font></p>
+    <p><font color="#FF0000">&lt;INPUT TYPE=&quot;<b>text</b>&quot; Name=&quot;</font> <font color="#008000">javatext</font> <font color="#FF0000">&quot; VALUE=&quot;</font> <font color="#008000">oui</font> <font color="#FF0000">&quot; SIZE=</font> <font color="#008000">30</font></p>
+    <p><font color="#FF0000">onFocus=&quot;this.select()&quot;
+    onChange=&quot;this.value=this.value.toUpperCase()&quot;</font></p>
+    <p><font color="#FF0000">onBlur=&quot;</font> <font color="#008000">voirt</font> <font color="#FF0000">(</font> <font color="#008000">this.form</font> <font color="#FF0000">)&quot;&gt;</font>
+    </p>
+    <p><font color="#FF0000">&lt;/FORM&gt;</font></p>
+    <p><font color="#FF0000">&lt;P&gt;&lt;Script Language =&quot;JavaScript&quot;&gt;</font></p>
+    <p><font color="#FF0000">function </font><b><font color="#008000">voirt</font></b> <font color="#FF0000">(form)</font> </p>
+    <p><font color="#FF0000">{</font></p>
+    <p><font color="#FF0000">document.</font> <font color="#008000">essaitext</font> <font color="#FF0000">.</font> <font color="#008000">javatext</font> <font color="#FF0000">.value=&quot;</font>
+    <font color="#008000">ce test fonctionne</font> <font color="#FF0000">, &quot;+document.</font>
+    <font color="#008000">essaitext</font> <font color="#FF0000">.</font> <font color="#008000">javatext</font> <font color="#FF0000">.value;</font></p>
+    <p><font color="#FF0000">} </font></p>
+    <p><font color="#FF0000">&lt;/script&gt;</font> </td>
+    <td><form NAME="essaitext">
+      <p>j'aime JavaScript </p>
+      <p><input TYPE="text" Name="javatext" VALUE="oui" SIZE="30" onFocus="this.select()" onChange="this.value=this.value.toUpperCase()" onBlur="voirt(this.form)"> </p>
+    </form>
+    <p><script Language="JavaScript">
+function voirt(form)
+{
+document.essaitext.javatext.value="ce test fonctionne, "+document.essaitext.javatext.value;
+}        
+</script> </td>
+  </tr>
+</table>
+<a NAME="TEXTA">
+
+<p></a>&nbsp;</p>
+
+<p><a NAME="TEXTA"><b>TEXTAREA:</b> </a>Les objets textarea permettent de d�finir des
+zones de texte multiligne dans les formulaires.</p>
+
+<p>- syntaxe :</p>
+
+<p><font color="#FF0000">&lt;<b>TEXTAREA </b>name = &quot;</font> <font color="#008000">nom_texta</font>
+<font color="#FF0000">&quot; ROWS=&quot;</font> <font color="#008000">nlignes</font> <font color="#FF0000">&quot; COLS=&quot;</font> <font color="#008000">ncolonnes</font> <font color="#FF0000">&quot;</font> </p>
+
+<p><font color="#FF0000">[onBlur = &quot;</font> <font color="#008000">traitement</font> <font color="#FF0000">&quot;] </font><i><font color="#000000">appel d'une fonction
+&quot;traitement&quot; lors de la perte du focus par l'objet select</font></i></p>
+
+<p><font color="#FF0000">[onChange =&quot;</font> <font color="#008000">traitement2</font>
+<font color="#FF0000">&quot;] </font><i><font color="#000000">appel d'une fonction
+&quot;traitement2&quot; lors d'un chagement de valeur de l'objet select</font></i></p>
+
+<p><font color="#FF0000">[onfocus = &quot;</font> <font color="#008000">traitement3</font>
+<font color="#FF0000">&quot;] </font><i><font color="#000000">appel d'une fonction
+&quot;traitement3&quot; lors de la prise du focus par l'objet select</font></i></p>
+
+<p><font color="#FF0000">[onSelect = &quot;</font> <font color="#008000">traitement4</font>
+<font color="#FF0000">&quot;] </font><i><font color="#000000">appel d'une fonction
+&quot;traitement34 lors de la s�lection du texte</font></i></p>
+
+<p><font color="#000000">text par d�faut affich� dans l'objet</font></p>
+
+<p><font color="#FF0000"><b>&lt;/TEXTAREA&gt;</b></font></p>
+
+<p><font color="#000000"><i>Les termes entre paranth�ses crochets sont facultatifs</i></font></p>
+
+<p><font color="#000000">- propri�t�s de l'objet text :</font></p>
+
+<blockquote>
+  <p><font color="#008000">nom_texta</font> <font color="#FF0000"><i>.</i>name<i>// </font><font color="#000000">pour conna�tre le nom de l'objet</font></i></p>
+  <p><font color="#000000">ou </font><font color="#008000">NomFormulaire</font> <font color="#FF0000">.elements[</font> <font color="#008000">N</font> <font color="#FF0000">].name
+  </font><i><font color="#000000">// rep�r� ici par sa position (-1) dans le formulaire</font></i></p>
+  <p><font color="#008000">nom_texta</font> <font color="#FF0000"><i>.</i>value<i>/</font> <font color="#000000">/contenu de l'objet</font></i></p>
+</blockquote>
+
+<hr>
+
+<p><a NAME="BOUTC"></a><b>Button:</b> Les objet boutons sont identiques � ceux plac�s
+dans les formulaires HTML (ne sont pas inscrit entre les marqueur des Script.</p>
+
+<p>- syntaxe : <font color="#FF0000">&lt;input type=&quot;button&quot; name=&quot;</font> <font color="#008000">nom</font> <font color="#FF0000">&quot; value=&quot;</font> <font color="#008000">valeur_initiale</font> <font color="#FF0000">&quot; [<b>ONCLICK</b> =
+&quot;</font> <font color="#008000">nom_de_la_fonction</font> <font color="#FF0000">&quot;]&gt;</font></p>
+
+<p><font color="#000000">- propri�t�s:</font></p>
+
+<blockquote>
+  <p><font color="#FF0000">document.</font> <font color="#008000">NomFormulaire</font> <font color="#FF0000">.</font> <font color="#008000">Nomboutons</font> <font color="#FF0000">.name
+  <i>// pour conna�tre le nom du bouton</i></font></p>
+  <p><font color="#FF0000">document.</font> <font color="#008000">NomFormulaire</font> <font color="#FF0000">.elements[</font> <font color="#008000">N</font> <font color="#FF0000">].name
+  </font><i><font color="#000000">// rep�r� ici par sa position (-1) dans le formulaire</font></i></p>
+  <p><font color="#FF0000">document.</font> <font color="#008000">NomFormulaire</font> <font color="#FF0000">.</font> <font color="#008000">Nomboutons</font> <font color="#FF0000">.value
+  </font><i><font color="#000000">// pour conna�tre son contenu</font></i></p>
+  <p><font color="#FF0000">document.</font> <font color="#008000">NomFormulaire</font> <font color="#FF0000">.elements[].value</font> </p>
+</blockquote>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%" HEIGHT="84">
+  <tr>
+    <td><p ALIGN="CENTER">instructions JavaScript: </td>
+    <td><p ALIGN="CENTER">ex�cution du script </td>
+  </tr>
+  <tr>
+    <td><font color="#FF0000">&lt;FORM NAME = &quot;</font> <font color="#008000">plus_un</font>
+    <font color="#FF0000">&quot;) </font><p><font color="#FF0000">&lt;input
+    type=&quot;text&quot; name=&quot;</font> <font color="#008000">bout1</font> <font color="#FF0000">&quot; size=</font> <font color="#008000">10</font> <font color="#FF0000">&gt;</font></p>
+    <p><font color="#FF0000">&lt;input type=&quot;button&quot; name=&quot;</font> <font color="#008000">calcul</font> <font color="#FF0000">&quot; value=&quot;</font> <font color="#008000">execute</font> <font color="#FF0000">&quot; <b>ONCLICK</b> = &quot;</font>
+    <font color="#008000">add1</font> <font color="#FF0000">(this.form)&quot;&gt; </font></p>
+    <p><font color="#FF0000">&lt;/FORM&gt;</font></p>
+    <p><font color="#000000">/*et le script suivant :*/</font> </p>
+    <p><font color="#FF0000">function </font><font color="#008000">add1</font> <font color="#FF0000">(</font> <font color="#008000">form</font> <font color="#FF0000">)</font> </p>
+    <p><font color="#FF0000">{ form.</font> <font color="#008000">bout1</font> <font color="#FF0000">.value = form.</font> <font color="#008000">bout1</font> <font color="#FF0000">.value +1}</font> </td>
+    <td><script LANGUAGE="JavaScript">
+function add1(form)                         // exemple button
+{
+	form.bout1.value =form.bout1.value+1
+}
+</script> <form NAME="bout1">
+      <p><input TYPE="text" NAME="bout1" VALUE SIZE="10"></p>
+      <p><input type="button" name="calcul" value="execute" ONCLICK="add1(this.form)"> </p>
+    </form>
+    </td>
+  </tr>
+</table>
+
+<table BORDER="1">
+  <tr>
+    <td><p ALIGN="CENTER">instructions JavaScript: </td>
+    <td><p ALIGN="CENTER">ex�cution du script </td>
+  </tr>
+  <tr>
+    <td><font color="#FF0000">&lt;FORM NAME = &quot;</font> <font color="#008000">bout2</font>
+    <font color="#FF0000">&quot;) </font><p><font color="#FF0000">&lt;input
+    type=&quot;text&quot; name=&quot;</font> <font color="#008000">bout2</font> <font color="#FF0000">&quot; size=</font> <font color="#008000">10</font> <font color="#FF0000">&gt;</font></p>
+    <p><font color="#FF0000">&lt;input type=&quot;button&quot; name=&quot;</font> <font color="#008000">calcul</font> <font color="#FF0000">&quot; value=&quot;</font> <font color="#008000">execute</font> <font color="#FF0000">&quot; <b>ONCLICK</b> = &quot;</font>
+    <font color="#008000">add2</font> <font color="#FF0000">(this.form)&quot;&gt; </font></p>
+    <p><font color="#FF0000">&lt;/FORM&gt;</font></p>
+    <p><font color="#000000">/*et le script suivant :*/</font> </p>
+    <p><font color="#FF0000">function </font><font color="#008000">add2</font> <font color="#FF0000">(</font> <font color="#008000">form</font> <font color="#FF0000">)</font> </p>
+    <p><font color="#FF0000">{ </font></p>
+    <blockquote>
+      <p><font color="#FF0000">form.</font> <font color="#008000">bout2</font> <font color="#FF0000">.value ++</font></p>
+    </blockquote>
+    <p><font color="#FF0000">}</font> </td>
+    <td><script LANGUAGE="JavaScript">
+function add2(form)                         // exemple button
+{
+	form.bout2.value ++
+}
+</script> <form NAME="bout2">
+      <p><input TYPE="text" NAME="bout2" VALUE SIZE="10"></p>
+      <p><input type="button" name="calcul" value="execute" ONCLICK="add2(this.form)"> </p>
+    </form>
+    </td>
+  </tr>
+</table>
+
+<p><a NAME="CHECK"></a></p>
+<b>
+
+<p>checkbox:</b> Les objet &quot;case � cocher sont identiques � ceux plac�s dans les
+formulaires HTML (ne sont pas inscrit entre les marqueur des Script). </p>
+
+<p>- syntaxe : <font color="#FF0000">&lt;input type=&quot;checkbox&quot; name=&quot;</font>
+<font color="#008000">nom</font> <font color="#FF0000">&quot; value=&quot;</font> <font color="#008000">valeur_initiale</font> <font color="#FF0000">&quot; [CHECKED] [<b>ONCLICK</b>
+= &quot;</font> <font color="#008000">nom_de_la_fonction</font> <font color="#FF0000">&quot;]&gt;</font></p>
+
+<blockquote>
+  <p><font color="#FF0000">Checked</font> <font color="#000000">(n'est pas obligatoire)
+  coche la case par d�faut</font></p>
+</blockquote>
+
+<p><font color="#000000">- propri�t�s:</font></p>
+
+<blockquote>
+  <p><font color="#FF0000">document.</font> <font color="#008000">NomFormulaire</font> <font color="#FF0000">.</font> <font color="#008000">Nombouton</font> <font color="#FF0000">.checked
+  <i>/</font> <font color="#000000">/ true si coch�</font></i></p>
+  <p><font color="#FF0000">document.</font> <font color="#008000">NomFormulaire</font> <font color="#FF0000">.</font> <font color="#008000">Nombouton</font> <font color="#FF0000">.defaultchecked
+  </font><i><font color="#000000">// rtrue si coch� par d�faut</font></i></p>
+  <p><font color="#FF0000">document.</font> <font color="#008000">NomFormulaire</font> <font color="#FF0000">.</font> <font color="#008000">Nombouton</font> <font color="#FF0000">.name
+  </font><i><font color="#000000">// pour conna�tre son nom</font></i></p>
+  <p><font color="#FF0000">document.</font> <font color="#008000">NomFormulaire</font> <font color="#FF0000">.</font> <font color="#008000">Nombouton</font> <font color="#FF0000">.value
+  // </font><i><font color="#000000">pour conna�tre sa valeur</font></i></p>
+  <p><font color="#FF0000">document.</font> <font color="#008000">NomFormulaire</font> <font color="#FF0000">.elements[</font> <font color="#008000">N</font> <font color="#FF0000">].checked
+  </font><i><font color="#000000">// rep�r� ici par sa position (-1) dans le formulaire</font></i></p>
+  <p>&nbsp;</p>
+</blockquote>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%" HEIGHT="84">
+  <tr>
+    <td><p ALIGN="CENTER">instructions JavaScript: </td>
+    <td><p ALIGN="CENTER">ex�cution du script </td>
+  </tr>
+  <tr>
+    <td><font color="#FF0000">&lt;FORM NAME = &quot;</font> <font color="#008000">check</font>
+    <font color="#FF0000">&quot;) </font><p><font color="#FF0000">&lt;input
+    type=&quot;text&quot; name=&quot;</font> <font color="#008000">bout3</font> <font color="#FF0000">&quot; size=10&gt;</font></p>
+    <p><font color="#FF0000">&lt;input type=&quot;checkbox&quot; name=&quot;</font> <font color="#008000">doubl <font color="#FF0000">&quot; value=</font>&quot;10&quot; </font><font color="#FF0000"><b>ONCLICK</b> = &quot;</font> <font color="#008000">fonction1</font> <font color="#FF0000">(this.form)</font> <font color="#008000">&quot;&gt;</font> </p>
+    <p><font color="#FF0000">&lt;input type=&quot;checkbox&quot; name=&quot;</font> <font color="#008000">textl <font color="#FF0000">&quot; value=</font>&quot;c'est juste&quot;</font>
+    <font color="#FF0000"><b>ONCLICK</b> = &quot;</font> <font color="#008000">fonction2</font>
+    <font color="#FF0000">(this.form)</font> <font color="#008000">&quot;&gt;</font> </p>
+    <p><font color="#FF0000">&lt;input type=&quot;checkbox&quot; name=&quot;</font> <font color="#008000">checkl <font color="#FF0000">&quot; value=</font>&quot;125&quot; </font><font color="#FF0000"><b>ONCLICK</b> = &quot;</font> <font color="#008000">fonction3</font> <font color="#FF0000">(this.form)</font> <font color="#008000">&quot;&gt;</font> </p>
+    <p><font color="#FF0000">&lt;/FORM&gt;</font></p>
+    <p><font color="#000000">/*et le script suivant :*/</font> </p>
+    <p><font color="#FF0000">function </font><font color="#008000">fonction1</font> <font color="#FF0000">(</font> <font color="#008000">form</font> <font color="#FF0000">)</font> </p>
+    <p><font color="#FF0000">{ form.</font> <font color="#008000">bout3</font> <font color="#FF0000">.value = document.check.</font> <font color="#008000">doubl</font> <font color="#FF0000">.value *2}</font></p>
+    <p><font color="#FF0000">function </font><font color="#008000">fonction2</font> <font color="#FF0000">(</font> <font color="#008000">form</font> <font color="#FF0000">)</font> </p>
+    <p><font color="#FF0000">{ form.</font> <font color="#008000">bout3</font> <font color="#FF0000">.value = document.check.</font> <font color="#008000">text</font> <font color="#FF0000">.value }</font></p>
+    <p><font color="#FF0000">function </font><font color="#008000">fonction3</font> <font color="#FF0000">(</font> <font color="#008000">form</font> <font color="#FF0000">)</font> </p>
+    <p><font color="#FF0000">{ form.</font> <font color="#008000">bout3</font> <font color="#FF0000">.value</font> <font color="#008000">= &quot; coucou...&quot;</font> </td>
+    <td><script LANGUAGE="JavaScript">
+function fonction1(form)
+{
+ form.bout3.value = document.check.doubl.value *2
+}
+	function fonction2(form)
+{
+	form.bout3.value = document.check.text.value
+}
+	function fonction3(form)
+{
+ form.bout3.value = "coucou..."
+}
+ </script> <form NAME="check">
+      <p><input TYPE="text" NAME="bout3" SIZE="10"><br>
+      </p>
+      <p><input type="checkbox" name="doubl" value="30" ONCLICK="fonction1(this.form)"><br>
+      </p>
+      <p><input type="checkbox" name="text" value="c'est juste" ONCLICK="fonction2(this.form)"><br>
+      </p>
+      <p><input type="checkbox" name="choc" value="125" ONCLICK="fonction3(this.form)"><br>
+      </p>
+    </form>
+    </td>
+  </tr>
+</table>
+
+<p>&nbsp;</p>
+
+<p><a NAME="SELECT"></a><b>Select:</b> Les objets select permettent de faire un ou
+plusieurs choix parmis une liste d�roulante. </p>
+
+<p>- syntaxe :</p>
+
+<p><font color="#FF0000">&lt;SELECT Name = </font><font color="#008000">nom_select</font> <font color="#FF0000">[Size =</font> <font color="#008000">nombre_de_ligne_visible</font> <font color="#FF0000">] [MULTIPLE]&gt;</font></p>
+
+<blockquote>
+  <p><font color="#000000"><i>multiple autorise plusieurs s�lections</i></font></p>
+</blockquote>
+
+<p><font color="#FF0000">[onBlur = &quot;</font> <font color="#008000">traitement</font> <font color="#FF0000">&quot;] </font><i><font color="#000000">appel d'une fonction
+&quot;traitement&quot; lors de la perte du focus par l'objet select</font></i></p>
+
+<p><font color="#FF0000">[onChange =&quot;</font> <font color="#008000">traitement2</font>
+<font color="#FF0000">&quot;] </font><i><font color="#000000">appel d'une fonction
+&quot;traitement2&quot; lors d'un chagement de valeur de l'objet select</font></i></p>
+
+<p><font color="#FF0000">[onfocus = &quot;</font> <font color="#008000">traitement3</font>
+<font color="#FF0000">&quot;] </font><i><font color="#000000">appel d'une fonction
+&quot;traitement3&quot; lors de la prise du focus par l'objet select</font></i></p>
+
+<p><font color="#FF0000">&lt;option value=&quot;</font> <font color="#008000">valeur_retourn�e</font>
+<font color="#FF0000">&quot; [selected]&gt; </font><font color="#008000">text1 </font><i><font color="#000000">valeur_retourn�e -&gt; valeur renvoy�e lors de la s�lection de text1</font></i></p>
+
+<p><font color="#FF0000">&lt;option value=&quot;</font> <font color="#008000">valeur_retourn�e2</font>
+<font color="#FF0000">&quot; [selected]&gt; </font><font color="#008000">text2 </font><i><font color="#000000">selected -&gt; selectionne d�j� un choix</font></i></p>
+
+<p><font color="#FF0000">&lt;/SELECT&gt; </font></p>
+
+<p><font color="#000000"><i>Les termes entre paranth�ses crochets sont facultatifs</i></font></p>
+
+<p><font color="#000000">- propri�t�s de l'objet select :</font></p>
+
+<blockquote>
+  <p><font color="#008000">nom_select</font> <font color="#FF0000">.name <i>// </font><font color="#000000">pour conna�tre le nom du bouton</font></i></p>
+  <p><font color="#000000">ou </font><font color="#008000">NomFormulaire</font> <font color="#FF0000">.elements[</font> <font color="#008000">N</font> <font color="#FF0000">].name
+  </font><i><font color="#000000">// rep�r� ici par sa position (-1) dans le formulaire</font></i></p>
+  <p><font color="#008000">nom_select</font> <font color="#FF0000">.lenght <i>// </font><font color="#000000">pour conna�tre le nombre d'option de l'objet</font></i></p>
+  <p><font color="#008000">nom_select</font> <font color="#FF0000">.options <i>// </font><font color="#000000">tableau contenant les options de l'objet</font></i></p>
+  <p><font color="#008000">nom_select</font> <font color="#FF0000">.selectedIndex <i>// </font><font color="#000000">num�ro de l'option s�lectionn�e (de la premi�re si s�lection
+  multiple)</font></i></p>
+</blockquote>
+
+<p><font color="#000000">- propri�t�s des options:</font></p>
+
+<blockquote>
+  <p><font color="#008000">valeur_retourn�e</font> <font color="#FF0000">.options[i].name <i>//
+  </font><font color="#000000">pour conna�tre le nom du bouton</font></i></p>
+  <p><font color="#000000">ou </font><font color="#008000">NomFormulaire</font> <font color="#FF0000">.elements[i].options[i].name</font> </p>
+  <p><font color="#008000">valeur_retourn�e</font> <font color="#FF0000">.options[i].index <i>//
+  </font><font color="#000000">renvoie le num�ro de l'option s�lectionn�e</font></i></p>
+  <p><font color="#008000">valeur_retourn�e</font> <font color="#FF0000">.options[i].lenght
+  <i>// </font><font color="#000000">renvoie le nombre d'options</font></i> </p>
+  <p><font color="#008000">valeur_retourn�e</font> <font color="#FF0000">.options[i].defaultSelected
+  <i>//</font> <font color="#000000">s�lectionne par d�faut</font></i></p>
+  <p><font color="#008000">valeur_retourn�e</font> <font color="#FF0000">.options[i].selected
+  <i>// </font><font color="#000000">s�lectionne une option</font></i> </p>
+  <p><font color="#008000">valeur_retourn�e</font> <font color="#FF0000">.options[i].selectedIndex
+  <i>// </font><font color="#000000">num�ro de l'option s�lectionn�e</font></i></p>
+  <p><font color="#008000">valeur_retourn�e</font> <font color="#FF0000">.options[i].text <i>//
+  </font><font color="#000000">renvoie la valeur du text affich� dans le marqueur
+  &lt;option&gt;</font></i></p>
+  <p><font color="#008000">valeur_retourn�e</font> <font color="#FF0000">.options[i].value <i>//
+  </font><font color="#000000">renvoie la valeur du param�treVALUE</font></i></p>
+  <p>&nbsp;</p>
+</blockquote>
+
+<table BORDER="1" WIDTH="100%">
+  <tr>
+    <td><p ALIGN="CENTER">instructions JavaScript: </td>
+    <td><p ALIGN="CENTER">ex�cution du script </td>
+  </tr>
+  <tr>
+    <td><font color="#FF0000">&lt;FORM</font> <font color="#008000">name=&quot;formchoix&quot;</font>
+    <font color="#FF0000">&gt;</font> <p><font color="#FF0000">&lt;Textarea name=&quot;</font>
+    <font color="#008000">rep&quot; ROWS =4 COLS = 30&gt;</font> <font color="#FF0000">&lt;/TExtarea&gt;</font>
+    <font color="#008000">&lt;p&gt;</font> </p>
+    <p><font color="#FF0000">&lt;input type=&quot;button&quot; name=&quot;</font> <font color="#008000">ok</font> <font color="#FF0000">&quot; onclick=</font> <font color="#008000">voirchoix</font> <font color="#FF0000">(this.form)&gt;</font> </p>
+    <p><font color="#FF0000">&lt;select name=&quot;</font> <font color="#008000">choix</font> <font color="#FF0000">&quot; size=</font> <font color="#008000">3</font> <font color="#FF0000">&gt;</font></p>
+    <p><font color="#FF0000">&lt;option &gt;</font> <font color="#008000">oui</font></p>
+    <p><font color="#FF0000">&lt;option value=&quot;</font> <font color="#008000">nein</font> <font color="#FF0000">&quot; selected&gt;</font> <font color="#008000">non</font></p>
+    <p><font color="#FF0000">&lt;option value=&quot;</font> <font color="#008000">da</font> <font color="#FF0000">&quot;&gt; </font><font color="#008000">ja</font> </p>
+    <p><font color="#FF0000">&lt;option value=&quot;</font> <font color="#008000">blut</font> <font color="#FF0000">&quot;&gt;</font> <font color="#008000">boof</font></p>
+    <p><font color="#008000">&lt;</font> <font color="#FF0000">/select&gt;</font> </p>
+    <p><font color="#FF0000">&lt;/FORM&gt;</font></p>
+    <p><font color="#FF0000">&lt;Script Language =&quot;JavaScript&quot;&gt;</font></p>
+    <p><font color="#FF0000">function </font><font color="#008000">voirchoix </font><font color="#FF0000">(form)</font></p>
+    <p><font color="#FF0000">{</font></p>
+    <p><font color="#FF0000">var </font><font color="#008000">nmbr=</font> <font color="#FF0000">document.</font> <font color="#008000">formchoix</font> <font color="#FF0000">.choix.length</font> </p>
+    <p><font color="#FF0000">var</font> <font color="#008000">i=</font> <font color="#FF0000">document.</font>
+    <font color="#008000">formchoix</font> <font color="#FF0000">.choix.selectedIndex</font> </p>
+    <p><font color="#FF0000">var </font><font color="#008000">val =</font> <font color="#FF0000">document.</font> <font color="#008000">formchoix</font> <font color="#FF0000">.choix.options[</font> <font color="#008000">i</font> <font color="#FF0000">].value</font> </p>
+    <p><font color="#FF0000">var </font><font color="#008000">nomop=</font> <font color="#FF0000">document.</font> <font color="#008000">formchoix</font> <font color="#FF0000">.choix.options[</font> <font color="#008000">i</font> <font color="#FF0000">].text</font> </p>
+    <p><font color="#FF0000">document.</font> <font color="#008000">formchoix</font> <font color="#FF0000">.rep.value=</font> <font color="#008000">&quot;il y a &quot;+ nmbr +
+    &quot; choix possibles \n vous avez choisi l'option &quot;+ i + &quot;\n vous avez choisi
+    l'option de valeur: &quot;+ val + &quot;\n vous avez choisi l'option : &quot;+ nomop;</font></p>
+    <p><font color="#FF0000">}</font></p>
+    <p><font color="#FF0000">&lt;/script&gt;</font> </td>
+    <td><form name="formchoix">
+      <p><textarea name="rep" ROWS="4" COLS="30"></textarea></p>
+      <p><input type="button" name="ok" onclick="voirchoix(this.form)"> <select name="choix" size="3">
+        <option> oui </option>
+        <option value="nein" selected>non </option>
+        <option value="da"> ja </option>
+        <option value="blut"> boof </option>
+      </select> <script Language="JavaScript">
+function voirchoix (form)
+{
+var nmbr=document.formchoix.choix.length
+var i=document.formchoix.choix.selectedIndex
+var val =document.formchoix.choix.options[i].value
+var nomop=document.formchoix.choix.options[i].text
+document.formchoix.rep.value="il y a "+ nmbr + " choix possibles \n vous avez choisi l'option "+ i + "\n vous avez choisi l'option de valeur: "+ val + "\n vous avez choisi l'option : "+ nomop;
+}
+</script></p>
+    </form>
+    </td>
+  </tr>
+</table>
+
+<p><a NAME="PASSW"></a></p>
+<b>
+
+<p>Password:</b> L'objet &quot;Password&quot; est un champ text dans lequel sa valeur est
+remplac�e par des ast�risques.</p>
+
+<p>syntaxe : <font color="#FF0000">&lt;INPUT TYPE =&quot;password&quot; NAME=&quot;</font>
+<font color="#008000">nom_champ</font> <font color="#FF0000">&quot; VALUE=&quot;</font> <font color="#008000">Valeur_initiale</font> <font color="#FF0000">&quot; &gt;</font> </p>
+
+<p>&nbsp;</p>
+
+<p>- propri�t�s:</p>
+
+<p>&nbsp;</p>
+
+<blockquote>
+  <p><font color="#008000">nom_champ.</font> <font color="#FF0000">d�faultValue // </font><i>=Value
+  initiale</i></p>
+  <p><font color="#008000">nom_champ.</font> <font color="#FF0000">name //</font> <i>renvoie
+  son nom</i></p>
+  <p><font color="#008000">nom_champ.</font> <font color="#FF0000">value // </font><i>renvoie
+  la valeur contenue dans le champ</i></p>
+  <p>ou</p>
+  <p><font color="#008000">Nom_formulaire.</font> <font color="#FF0000">elements[</font> <font color="#008000">i</font> <font color="#FF0000">].Propri�t� </font></p>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<p>- M�thodes:</p>
+
+<p>&nbsp;</p>
+
+<blockquote>
+  <p><font color="#008000">nom_champ.</font> <font color="#FF0000">blur () // </font><i>enl�ve
+  le focus de l'objet (&quot;dess�lectionne&quot;)</i></p>
+  <p><font color="#008000">nom_champ.</font> <font color="#FF0000">focus () //</font> <i>donne
+  le focus</i></p>
+  <p><font color="#008000">nom_champ.</font> <font color="#FF0000">select () // </font><i>selectionne
+  le contenu du champ</i></p>
+  <p>ou</p>
+  <p><font color="#008000">Nom_formulaire</font> <font color="#FF0000">.elements[</font> <font color="#008000">i</font> <font color="#FF0000">].Propri�t�.M�thode ()</font></p>
+  <p>&nbsp;</p>
+</blockquote>
+
+<table BORDER="1" WIDTH="100%">
+  <tr>
+    <td><p ALIGN="CENTER">exemples d'instructions pour les propri�t�s et m�thodes </td>
+    <td><p ALIGN="CENTER">ex�cution du script </td>
+  </tr>
+  <tr>
+    <td><font color="#FF0000">&lt;FORM&gt; </font><p><font color="#FF0000">&lt;INPUT TYPE
+    =&quot;button&quot; NAME=&quot;</font> <font color="#008000">champ1</font> <font color="#FF0000">&quot; VALUE=&quot;</font> <font color="#008000">OK</font> <font color="#FF0000">&quot; onClick = &quot;</font> <font color="#008000">voir_juste </font><font color="#FF0000">(this.form)&quot; &gt;</font></p>
+    <p><font color="#FF0000">&lt;INPUT TYPE =&quot;password&quot; NAME=&quot;</font> <font color="#008000">champ2</font> <font color="#FF0000">&quot; VALUE=&quot;</font> <font color="#008000">TELEM</font> <font color="#FF0000">&quot; SIZE=</font> <font color="#008000">10</font> <font color="#FF0000">&gt;</font></p>
+    <p><font color="#FF0000">&lt;INPUT TYPE =&quot;text&quot; NAME=&quot;</font> <font color="#008000">champ3 <font color="#FF0000">&quot; VALUE=&quot;</font>reponse</font> <font color="#FF0000">&quot; SIZE=15 &gt;</font></p>
+    <p><font color="#FF0000">&lt;/FORM&gt;</font></p>
+    <p><font color="#FF0000">&lt;SCRIPT LANGUAGE = &quot;JavaScript&quot;&gt; </font></p>
+    <p><font color="#FF0000">function</font> <font color="#008000">voir_juste(form)</font></p>
+    <p><font color="#FF0000">{</font></p>
+    <p><font color="#FF0000">var </font><font color="#008000">reponse</font></p>
+    <p><font color="#FF0000">if (form.champ2.value==&quot;</font> <font color="#008000">POIRE&quot;)&gt;
+    </p>
+    <blockquote>
+      <p>reponse=&quot;c'est juste&quot;;</font></p>
+    </blockquote>
+    <p><font color="#FF0000">else </p>
+    <blockquote>
+      <p>{ </p>
+      <p><font color="#008000">reponse = form.champ2. </font>value;</p>
+      <p>form.champ2.focus();</p>
+      <p>form.champ2.select();</p>
+      <p>}</p>
+    </blockquote>
+    <p>form.champ3.value=</font> <font color="#008000">reponse;</p>
+    <p>}</font> </td>
+    <td><form>
+      <p><input TYPE="button" NAME="champ1" VALUE="OK" onClick="voir_juste (this.form)"> <input TYPE="password" NAME="champ2" VALUE="TELEM" SIZE="10"> <input TYPE="text" NAME="champ3" VALUE="reponse" size="15"> <script LANGUAGE="JavaScript">
+function voir_juste(form) 
+ {
+var reponse
+ if (form.champ2.value=="POIRE")
+
+    reponse="c'est juste";
+	
+else
+	{
+	reponse = form.champ2.value;
+	form.champ2.focus() ;
+	form.champ2.select();
+	}
+form.champ3.value=reponse;
+} </script></p>
+    </form>
+    </td>
+  </tr>
+</table>
+
+<p>&nbsp;</p>
+
+<p><a NAME="RADIO"></a><b>radio:</b> Les objet boutons sont identiques � ceux plac�s
+dans les formulaires HTML (ne sont pas inscrit entre les marqueur des Script.</p>
+
+<p>- syntaxe : <font color="#FF0000">&lt;input type=&quot;radio&quot; name=&quot;</font> <font color="#008000">nom</font> <font color="#FF0000">&quot; value=&quot;</font> <font color="#008000">valeur_initiale</font> <font color="#FF0000">&quot; [CHECKED] [<b>ONCLICK</b>
+= &quot;</font> <font color="#008000">nom_de_la_fonction</font> <font color="#FF0000">&quot;]&gt;
+</font><i><font color="#000000">Les termes entre paranth�ses crochets sont facultatifs</font></i>
+</p>
+
+<p><font color="#000000">- propri�t�s:</font></p>
+
+<blockquote>
+  <p><font color="#FF0000">document.</font> <font color="#008000">NomFormulaire</font> <font color="#FF0000">.</font> <font color="#008000">Nomboutons</font> <font color="#FF0000">[i].name
+  <i>// </font><font color="#000000">pour conna�tre le nom du bouton num. i du groupe</font></i></p>
+  <p><font color="#000000">ou </font><font color="#FF0000">document.</font> <font color="#008000">NomFormulaire</font> <font color="#FF0000">.elements[N].name </font><i><font color="#000000">// rep�r� ici par sa position (-1) dans le formulaire</font></i></p>
+  <p><font color="#FF0000">document.</font> <font color="#008000">NomFormulaire</font> <font color="#FF0000">.</font> <font color="#008000">Nomboutons</font> <font color="#FF0000">[i].value
+  </font><i><font color="#000000">// pour conna�tre son contenu</font></i></p>
+  <p><font color="#FF0000">document.</font> <font color="#008000">NomFormulaire</font> <font color="#FF0000">.</font> <font color="#008000">Nomboutons</font> <font color="#FF0000">[i].checked
+  <i>// </font><font color="#000000">renvoie l'�tat du bouton</font></i></p>
+  <p><font color="#FF0000">document.</font> <font color="#008000">NomFormulaire</font> <font color="#FF0000">.</font> <font color="#008000">Nomboutons</font> <font color="#FF0000">[i].defaultChecked
+  <i>// </font><font color="#000000">renvoie l'�tat du bouton par d�faut</font></i></p>
+  <p><font color="#FF0000">document.</font> <font color="#008000">NomFormulaire</font> <font color="#FF0000">.</font> <font color="#008000">Nomboutons</font> <font color="#FF0000">[i].length
+  <i>// </font><font color="#000000">renvoie le nombre de bouton radio</font></i> </p>
+</blockquote>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%" HEIGHT="84">
+  <tr>
+    <td><p ALIGN="CENTER">instructions JavaScript: </td>
+    <td><p ALIGN="CENTER">ex�cution du script </td>
+  </tr>
+  <tr>
+    <td><font color="#FF0000">&lt;FORM NAME = &quot;</font> <font color="#008000">radi</font> <font color="#FF0000">&quot;&gt; </font><p><font color="#FF0000">&lt;input type=&quot;text&quot;
+    name=&quot;</font> <font color="#008000">but</font> <font color="#FF0000">t&quot; value =
+    &quot;</font> <font color="#008000">Nous sommes le 32 juin&quot; size=30</font> <font color="#FF0000">&gt;&lt;P&gt;</font></p>
+    <p><font color="#FF0000">&lt;input type=&quot;radio&quot; name=&quot;</font> <font color="#008000">test</font> <font color="#FF0000">&quot; value=&quot;</font> <font color="#008000">radi1</font> <font color="#FF0000">&quot; CHECKED ONCLICK = &quot;</font> <font color="#008000">voir</font> <font color="#FF0000">(this.form)&quot;&gt;</font> <font color="#008000">oui&lt;P&gt;</font></p>
+    <p><font color="#FF0000">&lt;input type=&quot;radio&quot; name=&quot;</font> <font color="#008000">test</font> <font color="#FF0000">&quot; value=&quot;</font> <font color="#008000">radi2&quot; </font><font color="#FF0000">ONCLICK = &quot;</font> <font color="#008000">voir</font> <font color="#FF0000">(this.form)</font> <font color="#008000">&quot;&gt;non&lt;P&gt;</font>
+    </p>
+    <p><font color="#008000">&lt;/</font> <font color="#FF0000">FORM</font> <font color="#008000">&gt;</font></p>
+    <p><font color="#FF0000">&lt;SCRIPT LANGUAGE = &quot;JavaScript&quot;&gt;</font></p>
+    <p><font color="#FF0000">function</font> <font color="#008000">voir </font><font color="#FF0000">(form)</font></p>
+    <p><font color="#FF0000">{ </font></p>
+    <p><font color="#008000">varidate</font> <font color="#FF0000">= new Date ()</font></p>
+    <p><font color="#FF0000">if (document.</font> <font color="#008000">radi1</font> <font color="#FF0000">.test[0].checked)</font></p>
+    <blockquote>
+      <p><font color="#FF0000">form.</font> <font color="#008000">butt</font> <font color="#FF0000">.value=</font> <font color="#008000">&quot;pas du tout !!&quot;</font> <font color="#FF0000">;</font></p>
+    </blockquote>
+    <p><font color="#FF0000">else</font></p>
+    <blockquote>
+      <p><font color="#FF0000">form.</font> <font color="#008000">butt</font> <font color="#FF0000">.value=&quot;</font> <font color="#008000">oui, nous sommes le &quot; +
+      varidate</font> <font color="#FF0000">.getDay()</font> <font color="#008000">+&quot;.&quot;+
+      varidate</font> <font color="#FF0000">.getMonth()</font> <font color="#008000">;</font></p>
+    </blockquote>
+    <p><font color="#008000">}</font></p>
+    <p><font color="#FF0000">&lt;/script&gt;</font></td>
+    <td><form NAME="radi">
+      <p><input type="text" name="butt" value="Nous sommes le 32 juin" size="30&#03;"></p>
+      <p><input type="radio" name="test" value="radi1" CHECKED ONCLICK="voir(this.form)"> oui</p>
+      <p><input type="radio" name="test" value="radi2" ONCLICK="voir(this.form)">non<script LANGUAGE="JavaScript">
+function voir (form)
+{ 
+varidate = new Date ()
+if (document.radi.test[0].checked)
+form.butt.value="pas du tout !!";
+else
+form.butt.value="oui, nous sommes le " + varidate.getDay() +"."+ varidate.getMonth();
+}
+      </script></p>
+    </form>
+    </td>
+  </tr>
+</table>
+
+<p align="center">&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<p><b>Reset:</b> Les objets Reset permettent de r�afecter les valeurs par d�faut des
+diff�rents contr�les ( boutons).</p>
+
+<p>- syntaxe : <font color="#FF0000">&lt;input type=&quot;reset&quot; name=&quot;</font> <font color="#008000">nom</font> <font color="#FF0000">&quot; value=&quot;</font> <font color="#008000">valeur_initiale</font> <font color="#FF0000">&quot; [<b>ONCLICK</b> =
+&quot;</font> <font color="#008000">nom_de_la_fonction</font> <font color="#FF0000">&quot;]&gt;
+</font><i><font color="#000000">Les termes entre paranth�ses crochets sont facultatifs</font></i>
+</p>
+
+<p><font color="#000000">- propri�t�s:</font></p>
+
+<blockquote>
+  <p><font color="#008000">nom</font> <font color="#FF0000">.name <i>// </font><font color="#000000">pour conna�tre le nom du bouton</font></i></p>
+  <p><font color="#000000">ou </font><font color="#008000">NomFormulaire</font> <font color="#FF0000">.elements[N].name </font><i><font color="#000000">// rep�r� ici par sa
+  position (-1) dans le formulaire</font></i></p>
+  <p><font color="#008000">nom</font> <font color="#FF0000">.value <i>// </font><font color="#000000">pour conna�tre sa valeur</font></i></p>
+  <p><font color="#000000">ou </font><font color="#008000">NomFormulaire</font> <font color="#FF0000">.elements[N].value </font><i><font color="#000000">// rep�r� ici par sa
+  position (-1) dans le formulaire</font></i></p>
+</blockquote>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="759" HEIGHT="84">
+  <tr>
+    <td width="465"><p ALIGN="CENTER">instructions JavaScript: </td>
+    <td width="282"><p ALIGN="CENTER">ex�cution du script </td>
+  </tr>
+  <tr>
+    <td width="465"><font color="#FF0000">&lt;FORM NAME = &quot;</font> <font color="#008000">rese</font>
+    <font color="#FF0000">&quot;&gt; </font><p><font color="#FF0000">&lt;input
+    type=&quot;text&quot; name=&quot;</font> <font color="#008000">butt</font> <font color="#FF0000">&quot; value = &quot;</font> <font color="#008000">Modifiez les valeurs
+    initiales</font> <font color="#FF0000">&quot; size=30 &gt;&lt;P&gt;</font></p>
+    <p><font color="#FF0000">&lt;input type=&quot;radio&quot; name=&quot;</font> <font color="#008000">test</font> <font color="#FF0000">&quot; value=&quot;</font> <font color="#008000">radi1</font> <font color="#FF0000">&quot; CHECKED &gt; </font><font color="#008000">oui&lt;P&gt;</font></p>
+    <p><font color="#FF0000">&lt;input type=&quot;radio&quot; name=&quot;</font> <font color="#008000">test</font> <font color="#FF0000">&quot; value=&quot;</font> <font color="#008000">radi2</font> <font color="#FF0000">&quot; &gt;</font> <font color="#008000">non&lt;P&gt;</font></p>
+    <p><font color="#FF0000">&lt;input type=&quot;radio&quot; name=&quot;</font> <font color="#008000">valeurs initiales</font> <font color="#FF0000">&quot; value=&quot;</font> <font color="#008000">reset1</font> <font color="#FF0000">&quot; &gt;&lt;P&gt; </font></p>
+    <p><font color="#FF0000">&lt;/FORM&gt;</font></p>
+    <p>&nbsp; </td>
+    <td width="282"><form NAME="rese">
+      <p><input type="text" name="butt" value="Modifiez les valeurs initiales" size="30"></p>
+      <p><input type="radio" name="test" value="radi1" CHECKED> oui</p>
+      <p><input type="radio" name="test" value="radi2">non</p>
+      <p><input type="reset" name="valeurs initiales" value="reset1"></p>
+    </form>
+    </td>
+  </tr>
+</table>
+
+<p>&nbsp;</p>
+
+<p><a NAME="SUBMIT"></a><b>Submit:</b> Les objets submit servent � envoyer des donn�es
+contenues dans des objets d'un formulaire.</p>
+
+<p>d�claration :</p>
+
+<p><font color="#FF0000">&lt; input type=&quot;submit&quot; name=&quot;</font> <font color="#008000">nom_sub</font> <font color="#FF0000">&quot; value=&quot;</font> <font color="#008000">texte_affich�</font> <font color="#FF0000">&quot; </font><font color="#000000">[</font> <font color="#FF0000">onClick=&quot;</font> <font color="#008000">traitement</font>
+<font color="#FF0000">&quot;</font> <font color="#000000">]</font> <font color="#FF0000">&gt;</font>
+</p>
+
+<p><font color="#000000">- propri�t�s :</font></p>
+
+<blockquote>
+  <p><font color="#FF0000">nom_sub.name <i>// </font><font color="#000000">nom du bouton</font></i></p>
+  <p><font color="#000000">ou </font><font color="#008000">nom_formulaire</font> <font color="#FF0000">.elements[i].name</font> </p>
+  <p><font color="#008000">nom_sub</font> <font color="#FF0000">.value <i>// </font><font color="#000000">valeur du bouton</font></i></p>
+  <p>note: le formulaire doit contenir l'instriction
+  ACTION=&quot;mailto_ou_prog_de_traitement:adresse&quot;</p>
+  <p>ainsi que METHOD=POST </p>
+</blockquote>
+
+<hr>
+
+<p><a NAME="DOCUM"></a></p>
+<b>
+
+<p>Document:</b> Les objets &quot;document&quot; permettent d'utiliser les propri�t�s du
+document courant</p>
+
+<p>Pour acc�der � un objet document, il faut utiliser l'une des deux m�thodes suivantes
+:</p>
+
+<p><font color="#FF0000">document. propri�t�</font> // <i>propri�t� = alinkColor,
+anchirs, bgColor,cookies, fgColor, forms, lastModified, linkColor, links, location,
+referrer, title, vlink</i></p>
+
+<p><font color="#FF0000">document.m�thode(</font> <font color="#008000">param�tre</font>
+<font color="#FF0000">) </font><font color="#008000">//</font> <i>m�thode =clear, close,
+open, write, writeln</i></p>
+
+<table BORDER="1" WIDTH="100%" HEIGHT="84">
+  <tr>
+    <td><p ALIGN="CENTER">instructions JavaScript: </td>
+    <td><p ALIGN="CENTER">ex�cution du script </td>
+  </tr>
+  <tr>
+    <td>&nbsp;<p><font color="#FF0000">&lt;FORM&gt;</font></p>
+    <p><font color="#FF0000">&lt;input Type=&quot;bouton&quot; value=&quot;</font> <font color="#008000">fond vert</font> <font color="#FF0000">&quot; ONCLIK=&quot;</font> <font color="#008000">changefond</font> <font color="#FF0000">(this.form)&quot;&gt; &lt;input
+    Type=&quot;bouton&quot; value=&quot;</font> <font color="#008000">fond jaune</font> <font color="#FF0000">&quot; ONCLIK=&quot;</font> <font color="#008000">changefond</font> <font color="#FF0000">(this.form)&quot;&gt;</font></p>
+    <p><font color="#FF0000">&lt;SCRIPT LANGUAGE = &quot;JavaScript&quot;&gt; </font></p>
+    <p><font color="#FF0000">function </font><font color="#008000">changefond</font> <font color="#FF0000">()</font> </p>
+    <p><font color="#FF0000">{ </font></p>
+    <p><font color="#FF0000">if (form.</font> <font color="#008000">fondvert</font> <font color="#FF0000">==true)</font></p>
+    <blockquote>
+      <p><font color="#FF0000">document.bgColor=&quot;#</font> <font color="#008000">00FF00</font>
+      <font color="#FF0000">&quot;;</font> </p>
+    </blockquote>
+    <p><font color="#FF0000">else</font></p>
+    <blockquote>
+      <p><font color="#FF0000">document.bgColor=&quot;#</font> <font color="#008000">FFFF00</font>
+      <font color="#FF0000">&quot;;</font> </p>
+    </blockquote>
+    <p><font color="#FF0000">}</font></p>
+    <p>&nbsp;</p>
+    <p>&nbsp; </td>
+    <td><form>
+      <p><input Type="button" value="fond vert" ONCLIK="changefond(this.form)"><br>
+      <input Type="button" value="fond jaune" ONCLIK="changefond(this.form)"><br>
+      <script LANGUAGE="JavaScript">
+function changefond()
+{ 
+if (form.fondvert==true)
+document.bg< FONT COLOR="#00FF00";
+else
+document.bg< FONT COLOR="#FFFF00";
+}
+</script></p>
+    </form>
+    </td>
+  </tr>
+</table>
+<b>
+
+<p></b><font COLOR="#0000AF">&nbsp;</p>
+
+<p><font color="#000000"><b>Navigator:</b> L'objet &quot;navigateur&quot; renvoie des
+informations sur le type et la version du navigateur utilis�. Ce qui permet des
+affichages , des codes ou des liens diff�rents selon le navigateur install� sur une
+machine.</font></p>
+
+<table BORDER="1">
+  <tr>
+    </font><td><p ALIGN="CENTER"><font color="#000000">instructions pour les propri�t� </font></td>
+    <td><p ALIGN="CENTER"><font color="#000000">ex�cution du script </font></td>
+    <font COLOR="#0000AF">
+  </tr>
+  <tr>
+    <td><font COLOR="#008000">&lt;SCRIPT LANGUAGE = &quot;JavaScript&quot;&gt; </font><p><font COLOR="#008000">document.write( navigator.</font> <font color="#FF0000">appCodeName</font>
+    <font COLOR="#008000">,&quot;&lt;P&gt;&quot;);</font> </p>
+    <p><font COLOR="#008000">document.write( navigator.</font> <font color="#FF0000">appName</font>
+    <font COLOR="#008000">,&quot;&lt;P&gt;&quot;);</font> </p>
+    <p><font COLOR="#008000">document.write( navigator.</font> <font color="#FF0000">appVersion</font>
+    <font COLOR="#008000">,&quot;&lt;P&gt;&quot;);</font> </p>
+    <p><font COLOR="#008000">document.write( navigator.</font> <font color="#FF0000">userAgent</font>
+    <font COLOR="#008000">,&quot;&lt;P&gt;&quot;);</font> </p>
+    <p><font COLOR="#008000">&lt;/SCRIPT&gt;</font> </td>
+    <td><script LANGUAGE="JavaScript"> 
+document.write( navigator.appCodeName,"<P>");
+document.write( navigator.appName,"<P>");
+document.write( navigator.appVersion,"<P>");
+document.write( navigator.userAgent,"<P>");
+</script> </td>
+  </tr>
+</table>
+
+<p></font>&nbsp;</p>
+
+<p><font COLOR="#000000"><b><a NAME="WINDOW"></a>window:</b> Les objets window sont au
+niveau le plus haut.</font></p>
+
+<p><font COLOR="#000000">mode d'acc�s aux propri�t�s:</p>
+
+<blockquote>
+  <p></font><font COLOR="#FF0000"><b>window</b>.Propri�t� //</font> <font COLOR="#000000"><i>fen�tre
+  courante</i> </p>
+  <p></font><font COLOR="#FF0000"><b>self</b>.Propri�t� //</font> <font COLOR="#000000"><i>fen�tre
+  courante</i></p>
+  <p></font><font COLOR="#FF0000"><b>top</b>.Propri�t� // <font COLOR="#000000"><i>fen�tre
+  hi�rachiquement sup�rieur (si plusieurs sont ouvertes)</i></font></p>
+  <p><b>parent</b>.Propri�t� // </font><i><font COLOR="#000000">document dans lequel les
+  cadres (FRAMES) sont d�finis</font></i></p>
+  <p><font COLOR="#FF0000"><b>variable</b>.Propri�t� //</font> <font COLOR="#000000"><i>nom
+  d'une variable utilis�e pour d�finir une nouvelle fen�tre</i></font></p>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<p><font COLOR="#000000">- propri�t�s de l'objet window :</p>
+
+<blockquote>
+  <p></font><font COLOR="#FF0000"><i>.</i>defaultStatus<i>//</font> <font COLOR="#000000">message
+  affich� par d�faut dans la bare d'�tat</font></i></p>
+  <p><font COLOR="#FF0000"><i>.</i>frames[]<i>// </font><font COLOR="#000000">tableau des
+  cadres d�finis dans le document</font></i></p>
+  <p><font COLOR="#FF0000"><i>.</i>length<i>/ <font COLOR="#000000">nombre de cadres dans la
+  fen�tre parent </font></i></p>
+  <p><i>.</i>name<i>// </font><font COLOR="#000000">nom de la fen�tre d�fini par open
+  (&quot;&quot;,&quot;nom_fen�tre&quot;,&quot;&quot;)</font></i></p>
+  <p><i>.</i> <font COLOR="#FF0000">parent<i>// </font><font COLOR="#000000">nom du document
+  dans lequel les cadres sont d�finis</font></i></p>
+  <p><font COLOR="#FF0000"><i>.</i>self<i>// </font><font COLOR="#000000">nom de la fen�tre
+  courante</font></i></p>
+  <p><i>.</i> <font COLOR="#FF0000">status<i>// </font><font COLOR="#000000">message
+  affich� dans la bare d'�tat</font></i></p>
+  <p><i>.</i> <font COLOR="#FF0000">top<i>// </font><font COLOR="#000000">nom de la fen�tre
+  hi�rarchiquemet sup�rieur si plusieurs sont ouverte</font></i></p>
+  <p><i>.</i> <font COLOR="#FF0000">window<i>// <font COLOR="#000000">nom de la fen�tre
+  courante</font></i></font></p>
+</blockquote>
+
+<p><font COLOR="#000000">- m�thodes de l'objet window : </font></p>
+
+<blockquote>
+  <p><font COLOR="#FF0000">alert()<i>// </font><font COLOR="#000000">bo�te de dialogue
+  (texte+OK) - <a HREF="COURS.htm#ALERT">voir alert</a></font></i></p>
+  <p><font COLOR="#FF0000">confirme()<i>// <font COLOR="#000000">bo�te de dialogue
+  (texte+OK+ ANNULER)- <a HREF="COURS.htm#CONFIRM">voir confirme</a></font></i></font></p>
+  <p><font COLOR="#FF0000">prompt()<i>// </font><font COLOR="#000000">bo�te de dialogue
+  (texte � entrer +OK+ ANNULER) -<a HREF="COURS.htm#PROMPT"> voir prompt</a></font></i></p>
+  <p><font COLOR="#FF0000">alert()<i>// <font COLOR="#000000">bo�te de dialogue (texte+OK)
+  - <a HREF="COURS.htm#DIALOGUE">voir bo�te de dialogue </a></font></i></font></p>
+  <p><font COLOR="#FF0000">setTimeout()<i>// <font COLOR="#000000">Ex�cution d'une fonction
+  apr�s un d�lais d�fini</font></i></font></p>
+  <p><font COLOR="#FF0000">clearTimeout()<i>// <font COLOR="#000000">annule le d�lais</font></i></font></p>
+  <p>&nbsp;</p>
+</blockquote>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td><p ALIGN="CENTER"><font COLOR="#000000">instructions JavaScript: </font></td>
+    <td><p ALIGN="CENTER"><font COLOR="#000000">ex�cution du script </font></td>
+  </tr>
+  <tr>
+    <td><font COLOR="#FF0000">&lt;form&gt;</font><p>&lt;input type=&quot;button&quot;
+    name=&quot; <font COLOR="#008000">alerte</font> <font COLOR="#FF0000">&quot; </font>value=&quot;
+    <font COLOR="#008000">ouvrir</font> <font COLOR="#FF0000">&quot; onClick=&quot;</font> <font COLOR="#008000">ouvre</font> <font COLOR="#FF0000">()&quot;&gt;</font> </p>
+    <p><font COLOR="#FF0000">&lt;/form&gt;</font></p>
+    <p><font COLOR="#FF0000">&lt;script Language= javaScript&gt;</font></p>
+    <p>&nbsp;</p>
+    <p><font COLOR="#FF0000">function </font><b><font COLOR="#008000">ouvre</font></b> <font COLOR="#FF0000">()</font> </p>
+    <p><font COLOR="#FF0000">{</font></p>
+    <p><font COLOR="#FF0000">nouvel=window.open(&quot; <font COLOR="#008000">sons/testsubmit</font>
+    <font COLOR="#FF0000">&quot;,&quot;</font> <font COLOR="#008000">testsubmit</font> <font COLOR="#FF0000">&quot;,&quot;status=</font> <font COLOR="#008000">yes</font> <font COLOR="#FF0000">, toolbar=</font> <font COLOR="#008000">yes</font> <font COLOR="#FF0000">,
+    location=</font> <font COLOR="#008000">yes</font> <font COLOR="#FF0000">, directories=</font>
+    <font COLOR="#008000">yes</font> <font COLOR="#FF0000">, menubar=</font> <font COLOR="#008000">no</font> <font COLOR="#FF0000">, scrollbars=</font> <font COLOR="#008000">no</font>
+    <font COLOR="#FF0000">, resizable=</font> <font COLOR="#008000">yes</font> <font COLOR="#FF0000">, width=</font> <font COLOR="#008000">40</font> <font COLOR="#FF0000">,
+    height=</font> <font COLOR="#008000">40</font> <font COLOR="#FF0000">&quot;);</font></font>
+    </p>
+    <p><font COLOR="#FF0000">}</font></p>
+    <p><font COLOR="#FF0000">&lt;/script&gt; script dans la document testsumbit :</p>
+    <p>&lt;/HEAD&gt;&lt;BODY onLoad=&quot;</font> <font COLOR="#008000">compte</font> <font COLOR="#FF0000">()&quot;&gt;</p>
+    <p>&lt;Script language=&quot;JavaScript&quot;&gt;</font></p>
+    <p><font COLOR="#FF0000">function compte()</font></p>
+    <p><font COLOR="#FF0000">{</p>
+    <p></font><font COLOR="#008000">fin</font> <font COLOR="#FF0000">=&quot;&quot;; </font></p>
+    <p><font COLOR="#FF0000">clearTimeout(</font> <font COLOR="#008000">fin</font> <font COLOR="#FF0000">); </font></p>
+    <p><font COLOR="#FF0000">window.status=&quot; <font COLOR="#008000">dans moins de 5s je me
+    ferme.</font> <font COLOR="#FF0000">&quot;;</font></font></p>
+    <p><font COLOR="#FF0000">fin =setTimeout(&quot;window.close()&quot;,</font> <font COLOR="#008000">5000</font> <font COLOR="#FF0000">); </font></p>
+    <p><font COLOR="#FF0000">}</font></p>
+    <p><font COLOR="#FF0000">&lt;/script&gt;</font></p>
+    <p><font COLOR="#FF0000">&lt;/BODY&gt;&lt;/HTML&gt; </font></td>
+    <td><form>
+      <p><input type="button" name="alerte" value="ouvrir" onClick="ouvre()"> <script Language="javaScript">
+
+function ouvre()
+{
+nouvel=window.open("sons/testsubmit","testsubmit","status=yes, toolbar=yes, location=yes, directories=yes,  menubar=no, scrollbars=no, resizable=yes, width=40, height=40");
+}
+</script></p>
+    </form>
+    </td>
+  </tr>
+</table>
+
+<p align="left">&nbsp;</p>
+
+<p align="left"><strong>ALERT</strong> : La m�thode alert affiche une bo�te de dialogue
+contenant un text et un bouton &quot;OK&quot;</p>
+
+<p>&lt;form&gt;</p>
+
+<p><font COLOR="#FF0000">&lt;input type=&quot;button&quot; name=&quot;</font> <font COLOR="#008000">alerte</font> <font COLOR="#FF0000">&quot; value=&quot;</font> <font COLOR="#008000">voir s'il a y le feu</font> <font COLOR="#FF0000">&quot;
+onClick=&quot;alert('</font> <font COLOR="#008000">'Y a pas le feu</font> <font COLOR="#FF0000">')&quot;&gt;</font></p>
+
+<p>&lt;/form&gt;</p>
+
+<form>
+  <p><input type="button" name="alerte" value="voir s'il a y le feu" onClick="alert('Y a pas le feu')"> </p>
+</form>
+
+<p><font COLOR="#000000"><b><a NAME="CONFIRM"></a>confirm:</b> La m�thode confirm affiche
+une bo�te de dialogue contenant un text, un bouton &quot;OK&quot; et un bouton
+&quot;Annuler&quot;</font></p>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td><p ALIGN="CENTER"><font COLOR="#000000">instructions JavaScript: </font></td>
+    <td><p ALIGN="CENTER"><font COLOR="#000000">ex�cution du script </font></td>
+  </tr>
+  <tr>
+    <td>&lt;form&gt;<p><font COLOR="#FF0000">&lt;input type=&quot;button&quot; name=&quot;</font>
+    <font COLOR="#008000">alerte</font> <font COLOR="#FF0000">&quot; value=&quot;</font> <font COLOR="#008000">femer cette fen�tre</font> <font COLOR="#FF0000">&quot; onClick=&quot;</font>
+    <font COLOR="#008000">sur</font> <font COLOR="#FF0000">()&quot;&gt;</font> </p>
+    <p>&lt;/form&gt;</p>
+    <p>&lt;script Language= javaScript&gt;</p>
+    <p><font COLOR="#FF0000">function </font><b><font COLOR="#008000">sur</font></b> <font COLOR="#FF0000">()</font> </p>
+    <p>{</p>
+    <p><font COLOR="#FF0000">if (confirm('</font> <font COLOR="#008000">merci de confirmer
+    avant de patir</font> <font COLOR="#FF0000">'))</font></p>
+    <p>window.close()</p>
+    <p>}</p>
+    <p>&lt;/script&gt; </td>
+    <td><form>
+      <p><input type="button" name="alerte" value="femer cette fen�tre" onClick="sur()"> <script Language="javaScript">
+function sur()
+{
+if (confirm('merci de confirmer avant de patir '))
+window.close()
+}
+</script></p>
+    </form>
+    </td>
+  </tr>
+</table>
+
+<p>&nbsp;</p>
+
+<p><font COLOR="#000000"><b><a NAME="PROMPT"></a>prompt:</b> La m�thode prompt affiche
+une bo�te de dialogue contenant un champ text, un bouton &quot;OK&quot; et un bouton
+&quot;Annuler&quot;</font></p>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td><p ALIGN="CENTER"><font COLOR="#000000">instructions JavaScript: </font></td>
+    <td><p ALIGN="CENTER"><font COLOR="#000000">ex�cution du script </font></td>
+  </tr>
+  <tr>
+    <td><font COLOR="#FF0000">&lt;form name=&quot;pt&quot;&gt;</font><p><font COLOR="#FF0000">&lt;input
+    type=&quot;button&quot; name=&quot;</font> <font COLOR="#008000">val</font> <font COLOR="#FF0000">&quot; value=&quot;</font> <font COLOR="#008000">d�mo</font> <font COLOR="#FF0000">&quot; onClick=&quot;prom(this .form)&quot; &gt;&lt;P&gt;</font></p>
+    <p><font COLOR="#FF0000">&lt;input type=&quot;text&quot; name=&quot;</font> <font COLOR="#008000">val3</font> <font COLOR="#FF0000">&quot; value=&quot;</font> <font COLOR="#008000">controle</font> <font COLOR="#FF0000">&quot; size=</font> <font COLOR="#008000">30&gt;</p>
+    <p>&lt;/form&gt;</p>
+    <p>&lt;script Language= javaScript&gt;</p>
+    <p>function prom(form)</p>
+    <p>{</p>
+    <p>retourprompt</font> <font COLOR="#FF0000">=prompt(&quot;</font> <font COLOR="#008000">entrez
+    la valeur 3</font> <font COLOR="#FF0000">&quot;,4); </font></p>
+    <p><font COLOR="#FF0000">if (</font><b> <font COLOR="#008000">retourprompt</font></b> <font COLOR="#FF0000">==null) </font></p>
+    <blockquote>
+      <p><font COLOR="#FF0000">document.pt.val3.value= &quot;</font> <font COLOR="#008000">il ne
+      faut pas cliquer sur Annuler</font> <font COLOR="#FF0000">&quot;;</font></p>
+    </blockquote>
+    <p><font COLOR="#FF0000">else</font></p>
+    <blockquote>
+      <p><font COLOR="#FF0000">{</font></p>
+      <p><font COLOR="#FF0000">if (<b> <font COLOR="#008000">retourprompt</font></b> <font COLOR="#FF0000">==</font><b> <font COLOR="#008000">3</font></b> <font COLOR="#FF0000">)</font></font>
+      </p>
+      <blockquote>
+        <p><font COLOR="#FF0000">document</font> <font COLOR="#008000">.pt.val3.</font> <font COLOR="#FF0000">value=&quot;</font> <font COLOR="#008000">c'est juste</font> <font COLOR="#FF0000">&quot;;</font></p>
+      </blockquote>
+      <p><font COLOR="#FF0000">else</font></p>
+      <blockquote>
+        <p><font COLOR="#FF0000">document. <font COLOR="#008000">pt.val3.</font> <font COLOR="#FF0000">value= &quot;</font> <font COLOR="#008000">que neni</font>&quot;;</font></p>
+      </blockquote>
+      <p><font COLOR="#FF0000">}</font></p>
+    </blockquote>
+    <p><font COLOR="#FF0000">}</font></p>
+    <p><font COLOR="#FF0000">&lt;/script&gt; </font></td>
+    <td><form name="pt">
+      <p><input type="button" name="val" value="d�mo" onClick="prom(this .form)"></p>
+      <p><input type="text" name="val3" value="contr�le" size="30"> <script Language="javaScript">
+function prom(form)
+{
+retourprompt=prompt("entrez la valeur 3",4);
+if (retourprompt==null)
+document.pt.val3.value= "il ne faut pas cliquer sur Annuler";
+else
+{
+if (retourprompt==3)
+document.pt.val3.value="c'est juste";
+else
+document.pt.val3.value= "que neni";
+}
+}
+</script></p>
+    </form>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

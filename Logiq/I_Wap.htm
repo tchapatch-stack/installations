@@ -1,0 +1,247 @@
+<html>
+
+<head>
+<title>programmation WML</title>
+<meta NAME="GENERATOR" CONTENT="dS_de_Mo">
+<meta NAME="description" CONTENT="Tout ce que vous voulez savoir sur la programmation Wml sans oser le demander">
+<meta NAME="Keywords" CONTENT="WAP, Wap,wap, wml,programmation,wml">
+<link rel="stylesheet" Type="Text/css" href="../Electr/Code11s.css">
+</head>
+
+<body>
+
+<div align="center">
+
+<p align="center">Programmation WAP:</p>
+
+<p align="left">Pour l'utilisation de ce document, il est pr�f�rable d'avoir des notions
+de programmation <a href="Html.htm">HTML.</a></p>
+<div align="center"><center>
+
+<table border="0" cellpadding="2" width="100%">
+  <tr>
+    <td width="15%"></td>
+    <td width="35%">Ci apr�s une liste d'instructions courantes pour la programmation wml.</td>
+    <td width="25%"><p align="center"><a href="#rep">liste d'erreur</a>s</td>
+    <td width="25%"><p align="center">&nbsp;</td>
+  </tr>
+</table>
+</center></div><div align="center"><center>
+
+<table border="1" cellpadding="2" width="810">
+  <tr>
+    <td width="206"><p align="center">non visible sur un Wap</p>
+    <p align="center">peu aussi contenir </p>
+    <p align="center">&lt;head&gt;&nbsp; &lt;/head&gt;</td>
+    <td width="266"><font color="#0000FF">lignes indispenssables<br>
+    �&nbsp; copier tr�s exactement<br>
+    <em>respecter la case.</em></font></td>
+    <td width="314"><font color="#0000FF">&lt;?xml version=&quot;1.0&quot;?&gt;<br>
+    &lt;!DOCTYPE wml PUBLIC &quot;-//WAPFORUM//DTD WML 1.1//EN&quot;
+    &quot;http://www.wapforum.org/DTD/wml_1.1.xml&quot;&gt; </font></td>
+  </tr>
+  <tr>
+    <td width="206"><p align="center"><img src="Wap1.gif" alt="Wap1.gif (4199 octets)" WIDTH="156" HEIGHT="197"></td>
+    <td width="266"><p align="right"><font color="#0000FF">ouverture document <br>
+    &nbsp; ouverture de la carte 1</font> <br>
+    &nbsp;<font color="#008080">&nbsp; paragraphe aligner au centre</font><br>
+    <em>texte</em> <br>
+    &nbsp;<em>texte</em><br>
+    <font color="#008080">renvoi � la carte c2 de ce deck&nbsp;<br>
+    renvoi � une page WAP_jour.wml<br>
+    retour � la ligne<br>
+    &nbsp; renvoi � la carte c3 de ce deck<br>
+    &nbsp; renvoi � la carte c4 de ce deck<br>
+    &nbsp; renvoi � la carte c5 de ce deck<br>
+    &nbsp; renvoi � la carte c7 de ce deck<br>
+    fin de paragraphe</font><br>
+    <font color="#0000FF">fin de carte (1)</font></td>
+    <td width="314"><font color="#0000FF">&lt;wml&gt;<br>
+    &lt;card id=&quot;c1&quot; title=&quot;t1&quot;&gt;</font><br>
+    <font color="#008080">&lt;p align=&quot;center&quot;&gt;</font><br>
+    <em>dS_de_M vous souhaite la bienvenue</em><br>
+    <em>programme</em> <br>
+    <font color="#008080">&lt;a href=&quot;#C2&quot;&gt;</font><font color="#000000"><em>tableau,
+    ici</em></font><font color="#008080">&lt;/a&gt;ou <br>
+    &lt;a href=&quot;http:www.installations-electriques.net/Wap/WAP_jour.wml&quot;&gt;</font><font color="#000000">
+    <em>l'autre</em></font><font color="#008080">&lt;/a&gt;<br>
+    &lt;br/&gt;<br>
+    &lt;a href=&quot;#c3&quot;&gt;</font><font color="#000000"><em>image</em></font><font color="#008080">&lt;/a&gt;&lt;br/&gt;<br>
+    &lt;a href=&quot;#c4&quot;&gt;</font><font color="#000000"><em>listes</em></font><font color="#008080">&lt;/a&gt;&lt;br/&gt;<br>
+    &lt;a href=&quot;#c5&quot;&gt;</font><font color="#000000"><em>entree clavier</em></font><font color="#008080">&lt;/a&gt;&lt;br/&gt;<br>
+    &lt;a href=&quot;#c7&quot;&gt;</font><font color="#000000"><em>fonctions</em></font><font color="#008080">&lt;/a&gt;<br>
+    &lt;/p&gt;</font><br>
+    <font color="#0000FF">&lt;/card&gt;</font></td>
+  </tr>
+  <tr>
+    <td width="206"><p align="center"><img src="Wap2.gif" alt="Wap2.gif (3895 octets)" WIDTH="156" HEIGHT="185"></td>
+    <td width="266"><p align="right">&nbsp;<font color="#008080"> ouverture de la carte 2<br>
+    &nbsp; paragraphe aligner au centre<br>
+    &nbsp;</font><font color="#000000">texte</font><font color="#008080"> : fin de paragraphe<br>
+    &nbsp; tableau de 3 colonnes<br>
+    &nbsp; d�but de ligne <br>
+    &nbsp; d�but de case<br>
+    &nbsp;</font><font color="#000000">texte</font><font color="#008080"><br>
+    &nbsp; fin de case<br>
+    &nbsp;case 2&nbsp; +&nbsp; </font><font color="#000000">texte</font><font color="#008080">&nbsp;<br>
+    case 3&nbsp; +&nbsp; </font><font color="#000000">texte</font><font color="#008080"> en
+    gras<br>
+    fin de ligne&nbsp;<br>
+    &nbsp;ligne 2, 1 case<br>
+    &nbsp;ligne 3, 1 case<br>
+    &nbsp;ligne 4, 2 cases</font><br>
+    <font color="#008080">&nbsp; case 3</font> <font color="#000000">+ texte</font><font color="#008080"> en gras</font>&nbsp;<br>
+    <font color="#008080">&nbsp;ligne 5, 2 case</font>&nbsp;<br>
+    <font color="#008080">case 3</font> <font color="#000000">+ texte</font><font color="#008080"> en gras</font><br>
+    <font color="#008080">fin de tableau<br>
+    fin de paragraphe</font><br>
+    <font color="#008080">fin de carte 2</font>&nbsp;</td>
+    <td width="314"><font color="#008080">&lt;card id=&quot;c2&quot; title=&quot;t2&quot;&gt;<br>
+    &lt;p align=&quot;center&quot;&gt;</font><br>
+    <em>cette semaine :</em><font color="#008080">&lt;br/&gt;<br>
+    &lt;table columns=&quot;3&quot;&gt;<br>
+    &lt;tr&gt;<br>
+    &lt;td&gt;</font><br>
+    jour<br>
+    <font color="#008080">&lt;/td&gt;<br>
+    &lt;td&gt;</font>quoi<font color="#008080">&lt;/td&gt;<br>
+    &lt;td&gt;&lt;b&gt;</font>branche<font color="#008080">&lt;/b&gt;&lt;/td&gt;<br>
+    &lt;/tr&gt;<br>
+    &lt;tr&gt;&lt;td&gt;</font>l : <font color="#008080">&lt;/td&gt;&lt;td&gt;</font>.<font color="#008080">&lt;/td&gt;&lt;td&gt;</font>.<font color="#008080">&lt;/td&gt;&lt;/tr&gt;<br>
+    &lt;tr&gt;&lt;td&gt;</font>m.:<font color="#008080"> &lt;/td&gt;&lt;td&gt;</font>.<font color="#008080">&lt;/td&gt;&lt;td&gt;</font>.<font color="#008080">&lt;/td&gt;&lt;/tr&gt;<br>
+    &lt;tr&gt;&lt;td&gt;</font>j : <font color="#008080">&lt;/td&gt;&lt;td&gt;</font>TE<font color="#008080">&lt;/td&gt;&lt;td&gt; &lt;b&gt;</font>NIBT<font color="#008080">&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;<br>
+    &lt;tr&gt;&lt;td&gt;</font>v : <font color="#008080">&lt;/td&gt;&lt;td&gt;</font>TE <font color="#008080">&lt;/td&gt;&lt;td&gt;&lt;b&gt;</font>ETT + ELN<font color="#008080">&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;<br>
+    &lt;/table&gt;<br>
+    &lt;/p&gt;<br>
+    &lt;/card&gt;</font></td>
+  </tr>
+  <tr>
+    <td width="206"><p align="center"><img src="Wap3.gif" alt="Wap3.gif (4577 octets)" WIDTH="156" HEIGHT="194"></td>
+    <td width="266"><p align="right"><font color="#008080">d�but carte 3<br>
+    paragraphe align� au centre<br>
+    </font><font color="#000000">texte</font><font color="#008080"> fin de paragraphe<br>
+    paragraphe align� � droite<br>
+    place une image&nbsp; <br>
+    place en haut /bas, de cot�<br>
+    dimensions de l'image<br>
+    fin de carte</font></td>
+    <td width="314"><font color="#008080">&lt;card id=&quot;c3&quot;
+    title=&quot;image&quot;&gt;<br>
+    &lt;p align=&quot;center&quot;&gt;<br>
+    </font><font color="#000000">cette semaine : une image</font><font color="#008080">&lt;br/&gt;&lt;/p&gt;<br>
+    &lt;p align=&quot;right&quot;&gt;<br>
+    &lt;img src=&quot;image.wbmp&quot; alt=&quot;nom&quot; <br>
+    vspace=&quot;2&quot; hspace=&quot;2&quot; align=&quot;top&quot; <br>
+    height=&quot;170&quot; width=&quot;100&quot;/&gt;&lt;/p&gt;<br>
+    &lt;/card&gt;</font></td>
+  </tr>
+  <tr>
+    <td width="206"><p align="center"><img src="Wap4.gif" alt="Wap4.gif (4499 octets)" WIDTH="156" HEIGHT="196"></td>
+    <td width="266"><p align="right">&nbsp;&nbsp;<font color="#008080">d�but carte 4<br>
+    alignement au centre<br>
+    </font><font color="#000000">texte</font><font color="#008080"><br>
+    d�but de la liste<br>
+    �l�ment1 : renvoi � c1<br>
+    �l�ment 2 : renvoi � index<br>
+    fin de la liste<br>
+    fin de la carte</font>&nbsp;</td>
+    <td width="314"><font color="#008080">&lt;card id=&quot;c4&quot;
+    title=&quot;listes&quot;&gt;<br>
+    &lt;p align=&quot;center&quot;&gt;<br>
+    </font><font color="#000000">cette semaine : une liste</font><font color="#008080">&lt;br/&gt;<br>
+    &lt;select name=&quot;retour&quot;&gt;<br>
+    &lt;option onpick=&quot;#c1&quot;&gt;titre&lt;/option&gt;<br>
+    &lt;option onpick=&quot;http://www.installations-electriques.net/Wap/index.wml&quot;&gt;index&lt;/option&gt;<br>
+    &lt;/select&gt;&lt;/p&gt;<br>
+    &lt;/card&gt;</font></td>
+  </tr>
+  <tr>
+    <td width="206"><p align="center"><img src="Wap5.gif" alt="Wap5.gif (5365 octets)" WIDTH="166" HEIGHT="200"></td>
+    <td width="266"><p align="right"><font color="#008080">d�but carte 5<br>
+    nouveau paragraphe<br>
+    </font><font color="#000000">texte</font><font color="#008080"> retour � la ligne<br>
+    </font><font color="#000000">texte</font><font color="#008080"><br>
+    zone de texte-variable=nom<br>
+    renvoi � la carte c6<br>
+    fin de carte</font></td>
+    <td width="314"><font color="#008080">&lt;card id=&quot;c5&quot; title=&quot;entree
+    clavier&quot;&gt;<br>
+    &lt;p&gt;<br>
+    </font><font color="#000000">cette semaine : une entree clavier</font><font color="#008080">&lt;br/&gt;<br>
+    </font><font color="#000000">ici une entree:</font><font color="#008080"><br>
+    &lt;input name=&quot;nom&quot;/&gt;&lt;br/&gt;<br>
+    &lt;a href=&quot;#c6&quot;&gt;</font><font color="#000000"> voir resultat</font><font color="#008080">&lt;/a&gt;&lt;/p&gt;<br>
+    &lt;/card&gt;</font></td>
+  </tr>
+  <tr>
+    <td width="206"><p align="center"><img src="Wap6.gif" alt="Wap6.gif (3211 octets)" WIDTH="149" HEIGHT="174"></td>
+    <td width="266"><p align="right"><font color="#008080">d�but carte c6<br>
+    </font><font color="#000000">texte +</font><font color="#008080"> contenu de nom<br>
+    fin de carte</font>&nbsp;</p>
+    <p align="right"><em>(ici le nom entr� est :&quot;dS_de_M&quot;)</em></td>
+    <td width="314"><font color="#008080">&lt;card id=&quot;c6&quot;
+    title=&quot;resultat&quot;&gt;&lt;p&gt;<br>
+    </font><font color="#000000">bonjour</font><font color="#008080"> $nom&lt;/p&gt;<br>
+    &lt;/card&gt;</font></td>
+  </tr>
+  <tr>
+    <td width="206"><p align="center"><img src="Wap7.gif" alt="Wap7.gif (4706 octets)" WIDTH="151" HEIGHT="199"></td>
+    <td width="266"><p align="right"><font color="#000000"><br>
+    texte</font><font color="#008080"><br>
+    </font><font color="#000000">liste des fonctions ( en bas )</font><font color="#008080"><br>
+    </font><font color="#000000">t�ches</font><font color="#008080">:<br>
+    va � , pr�cedente, rafra�chi, annule<br>
+    fonction &quot;accept&quot; <br>
+    va � la carte pr�c�dente<br>
+    fin de fonction<br>
+    </font></td>
+    <td width="314"><font color="#008080">&lt;card id=&quot;c7&quot;
+    title=&quot;fonction&quot;&gt;&lt;p&gt;<br>
+    </font><font color="#000000">liste des fonctions:</font><font color="#008080">&lt;br/&gt;<br>
+    </font><font color="#000000">accept, prev, help, reset, options, delete</font><font color="#008080">&lt;br/&gt;<br>
+    </font><font color="#000000">taches</font><font color="#008080">:&lt;br/&gt;<br>
+    </font><font color="#000000">go, prev, refresh, noop</font><font color="#008080">&lt;br/&gt;<br>
+    &lt;do type=&quot;accept&quot; label=&quot;retour&quot; &gt;<br>
+    &lt;prev/&gt;<br>
+    &lt;/do&gt;&lt;/p&gt;<br>
+    &lt;/card&gt;</font></td>
+  </tr>
+  <tr>
+    <td width="206">&nbsp;</td>
+    <td width="266"><p align="right"><font color="#0000FF">termine le document wml</font></td>
+    <td width="314"><font color="#0000FF">&lt;/wml&gt;</font></td>
+  </tr>
+</table>
+</center></div></div>
+
+<p align="left"><em><small><font color="#804040">ce programme &quot;tourne&quot; avec un
+t�l�phone cellulaire WAP � l'adresse http://epsic.ch/Wap/cours.wml.</font></small></em></p>
+
+<p align="left"><a name="rep">rien ne fonctionne :</a></p>
+
+<ul>
+  <li><p align="left">l'ent�te contient une faute</p>
+  </li>
+  <li><p align="left">il a une majuscule dans un tag</p>
+  </li>
+  <li><p align="left">l'imbrication des tags n'est pas bonne</p>
+    <ul>
+      <li><p align="left">juste : &lt;td&gt; &lt;b&gt; ok &lt;/b&gt;&lt;/td&gt;</p>
+      </li>
+      <li><p align="left">faux&nbsp; &lt;td&gt; &lt;b&gt; ok&nbsp; &lt;/td&gt; <font color="#FF0000">&lt;/b&gt;</font></p>
+      </li>
+    </ul>
+  </li>
+  <li><p align="left"><font color="#000000">il y a double commande&nbsp; (
+    &lt;br/&gt;&lt;/p&gt;)</font></p>
+  </li>
+  <li><p align="left"><font color="#000000">une variable n'est pas entre guillement (type =</font><font color="#004080">&quot;</font><font color="#000000">accept</font><font color="#008080">&quot;</font><font color="#000000">)</font></p>
+  </li>
+  <li><p align="left"><font color="#000000">la gestion des accents est presque al�atiore (
+    m�me avec les symboles &amp;eacute; ...) le mieux est de les supprimer.</font></p>
+  </li>
+</ul>
+
+<p>&nbsp;</p>
+</body>
+</html>

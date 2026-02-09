@@ -1,0 +1,2712 @@
+
+
+
+"attention</A><BR>
+I: 4.1.3Protection contre les contacts </A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+II: 4.1.2Protection pour assurer la sécurité </A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.3.2Appareillage</A><BR>
+"abat-jour</A><BR>
+II: 4.8.2Protection contre l'incendie</A><BR>
+"abattoir</A><BR>
+II: 4.6.3Coupure pour entretien</A><BR>
+"aboutir</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+"aboutissant</A><BR>
+II: 4.1.3Protection contre les contacts</A><BR>
+"abrégée</A><BR>
+I: 3.3.1.5Classification des influences...</A><BR>
+"abreuvoirs</A><BR>
+II: 4.1.3Protection contre les contacts</A><BR>
+"abréviations</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+II: 5.1.1Choix et mise en oeuvre des matériels électriques </A><BR>
+II: 5.4.1Mises à la terre et conducteurs de protection </A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+"abritant</A><BR>
+II: 3.2.3Détermination des caractéristiques générales </A><BR>
+"abrogation</A><BR>
+Ordon. Inst. él.à courant fort ch. 7<A><BR>
+"abrogée</A><BR>
+Ordon. Inst. él.à courant fort ch. 7</A><BR>
+"absence</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+"absolue</A><BR>
+II: 3.3.2Conditions d'environnement</A><BR>
+"absolument</A><BR>
+II: 4.1.3Protection contre les contacts</A><BR>
+"ac1 ac2</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+I: 3.3.1Classification des influences (exemple)</A><BR>
+"accédant</A><BR>
+I: 4.6.2Sectionnement</A><BR>
+"accéder</A><BR>
+II: 4.8.1Choix des mesures de protection </A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+"accélération</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+II: 3.3.2Conditions d'environnement</A><BR>
+"acceptable</A><BR>
+I: 4.3.3Protection contre les courants</A><BR>
+I: 4.5.1Exigences générales</A><BR>
+"acceptant</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+"acceptation</A><BR>
+préface NIBT 0.1 <A><BR>
+"accepte</A><BR>
+II: 4.1.2Protection pour assurer la sécurité</A><BR>
+"accepter</A><BR>
+I: 4.7.2Mesures de protection contre les chocs électriques </A><BR>
+"accès</A><BR>
+I: 4.8.1Locaux affectés à un service .</A><BR>
+II: 4.8.1Choix des mesures de protection .</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+Ordon. Inst. él.à courant fort ch. 2</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 4</A><BR>
+"accessibilité</A><BR>
+I: 5.1.1Généralités</A><BR>
+I: 5.1.3Accessibilité</A><BR>
+I: 5.2.9Choix et mise en oeuvre en .</A><BR>
+I: 7.21.5Choix et mise en oeuvre des .</A><BR>
+II: 5.1.3Accessibilité</A><BR>
+"accessible*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.1.2Protection contre les contacts direct</A><BR>
+I: 4.1.3Protection contre les contacts indirect</A><BR>
+I: 4.1.4Protection contre les contacts direct+ indirect</A><BR>
+I: 4.2.3Protection contre les brûlures</A><BR>
+I: 4.3.2Nature des dispositifs de protection</A><BR>
+I: 4.4.2Protection contre la haute tension</A><BR>
+I: 4.6.1Généralités</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 4.8.1Locaux affectés à un service électrique</A><BR>
+I: 5.1.1Généralités</A><BR>
+I: 5.1.3Accessibilité</A><BR>
+I: 5.2.6Connexions électriques</A><BR>
+I: 5.3.7Dispositifs de sectionnement et </A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+I: 5.6.3Circuits</A><BR>
+I: 6.1.3Essais</A><BR>
+I: 7.2.3Détermination des caractéristiques générales</A><BR>
+I: 7.5.5Choix et mise en oeuvre des matériels électriques </A><BR>
+I: 7.10.4Protection pour assurer la sécurité </A><BR>
+II: 3.2.3But, alimentation et structure</A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+II: 4.6.3Coupure pour entretien</A><BR>
+II: 4.7.2Application des mesures de protection pour assurer la sécurité</A><BR>
+II: 4.8.1Choix des mesures de prot. en fonction des influences exte.</A><BR>
+II: 5.1.1Choix et mise en oeuvre des matériels électriques</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.3.2Dispositifs de protection contre les contacts indirects</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 5.6.1Alimentations pour services de sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. 1</A><BR>
+"accessoire*</A><BR>
+I: 5.2.2 Choix et mise en oeuvre en .</A><BR>
+I: 5.4.6 Mise à la terre pour des .</A><BR>
+II: 1.3.1Prescriptions des distributeurs d'énergie électrique </A><BR>
+II: 4.8.1 Locaux affectés à un service électrique</A><BR>
+Ordon. Inst. él.à courant fort ch. 1 </A><BR>
+Ordon. Inst. él.à courant fort ch. 3.</A><BR>
+"accident*</A><BR>
+I: 4.1.2Protection contre les contacts .</A><BR>
+I: 4.2.3Protection contre les brûlures</A><BR>
+I: 5.1.1Généralités</A><BR>
+I: 5.3.7Dispositifs de sectionnement et </A><BR>
+II: 3.2.3Alimentations </A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+II: 4.8.1Locaux affectés à un service électrique</A><BR>
+II: 5.1.1Choix et mise en oeuvre des matériels électriques</A><BR>
+Ordon. Inst. él.à courant fort ch. 2.</A><BR>
+Ordon. Inst. él.à courant fort ch. 4 </A><BR>
+"accompagnée*</A><BR>
+I: 5.1.1Généralités</A><BR>
+Ordon. Inst. él.à courant fort ch. 3.</A><BR>
+"accompli*</A><BR>
+Ordon. Inst. él.à courant fort ch. 5.</A><BR>
+"accord*</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 7.10.3Détermination des caractéristiques générales </A><BR>
+Ordon. Inst. él.à courant fort ch. 3.</A><BR>
+Ordon. Inst. él.à courant fort ch. 2.</A><BR>
+"accouchements</A><BR>
+I: 2.2.définitions .</A><BR>
+"accouplés</A><BR>
+II: 3.2.4Division des installations</A><BR>
+"accréditée</A><BR>
+II: 1.4.1Dérogations</A><BR>
+"accru*</A><BR>
+II: 4.7.2 Protection complémentaire par dispositifs FI (DDR)</A><BR>
+II: 7.10.4Protection pour assurer la sécurité</A><BR>
+II: 7.21.4Protection pour assurer la sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. 1.</A><BR>
+Ordon. Inst. él.à courant fort ch. 2.</A><BR>
+"accueillir</A><BR>
+Ordon. Inst. él.à courant fort ch. 4.</A><BR>
+"accumulat*</A><BR>
+I: 4.1.4Protection contre les contacts .</A><BR>
+I: 4.2.1Généralités</A><BR>
+I: 4.2.4Protection contre les .</A><BR>
+I: 5.5.1Groupes générateurs à basse tension</A><BR>
+II: 3.6.2Services de sécurité</A><BR>
+II: 4.2.2Protection contre les effets thermiques</A><BR>
+II: 4.7.3Mesures de protection contre les courants de surcharges</A><BR>
+II: 5.6.1Alimentations pour services de sécurité</A><BR>
+II: 5.6.2Sources de courant</A><BR>
+II: 7.10.1Installations électriques dans les locaux à usage médicaux </A><BR>
+II: 7.53.4Unités de chauffage intégrées dans des parties de bâtiments </A><BR>
+"achevé</A><BR>
+Ordon. Inst. él.à courant fort ch. 2.</A><BR>
+"acier</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+"acoustique</A><BR>
+II: 7.10.1Installations électriques dans les locaux à usage médicaux </A><BR>
+II: 7.10.4Protection pour assurer la sécurité</A><BR>
+"acquises</A><BR>
+Ordon. Inst. él.à courant fort ch. 6 </A><BR>
+"actif*</A><BR>
+I: 2.1 définition A><BR>
+I: 3.2.2Types de systèmes de distribution</A><BR>
+I: 4.1.3Protection contre les contacts indirects</A><BR>
+I: 4.3.1Généralités</A><BR>
+I: 4.6.2Sectionnement</A><BR>
+I: 4.6.5Commande fonctionnelle</A><BR>
+I: 4.7.3Mesures de protection contre les surintensités</A><BR>
+I: 5.2.4Sections minimales des conducteurs</A><BR>
+I: 5.3.7Dispositifs de sectionnement et </A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+I: 5.4.4Mise à la terre pour des raisons de protection </A><BR>
+I: 6.1.3Essais</A><BR>
+II: 5.1.1Choix et mise en oeuvre des matériels électriques</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 6.1.3Essais</A><BR>
+"action*</A><BR>
+I: 2.1DéfinitionsA><BR>
+I: 4.1.3Protection contre les contacts </A><BR>
+I: 5.3.7Dispositifs de sectionnement et </A><BR>
+I: 5.6.1Généralités</A><BR>
+I: 6.1.3Essais</A><BR>
+II: 4.1.3Protection contre les contacts</A><BR>
+II: 6.1.3Essais</A><BR>
+II: 7.21Installations électriques dans les emplacements explosibles </A><BR>
+"activ*</A><BR>
+I: 2.1Définitions</A><BR>
+I: 3.2.2Types de systèmes de distribution</A><BR>
+I: 4.1.1Protection contre les tensions de contact trop-élevées </A><BR>
+I: 4.1.2Protection contre les contacts direct</A><BR>
+I: 4.1.3Protection contre les contacts indirec</A><BR>
+I: 4.1.4Protection contre les contacts direct et indidrect</A><BR>
+I: 4.6.2Sectionnement</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 6.1.3Essais</A><BR>
+II: 4.1.2Protection pour assurer la sécurité</A><BR>
+II: 6.1.1Vérifications</A><BR>
+Ordon. Inst. él.à courant fort ch. 1 </A><BR>
+Ordon. Inst. él.à courant fort ch. 5.</A><BR>
+Ordon. Inst. él.à courant fort ch. 2.</A><BR>
+"actuel*</A><BR>
+II: 5.2.1Canalisations</A><BR>
+"adapt*</A><BR>
+I: 5.1.2Conditions de service et influences externes </A><BR>
+I: 5.2.1Généralités et types de canalisations</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+I: 5.4.7Conducteurs d'équipotentialité</A><BR>
+I: 7.8.2Définitions</A><BR>
+II: 7.21Protection pour assurer la sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. 3.</A><BR>
+Ordon. Inst. él.à courant fort ch. 4 </A><BR>
+"add*</A><BR>
+I: 2.2Définitions .</A><BR>
+II: 4.3.4Protection contre les courants</A><BR>
+II: 7.21Installations électriques dans les emplacements explosibles </A><BR>
+"adéq*</A><BR>
+I: 5.6.3Circuits</A><BR>
+I: 7.10.5Choix et mise en oeuvre des matériels électriques </A><BR>
+II: 4.1.2Protection pour assurer la sécurité</A><BR>
+II: 5.1.1Choix et mise en oeuvre des matériels électriques</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 7.21Installations électriques dans les emplacements explosibles </A><BR>
+II: 7.21Protection pour assurer la sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+"adj*</A><BR>
+I: 2.2Définitions</A><BR>
+I: 5.3.7Dispositifs de sectionnement et </A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+"adme*</A><BR>
+I: 4.3.2Nature des dispositifs de protection</A><BR>
+I: 4.5.1Exigences générales</A><BR>
+II: 5.6.2Sources de courant</A><BR>
+Ordon. Inst. él.à courant fort ch. 3.</A><BR>
+"admin*</A><BR>
+I: 1.5.1Dispositions administratives</A><BR>
+II: 3.2.3Détermination des caractéristiques génlrales</A><BR>
+Ordon. Inst. él.à courant fort ch. 5</A><BR>
+Documents du Département DETEC</A><BR>
+"admis*</A><BR>
+I: 1.3.2Autres prescriptions</A><BR>
+I: 1.4.1Dérogations</A><BR>
+I: 1.6.1Principes</A><BR>
+I: 1.6.3Protection des personnes</A><BR>
+I: 2.1Définitions </A><BR>
+I: 4.1.3Protection contre les contacts indirect</A><BR>
+I: 4.1.4Protection contre les contacts direct</A><BR>
+I: 4.2.2Protection contre l'incendie</A><BR>
+I: 4.2.4Protection contre les surchauffements</A><BR>
+I: 4.3.2Nature des dispositifs de protection</A><BR>
+I: 4.3.3Protection contre les courants de surcharge</A><BR>
+I: 4.3.4Protection contre les courants de court-ciruit</A><BR>
+I: 4.3.6Limitation des surintensités par les caractéristiques de l'alim.</A><BR>
+I: 4.6.2Sectionnement</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 4.6.5Commande fonctionnelle</A><BR>
+I: 4.7.2Mesures de protection contre les chocs électriques.</A><BR>
+I: 4.7.3Mesures de protection contre les surintensités </A><BR>
+I: 5.1.1Généralités</A><BR>
+I: 5.1.4Identification</A><BR>
+Ï: 5.2.1Généralités et types de canalisations</A><BR>
+I: 5.2.3Courants admissibles</A><BR>
+I: 5.2.4Sections minimales des conducteurs</A><BR>
+I: 5.2.5Chute de tension dans les installation</A><BR>
+I: 5.3.7Dispositifs de sectionnement et de commande</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+I: 5.6.2Sources de courant</A><BR>
+I: 6.1.2Vérification par examen visuel</A><BR>
+I: 7.2.4Protection pour assurer la sécurité</A><BR>
+I: 7.2.5Choix et mise en oeuvre des matériels électriques</A><BR>
+I: 7.3.4Protection pour assurer la sécurité</A><BR>
+I: 7.3.5Choix et mise en oeuvre des matériels électriques</A><BR>
+I: 7.6.4Protection pour assurer la sécurité</A><BR>
+I: 7.10.1Domaine d'application, but</A><BR>
+I: 7.21.5Choix et mise en oeuvre des des matériels électriques</A><BR>
+I: 7.53.5Choix et mise en oeuvre des matériels électriques</A><BR>
+II: 1.6.1Tensions admissibles</A><BR>
+II: 3.2.4Division des installations</A><BR>
+II: 4.1.3Protection contre les contacts indirect</A><BR>
+II: 4.3.3Protection contre les courants de surcharge</A><BR>
+II: 4.3.4Protection contre les courants de court-circuit</A><BR>
+II: 4.7.2Protection contre les contacts indirects</A><BR>
+II: 4.7.3Mesures de protection contre les surintensités</A><BR>
+II: 4.8.1Locaux affectés à un service électrique</A><BR>
+II: 4.8.2Protection contre l'incendie </A><BR>
+II: 5.1.3Accessibilité</A><BR>
+II: 5.1.1Choix et mise en oeuvre des matériels électriques</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.3.2Dispositifs de protection FI (DDR)</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 5.6.1Alimentations pour services de sécurité</A><BR>
+II: 6.1.1Vérifications</A><BR>
+II: 7.10Protection pour assurer la sécurité.</A><BR>
+II: 7.21.5Choix et mise en oeuvre des matériels électriques</A><BR>
+Ordon. Inst. él.à courant fort ch. 2.</A><BR>
+Ordon. Inst. él.à courant fort ch. 3.</A><BR>
+Ordon. Inst. él.à courant fort ch. 4 </A><BR>
+"adopt*</A><BR>
+I: 2.2Définitions</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+II: 3.2.4Division des installations</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+"adres*</A><BR>
+I: 1.2.2Entrée en vigueur et dispositions transitoires .</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+"aér*</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 4.3.2Nature des dispositifs de protection</A><BR>
+I: 4.8.2Protection contre l'incendie dans des emplacements à risques</A><BR>
+I: 7.5.5Choix et mise en oeuvre des matériels électriques</A><BR>
+I: 7.8.5Choix et mise en oeuvre des matériels électriques</A><BR>
+I: 7.21.4Protection pour assurer la sécurité</A><BR>
+II: 4.2.2 Protection contre l'incendie.</A><BR>
+II: 4.2.4Protection contre les surchauffements</A><BR>
+II: 7.21Installations électriques dans .</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions </A><BR>
+générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A><BR>
+"affec*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 3.2.4Division des installations</A><BR>
+I: 4.1.1Généralités</A><BR>
+I: 4.1.2Protection contre les contacts .</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 4.8Choix des mesures de protection </A><BR>
+I: 4.8.1Locaux affectés à un service .</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+I: 5.5.1Groupes générateurs à bassetension</A><BR>
+I: 5.6.2Sources de courant</A><BR>
+I: 5.6.3Circuits</A><BR>
+I: 5.6.4Matériels d'utilisation</A><BR>
+I: 7.10.3Détermination des .</A><BR>
+II: 3Détermination des caractéristiques </A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+"affichera</A><BR>
+I: 4.6.5Commande fonctionnelle</A><BR>
+"affilié</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+"agissant</A><BR>
+II: 4.3Protection contre les surintensité</A><BR>
+"agrandir</A><BR>
+I: 2.2Définitions nationales</A><BR>
+"agressive</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+"agricoles</A><BR>
+I: 0Installations à basse tension .</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+I: 5.2.4Sections minimales des conducteurs</A><BR>
+I: 7Règles pour les installations et .</A><BR>
+I: 7.5Installations électriques dans .</A><BR>
+I: 7.5.1Domaine d'application, but, .</A><BR>
+I: 7.5.4Protection pour assurer la sécurité</A><BR>
+I: 7.5.5Choix et mise en oeuvre des matériels électriques</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+II: 7.5Installations électriques dans </A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+"aide</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité </A><BR>
+"aiguille*</A><BR>
+I: 5.1.1Généralités</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 6Vérifications</A><BR>
+"aiguisage*</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+"ailleurs</A><BR>
+I: 0Installations à basse tension .</A><BR>
+I: 7.8.4Protection pour assurer la sécurité</A><BR>
+I: 7.8.4Protection pour assurer la sécurité</A><BR>
+II: 4.8Choix des mesures de protection .  </A><BR>
+II: 5.1.3Accessibilité</A><BR>
+"air</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+I: 4.2.1Généralités</A><BR>
+I: 4.2.4Protection contre les .</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 4.7.2Mesures de protection contre .  </A><BR>
+I: 7.3.1Domaine d'application, but, .</A><BR>
+I: 7.3.2Définitions</A><BR>
+II: 4.2.4Protection contre les surchauffements</A><BR>
+II: 4.7Application des mesures de .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+"aisément</A><BR>
+I: 5.1.4Identification</A><BR>
+I: 5.3.7Dispositifs de sectionnement et   </A><BR>
+II: 4.1.3Protection contre les contacts   </A><BR>
+"ajusté</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+"alarme*</A><BR>
+I: 4.8.2Protection contre l'incendie .  </A><BR>
+II: 1.6Principes</A><BR>
+"alentours</A><BR>
+I: 4.7.2Mesures de protection contre .  </A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+"algébrique</A><BR>
+I: 2.1.3Chocs électriques [826-03]</A><BR>
+"aliment</A><BR>
+I: 0Installations à basse tension .</A><BR>
+I: 1.2Validité</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.1.1Caractéristiques des .</A><BR>
+I: 2.1.5Circuits électriques [826-05]</A><BR>
+I: 2.1.8Sectionnement et commande</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 3Détermination des caractéristiques .  </A><BR>
+I: 3.1Généralités</A><BR>
+I: 3.2But, alimentation et structure</A><BR>
+I: 3.2.2Types de systèmes de distribution</A><BR>
+I: 3.2.3Alimentations</A><BR>
+I: 3.2.4Division des installations</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+I: 3.3.3Utilisation</A><BR>
+I: 3.6Services de sécurité</A><BR>
+I: 3.6.2Classification</A><BR>
+I: 4.1.2Protection contre les contacts .  </A><BR>
+I: 4.1.3Protection contre les contacts .  </A><BR>
+I: 4.1.4Protection contre les contacts .  </A><BR>
+"aliment*</A><BR>
+I: 4.3.6Limitation des surintensités .  </A><BR>
+I: 4.4.2Protection contre la haute tensi  </A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 4.7.2Mesures de protection contre .  </A><BR>
+I: 4.7.3Mesures de protection contre .  </A><BR>
+I: 4.8.2Protection contre l'incendie .  </A><BR>
+I: 5Choix et mise en oeuvre des .</A><BR>
+I: 5.2.6Connexions électriques</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.5Autres matériels</A><BR>
+I: 5.5.1Groupes générateurs à basse tension </A><BR>
+I: 5.6Alimentations pour services de .  </A><BR>
+I: 5.6.1Généralités</A><BR>
+I: 5.6.2Sources de courant</A><BR>
+I: 5.6.3Circuits</A><BR>
+I: 5.6.4Matériels d'utilisation</A><BR>
+I: 7.2.4Protection pour assurer la sécurité  </A><BR>
+I: 7.2.5Choix et mise en oeuvre des .</A><BR>
+I: 7.5.5Choix et mise en oeuvre des matériels électriques</A><BR>
+I: 7.6.1Domaine d'application, but, .</A><BR>
+I: 7.6.4Protection pour assurer la sécurité  </A><BR>
+I: 7.8Installations électriques des .</A><BR>
+I: 7.8.3Détermination des .</A><BR>
+I: 7.10Installations électriques dans   </A><BR>
+I: 7.10.3Détermination des .</A><BR>
+I: 7.10.4Protection pour assurer la .</A><BR>
+I: 7.10.5Choix et mise en oeuvre des .  </A><BR>
+I: 7.21.4Protection pour assurer la sécurité</A><BR>
+I: 7.21.5Choix et mise en oeuvre des .  </A><BR>
+II: 1.6Principes</A><BR>
+I: 7.21.4Protection pour assurer la sécurité</A><BR>
+I: 7.21.5Choix et mise en oeuvre des .  </A><BR>
+II: 1.6Principes</A><BR>
+II: 3Détermination des caractéristiques   </A><BR>
+II: 3.2.4Division des installations</A><BR>
+II: 3.6Services de sécurité</A><BR>
+II: 4.1.3Protection contre les contacts   </A><BR>
+II: 4.3.4Protection contre les courants   </A><BR>
+II: 4.8Choix des mesures de protection .  </A><BR>
+II: 5.1.4Identification</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.6Alimentations pour services de   </A><BR>
+II: 5.6.2Sources de courant</A><BR>
+II: 5.6.3Circuits</A><BR>
+II: 5.6.4Matériels d'utilisation</A><BR>
+II: 7.10.3Détermination des .</A><BR>
+II: 7.10.4Protection pour assurer la .  </A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné  </A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:   </A><BR>
+"alinéa*</A><BR>
+I: 4.1.3Protection contre les contacts .  </A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné  </A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .  </A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .  </A><BR>
+Ordon. Inst. él.à courant fort ch. 4:   </A><BR>
+"allégées</A><BR>
+II: 4.8Choix des mesures de protection .  </A><BR>
+"allemande</A><BR>
+II: 7.21Installations électriques dans .  </A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné  </A><BR>
+"allum*</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.2.1Généralités</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques   </A><BR>
+"alphabétique</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2.3Installations situées dans les .  </A><BR>
+"altérer</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .  </A><BR>
+"alterna*, alternatifs, alternative</A><BR>
+I: 1.6.2Tensions normales</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 3.2.2Types de systèmes de distribution  </A><BR>
+I: 3.4Compatibilité</A><BR>
+I: 4.1.3Protection contre les contacts .  </A><BR>
+I: 4.1.4Protection contre les contacts .  </A><BR>
+I: 4.7.2Mesures de protection contre .  </A><BR>
+I: 5.2Canalisations</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+I: 5.2.3Courants admissibles</A><BR>
+I: 5.2.4Sections minimales des </A><BR>
+"conducteurs  </A><BR>
+I: 5.3.2Dispositifs de protection .</A><BR>
+I: 5.5.1Groupes générateurs à basse tension </A><BR>
+I: 6.1.3Essais</A><BR>
+I: 7.2.4Protection pour assurer la sécurité  </A><BR>
+I: 7.5.4Protection pour assurer la sécurité  </A><BR>
+I: 7.10.4Protection pour assurer la .</A><BR>
+II: 1.6Principes</A><BR>
+II: 4.1.3Protection contre les contacts   </A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.3Appareillage</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné  </A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+"altitude</A><BR>
+I: 3.3Classification des influences .</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+"aluminium</A><BR>
+I: 4.3.4Protection contre les courants .  </A><BR>
+I: 5.2.4Sections minimales des conducteurs  </A><BR>
+I: 5.4.6Mise à la terre pour des .</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 6.1.3Essais</A><BR>
+"alvéole*</A><BR>
+I: 5.1.1Généralités</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 6Vérifications</A><BR>
+"amande*</A><BR>
+II: 4.7Application des mesures de .</A><BR>
+"ambiant*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.1.1Caractéristiques des .</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+I: 5.2Canalisations</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+I: 5.2.3Courants admissibles</A><BR>
+I: 5.2.4Sections minimales des conducteurs  </A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 7.3.5Choix et mise en oeuvre des .</A><BR>
+I: 7.10.3Détermination des .</A><BR>
+I: 7.21.3Détermination des .</A><BR>
+II: 4.3Protection contre les surintensités  </A><BR>
+II: 4.7.3Mesures de protection contre   </A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 7.3Locaux contentant des radiateurs   </A><BR>
+"ambiguïté*</A><BR>
+I: 0Installations à basse tension .</A><BR>
+"ambulatoire</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2.3Installations situées dans les .  </A><BR>
+"âme*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.8.2Protection contre l'incendie .  </A><BR>
+I: 5.2.6Connexions électriques</A><BR>
+I: 7.10.4Protection pour assurer la .</A><BR>
+I: 7.21.5Choix et mise en oeuvre des .  </A><BR>
+II: 4.1.3Protection contre les contacts   </A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 4.8Choix des mesures de protection .  </A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .  </A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoires  </A><BR>
+"améliore*</A><BR>
+I: 4.8.2Protection contre l'incendie .  </A><BR>
+II: 4.1.3Protection contre les contacts   </A><BR>
+"aménag </A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .  </A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoires  </A><BR>
+"amen* </A><BR>
+I: 7.10.4Protection pour assurer la .</A><BR>
+I: 7.21.5Choix et mise en oeuvre des .  </A><BR>
+II: 4.1.3Protection contre les contacts   </A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 4.8Choix des mesures de protection .  </A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .  </A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoires  </A><BR>
+"amont</A><BR>
+I: 4.3.4Protection contre les courants .  </A><BR>
+I: 4.7.3Mesures de protection contre .  </A><BR>
+I: 5.3.2Dispositifs de protection .</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.5.1Groupes générateurs à basse tension </A><BR>
+II: 4.2.4Protection contre les surchauffements</A><BR>
+II: 4.3.3Protection contre les courants   </A><BR>
+II: 4.3.4Protection contre les courants   </A><BR>
+II: 4.7.3Mesures de protection contre   </A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.3Appareillage</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+"amovible*</A><BR>
+I: 2.1.6Canalisations électriques .</A><BR>
+II: 4.8Choix des mesures de protection .  </A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+"ampères*</A><BR>
+I: 4.3.4Protection contre les courants .  </A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+II: 4.3Protection contre les surintensités  </A><BR>
+"amplificateur*</A><BR>
+II: 4.7Application des mesures de .</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+"an</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+"analgésies*</A><BR>
+I: 2.2.3Installations situées dans les .  </A><BR>
+"analogie*</A><BR>
+I: 1.2Validité</A><BR>
+I: 4.1.4Protection contre les contacts .  </A><BR>
+I: 5.1.1Généralités</A><BR>
+II: 3.2.4Division des installations</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .  </A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+"analogu*</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+I: 3.3.3Utilisation</A><BR>
+I: 4.1.2Protection contre les contacts .  </A><BR>
+I: 4.2.1Généralités</A><BR>
+I: 4.7.3Mesures de protection contre .  </A><BR>
+I: 4.8.2Protection contre l'incendie .  </A><BR>
+I: 5.1.5Indépendance des matériels</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+I: 5.2.3Courants admissibles</A><BR>
+I: 5.2.6Connexions électriques</A><BR>
+I: 5.2.8Voisinage avec d'autres .</A><BR>
+I: 5.2.9Choix et mise en oeuvre en .</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.4Mises à la terre et conducteurs   </A><BR>
+I: 5.4.7Conducteurs d'équipotentialité</A><BR>
+I: 6.1.1Généralités</A><BR>
+I: 6.1.2Vérification par examen visuel</A><BR>
+I: 6.1.3Essais</A><BR>
+I: 7.2.4Protection pour assurer la sécurité  </A><BR>
+I: 7.3.5Choix et mise en oeuvre des .</A><BR>
+I: 7.8.5Choix et mise en oeuvre des matériels électriques</A><BR>
+I: 7.53.5Choix et mise en oeuvre des .  </A><BR>
+II: 0Exemples et commentaires</A><BR>
+II: 3Détermination des caractéristiques   </A><BR>
+II: 4Protection pour assurer la sécurité  </A><BR>
+II: 4.1.3Protection contre les contacts   </A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 4.3.3Protection contre les courants   </A><BR>
+II: 4.3.4Protection contre les courants   </A><BR>
+II: 4.7.3Mesures de protection contre   </A><BR>
+II: 4.8Choix des mesures de protection .  </A><BR>
+II: 5.1.3Accessibilité</A><BR>
+II: 5.2Canalisations</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.3Appareillage</A><BR>
+II: 5.3.7Dispositifs de sectionnement et  </A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 7.10.4Protection pour assurer la .  </A><BR>
+II: 7.21Installations électriques dans .  </A><BR>
+II: 7.21.4Protection pour assurer la .  </A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques   </A><BR>
+"analysent</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .  </A><BR>
+"ancien*</A><BR>
+II: 4.3Protection contre les surintensités  </A><BR>
+II: 5.1.4Identification</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+"anesthési*</A><BR>
+I: 2.2.3Installations situées dans les .  </A><BR>
+I: 7.10.1Domaine d'application, but, .  </A><BR>
+II: 7.10Installations électriques dans .  </A><BR>
+"angiographies*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2.3Installations situées dans les .  </A><BR>
+"anglais*</A><BR>
+I: 2.1.7Autres matériels [826-07]</A><BR>
+II: 5.4Mises à la terre et conducteurs .  </A><BR>
+"angle*</A><BR>
+II: 3.3Classification des influences .  </A><BR>
+II: 4.8Choix des mesures de protection .  </A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+"anima*</A><BR>
+I: 2.1.3Chocs électriques [826-03]</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+I: 4.1.1Généralités</A><BR>
+I: 7.5.1Domaine d'application, but, .</A><BR>
+I: 7.5.4Protection pour assurer la sécurité </A><BR>
+I: 7.5.5Choix et mise en oeuvre des matériels électriques</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+"anneau*</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+"année*</A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoires  </A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:   </A><BR>
+"annexe*</A><BR>
+I: 1.1Bases juridiques</A><BR>
+I: 1.2Validité</A><BR>
+I: 7.10.3Détermination des .</A><BR>
+I: 7.10.4Protection pour assurer la .</A><BR>
+I: 7.10.5Choix et mise en oeuvre des .  </A><BR>
+II: 0Exemples et commentaires</A><BR>
+II: 1.3.2Autres prescriptions</A><BR>
+II: 4.1.3Protection contre les contacts   </A><BR>
+II: 7.10.3Détermination des .</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+"annonc*</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A><BR>
+"annulent*</A><BR>
+I: 7Règles pour les installations et .</A><BR>
+"anormale*</A><BR>
+I: 5.1.2Conditions de service et .</A><BR>
+"ans*</A><BR>
+I: 0Installations à basse tension .</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: ÿÿÿ</A><BR>
+Ordon. Inst. él.à courant fort ch. 6: Dispositions finales</A><BR>
+"antidéflagrant*</A><BR>
+I: 2.2.2Installations situées dans les </A><BR>
+I: 7.21.4Protection pour assurer la sécurité</A><BR>
+I: 7.21.5Choix et mise en oeuvre des .˜i(c) </A><BR>
+II: 4.1.3Protection contre les contacts A </A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques  ˜¸ </A><BR>
+"antifeu*</A><BR>
+I: 5.1.5Indépendance des matériels</A><BR>
+"ap2*</A><BR>
+"appara*</A><BR>
+I: 2.1.2Tensions [826-02]</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.1.2Protection contre les contacts .</A><BR>
+I: 4.7.2Mesures de protection contre .</A><BR>
+I: 5.2.6Connexions électriques</A><BR>
+I: 5.3.7Dispositifs de sectionnement et </A><BR>
+I: 5.5.1Groupes générateurs à basse tension</A><BR>
+II: 4.3Protection contre les surintensités</A><BR>
+II: 4.3.4Protection contre les courants</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.3.7Dispositifs de sectionnement et</A><BR>
+II: 7.10Installations électriques dans .</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques .</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A><BR>
+"appareil*</A><BR>
+I: 0Installations à basse tension .</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.1.5Circuits électriques [826-05]</A><BR>
+I: 2.1.7Autres matériels [826-07]</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 2.2.3Installations situées dans les .</A><BR>
+I: 4.1.2Protection contre les contacts .</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 4.2.4Protection contre les .</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 4.6.5Commande fonctionnelle</A><BR>
+I: 4.7.3Mesures de protection contre .</A><BR>
+I: 4.8.1Locaux affectés à un service .</A><BR>
+I: 4.8.2Protection contre l'incendie dans des emplacements à risques</A><BR>
+I: 5Choix et mise en oeuvre des .</A><BR>
+I: 5.1.4Identification</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+I: 5.2.4Sections minimales des conducteu1+</A><BR>
+I: 5.2.6Connexions électriques</A><BR>
+I: 5.3Appareillage</A><BR>
+I: 5.3.1Généralités</A><BR>
+I: 5.3.2Dispositifs de protection .</A><BR>
+I: 5.3.3Dispositifs de protection .</A><BR>
+I: 5.3.4Dispositifs de protection .</A><BR>
+I: 5.3.5Dispositifs de protection .</A><BR>
+I: 5.3.6Coordination entre les .</A><BR>
+I: 5.3.7Dispositifs de sectionnement et </A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+I: 6.1.3Essais</A><BR>
+I: 7.2.4Protection pour assurer la sécurité</A><BR>
+"appareil*</A><BR>
+I: 7.3Locaux contenant des radiateurs ¸</A><BR>
+I: 7.3.1Domaine d'application, but, .</A><BR>
+I: 7.3.5Choix et mise en oeuvre des .</A><BR>
+I: 7.5Installations électriques dans </A><BR>
+I: 7.5.4Protection pour assurer la sécurité</A><BR>
+I: 7.5.5Choix et mise en oeuvre des matériels électriques</A><BR>
+I: 7.6.4Protection pour assurer la sécurité</A><BR>
+I: 7.8Installations électriques des .</A><BR>
+I: 7.8.5Choix et mise en oeuvre des matériels électriques</A><BR>
+I: 7.10Installations électriques dans ¸</A><BR>
+I: 7.10.1Domaine d'application, but, </A><BR>
+I: 7.10.4Protection pour assurer la .</A><BR>
+I: 7.10.5Choix et mise en oeuvre des </A><BR>
+I: 7.21.4Protection pour assurer la sécurité</A><BR>
+II: 0Exemples et commentaires</A><BR>
+II: 3.3.2Conditions d'environnement</A><BR>
+II: 4Protection pour assurer la sécurité¸</A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+II: 4.1.4Protection contre les contacts </A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 4.2.4Protection contre les surchauffements</A><BR>
+II: 4.3Protection contre les surintensités</A><BR>
+II: 4.3.4Protection contre les courants </A><BR>
+II: 4.7Application des mesures de .</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.3Appareillage</A><BR>
+II: 5.3.7Dispositifs de sectionnement et</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 7.10Installations électriques dans .</A><BR>
+II: 7.10.4Protection pour assurer la .</A><BR>
+II: 7.21.4Protection pour assurer la sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A><BR>
+"apparent*</A><BR>
+I: 4.1.3Protection contre les contacts </A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 5.2.6Connexions électriques</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 7.2.5Choix et mise en oeuvre des .</A><BR>
+II: 4.3.4Protection contre les courants ¸</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+"apparition*</A><BR>
+I: 4.2.2Protection contre l'incendie</A><BR>
+"appartement*</A><BR>
+II: 2Définitions</A><BR>
+II: 3.2.4Division des installations</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+"appartena*</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.1.4Protection contre les contacts </A><BR>
+I: 4.6.1Généralités</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 4.7.2Mesures de protection contre </A><BR>
+I: 4.8.2Protection contre l'incendie </A><BR>
+I: 5.3.7Dispositifs de sectionnement et ¸</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 7.3.5Choix et mise en oeuvre des .</A><BR>
+I: 7.21.5Choix et mise en oeuvre des </A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.6Alimentations pour services de ¸</A><BR>
+"appartien*</A><BR>
+I: 3.3Classification des influences .</A><BR>
+I: 7.5.1Domaine d'application, but, .</A><BR>
+I: 7.10.3Détermination des .</A><BR>
+I: 7.21.3Détermination des .</A><BR>
+II: 1.6Principes</A><BR>
+II: 1.6.5Protection contre les dangers </A><BR>
+II: 3Détermination des caractéristiques ¸</A><BR>
+II: 3.2.4Division des installations</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques </A><BR>
+"applicable*</A><BR>
+I: 0Installations à basse tension .</A><BR>
+I: 1.2Validité</A><BR>
+I: 1.6.3Protection des personnes</A><BR>
+I: 2Définitions</A><BR>
+I: 3Détermination des caractéristiques .L</A><BR>
+I: 3.1Généralités</A><BR>
+I: 4Protection pour assurer la sécurité</A><BR>
+I: 4.1.3Protection contre les contacts</A><BR>
+I: 4.1.4Protection contre les contacts</A><BR>
+I: 4.4.2Protection contre la haute tension</A><BR>
+I: 4.8.2Protection contre l'incendie</A><BR>
+I: 5.1.1Généralités</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+I: 6Vérifications</A><BR>
+I: 6.1.3Essais</A><BR>
+I: 7Règles pour les installations et .L</A><BR>
+I: 7.2.4Protection pour assurer la sécurité</A><BR>
+I: 7.6.4Protection pour assurer la sécurité</A><BR>
+I: 7.21.5Choix et mise en oeuvre des</A><BR>
+II: 1.3.2Autres prescriptions</A><BR>
+II: 4.1.3Protection contre les contacts</A><BR>
+II: 5.1.3Accessibilité</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 6.1.3Essais</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+"applique*</A><BR>
+I: 0Installations à basse tension .</A><BR>
+I: 1.6.3Protection des personnes</A><BR>
+I: 2.2.2Installations situées dans les .</A><BR>
+I: 2.2.3Installations situées dans les .</A><BR>
+I: 4.1.1Généralités</A><BR>
+I: 4.1.2Protection contre les contacts .</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 4.6.2Sectionnement</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 4.7.1Généralités</A><BR>
+I: 4.7.2Mesures de protection contre .</A><BR>
+I: 4.7.3Mesures de protection contre .</A><BR>
+I: 5.2.8Voisinage avec d'autres .</A><BR>
+I: 5.2.8Voisinage avec d'autres .</A><BR>
+I: 5.4.6Mise à la terre pour des .</A><BR>
+I: 7.10.4Protection pour assurer la .</A><BR>
+I: 7.21.4Protection pour assurer la sécurité</A><BR>
+I: 7.53.4Protection pour assurer la .</A><BR>
+II: 3.2.4Division des installations</A><BR>
+II: 4Protection pour assurer la sécurité</A><BR>
+II: 4.8.2Protection contre l'incendie dans des emplacements à risques</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 6.1.3Essais</A><BR>
+II: 7.10.3Détermination des .</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+"apport*</A><BR>
+I: 0Installations à basse tension .</A><BR>
+I: 1.3.2Autres prescriptions</A><BR>
+I: 1.4Dérogations</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 5.1.1Généralités</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+II: 1.4Dérogations</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+"appose*</A><BR>
+I: 4.1.2Protection contre les contacts .</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+apprentis*</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A><BR>
+"appropri*</A><BR>
+I: 1.4Dérogations</A><BR>
+I: 2.1.9Compétence des personnes [826-09</A><BR>
+I: 3.3Classification des influences .</A><BR>
+I: 3.5Maintenabilité</A><BR>
+I: 4.1.1Généralités</A><BR>
+I: 4.1.2Protection contre les contacts .</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 4.1.4Protection contre les contacts .</A><BR>
+I: 4.2.2Protection contre l'incendie</A><BR>
+I: 4.3.2Nature des dispositifs de protection</A><BR>
+I: 4.3.4Protection contre les courants .</A><BR>
+I: 4.5.1Exigences générales</A><BR>
+I: 4.6.2Sectionnement</A><BR>
+I: 4.6.2Sectionnement</A><BR>
+I: 4.7.3Mesures de protection contre .</A><BR>
+I: 4.8.2Protection contre l'incendie dans des emplacements à risques</A><BR>
+I: 5.1.2Conditions de service et .</A><BR>
+I: 5.1.4Identification</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+I: 5.2.3Courants admissibles</A><BR>
+I: 5.2.6Connexions électriques</A><BR>
+I: 5.2.7Choix et mis en oeuvre pour .</A><BR>
+I: 5.2.8Voisinage avec d'autres .</A><BR>
+I: 5.2.9Choix et mise en oeuvre en .</A><BR>
+I: 5.3.7Dispositifs de sectionnement et </A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+I: 5.4.6Mise à la terre pour des .</A><BR>
+I: 5.5.1Groupes générateurs à basse tension</A><BR>
+I: 5.6.1Généralités</A><BR>
+I: 5.6.2Sources de courant</A><BR>
+I: 6.1.2Vérification par examen visuel</A><BR>
+I: 7.5.4Protection pour assurer la sécurité</A><BR>
+I: 7.5.5Choix et mise en oeuvre des matériels électriques</A><BR>
+I: 7.6.4Protection pour assurer la sécurité</A><BR>
+I: 7.21.1Domaine d'application, but, .</A><BR>
+I: 7.21.5Choix et mise en oeuvre des .se</A><BR>
+II: 4Protection pour assurer la sécurité</A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+II: 5.1.3Accessibilité</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.3Appareillage</A><BR>
+II: 5.3.7Dispositifs de sectionnement et</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 7.10Installations électriques dans .</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques </A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoires</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+"approuvé*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 4Protection pour assurer la sécurité</A><BR>
+I: 5Choix et mise en oeuvre des .</A><BR>
+I: 5.6.1Généralités</A><BR>
+I: 6Vérifications</A><BR>
+I: 7Règles pour les installations et .</A><BR>
+"approximati*</A><BR>
+I: 4.3.4Protection contre les courants .</A><BR>
+I: 5.2.3Courants admissibles</A><BR>
+II: 4.3.4Protection contre les courants </A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+"aptes*</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A><BR>
+"aptitude*</A><BR>
+I: 3.2.3Alimentations</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A><BR>
+"aq*</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+"ar1*</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+"aratoire*</A><BR>
+I: 7.53.5Choix et mise en oeuvre des .</A><BR>
+"arc*</A><BR>
+I: 1.6.4Danger d'incendie</A><BR>
+I: 2.1.8Sectionnement et commande [826-</A><BR>
+0</A><BR>
+I: 2.2.2Installations situées dans les .</A><BR>
+I: 4.2.2Protection contre l'incendie</A><BR>
+I: 4.8.2Protection contre l'incendie dans des emplacements à risques</A><BR>
+I: 7.21.1Domaine d'application, but, .</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+II: 7.21Installations électriques dans .</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+"architecte*</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+"arête*</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+"armature*</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 4.8.2Protection contre l'incendie dans des emplacements à risques</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A><BR>
+"armé*</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+II: 4.8.2Protection contre l'incendie </A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+"armoire*</A><BR>
+II: 2.2Définitions nationales</A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.1.3Accessibilité</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+"armure*</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+I: 5.2.3Courants admissibles</A><BR>
+I: 5.3.2Dispositifs de protection .</A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A><BR>
+"arrêt*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.1.8Sectionnement et commande </A><BR>
+I: 4.2.4Protection contre les .</A><BR>
+I: 5.3.7Dispositifs de sectionnement et </A><BR>
+II: 5.6.4Matériels d'utilisation</A><BR>
+II: 7.21.4Protection pour assurer la sécurité</A><BR>
+
+"arrière*</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+"arrive*</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+"arrondie*</A><BR>
+II: 4.7.3Mesures de protection contre </A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+"arsenaux*</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+"articulée*</A><BR>
+I: 0Installations à basse tension .</A><BR>
+"artificiel*</A><BR>
+I: 2.1.4Mises à la terre [826-04]</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 2.2.3Installations situées dans les .</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 4.7.3Mesures de protection contre .</A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+"artisan*</A><BR>
+I: 4.1.2Protection contre les contacts .</A><BR>
+II: 1.6Principes</A><BR>
+II: 1.6.5Protection contre les dangers .</A><BR>
+II: 3Détermination des caractéristiques </A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+"as1*</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+"ascenseur*</A><BR>
+I: 4.1.2Protection contre les contacts .</A><BR>
+II: 2.2Définitions nationales</A><BR>
+II: 3Détermination des caractéristiques </A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+"asiles*</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+"assemb*</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+I: 5.2.7Choix et mis en oeuvre pour .</A><BR>
+I: 5.3.2Dispositifs de protection .</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques </A><BR>
+"assign*</A><BR>
+I: 2.1.5Circuits électriques [826-05]</A><BR>
+II: 4.3Protection contre les surintensités</A><BR>
+"assimil*</A><BR>
+II: 2.2Définitions nationales</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+"associ*</A><BR>
+I: 2.1.1Caractéristiques des .</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.3.2Nature des dispositifs de protection</A><BR>
+I: 5.1.2Conditions de service et .</A><BR>
+I: 5.5.1Groupes générateurs à basse tension</A><BR>
+II: 1.3.2Autres prescriptions</A><BR>
+"assujettissement*</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+"assuran*</A><BR>
+I: 2.1.3Chocs électriques [826-03]</A><BR>
+I: 2.1.4Mises à la terre [826-04]</A><BR>
+I: 2.1.6Canalisations électriques .</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 4.1.4Protection contre les contacts .</A><BR>
+I: 4.3Protection contre les surintensité</A><BR>
+I: 4.3.2Nature des dispositifs de protection</A><BR>
+I: 4.3.4Protection contre les courants .</A><BR>
+I: 4.3.5Coordination entre la .</A><BR>
+I: 4.6.5Commande fonctionnelle</A><BR>
+I: 4.7.3Mesures de protection contre .</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+I: 5.4.6Mise à la terre pour des .</A><BR>
+I: 7.21.5Choix et mise en oeuvre des .</A><BR>
+II: 4.3Protection contre les surintensités</A><BR>
+II: 4.7Application des mesures de .</A><BR>
+II: 6.1.3Essais</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques </A><BR>
+"astreinte*</A><BR>
+I: 1.2Validité</A><BR>
+I: 1.2.2Entrée en vigueur et dispositions transitoires .</A><BR>
+I: 1.3Prescriptions émanant de tiers</A><BR>
+I: 1.6.3Protection des personnes</A><BR>
+I: 3.3Classification des influences .</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 5.1.1Généralités</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+I: 5.5.1Groupes générateurs à basse tension</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Emoluments, recours, </A><BR>
+"asynchrone*</A><BR>
+I: 5.5.1Groupes générateurs à basse tension</A><BR>
+"atelier*</A><BR>
+I: 4.7.2Mesures de protection contre .Ý6</A><BR>
+I: 4.8.2Protection contre l'incendie dans des emplacements à risques</A><BR>
+I: 5.1.5Indépendance des matériels</A><BR>
+II: 2Définitions</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+II: 7.21.3Détermination des .</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+"atmosphère*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2.2Installations situées dans les .</A><BR>
+I: 7.21.1Domaine d'application, but, .</A><BR>
+I: 7.21.3Détermination des .</A><BR>
+II: 7.21Installations électriques dans .</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques </A><BR>
+"atteindr*</A><BR>
+I: 2.1.3Chocs électriques [826-03]</A><BR>
+I: 4.2.2Protection contre l'incendie</A><BR>
+I: 4.2.3Protection contre les brûlures</A><BR>
+I: 7.53.5Choix et mise en oeuvre des .</A><BR>
+II: 3.2.4Division des installations</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 6.1.3Essais</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+"atteint*</A><BR>
+I: 2.2.2Installations situées dans les .</A><BR>
+I: 4.2.1Généralités</A><BR>
+I: 5.2.6Connexions électriques</A><BR>
+I: 5.3.7Dispositifs de sectionnement et </A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 7.21.4Protection pour assurer la sécurité</A><BR>
+II: 1.6.5Protection contre les dangers .</A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 4.3Protection contre les surintensités</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.3.7Dispositifs de sectionnement et</A><BR>
+"attente*</A><BR>
+II: 5.6.4Matériels d'utilisation</A><BR>
+"attention*</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+II: 4Protection pour assurer la sécurité</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.3Appareillage</A><BR>
+"attestation*</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques </A><BR>
+"attirant*</A><BR>
+I: 4.1.2Protection contre les contacts .</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 5.1.1Généralités</A><BR>
+II: 4Protection pour assurer la sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+"attirée*</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+"augment*</A><BR>
+I: 0Installations à basse tension .</A><BR>
+I: 4.1.2Protection contre les contacts .</A><BR>
+I: 7.2.1Domaine d'application, but, .</A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 4.3.4Protection contre les courants </A><BR>
+II: 4.7.3Mesures de protection contre </A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 7.21Installations électriques dans .</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques </A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+"autocommutation*</A><BR>
+I: 5.5.1Groupes générateurs à basse tension</A><BR>
+auto-excitation*</A><BR>
+I: 5.5.1Groupes générateurs à basse tens</A><BR>
+"automatique*</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 3.6.2Classification</A><BR>
+I: 4.1Protection contre les tensions de </A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 4.2.4Protection contre les .</A><BR>
+I: 4.3.1Généralités</A><BR>
+I: 4.5.1Exigences générales</A><BR>
+I: 4.7.2Mesures de protection contre .</A><BR>
+I: 5.1.1Généralités</A><BR>
+I: 5.5.1Groupes générateurs à basse tension</A><BR>
+I: 5.6.1Généralités</A><BR>
+I: 6.1Vérifications à la mise en service</A><BR>
+I: 6.1.3Essais</A><BR>
+I: 6.1.3Essais</A><BR>
+I: 7.5.4Protection pour assurer la sécurité</A><BR>
+I: 7.6.4Protection pour assurer la sécurité</A><BR>
+I: 7.10.4Protection pour assurer la .</A><BR>
+I: 7.21.4Protection pour assurer la sécurité</A><BR>
+I: 7.53.4Protection pour assurer la .</A><BR>
+II: 3Détermination des caractéristiques </A><BR>
+II: 3.6Services de sécurité</A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+II: 4.1.4Protection contre les contacts </A><BR>
+II: 4.2.4Protection contre les surchauffements</A><BR>
+II: 4.7Application des mesures de .</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+II: 5.3Appareillage</A><BR>
+II: 5.6Alimentations pour services de </A><BR>
+II: 7.10.3Détermination des .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+"autonome*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2.2Installations situées dans les .</A><BR>
+I: 5.5.1Groupes générateurs à basse tension</A><BR>
+I: 7.21.1Domaine d'application, but, .</A><BR>
+II: 3.6Services de sécurité</A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+II: 5.6Alimentations pour services de </A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A><BR>
+"autoporteuses*</A><BR>
+I: 3.3.4Construction des bâtiments</A><BR>
+"autoproductrices*</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+"auto-régulateurs*</A><BR>
+I: 7.53.4Protection pour assurer la .</A><BR>
+"autoris*</A><BR>
+I: 1.5Dispositions administratives</A><BR>
+I: 4.6.1Généralités</A><BR>
+I: 4.6.2Sectionnement</A><BR>
+I: 5.3.7Dispositifs de sectionnement et </A><BR>
+I: 5.5.1Groupes générateurs à basse tens</A><BR>
+II: 5.3.7Dispositifs de sectionnement et</A><BR>
+II: 7.21.4Protection pour assurer la sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A><BR>
+Ordon. Inst. él.à courant fort ch. 6: Dispositions finales</A><BR>
+"autorité*</A><BR>
+I: 3.2.3Alimentations</A><BR>
+I: 3.5Maintenabilité</A><BR>
+I: 3.6Services de sécurité</A><BR>
+II: 1.3.2Autres prescriptions</A><BR>
+II: 1.4Dérogations</A><BR>
+"auto-tamponneuses*</A><BR>
+II: 4.7Application des mesures de .</A><BR>
+"autotransformateur*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+"auxiliaire*</A><BR>
+I: 2.1.3Chocs électriques [826-03]</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 4.1.4Protection contre les contacts .</A><BR>
+I: 4.3.2Nature des dispositifs de protection</A><BR>
+I: 4.6Sectionnement et commande</A><BR>
+I: 4.6.5Commande fonctionnelle</A><BR>
+I: 5.1.3Accessibilité</A><BR>
+II: 4.6.5Commande fonctionnelle</A><BR>
+II: 4.7Application des mesures de .</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+II: 5.1.3Accessibilité</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux </A><BR>
+"aval*</A><BR>
+I: 4.3.4Protection contre les courants .</A><BR>
+I: 4.3.5Coordination entre la .</A><BR>
+I: 4.7.3Mesures de protection contre </A><BR>
+I: 5.3.2Dispositifs de protection .</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.4.6Mise à la terre pour des .</A><BR>
+I: 5.5.1Groupes générateurs à basse tens</A><BR>
+I: 7.10.5Choix et mise en oeuvre des .</A><BR>
+I: 7.21.4Protection pour assurer la sécurité</A><BR>
+II: 4.3.4Protection contre les courants z</A><BR>
+II: 4.6Sectionnement et commande</A><BR>
+II: 4.7.3Mesures de protection contre </A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 7.21.4Protection pour assurer la</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+"avantages*</A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+"avaries*</A><BR>
+I: 3.2.4Division des installations</A><BR>
+"averti*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.1.9Compétence des personnes [826-09</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.3.1Généralités</A><BR>
+I: 4.3.2Nature des dispositifs de protection</A><BR>
+I: 4.8.1Locaux affectés à un service .</A><BR>
+I: 5.3.2Dispositifs de protection .</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+I: 5.6.2Sources de courant</A><BR>
+I: 5.6.3Circuits</A><BR>
+I: 7.8.4Protection pour assurer la sécurité</A><BR>
+I: 7.21.4Protection pour assurer la sécurité</A><BR>
+I: 7.21.4Protection pour assurer la sécurité</A><BR>
+II: 4Protection pour assurer la sécurité</A><BR>
+II: 4.3Protection contre les surintensités</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.3Appareillage</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 7.10Installations électriques dans .</A><BR>
+II: 7.10.4Protection pour assurer la .</A><BR>
+II: 7.21.4Protection pour assurer la sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoires</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 4.3.1Généralités</A><BR>
+I: 4.3.2Nature des dispositifs de protection</A><BR>
+I: 4.8.1Locaux affectés à un service .</A><BR>
+I: 5.3.2Dispositifs de protection .</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+I: 5.6.2Sources de courant</A><BR>
+I: 5.6.3Circuits</A><BR>
+I: 7.21.4Protection pour assurer la sécurité</A><BR>
+II: 4Protection pour assurer la sécurité</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.3Appareillage</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 7.10Installations électriques dans .</A><BR>
+II: 7.10.4Protection pour assurer la .</A><BR>
+II: 7.21.4Protection pour assurer la sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoires</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux  </A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+"avis*</A><BR>
+II: 4.3.3Protection contre les courants </A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+"avoisinantes*</A><BR>
+I: 4.2.2Protection contre l'incendie</A><BR>
+"b2*</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+"back-up"*</A><BR>
+II: 4.3.4Protection contre les courants</A><BR>
+"bague*</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+"baignoire*, bain*</A><BR>
+I: 4.7.2Mesures de protection contre .</A><BR>
+I: 5.1.3Accessibilité</A><BR>
+I: 7Règles pour les installations et .</A><BR>
+I: 7.1Locaux contenant une baignoire où </A><BR>
+II: 4Protection pour assurer la sécurité</A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.1.3Accessibilité</A><BR>
+"bail*</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions </A><BR>
+générales</A><BR>
+"baisse*</A><BR>
+I: 0Installations à basse tension .</A><BR>
+I: 4Protection pour assurer la sécurité</A><BR>
+I: 4.5Protection contre les baisses de .</A><BR>
+I: 4.5.1Exigences générales</A><BR>
+I: 5.3Appareillage</A><BR>
+I: 5.3.5Dispositifs de protection .</A><BR>
+II: 5.3Appareillage</A><BR>
+"baladeuses*</A><BR>
+I: 5.1.5Indépendance des matériels</A><BR>
+I: 7.6.4Protection pour assurer la sécurité</A><BR>
+"balais*</A><BR>
+II: 4.7.3Mesures de protection contre</A><BR>
+"balles*</A><BR>
+II: 4.7Application des mesures de .</A><BR>
+"bals*</A><BR>
+II: 3Détermination des caractéristiques</A><BR>
+"banc*</A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+"bandages*</A><BR>
+I: 2.2.3Installations situées dans les</A><BR>
+"bande*</A><BR>
+II: 4Protection pour assurer la sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+"baraques*</A><BR>
+I: 2.2Définitions nationales</A><BR>
+"barbe-à-papa*</A><BR>
+II: 4.7Application des mesures de .</A><BR>
+"barre*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.1.4Mises à la terre [826-04]</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 4.8.2Protection contre l'incendie dans des emplacements à risques</A><BR>
+I: 5.2Canalisations</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+I: 5.3.7Dispositifs de sectionnement et </A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.4Mises à la terre et conducteurs </A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+II: 4.6Sectionnement et commande</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+III: Annexe</A><BR>
+"barricader*</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A><BR>
+"barrière*</A><BR>
+I: 0Installations à basse tension .</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.1.3Chocs électriques [826-03]</A><BR>
+I: 4.1Protection contre les tensions de </A><BR>
+I: 4.1.2Protection contre les contacts .</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 4.1.4Protection contre les contacts .</A><BR>
+I: 4.7.2Mesures de protection contre .</A><BR>
+I: 5.2Canalisations</A><BR>
+I: 5.2.7Choix et mis en oeuvre pour .</A><BR>
+I: 6.1.2Vérification par examen visuel</A><BR>
+I: 7.2.4Protection pour assurer la sécur</A><BR>
+I: 7.3.4Protection pour assurer la sécur</A><BR>
+I: 7.6.4Protection pour assurer la sécur</A><BR>
+I: 7.53.4Protection pour assurer la .</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+II: 5.1.3Accessibilité</A><BR>
+II: 7.21.4Protection pour assurer la sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoir</A><BR>
+III: Annexe</A><BR>
+"bas</A><BR>
+I: 3.3.3Utilisation</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+III: Annexe</A><BR>
+"base*</A><BR>
+I: 0Installations à basse tension .</A><BR>
+I: 1Domaine d'application, but, principe</A><BR>
+I: 1.1Bases juridiques</A><BR>
+I: 2Définitions</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.1.6Canalisations électriques .</A><BR>
+I: 3Détermination des caractéristiques .</A><BR>
+I: 4Protection pour assurer la sécurité</A><BR>
+I: 4.2.2Protection contre l'incendie</A><BR>
+I: 5Choix et mise en oeuvre des .</A><BR>
+I: 5.1.5Indépendance des matériels</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 6Vérifications</A><BR>
+I: 6Vérifications</A><BR>
+II: 1.4Dérogations</A><BR>
+II: 4.3.4Protection contre les courants </A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.4.7Conducteurs d'équipotentialité</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques </A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+"basse*</A><BR>
+I: 0Installations à basse tension .</A><BR>
+I: 1.1Bases juridiques</A><BR>
+I: 1.2Validité</A><BR>
+I: 1.5Dispositions administratives</A><BR>
+I: 1.6Principes</A><BR>
+I: 1.6.3Protection des personnes</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 2.2.2Installations situées dans les .</A><BR>
+I: 4.1Protection contre les tensions de </A><BR>
+I: 4.1.4Protection contre les contacts .</A><BR>
+I: 4.4.2Protection contre la haute tensi</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 5Choix et mise en oeuvre des .</A><BR>
+I: 5.1.1Généralités</A><BR>
+I: 5.1.2Conditions de service et .</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+I: 5.2.4Sections minimales des conducteu</A><BR>
+I: 5.2.8Voisinage avec d'autres .</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.5Autres matériels</A><BR>
+I: 5.5.1Groupes générateurs à basse tens</A><BR>
+I: 6.1.2Vérification par examen visuel</A><BR>
+I: 6.1.3Essais</A><BR>
+I: 7.2.4Protection pour assurer la sécur</A><BR>
+I: 7.3.2Définitions</A><BR>
+I: 7.3.4Protection pour assurer la sécurité</A><BR>
+I: 7.5.4Protection pour assurer la sécurité</A><BR>
+I: 7.6.4Protection pour assurer la sécurité</A><BR>
+I: 7.10.4Protection pour assurer la .</A><BR>
+I: 7.53.4Protection pour assurer la .</A><BR>
+II: 3.3.2Conditions d'environnement</A><BR>
+II: 4.1.4Protection contre les contacts </A><BR>
+II: 4.7Application des mesures de .</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.6.2Sources de courant</A><BR>
+II: 6Vérifications</A><BR>
+II: 7.5Installations électriques dans </A><BR>
+II: 7.10.4Protection pour assurer la .</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Emoluments, recours, </A><BR>
+Ordon. Inst. él.à courant fort ch. 6: Dispositions finales</A><BR>
+"bateau-balançoire*</A><BR>
+II: 4.7Application des mesures de .</A><BR>
+"bateaux*</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+"batellerie*</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+"bâti</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A><BR>
+"bâtimen*</A><BR>
+I: 0Installations à basse tension .</A><BR>
+I: 2Définitions</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.1.1Caractéristiques des .</A><BR>
+I: 2.1.5Circuits électriques [826-05]</A><BR>
+I: 2.1.6Canalisations électriques .</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 3Détermination des caractéristiques .</A><BR>
+I: 3.2.3Alimentations</A><BR>
+I: 3.2.4Division des installations</A><BR>
+I: 3.3Classification des influences .</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+I: 3.3.3Utilisation</A><BR>
+I: 3.3.3Utilisation</A><BR>
+I: 4Protection pour assurer la sécurité</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 4.1.4Protection contre les contacts .</A><BR>
+I: 4.2.2Protection contre l'incendie</A><BR>
+I: 4.4.1Principe</A><BR>
+I: 4.4.2Protection contre la haute tensi</A><BR>
+I: 4.4.3Protection contre les .</A><BR>
+I: 4.7.2Mesures de protection contre .</A><BR>
+I: 4.8.1Locaux affectés à un service .</A><BR>
+I: 4.8.2Protection contre l'incendie dans des emplacements à risques</A><BR>
+I: 5Choix et mise en oeuvre des .</A><BR>
+I: 5.1.3Accessibilité</A><BR>
+I: 5.1.5Indépendance des matériels</A><BR>
+I: 5.2Canalisations</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+I: 5.2.7Choix et mis en oeuvre pour .</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+I: 5.4.7Conducteurs d'équipotentialité</A><BR>
+I: 5.5.1Groupes générateurs à basse tens</A><BR>
+I: 6Vérifications</A><BR>
+I: 7Règles pour les installations et .</A><BR>
+I: 7.2.5Choix et mise en oeuvre des .</A><BR>
+I: 7.21.4Protection pour assurer la sécurité</A><BR>
+I: 7.53Unités de chauffage intégrées .</A><BR>
+I: 7.53Unités de chauffage intégrées .</A><BR>
+I: 7.53.4Protection pour assurer la .</A><BR>
+I: 7.53.5Choix et mise en oeuvre des .</A><BR>
+II: 0Exemples et commentaires</A><BR>
+II: 1.6.5Protection contre les dangers .</A><BR>
+II: 2Définitions</A><BR>
+II: 3Détermination des caractéristiques </A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+II: 4.8.2Protection contre l'incendie </A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.1.2Conditions de service et .</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 7.10.3Détermination des .</A><BR>
+II: 7.53Unités de chauffage intégrées </A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+Ordon. Inst. él.à courant fort ch. 6: Installations provisoir</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+"battantes*</A><BR>
+II: 4.8Choix des mesures de protection </A><BR>
+"batterie*</A><BR>
+I: 3.6Services de sécurité</A><BR>
+I: 4.7.3Mesures de protection contre .</A><BR>
+I: 5.6.2Sources de courant</A><BR>
+II: 3.6Services de sécurité</A><BR>
+II: 4.2.4Protection contre les surchauffements</A><BR>
+II: 5.1.4Identification</A><BR>
+II: 5.6Alimentations pour services de </A><BR>
+II: 6.1.3Essais</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+"bc1, bd1, be, be1</A><BR>
+I: 3.3.3Utilisation</A><BR>
+"bêches*</A><BR>
+I: 7.53.5Choix et mise en oeuvre des .</A><BR>
+"bénéfice*, bénéficiant*</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux .</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+"besoin*</A><BR>
+I: 3.2.4Division des installations</A><BR>
+I: 5.1.1Généralités</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+II: 4.3.3Protection contre les courants </A><BR>
+II: 4.3.4Protection contre les courants </A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.6.4Matériels d'utilisation</A><BR>
+II: 7.21.4Protection pour assurer la sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+"béton*</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 4.8.2Protection contre l'incendie </A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+"bien-fonds*</A><BR>
+I: 3.2.3Alimentations</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+I: 7.5.1Domaine d'application, but, .</A><BR>
+"bimétal*</A><BR>
+II: 4.7.3Mesures de protection contre </A><BR>
+"biphasé*</A><BR>
+I: 3.2.2Types de systèmes de distributio</A><BR>
+"bipolaire*</A><BR>
+II: 4.3.4Protection contre les courants </A><BR>
+II: 5.6Alimentations pour services de </A><BR>
+"blanc*</A><BR>
+II: 4Protection pour assurer la sécurité</A><BR>
+"blessure*</A><BR>
+I: 2.2.3Installations situées dans les .</A><BR>
+I: 7.10.3Détermination des .</A><BR>
+"bleu*</A><BR>
+I: 5.1.4Identification</A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+II: 5.1.4Identification</A><BR>
+II: 5.4.6Mise à la terre pour des .</A><BR>
+"blindage*</A><BR>
+I: 7.10.4Protection pour assurer la .</A><BR>
+II: 7.10.4Protection pour assurer la .</A><BR>
+"blindée*</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+bloc*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2.3Installations situées dans les .</A><BR>
+I: 3.3.3Utilisation</A><BR>
+I: 4.7.3Mesures de protection contre .</A><BR>
+I: 5.2.8Voisinage avec d'autres .</A><BR>
+II: 4.7.3Mesures de protection contre </A><BR>
+"bloqué*</A><BR>
+I: 5.3.7Dispositifs de sectionnement et </A><BR>
+II: 4.3.3Protection contre les courants </A><BR>
+"bobine*</A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+"bois*</A><BR>
+I: 3.3.4Construction des bâtiments</A><BR>
+I: 4.8.2Protection contre l'incendie dans des emplacements à risques</A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 4.7Application des mesures de .</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 6.1.3Essais</A><BR>
+"boît*</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.1.2Protection contre les contacts .</A><BR>
+I: 4.8.2Protection contre l'incendie dans des emplacements à risques</A><BR>
+I: 5.1.1Généralités</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+I: 5.2.6Connexions électriques</A><BR>
+I: 5.3.2Dispositifs de protection .</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+I: 7.2.5Choix et mise en oeuvre des .</A><BR>
+I: 7.53.5Choix et mise en oeuvre des .</A><BR>
+II: 3.2.4Division des installations</A><BR>
+II: 3.2.4Division des installations</A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 4.8.2Protection contre l'incendie </A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.3Appareillage</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 7.3Locaux contentant des radiateurs </A><BR>
+II: 7.5Installations électriques dans </A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques </A><BR>
+II: 7.53Unités de chauffage intégrées </A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+"bon*</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+"bord*</A><BR>
+I: 7.2.3Détermination des .</A><BR>
+I: 7.2.4Protection pour assurer la sécur</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+II: 5.1.3Accessibilité</A><BR>
+"borne*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.1.1Caractéristiques des .</A><BR>
+I: 2.1.4Mises à la terre [826-04]</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 4.1.4Protection contre les contacts .</A><BR>
+I: 4.6.2Sectionnement</A><BR>
+I: 4.8.2Protection contre l'incendie dans des emplacements à risques</A><BR>
+I: 5.2.3Courants admissibles</A><BR>
+I: 5.2.6Connexions électriques</A><BR>
+I: 5.3.7Dispositifs de sectionnement et </A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.4Mises à la terre et conducteurs </A><BR>
+I: 5.4Mises à la terre et conducteurs </A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+I: 5.5.1Groupes générateurs à basse tens</A><BR>
+I: 6.1.2Vérification par examen visuel</A><BR>
+II: 0Exemples et commentaires</A><BR>
+II: 3.2.4Division des installations</A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+II: 4.3.4Protection contre les courants </A><BR>
+II: 4.6Sectionnement et commande</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.3Appareillage</A><BR>
+II: 5.3.7Dispositifs de sectionnement et</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.4Mises à la terre et conducteurs .</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 6.1.3Essais</A><BR>
+II: 7.10Installations électriques dans .</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques </A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+"boucl*</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 4.3Protection contre les surintensité</A><BR>
+I: 4.3.3Protection contre les courants .</A><BR>
+II: 4.3.4Protection contre les courants </A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+II: 5.6.2Sources de courant</A><BR>
+II: 6Vérifications</A><BR>
+"boue*</A><BR>
+I: 2.2.3Installations situées dans les .</A><BR>
+"bouilloire*</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+"boulevard*</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+"bouteille*</A><BR>
+II: 7.10.4Protection pour assurer la .</A><BR>
+"bouton*</A><BR>
+I: 5.3.7Dispositifs de sectionnement et </A><BR>
+"branch*</A><BR>
+I: 4.7.2Mesures de protection contre .</A><BR>
+I: 5.1.1Généralités</A><BR>
+II: 4.6.5Commande fonctionnelle</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 7.10.4Protection pour assurer la .</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+"brasage*</A><BR>
+II: 5.4.2Liaisons à la terre</A><BR>
+"bref*</A><BR>
+I: 6.1.3Essais</A><BR>
+II: 4.7.3Mesures de protection contre </A><BR>
+"bre*, brièveté*</A><BR>
+I: 3.3Classification des influences .</A><BR>
+I: 3.6.2Classification</A><BR>
+I: 6.1.3Essais</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+"bri*</A><BR>
+I: 3.3Classification des influences .</A><BR>
+I: 3.3.3Utilisation</A><BR>
+"bronchoscopie*</A><BR>
+I: 2.2.3Installations situées dans les .</A><BR>
+"brouillard*</A><BR>
+I: 2.2.2Installations situées dans les </A><BR>
+"bruit*</A><BR>
+I: 5.4Mises à la terre et conducteurs </A><BR>
+I: 5.4.5Mise à la terre pour des .</A><BR>
+"brûl*</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.2Protection contre les effets .</A><BR>
+I: 4.2.1Généralités</A><BR>
+I: 4.2.3Protection contre les brûlures</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 4.8.2Protection contre l'incendie dans des emplacements à risques</A><BR>
+I: 7.5.4Protection pour assurer la sécurité</A><BR>
+"brut*</A><BR>
+II: 7.53Unités de chauffage intégrées </A><BR>
+"bureau*</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+"butyle*</A><BR>
+I: 4.3.4Protection contre les courants .</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+"cabine*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2.3Installations situées dans les .</A><BR>
+II: 2.2Définitions nationales</A><BR>
+II: 3Détermination des caractéristiques </A><BR>
+"câblage*</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+"câble*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.1.6Canalisations électriques .</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 4.1.4Protection contre les contacts .</A><BR>
+I: 4.4.2Protection contre la haute tension</A><BR>
+I: 4.8.2Protection contre l'incendie dans des emplacements à risques</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+I: 5.2.3Courants admissibles</A><BR>
+I: 5.2.6Connexions électriques</A><BR>
+I: 5.2.7Choix et mis en oeuvre pour .</A><BR>
+I: 5.2.8Voisinage avec d'autres .</A><BR>
+I: 5.2.8Voisinage avec d'autres .</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+I: 5.4.6Mise à la terre pour des .</A><BR>
+I: 7.8.2Définitions</A><BR>
+I: 7.21.4Protection pour assurer la sécurité</A><BR>
+I: 7.21.5Choix et mise en oeuvre des .</A><BR>
+I: 7.53.4Protection pour assurer la .</A><BR>
+I: 7.53.5Choix et mise en oeuvre des .</A><BR>
+II: 4.1.3Protection contre les contacts </A><BR>
+II: 4.3.4Protection contre les courants </A><BR>
+II: 5.2Canalisations</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 5.6.3Circuits</A><BR>
+II: 7.21.4Protection pour assurer la sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A><BR>
+"cache*</A><BR>
+II: 5.1.3Accessibilité</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+"cadenas*</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+"cadre*</A><BR>
+I: 2.1.2Tensions [826-02]</A><BR>
+I: 4.1.2Protection contre les contacts .</A><BR>
+II: 1.4Dérogations</A><BR>
+II: 4Protection pour assurer la sécurité</A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 4.8.2Protection contre l'incendie </A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité</A><BR>
+"cafés*</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+"cage*</A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+"cahier*</A><BR>
+II: 7.21Installations électriques dans .</A><BR>
+"caillebotis*</A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+"caisse*</A><BR>
+II: 1.3.2Autres prescriptions</A><BR>
+II: 3Détermination des caractéristiques</A><BR>
+"calcul*</A><BR>
+I: 4.3.4Protection contre les courants </A><BR>
+I: 5.2.3Courants admissibles</A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+II: 2.2Définitions nationales</A><BR>
+II: 4.3.4Protection contre les courants</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 6Vérifications</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+"calibrage*</A><BR>
+I: 4.3.1Généralités</A><BR>
+I: 4.3.2Nature des dispositifs de protection</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+"calorif*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.1.7Autres matériels [826-07]</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.2.2Protection contre l'incendie</A><BR>
+I: 4.2.4Protection contre les .</A><BR>
+I: 4.8.2Protection contre l'incendie</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+II: 2.2Définitions nationales</A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 5.1.2Conditions de service et .</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+"campement*</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+"camping*</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+"canal*</A><BR>
+I: 0Installations à basse tension .</A><BR>
+I: 2Définitions</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.1.6Canalisations électriques .</A><BR>
+I: 2.1.7Autres matériels [826-07]</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 3.3.4Construction des bâtiments</A><BR>
+I: 4.1.2Protection contre les contacts</A><BR>
+I: 4.1.3Protection contre les contacts </A><BR>
+I: 4.3.1Généralités</A><BR>
+I: 4.3.3Protection contre les courants</A><BR>
+I: 4.3.4Protection contre les courants</A><BR>
+I: 4.3.5Coordination entre la .</A><BR>
+I: 4.3.5Coordination entre la .</A><BR>
+I: 4.7.3Mesures de protection contre</A><BR>
+I: 4.8.2Protection contre l'incendie</A><BR>
+I: 5Choix et mise en oeuvre des .</A><BR>
+I: 5.1Règles communes</A><BR>
+I: 5.1.4Identification</A><BR>
+I: 5.2Canalisations</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+I: 5.2.3Courants admissibles</A><BR>
+I: 5.2.4Sections minimales des </A><BR>
+"conducteurs</A><BR>
+I: 5.2.5Chute de tension dans les .</A><BR>
+I: 5.2.6Connexions électriques</A><BR>
+I: 5.2.7Choix et mis en oeuvre pour .</A><BR>
+I: 5.2.8Voisinage avec d'autres .</A><BR>
+I: 5.2.9Choix et mise en oeuvre en .</A><BR>
+I: 5.3.2Dispositifs de protection .</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+I: 5.4.4Mise à la terre pour des .</A><BR>
+I: 5.5.1Groupes générateurs à basse tension</A><BR>
+I: 5.6.3Circuits</A><BR>
+I: 7.2Piscines</A><BR>
+I: 7.2.5Choix et mise en oeuvre des .</A><BR>
+I: 7.3Locaux contenant des radiateurs</A><BR>
+I: 7.3.5Choix et mise en oeuvre des .</A><BR>
+I: 7.8Installations électriques des .</A><BR>
+I: 7.8Installations électriques des .</A><BR>
+I: 7.10Installations électriques dans </A><BR>
+I: 7.10.4Protection pour assurer la .</A><BR>
+I: 7.10.5Choix et mise en oeuvre des </A><BR>
+I: 7.21Installations électriques dans .</A><BR>
+I: 7.21.5Choix et mise en oeuvre des .</A><BR>
+I: 7.53Unités de chauffage intégrées </A><BR>
+I: 7.53.5Choix et mise en oeuvre des </A><BR>
+II: 0Exemples et commentaires</A><BR>
+II: 3.2.4Division des installations</A><BR>
+II: 4.1.3Protection contre les contacts</A><BR>
+II: 4.3Protection contre les surintensités</A><BR>
+II: 4.3.3Protection contre les courants</A><BR>
+II: 4.3.4Protection contre les courants</A><BR>
+II: 4.7Application des mesures de .</A><BR>
+II: 4.7.3Mesures de protection contre</A><BR>
+II: 4.8Choix des mesures de protection</A><BR>
+II: 5.1.3Accessibilité</A><BR>
+II: 5.1.4Identification</A><BR>
+II: 5.2Canalisations</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.3Appareillage</A><BR>
+II: 5.3.7Dispositifs de sectionnement et</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques</A><BR>
+"canaux*</A><BR>
+I: 4.8.2Protection contre l'incendie</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+"caniveau*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.1.6Canalisations électriques .</A><BR>
+II: 5.6.3Circuits</A><BR>
+"cantona*</A><BR>
+I: 3.3Classification des influences .</A><BR>
+I: 4.2.4Protection contre les .</A><BR>
+I: 7.21.3Détermination des .</A><BR>
+II: 1.3.2Autres prescriptions</A><BR>
+II: 2.2Définitions nationales</A><BR>
+II: 3.6Services de sécurité</A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 4.8.2Protection contre l'incendie </A><BR>
+II: 5.6Alimentations pour services de </A><BR>
+II: 5.6.2Sources de courant</A><BR>
+II: 5.6.3Circuits</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité </A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité </A><BR>
+III: Notes</A><BR>
+"caoutchouc*</A><BR>
+I: 4.3.4Protection contre les courants</A><BR>
+II: 5.2Canalisations</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 6.1.3Essais</A><BR>
+"capable*</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.1.2Protection contre les contacts</A><BR>
+I: 4.1.3Protection contre les contacts</A><BR>
+I: 4.3.3Protection contre les courants</A><BR>
+I: 5.1.2Conditions de service et .</A><BR>
+I: 5.3.7Dispositifs de sectionnement et</A><BR>
+I: 6.1.3Essais</A><BR>
+II: 3.6Services de sécurité</A><BR>
+II: 4.3Protection contre les surintensit</A><BR>
+II: 4.3.4Protection contre les courants</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité </A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A><BR>
+"capacit*</A><BR>
+I: 2.1.3Chocs électriques [826-03]</A><BR>
+I: 3.2.3Alimentations</A><BR>
+I: 7.53.4Protection pour assurer la .</A><BR>
+II: 3.6Services de sécurité</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 5.6.2Sources de courant</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les .</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Emoluments, recours</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Emoluments, recours</A><BR>
+Ordon. Inst. él.à courant fort ch. 6: Dispositions finales</A><BR>
+"capsule*</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions </A><BR>
+générales</A><BR>
+"capte*</A><BR>
+II: 4.1.3Protection contre les contacts</A><BR>
+II: 4.7.3Mesures de protection contre </A><BR>
+II: 4.8.2Protection contre l'incendie</A><BR>
+"caract*</A><BR>
+I: 0Installations à basse tension .</A><BR>
+I: 2Définitions</A><BR>
+I: 2.1.1Caractéristiques des .</A><BR>
+I: 2.1.3Chocs électriques [826-03]</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 3Détermination des caractéristiques</A><BR>
+I: 3.1Généralités</A><BR>
+I: 3.2But, alimentation et structure</A><BR>
+I: 3.2.2Types de systèmes de distribution</A><BR>
+I: 3.2.3Alimentations</A><BR>
+I: 3.2.4Division des installations</A><BR>
+I: 3.3Classification des influences .</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+I: 3.3.4Construction des bâtiments</A><BR>
+I: 3.4Compatibilité</A><BR>
+I: 3.5Maintenabilité</A><BR>
+I: 3.6Services de sécurité</A><BR>
+I: 3.6.2Classification</A><BR>
+I: 4.1.3Protection contre les contacts</A><BR>
+I: 4.3Protection contre les surintensités</A><BR>
+I: 4.3.2Nature des dispositifs de protection</A><BR>
+I: 4.3.3Protection contre les courants</A><BR>
+I: 4.3.4Protection contre les courants</A><BR>
+I: 4.3.5Coordination entre la .</A><BR>
+I: 4.3.6Limitation des surintensités</A><BR>
+I: 4.5.1Exigences générales</A><BR>
+I: 4.7.3Mesures de protection contre </A><BR>
+I: 4.8.2Protection contre l'incendie </A><BR>
+I: 5.1.2Conditions de service et .</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+I: 5.2.3Courants admissibles</A><BR>
+I: 5.2.7Choix et mis en oeuvre pour .</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+I: 5.5.1Groupes générateurs à basse tension</A><BR>
+I: 7.2Piscines</A><BR>
+I: 7.2.3Détermination des .</A><BR>
+I: 7.8Installations électriques des .</A><BR>
+I: 7.8.3Détermination des .</A><BR>
+I: 7.10Installations électriques dans</A><BR>
+I: 7.10.3Détermination des .</A><BR>
+I: 7.10.3Détermination des .</A><BR>
+I: 7.21.3Détermination des .</A><BR>
+I: 7.21.5Choix et mise en oeuvre des </A><BR>
+II: 2Définitions</A><BR>
+II: 3Détermination des caractéristiques</A><BR>
+II: 3.2.4Division des installations</A><BR>
+II: 3.3Classification des influences</A><BR>
+II: 3.3.2Conditions d'environnement</A><BR>
+II: 3.6Services de sécurité</A><BR>
+II: 4.3Protection contre les surintensités</A><BR>
+II: 4.3.3Protection contre les courants</A><BR>
+II: 4.3.4Protection contre les courants</A><BR>
+II: 4.7Application des mesures de .</A><BR>
+II: 4.7.3Mesures de protection contre</A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 7Règles pour les installations et</A><BR>
+II: 7.10.3Détermination des .</A><BR>
+II: 7.21.3Détermination des .</A><BR>
+"caravane*</A><BR>
+I: 0Installations à basse tension</A><BR>
+I: 7Règles pour les installations et</A><BR>
+I: 7.8Installations électriques des</A><BR>
+I: 7.8.1Domaine d'application, but</A><BR>
+I: 7.8.2Définitions</A><BR>
+I: 7.8.3Détermination des ...</A><BR>
+I: 7.8.4Protection pour assurer la sécur</A><BR>
+"carbura*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2.2Installations situées dans les</A><BR>
+I: 7.21.1Domaine d'application, but</A><BR>
+I: 7.21.3Détermination des ...</A><BR>
+II: 1.3.2Autres prescriptions</A><BR>
+II: 4.1.3Protection contre les contacts</A><BR>
+II: 7.21Installations électriques dans</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+"cardiaque*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2.3Installations situées dans les</A><BR>
+"carénage*</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+"carré*</A><BR>
+I: 5.1.1Généralités</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 6Vérifications</A><BR>
+II: 6.1.3Essais</A><BR>
+"carrossable*</A><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A><BR>
+"carrousels*</A><BR>
+I: 2.2Définitions nationales</A><BR>
+"carter*</A><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A><BR>
+"cartouche*</A><BR>
+I: 4.3.1Généralités</A><BR>
+"cascade*</A><BR>
+II: 0Exemples et commentaires</A><BR>
+"case*</A><BR>
+III: Notes</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+"caserne*</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+"catégorie*</A><BR>
+I: 2.2.3Installations situées dans les</A><BR>
+I: 3.3Classification des influences ...</A><BR>
+I: 5.2.1Généralités et types de ...</A><BR>
+I: 7.10.1Domaine d'application, but</A><BR>
+I: 7.10.3Détermination des ...</A><BR>
+I: 7.10.4Protection pour assurer la ...</A><BR>
+I: 7.10.5Choix et mise en oeuvre des </A><BR>
+I: 7.21.5Choix et mise en oeuvre des </A><BR>
+II: 4.7Application des mesures de ...</A><BR>
+II: 7.10Installations électriques dans </A><BR>
+II: 7.10.3Détermination des ...</A><BR>
+II: 7.10.4Protection pour assurer la </A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques ..</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques ..</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: .</A><BR>
+"cathétérisme*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2.3Installations situées dans les</A><BR>
+"cathodique*</A><BR>
+I: 4.1.3Protection contre les contacts</A><BR>
+II: 4.1.3Protection contre les contacts</A><BR>
+"cause*</A><BR>
+I: 4.1.3Protection contre les contacts</A><BR>
+I: 4.2.2Protection contre l'incendie</A><BR>
+I: 4.4.1Principe</A><BR>
+I: 4.5.1Exigences générales</A><BR>
+I: 5.1.2Conditions de service et ...</A><BR>
+I: 5.1.4Identification</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes..</A><BR>
+I: 5.2.7Choix et mis en oeuvre pour ...</A><BR>
+II: 4.2Protection contre les effets ...</A><BR>
+II: 4.7Application des mesures de ...</A><BR>
+II: 5Choix et mise en oeuvre des ...</A><BR>
+II: 5.2.2Choix et mise en oeuvre en</A><BR>
+II: 7.10Installations électriques dans</A><BR>
+II: 7.10Installations électriques dans</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les ...</A><BR>
+"caution*</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour ...</A><BR>
+"caverne*</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+"cavité*</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+"cb1*</A><BR>
+I: 3.3.4Construction des bâtiments</A><BR>
+"cei*</A><BR>
+I: 0Installations à basse tension ...</A><BR>
+I: 2Définitions</A><BR>
+I: 2.1.7Autres matériels [826-07]</A><BR>
+I: 2.2.2Installations situées dans les</A><BR>
+I: 3Détermination des caractéristiques</A><BR>
+I: 3.1Généralités</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+I: 4Protection pour assurer la sécurité</A><BR>
+I: 4.1.3Protection contre les contacts</A><BR>
+I: 4.1.4Protection contre les contacts</A><BR>
+I: 4.3.2Nature des dispositifs de ...</A><BR>
+I: 4.3.5Coordination entre la ...</A><BR>
+I: 4.5.1Exigences générales</A><BR>
+I: 4.5.1Exigences générales</A><BR>
+I: 5Choix et mise en oeuvre des ...</A><BR>
+I: 5.1.4Identification</A><BR>
+I: 5.2.1Généralités et types de ...</A><BR>
+I: 5.2.3Courants admissibles</A><BR>
+I: 5.2.7Choix et mis en oeuvre pour ...</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+I: 6Vérifications</A><BR>
+I: 7Règles pour les installations et</A><BR>
+I: 7.8.5Choix et mise en oeuvre des ...</A><BR>
+II: 5.2Canalisations</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.4Mises à la terre et conducteurs</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 5.6.3Circuits</A><BR>
+"ceinturer*</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+"cellule*</A><BR>
+I: 5.5.1Groupes générateurs à basse tens</A><BR>
+II: 4.8Choix des mesures de protection .</A><BR>
+"cem*</A><BR>
+II: 4.1.3Protection contre les contacts</A><BR>
+"cenelec*</A><BR>
+I: 0Installations à basse tension ...</A><BR>
+I: 1Domaine d'application, but, principe</A><BR>
+I: 1.4Dérogations</A><BR>
+I: 2Définitions</A><BR>
+I: 3Détermination des caractéristiques .</A><BR>
+I: 3.3.3Utilisation</A><BR>
+I: 4Protection pour assurer la sécurité</A><BR>
+I: 4.2.3Protection contre les brûlures</A><BR>
+I: 5Choix et mise en oeuvre des ...</A><BR>
+I: 6Vérifications</A><BR>
+I: 6.1.3Essais</A><BR>
+I: 7Règles pour les installations et</A><BR>
+II: 5.2Canalisations</A><BR>
+II: 5.2Canalisations</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour ...</A><BR>
+"central*</A><BR>
+I: 4.1.3Protection contre les contacts  indirects</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+II: 1.3.2Autres prescriptions</A><BR>
+II: 3Détermination des caractéristiques </A><BR>
+II: 4.7Application des mesures de ...</A><BR>
+II: 5.2.6Connexions électriques</A><BR>
+II: 5.6Alimentations pour services de </A><BR>
+II: 7.10.3Détermination des ...</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A><BR>
+III: Notes</A><BR>
+III: Documents du Département DETEC</A><BR>
+"centre*</A><BR>
+I: 2.2Définitions nationales</A><BR>
+II: 3Détermination des caractéristiques</A><BR>
+III: Notes</A><BR>
+"cérébrale*</A><BR>
+I: 2.2.3Installations situées dans les</A><BR>
+"certifi*</A><BR>
+II: 5Choix et mise en oeuvre des ...</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques </A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour ...</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Emoluments, recours</A><BR>
+Ordon. Inst. él.à courant fort ch. 6: Dispositions finales</A><BR>
+"cff*</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+"chaîne*</A><BR>
+II: 4.7Application des mesures de ...</A><BR>
+"chaleur*</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.2.1Généralités</A><BR>
+I: 4.2.2Protection contre l'incendie</A><BR>
+I: 4.3.4Protection contre les courants</A><BR>
+I: 4.8.2Protection contre l'incendie</A><BR>
+I: 5.2Canalisations</A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes..</A><BR>
+I: 5.2.8Voisinage avec d'autres ...</A><BR>
+I: 7.3.5Choix et mise en oeuvre des ...</A><BR>
+I: 7.53.5Choix et mise en oeuvre des</A><BR>
+II: 4.2Protection contre les effets ...</A><BR>
+II: 5Choix et mise en oeuvre des ...</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 7.53Unités de chauffage intégrées</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité</A><BR>
+"chambranle*</A><BR>
+I: 2.1.6Canalisations électriques ...</A><BR>
+"chambre*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2.3Installations situées dans les</A><BR>
+II: 3.2.4Division des installations</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+"champ*</A><BR>
+I: 3.3.2Conditions d'environnement</A><BR>
+I: 4.7.2Mesures de protection contre ..</A><BR>
+II: 4.7Application des mesures de ...</A><BR>
+II: 7.10.4Protection pour assurer la </A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+"chang*</A><BR>
+I: 4.7.3Mesures de protection contre ..</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+II: 1.6.5Protection contre les dangers</A><BR>
+II: 4.7.3Mesures de protection contre</A><BR>
+II: 5Choix et mise en oeuvre des ...</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+"chantier*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.7.2Mesures de protection contre </A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+II: 1.6.5Protection contre les dangers </A><BR>
+II: 4.7Application des mesures de ...</A><BR>
+II: 5Choix et mise en oeuvre des ...</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les ...</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+"chape*</A><BR>
+II: 7.53Unités de chauffage intégrées </A><BR>
+"charge*</A><BR>
+I: 5.1.1Généralités</A><BR>
+I: 5.2Canalisations</A><BR>
+I: 5.2.3Courants admissibles</A><BR>
+I: 5.2.4Sections minimales des conducteu</A><BR>
+I: 5.2.7Choix et mis en oeuvre pour ...</A><BR>
+I: 5.3.7Dispositifs de sectionnement et</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.5.1Groupes générateurs à basse tens</A><BR>
+I: 7.21.5Choix et mise en oeuvre des ...</A><BR>
+II: 0Exemples et commentaires</A><BR>
+II: 2.2Définitions nationales</A><BR>
+II: 3.6Services de sécurité</A><BR>
+II: 4.2Protection contre les effets ...</A><BR>
+II: 4.2Protection contre les effets ...</A><BR>
+II: 4.3.3Protection contre les courants </A><BR>
+II: 4.6.4Coupure d'urgence</A><BR>
+II: 5Choix et mise en oeuvre des ...</A><BR>
+II: 5.2.2Choix et mise en oeuvre en fonction des influences externes..</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.3.7Dispositifs de sectionnement et</A><BR>
+II: 5.6Alimentations pour services de </A><BR>
+II: 6.1.3Essais</A><BR>
+II: 7.21Installations électriques dans .</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .</A><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Travaux sur les ...</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Autorisations pour ...</A><BR>
+Ordon. Inst. él.à courant fort ch. 4: </A><BR>
+"chariot*</A><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A><BR>
+"charnière*</A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+"charpente*</A><BR>
+I: 5.4.7Conducteurs d'équipotentialité</A><BR>
+II: 4.8.2Protection contre l'incendie dans des emplacements à risques</A><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A><BR>
+"chassi*</A><BR>
+I: 4.2.4Protection contre les ...</A><BR>
+I: 7.8.2Définitions</A><BR>
+II: 4.8Choix des mesures de protection</A><BR>
+Ordon. Inst. él.à courant fort ch. 4:</A><BR>
+"chaud*</A><BR>
+I: 2.2.3Installations situées dans les</A><BR>
+I: 3.3.3Utilisation</A><BR>
+I: 4.2.1Généralités</A><BR>
+I: 4.2.4Protection contre les ...</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 4.6.5Commande fonctionnelle</A><BR>
+I: 4.8.2Protection contre l'incendie </A><BR>
+I: 5.2.2Choix et mise en oeuvre en fonction des influences externes..</A><BR>
+I: 7.3.1Domaine d'application, but, ...</A><BR>
+I: 7.3.2Définitions</A><BR>
+II: 4.2.4Protection contre les ...</A><BR>
+II: 4.8.2Protection contre l'incendie</A><BR>
+"chaudière*</A><BR>
+I: 3.3.3Utilisation</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+"chauffa*</A><BR>
+I: 0Installations à basse tension ...</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.1.3Protection contre les contacts</A><BR>
+I: 4.2.1Généralités</A><BR>
+I: 4.2.4Protection contre les ...</A><BR>
+I: 4.6Sectionnement et commande</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 4.8.2Protection contre l'incendie ..</A><BR>
+I: 5.2.6Connexions électriques</A><BR>
+I: 5.4.2Liaisons à la terre</A><BR>
+I: 7Règles pour les installations et ..</A><BR>
+I: 7.2.5Choix et mise en oeuvre des ...</A><BR>
+I: 7.2.5Choix et mise en oeuvre des ...</A><BR>
+I: 7.5.4Protection pour assurer la sécur</A><BR>
+I: 7.21.4Protection pour assurer la ...</A><BR>
+I: 7.53Unités de chauffage intégrées .</A><BR>
+I: 7.53.1Domaine d'application, but</A><BR>
+I: 7.53.4Protection pour assurer la ...</A><BR>
+I: 7.53.5Choix et mise en oeuvre des </A><BR>
+II: 1.6.5Protection contre les dangers</A><BR>
+II: 4.1.3Protection contre les contacts</A><BR>
+II: 4.2Protection contre les effets ...</A><BR>
+II: 4.2.4Protection contre les ...</A><BR>
+II: 4.8.2Protection contre l'incendie dans des emplacements à risques</A><BR>
+II: 5Choix et mise en oeuvre des ...</A><BR>
+II: 7.21.4Protection pour assurer la ...</A><BR>
+II: 7.21Choix et mise en oeuvre des matériels électriques ..</A><BR>
+II: 7.53Unités de chauffage intégrées</A><BR>
+"chauffe*</A><BR>
+I: 4.2.2Protection contre l'incendie</A><BR>
+I: 4.2.4Protection contre les ...</A><BR>
+I: 7.3.2Définitions</A><BR>
+II: 0Exemples et commentaires</A><BR>
+II: 3.2.4Division des installations</A><BR>
+II: 4.2Protection contre les effets ...</A><BR>
+II: 4.2.4Protection contre les ...</A><BR>
+II: 4.7.3Mesures de protection contre ..</A><BR>
+II: 5Choix et mise en oeuvre des ...</A><BR>
+"chef*</A><BR>
+Ordon. Inst. él.à courant fort ch. 3: Exécution des travaux</A><BR>
+"chemin*</A><BR>
+I: 2.1Définitions harmonisées</A><BR>
+I: 2.1.6Canalisations électriques ...</A><BR>
+I: 3.3.4Construction des bâtiments</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 4.8.2Protection contre l'incendie </A><BR>
+I: 5.2.1Généralités et types de ...</A><BR>
+II: 3Détermination des caractéristiques</A><BR>
+II: 3.6Services de sécurité</A><BR>
+II: 4.1.3Protection contre les contacts</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.6Alimentations pour services de </A><BR>
+II: 7.21Installations électriques dans </A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions gén</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions gén</A><BR>
+Ordon. Inst. él.à courant fort ch. 7: Dispositions finales</A><BR>
+III: Notes</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+Ordon. Inst. él.à courant fort ch. 6: Dispositions finales</A><BR>
+III: Ordonnance sur les installations</A><BR>
+"chéneaux*</A><BR>
+II: 4.1.3Protection contre les contacts</A><BR>
+"cherche*</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité</A><BR>
+Ordon. Inst. él.à courant fort ch. 3..</A><BR>
+Ordon. Inst. él.à courant fort ch. 1: Dispositions générales</A><BR>
+"chevauchement*</A><BR>
+I: 5.5.1Groupes générateurs à basse tens</A><BR>
+"cheveux*</A><BR>
+II: 4.2Protection contre les effets ...</A><BR>
+"chiffre*</A><BR>
+I: 3.3Classification des influences ...</A><BR>
+I: 5.1.4Identification</A><BR>
+I: 5.2.1Généralités et types de ...</A><BR>
+I: 7Règles pour les installations et </A><BR>
+II: 5Choix et mise en oeuvre des ...</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions géné</A><BR>
+III: Ordonnance sur les installations ..géné</A><BR>
+Ordon. Inst. él.à courant fort ch. 5: Emoluments, recours</A><BR>
+"chimique*</A><BR>
+I: 4.1.2Protection contre les contacts </A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+I: 7.21.1Domaine d'application, but</A><BR>
+II: 5.4.2Liaisons à la terre</A><BR>
+II: 5.4.3Conducteur de protection</A><BR>
+II: 7.21Installations électriques dans</A><BR>
+II: 7.21.4Protection pour assurer la </A><BR>
+"chirurgicale*</A><BR>
+I: 2.2.3Installations situées dans les</A><BR>
+I: 7.10.3Détermination des ...</A><BR>
+
+"dispositifs</A><BR>
+I: 1.6.5Protection contre les dangers   </A><BR>
+I: 2.1.4Mises à la terre [826-04]</A><BR>
+I: 2.1.5Circuits électriques [826-05]</A><BR>
+I: 2.1.7Autres matériels [826-07]</A><BR>
+I: 2.2Définitions nationales</A><BR>
+I: 4.1Protection contre les tensions de   </A><BR>
+I: 4.1.2Protection contre les contacts .  </A><BR>
+I: 4.1.3Protection contre les contacts .  </A><BR>
+I: 4.1.4Protection contre les contacts .  </A><BR>
+I: 4.2.4Protection contre les .</A><BR>
+I: 4.3Protection contre les surintensité  </A><BR>
+I: 4.3.2Nature des dispositifs de protection</A><BR>
+I: 4.3.3Protection contre les courants .  </A><BR>
+I: 4.3.4Protection contre les courants .  </A><BR>
+I: 4.3.5Coordination entre la .</A><BR>
+I: 4.4.1Principe</A><BR>
+I: 4.4.3Protection contre les .</A><BR>
+I: 4.5.1Exigences générales</A><BR>
+I: 4.6.1Généralités</A><BR>
+I: 4.6.3Coupure pour entretien</A><BR>
+I: 4.6.4Coupure d'urgence</A><BR>
+I: 4.6.5Commande fonctionnelle</A><BR>
+I: 4.7Application des mesures de .</A><BR>
+I: 4.7.1Généralités</A><BR>
+I: 4.7.2Mesures de protection contre .  </A><BR>
+I: 4.7.3Mesures de protection contre .  </A><BR>
+I: 4.8.2Protection contre l'incendie .  </A><BR>
+I: 5Choix et mise en oeuvre des .</A><BR>
+I: 5.1Règles communes</A><BR>
+I: 5.1.1Généralités</A><BR>
+I: 5.1.2Conditions de service et .</A><BR>
+I: 5.1.4Identification</A><BR>
+I: 5.2.1Généralités et types de .</A><BR>
+I: 5.3Appareillage</A><BR>
+I: 5.3.2Dispositifs de protection .</A><BR>
+I: 5.3.3Dispositifs de protection .</A><BR>
+I: 5.3.4Dispositifs de protection .</A><BR>
+I: 5.3.5Dispositifs de protection .</A><BR>
+I: 5.3.6Coordination entre les .</A><BR>
+I: 5.3.7Dispositifs de sectionnement et   </A><BR>
+I: 5.3.9Ensembles d'appareillage</A><BR>
+I: 5.4Mises à la terre et conducteurs   </A><BR>
+I: 5.4.3Conducteurs de protection</A><BR>
+I: 5.4.4Mise à la terre pour des .</A><BR>
+I: 5.5.1Groupes générateurs à basse </A><BR>
+tension </A><BR>
+I: 5.6.3Circuits</A><BR>
+I: 6.1.2Vérification par examen visuel</A><BR>
+I: 6.1.3Essais</A><BR>
+I: 7.3.5Choix et mise en oeuvre des .</A><BR>
+I: 7.5.4Protection pour assurer la sécurité </A><BR>
+I: 7.5.5Choix et mise en oeuvre des matériels électriques</A><BR>
+I: 7.6.4Protection pour assurer la sécurité </A><BR>
+I: 7.8.4Protection pour assurer la sécurité </A><BR>
+I: 7.10.4Protection pour assurer la .</A><BR>
+I: 7.10.5Choix et mise en oeuvre des .  </A><BR>
+I: 7.21.4Protection pour assurer la sécurité</A><BR>
+II: 1.6.5Protection contre les dangers .  </A><BR>
+II: 3Détermination des caractéristiques   </A><BR>
+II: 4Protection pour assurer la sécurité  </A><BR>
+II: 4.2Protection contre les effets .</A><BR>
+II: 4.2.4Protection contre les surchauffements</A><BR>
+II: 4.3Protection contre les surintensit  </A><BR>
+II: 4.3.3Protection contre les courants   </A><BR>
+II: 4.3.4Protection contre les courants   </A><BR>
+II: 4.6.3Coupure pour entretien</A><BR>
+II: 4.6.5Commande fonctionnelle</A><BR>
+II: 4.7Application des mesures de .</A><BR></A><BR>
+II: 4.7.3Mesures de protection contre   </A><BR></A><BR>
+II: 4.8Choix des mesures de protection .  </A><BR></A><BR>
+II: 5Choix et mise en oeuvre des .</A><BR>
+II: 5.2.3Courants admissibles</A><BR>
+II: 5.3Appareillage</A><BR>
+II: 5.3.7Dispositifs de sectionnement et  </A><BR>
+II: 5.3.9Ensembles d'appareillage</A><BR>
+II: 5.6Alimentations pour services de   </A><BR>
+II: 7.10Installations électriques dans .  </A><BR>
+II: 7.10.4Protection pour assurer la .  </A><BR>
+II: 7.21.4Protection pour assurer la .  </A><BR>
+Ordon. Inst. él.à courant fort ch. premier: Dispositions gé</A><BR>
+Ordon. Inst. él.à courant fort ch. 2: Principes de sécurité .  </A><BR>
+Ordon. Inst. él.à courant fort ch. 3</A><BR>
+
+

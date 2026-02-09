@@ -1,0 +1,61 @@
+<html>
+
+<head>
+<title>Vive le déminage (JavaApplet)</title>
+<script language="JavaScript">
+function netsc() {
+    var nav = navigator.appName.charAt(0);
+	 if (nav=="N")  {
+		alert("cette page n'est pas utilisable avec Netscape");
+		window.open ("../../index.htm","_top","scrollbars=yes, status=no,location=no,toolbar=no,directories=no, width=100%, height=100%");
+		}
+	}
+
+</script>
+</head>
+
+<body onLoad="netsc()">
+
+<h1>vive le démineur</h1>
+
+<hr>
+
+<p>Mode d'emploi : cliquez sur une case et elle affichera le nombre de bombes contigües<br>
+Si vous voulez marquer l'emplacement: pressez sur la souris n'importe où et glissez-la
+jusqu'à la case à marquer et relachez le bouton de la souris à cette endroit. La même
+opération pour supprimer la marque.<br>
+<i>Après avoir lu ce texte , actionnez les barres de défilement pour avoir toute la
+surface de jeux sur la fenêtre(elle est toujours adaptée)<br>
+Pour modifier le nombre de case : modifiez la taille de la fenêtre et </i><strong>réactualisez</strong><i>
+l'affichage.</i> <strong><script language="JavaScript">
+		   var larg=11;
+    var haut=6;
+    var ligne = 4;
+    var col=4;
+    var appl1="<APPLET CODE='demi8.class' WIDTH='";
+   larg  = window.document.body.clientWidth;
+    haut = window.document.body.clientHeight;
+   col= Math.floor ((larg-20)/15);
+   ligne= Math.floor ((haut-80)/25);
+    document.write("<P>Il y a "+col*ligne+" cases");
+   document.write(appl1+(larg-20)+"' HEIGHT='"+(haut-20)+"'><br>");
+   document.write("<param name='para1' value='"+col+"'><br>");
+     document.write("<param name='para2' value='"+ligne+"'><br></applet>");
+	</script>(F5)</strong></p>
+
+<hr>
+
+<p>pour voir: </p>
+<div align="center"><center>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+  <tr>
+    <td width="25%"><a href="../Javads.htm"><img src="../../Divers/Fond/titre.gif" alt="titre.gif (1044 octets)" WIDTH="40" HEIGHT="40"></a></td>
+    <td width="25%">le code <a href="demi8.java">Java Applet</a></td>
+    <td width="25%">d'<a href="../../Divers/Questions/jeux.htm" target="_top">autres jeux</a></td>
+    <td width="25%"><a href="../../index.htm" target="_top"><img src="../../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" align="right" WIDTH="40" HEIGHT="40"></a></td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

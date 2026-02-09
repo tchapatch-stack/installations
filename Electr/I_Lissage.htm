@@ -1,0 +1,406 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur le triphasé</title>
+<meta NAME="description" CONTENT=" tout savoir sur le triphasé   ">
+<meta NAME="Keywords" CONTENT="MAGNETISME, triphasé, étoile, triangle, puissance, energie,
+ champ tournant">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="DS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20160105">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+</head>
+
+<body><table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+	</div>
+    <div align="center">
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><big>L<a name="lissageC">e lissage par condensateur</a></big></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <div align="center"><center><table cellSpacing="1" width="100%" border="0">
+<tbody>
+              <tr>
+                <td width="290"><img height="276" alt="Lissage avec 1 condensateur.gif" src="Lissage1C.gif" width="290"></td>
+                <td><p align="left">Le lissage par<a href="I_Condo.htm" target="_parent"> condensateur</a>
+                consiste à placer un condensateur (eh oui) en parallèle sur la charge. Le lissage sera
+                d'autant plus important que la capacité du condensateur sera grande. Toutefois le taux
+                d'ondulation est directement en relation avec la valeur ohmique de la charge. Plus
+                celle-ci sera élevée, plus petites seront les ondulations et inversement. </p>
+                <p align="left">&nbsp;</p>
+                <p align="left">La courbe de décharge est correspond à la courbe de décharge d'un
+                condensateur, avec comme constante de temps&nbsp; <strong><font color="#FF0000"><em>R * C</em></font></strong>
+                et donc une décharge complète en <strong><font color="#FF0000">5 * <em>R * C</em>.</font></strong></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p align="left">&nbsp;</p>
+            <p align="left">Dans les résolutions suivantes, j'ai toujours admis que la fréquence
+            et/ou les résistances fils+alimentation permettaient au condensateur de se charger avec
+            une courbe qui suit la tension d'alimentation (sinon la valeur maximum ne peut pas être
+            atteinte).</p>
+            <p align="left">
+           </p>
+            <p align="left"><BR><i> modifier les 4 paramètres ci-dessous...</i></p>
+            <p align="left"><br>
+		    	Capacité du condensateur = <input type="text" value="20" id="C1" size ="5" onChange="condo()"> mF ;   Résistance de la charge = <input type="text" value="300" id="R1" size ="5" onChange="condo()"> ohms</P><P>
+
+	<canvas id ="canvliss" width ="860" height ="600" onclick="voirsouris2(event)">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<P><script>
+
+
+var canvliss = document.getElementById('canvliss');
+var contextliss = canvliss.getContext('2d');
+
+
+var Ox = 10;
+var Oy = 300;
+var Ual = 3;
+var Uali; // valeur instantanée de la tension d'alimentation
+var Uci;
+var Udi;
+var fre=50;
+var ech = Ual/100;
+var t=0;
+var i;
+var sourisX; var sourisY;
+var R=300;
+var C=0.02;
+var Tau = R*C; // en ms
+
+
+function condo() {
+C=0.001*document.getElementById('C1').value;
+R=document.getElementById('R1').value;
+Tau = Math.round (1000000*R*C)/1000000;
+traceLiss();
+}
+function voirsouris2(event) {
+	var XYrect = canvliss.getBoundingClientRect(); //**
+	sourisX = Math.round(event.clientX- XYrect.left);
+	sourisY = Math.round(event.clientY - XYrect.top);
+	if (sourisX > 180 && sourisX < 199 && sourisY < 11 )
+	{Ual = Ual * 2;}
+	if (sourisX > 200 && sourisX < 210 && sourisY < 11 )
+	{Ual = Ual / 2;}
+	if (sourisX > 430 && sourisX < 449 && sourisY < 11 )
+	{fre = fre * 1.1;}
+	if (sourisX > 450 && sourisX < 460 && sourisY < 11 )
+	{fre = fre / 1.1;}
+	traceLiss();	
+}
+
+function traceLiss(){
+ech = Ual/100;
+contextliss.clearRect(0, 0, canvliss.width, canvliss.height);
+
+tracecredre1();
+//choix de la source
+contextliss.beginPath(); 
+contextliss.fillStyle  = "rgba(0,0,0,1)";
+contextliss.font = "12pt Times, Arial";
+contextliss.textAlign = "right";
+contextliss.fillText("tension source :  +   -",210 , 10); //signal =2
+contextliss.fillText("fréquence source :  +   -" ,460 , 10); // signal =1
+contextliss.stroke()
+
+t=0;
+Uci=0;
+Uali=0;
+Uci=0;
+Udi=0;
+contextliss.beginPath(); // signal source
+contextliss.fillStyle  = "rgba(0,0,250,1)";
+contextliss.font = "12pt Times, Arial";
+contextliss.textAlign = "left";
+contextliss.fillText("Û",Ox+10 , Oy-110);
+contextliss.fillText("alimentation = "+ Ual+"[V]",Ox+20 , Oy-108);
+contextliss.stroke()
+
+contextliss.beginPath();  // axe 1
+contextliss.lineWidth  = 1;
+contextliss.strokeStyle   = "rgba(0,0,0,1)"
+contextliss.moveTo( Ox, Oy-90);
+contextliss.lineTo( Ox, Oy+80) ;
+Fx=Ox; Fy=Oy-90; flechev();
+contextliss.moveTo( Ox, Oy);
+contextliss.lineTo( Ox+500, Oy) ;
+Fx=Ox+500; Fy=Oy;
+flecheh();
+contextliss.stroke();
+
+
+contextliss.beginPath(); // affiche axes
+contextliss.fillStyle  = "rgba(0,0,00,1)";
+contextliss.textAlign = "left";	
+contextliss.fillText("t = 45 [ms]",450, Oy+20);
+contextliss.fillText("u",1, Oy-100);
+contextliss.fillText("fréquence = "+ Math.round(fre)+ "[Hz]",Ox+10, Oy+220);
+contextliss.stroke();
+
+var charge =1;
+var td=0;
+for (i=0; i<fre*0.09*Math.PI; i+=0.0006*fre) {
+	contextliss.beginPath();   //  ******  sinusiode
+	contextliss.lineWidth  = 2;
+	contextliss.strokeStyle   = "rgba(0,0,250,1)"
+	contextliss.moveTo( Ox+t, Oy  - Uali/ech);
+	t +=1; // 472 points pour 45 ms
+	Uali = Ual*Math.sin(i);
+	contextliss.lineTo( Ox +t, Oy  - Uali/ech) ;
+	contextliss.stroke();
+	
+	
+	contextliss.beginPath();   //   ************ Uc = Ur
+	contextliss.strokeStyle   = "rgba(150,150,250,1)";
+	contextliss.moveTo( Ox +t-1, Oy  - Uci/ech) ;
+	
+	if (Uali < 0.7 && i < Math.PI/2) {// 1ère alternance
+		Uci=0 ;
+		
+	} else {
+		if (Uali-Uci > 0.7 	) {  // charge && charge >0	
+			Uci=(Uali-0.7);
+			
+		}
+		else{            // fin de charge
+		Uci= Uci*Math.pow(2.718, -(45)/(472*Tau));
+
+	}	}
+	
+	contextliss.lineTo( Ox +t, Oy  - Uci/ech) ;
+	contextliss.stroke();
+	
+	contextliss.beginPath();   // ******     diode
+	
+	contextliss.strokeStyle   = "rgba(250,0,250,1)";
+	contextliss.moveTo(Ox+t-1, Oy-Udi/ech);
+	Udi =Uali-Uci; 
+	if (Udi>0.7){Udi=0.7;}
+	contextliss.lineTo( Ox+t, Oy-Udi/ech);
+	//if (i> -0.1 + Math.PI/2 ) {                          //// test *****************
+	//	contextliss.fillText("td ="+td ,-50+Ox+t,-550+Oy+11*t);
+	//}
+	contextliss.stroke();
+} // fin for
+} // fin traceLiss
+
+
+
+traceLiss();
+function flechev () { // flèche verti
+	contextliss.moveTo( Fx-5,Fy+10);
+	contextliss.lineTo( Fx, Fy) ;
+	contextliss.lineTo( Fx+5, Fy+10) ;
+} // fin fleche verticale
+function flecheh () { // flèche hori
+	contextliss.moveTo( Fx-10,Fy-5);
+	contextliss.lineTo( Fx, Fy) ;
+	contextliss.lineTo( Fx-10, Fy+5) ;
+} // fin fleche hori
+
+function tracecredre1() {
+	contextliss.beginPath(); 
+	var Oxr = Ox + 530;
+	var Oyr = Oy - 80;
+	contextliss.lineWidth  = 2;
+	contextliss.strokeStyle = "black";
+	contextliss.arc( Oxr,Oyr+70,20, 0, 2*Math.PI) // source U
+	
+	contextliss.moveTo(Oxr,Oyr+140);  // circuit
+	contextliss.lineTo(Oxr,Oyr);
+	contextliss.lineTo(Oxr+300,Oyr) ;
+	contextliss.lineTo(Oxr+300,Oyr+30) ;
+	contextliss.moveTo(Oxr,Oyr+140) ;
+	contextliss.lineTo(Oxr+300,Oyr+140) ;
+	contextliss.lineTo(Oxr+300,Oyr+110) ;
+	contextliss.moveTo(Oxr+120,Oyr+140) ;
+	contextliss.lineTo(Oxr+120,Oyr+73) ;
+	contextliss.moveTo(Oxr+120,Oyr) ;
+	contextliss.lineTo(Oxr+120,Oyr+67) ;
+	contextliss.stroke();
+	
+	contextliss.beginPath(); 
+	contextliss.strokeStyle = "rgba(150,150,250,1)";
+	contextliss.rect(Oxr+290,Oyr+30,20,80); // résistance
+	contextliss.moveTo(Oxr+105,Oyr+67) ; // condo
+	contextliss.lineTo(Oxr+135,Oyr+67) ;
+	contextliss.moveTo(Oxr+105,Oyr+73) ; 
+	contextliss.lineTo(Oxr+135,Oyr+73) ;
+	contextliss.stroke();
+	
+	contextliss.beginPath(); 
+	contextliss.strokeStyle = "rgba(250,0,250,1)";
+	contextliss.moveTo(Oxr+80,Oyr-10) ;  // doide
+	contextliss.lineTo(Oxr+80,Oyr+10) ;
+	contextliss.lineTo(Oxr+100,Oyr) ;
+	contextliss.lineTo(Oxr+80,Oyr-10) ;
+	contextliss.moveTo(Oxr+100,Oyr-10) ;
+	contextliss.lineTo(Oxr+100,Oyr+10) ;
+	contextliss.stroke();
+	
+    contextliss.font = "12pt Times, Arial";
+	contextliss.textAlign = "left";
+	contextliss.fillStyle  = "rgba(0,0,250,1)";
+	contextliss.fillText("Û = "+ Ual+"[V]",Oxr+25 , Oyr+65);
+	contextliss.fillStyle  = "rgba(250,0,250,1)";
+	contextliss.fillText("tension de seuil de la diode : 0,7 [V]",Oxr , Oyr-25);
+	
+	contextliss.fillStyle  = "rgba(0,0,0,1)";
+	contextliss.fillText("diode selon le modèle à coude",Oxr , Oyr+185);
+	contextliss.fillStyle  = "rgba(150,150,250,1)";
+	contextliss.fillText("constante de temps "+ Tau+"[ms]",Oxr ,Oyr - 75);
+	contextliss.fillText("durée de la décharge  "+ 5*Tau+"[ms]",Oxr ,Oyr - 50);
+	contextliss.stroke();
+	contextliss.fillStyle  = "rgba(150,150,250,1)";
+	contextliss.textAlign = "right";
+	var Ucc = Ual-0.7
+	if (Ucc <0){Ucc=0}
+	contextliss.fillText("Ûc = Ûr ="+ Math.round (1000*Ucc)/1000 + "[V]",Oxr+280 , Oyr+85);
+
+	contextliss.stroke();
+	
+	
+} // fin trace redresseur 1
+
+      </script>
+			
+			
+            </p>
+            <div align="center"><center><table cellSpacing="4" cellPadding="4" width="100%" border="1">
+<tbody>
+              <tr>
+                <td width="50%"><p class="corps"><strong>à voir:</strong> <ul>
+                  <li>Lorsque <em>R</em> ou<em> C</em> augmente, le lissage est meilleur. </li>
+                </ul>
+                <ul>
+                  <li>Pour un <em>R </em>et un <em>C</em> constant, si la fréquence augmente, le lissage est
+                    meilleur </li>
+                </ul>
+                <ul>
+                  <li>La tension inverse <em>U</em><sub>d</sub> peut être presque 2 fois plus grande que<em>U</em><sub>a</sub>
+                    si le lissage est presque parfait. </li>
+                </ul>
+                <ul>
+                  <li>Plus le lissage est parfait, plus petit est le temps de conduction et plus la pointe du
+                    courant <em>I</em><sub>c</sub> est importante </li>
+                </ul>
+                <p><em>Pour mettre en évidence la fonctionnement de la diode, utilisez une tension
+                d'alimentation basse .</em></td>
+                <td width="50%">&nbsp; <p align="left"><strong>notes :</strong></p>
+                <p align="left"><em>Le modèle à coude pour la diode est utilisé ce qui entraîne
+                quelques petites erreurs :</em></p>
+                <blockquote>
+                  <ul>
+                    <li><p align="left"><em>en début de décharge la tension U</em><sub>d</sub><em> peut
+                      augmenter ce qui est faux</em></p>
+                    </li>
+                    <li><p align="left"><em>il y a des saut de courant pour I</em><sub>c</sub><em> et I</em><sub>d</sub><em>
+                      ce qui est impossible</em></p>
+                    </li>
+                    <li><p align="left"><em>les modifications d'état ne sont pas aussi brutales</em></p>
+                    </li>
+                  </ul>
+                </blockquote>
+                </td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><div align="center"></div></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><a name="lissageL"><big>lissage par inductance</big></a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left">Le lissage par inductance consiste à placer
+            une inductance (eh oui) en série avec la charge. Le lissage se fait par lissage du
+            courant de charge.</p>
+            <div align="center"><center><table cellSpacing="1" width="100%" border="0">
+<tbody>
+              <tr>
+                <td width="33%"><img height="276" alt="Lissage1L.gif (2686 octets)" src="Lissage1L.gif" width="290"></td>
+                <td width="44%"><p align="center">&nbsp;</p>
+                <p align="center">La courbe du courant correspond aux courbes de charge et décharge de
+                l'inductance, avec comme constante de temps&nbsp;<em> L/R</em> et une tension aux bornes
+                de l'inductance <em>U</em><sub>i</sub> = -<em>L</em>di/dt (calcul différentiel).</td>
+                <td width="34%"><img height="302" alt="U=f(t) lissage par inductance" src="Uftlissal.gif" width="357"></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p align="left">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><big><a name="lissa2">le lissage fin </a>( 2 condensateurs + 1 inductance)</big></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <div align="center"><center><table cellSpacing="1" width="100%" border="0">
+<tbody>
+              <tr>
+                <td width="292"><img height="276" alt="Lissage2C.gif (2569 octets)" src="Lissage2C.gif" width="290"></td>
+                <td><p class="corps">Lorsque le fonctionnement des appareils exige un lissage très fin (
+                par exemple en radio) on a recourt à ce type de lissage. </p>
+                <p class="corps">&nbsp;</p>
+                <p>Le premier condensateur (coté redresseur) lisse la tension d'entrée entre les
+                alternances<a href="#lissageC" target="_parent"> ( voir l'effet de ce type de lissage)</a>.</p>
+                <p>&nbsp;</p>
+                <p>La self&nbsp; lisse le courant pendant la charge&nbsp; (<a href="#lissageL" target="_parent"> voir l'effet de ce type de lissage).</a></p>
+                <p>&nbsp;</p>
+                <p>Le deuxième condensateur ( coté récepteur) égalise le flux électronique.</td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p align="left">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><a href="Corpus_electro.htm" target="_parent"><img src="../Divers/Fond/titre.gif" WIDTH="96" HEIGHT="108" alt="titre.gif (1044 octets)"></a></td>
+           <td width="50%"><p align="right"><a href="../index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" WIDTH="96" HEIGHT="108" alt="dsdem.gif (1088 octets)"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

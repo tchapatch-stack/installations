@@ -1,0 +1,86 @@
+<html>
+
+<head>
+<title>Question 30</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"A toi de jouer.. "+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute == 5)
+	{window.open ("../Q1NFC15100/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la r�ponse est juste :
+	if (form1.reponse.selectedIndex==0)
+	{
+window.open ("Qnibt31.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la r�ponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "je ne sais pas non plus...";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "alors ?";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "c'est une question pratique !";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "c'est une question pratique !";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h2>Encore un qestion de c�ble :</h2>
+
+<table>
+  <tr>
+    <td><img src="../Q2nibt2k/LLLN.jpg" alt="LLLN.jpg (13239 octets)" WIDTH="407" HEIGHT="337"> </td>
+    <td><form NAME="form1">
+      <p><br>
+      Lequel de ces c�ble ne contient pas de fil de protection ?<!--webbot bot="HTMLMarkup" StartSpan --><<br><!--webbot BOT="HTMLMarkup" endspan --> <select NAME="reponse" SIZE="4">
+        <option>H 05V-V1x16 </option>
+        <option>H -V05V2-K3G2,5 </option>
+        <option>FR-N05VV-F2G1 </option>
+        <option>H 05V-V1G16 </option>
+      </select></p>
+      <p><input TYPE="button" VALUE="ce doit �tre juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voil� ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute � cette question : <textarea NAME="nfautes" ROWS="1" COLS="3"></textarea>
+      </p>
+    </form>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,1032 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type"
+content="text/html; charset=iso-8859-1">
+<meta http-equiv="Content-Language" content="fr">
+<meta http-equiv="CONTENT-LANGAGE" content="francais">
+<meta name="description"
+content=" tout savoir sur le temps de déclenchement des coupe-surintensité en cas de court-circuit">
+<meta name="Keywords"
+content="Ikmx, Ikmin, disjoncteur, fusible, température, caractéristique, temps, durée">
+<meta name="AUTHOR" content="ds_de_M">
+<meta name="CREATION_DATE" content="20101105">
+<meta name="Identifier-URL"
+content="http://www.installations-electriques.net/">
+<meta name="revisit-after" content="days">
+<meta name="GENERATOR" content="Microsoft FrontPage Express 2.0">
+<title> Quand faire une mesure de Ikmin en présence d'un DDR</title>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<base target="principal">
+</head>
+
+<body>
+<IFRAME src="titre_installation.htm" name="zone1" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >
+.
+</IFRAME>
+<IFRAME src="../Divers/tdm.htm" name="zone2" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >
+.
+</IFRAME>
+
+<table border="0" cellspacing="0" width="100%">
+    <tr>
+        <td valign="top" width="20%"><table border="0"
+        cellspacing="0" width="100%" class="bordure">
+            <tr>
+                <td><div align="center"><center><table border="0"
+                cellpadding="5" cellspacing="1" width="100%">
+                    <tr>
+                        <td span class="tbl1"><p align="center"
+                        span class="titre">Installation</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="tbl2"><ul>
+                            <li>les<a href="#influence"
+                                target="_parent"> influences
+                                externes</a> </li>
+                        </ul>
+                        <ul>
+                            <li><a href="#matériel"
+                                target="_parent">choix du
+                                matériel</a><ul>
+                                    <li><a href="#virus"
+                                        target="_self">anti-virus</a></li>
+                                </ul>
+                            </li>
+                            <li><a
+                                href="../Apelm/Mater/U_monde.htm"
+                                target="_parent">tension dans le
+                                monde</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="#Section"
+                                target="_parent">section des fils</a>&nbsp;
+                                (distribution - polaire, neutre,
+                                PEN, protection-, terre,
+                                équipotentielle principale,
+                                secondaire) </li>
+                            <li><a href="dimecono.htm"
+                                target="_self">dimensionnement
+                                économique</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="NIBT/C_Iadm.htm"
+                                target="_parent">caclul du courant
+                                admissible</a> </li>
+                        </ul>
+                        <ul>
+                            <li><a href="Equilibrage.htm"
+                                target="_self">équilibrage des
+                                phases</a> </li>
+                            <li><p align="left">importance de la <a
+                                href="../Apelm/Mater/temperaturefils.htm"
+                                target="_parent">température</a>
+                                dans le dimentionnement des
+                                canalisations</p>
+                            </li>
+                            <li><p align="left">Quand faire une
+                                mesure de I<sub>kmin</sub> en
+                                présence d'un DDR ?</p>
+                            </li>
+                        </ul>
+                        </td>
+                    </tr>
+                </table>
+                </center></div></td>
+            </tr>
+        </table>
+        <p><!-- cadre 2 NEWS//--> </p>
+        <div align="center"><center><table border="0"
+        cellspacing="0" width="100%" class="bordure">
+            <tr>
+                <td><div align="center"><center><table border="0"
+                cellpadding="5" cellspacing="1" width="100%">
+                    <tr>
+                        <td span class="tbl1"><p align="center"
+                        span class="titre">thèmes associés</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="10%" class="tbl2">Tarifs de l'énergie
+                        électrique ( <a href="tarif.htm"
+                        target="_parent">EDF</a> , <a
+                        href="tarif.htm#RE" target="_parent">Romande
+                        Energie</a>, <a href="tarif.htm#SIG"
+                        target="_parent">SIG</a>, <a
+                        href="tarif.htm#SEL" target="_parent">SE</a>L)<p><a
+                        href="CFC.htm#CAN" target="_parent">CAN</a>,
+                        <a href="CFC.htm#CFC" target="_parent">CFC</a>,
+                        <a href="CFC.htm#metre" target="_parent">métré</a></p>
+                        <p><a href="../Apelm/Mater/Materiel.htm"
+                        target="_parent">matériel</a></p>
+                        <hr width="80%" color="#0000FF">
+                        <p><a href="../Divers/grosiste.htm"
+                        target="_parent">liste des grossistes</a></p>
+                        </td>
+                    </tr>
+                </table>
+                </center></div></td>
+            </tr>
+        </table>
+        </center></div><p><!-- cadre 2 NEWS//--> </p>
+        <div align="center"><center><table border="0"
+        cellspacing="0" width="100%" class="bordure">
+            <tr>
+                <td><div align="center"><center><table border="0"
+                cellpadding="5" cellspacing="1" width="100%">
+                    <tr>
+                        <td span class="tbl1"><p align="center"
+                        span class="titre">liens sur le web</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="10%" class="tbl2"
+                        onmouseover="this.className = 'tbl2';"
+                        onmouseout="this.className = 'tbl2';"><ul>
+                            <li><a
+                                href="http://sitelec.free.fr/cours.htm"
+                                target="_blank">cours</a> </li>
+                            <li><a
+                                href="http://fpastor.neuf.fr/electro.htm/"
+                                target="_blank">animations</a> </li>
+                            <li><a href="http://www.oltec.ch"
+                                target="_blank">achat en Suisse</a>
+                            </li>
+                            <li><a
+                                href="http://www.castorama.fr/boutique/category/index.jhtml?elementId=CastoC5&amp;navAction=jump&amp;navCount=0"
+                                target="_blank">achats en France</a>
+                            </li>
+                            <li><a
+                                href="http://perso.orange.fr/xcotton/electron/coursetdocs.htm"
+                                target="_blank">tout savoir</a> </li>
+                            <li><a
+                                href="http://brico.jeditoo.com/brico5.html#france"
+                                target="_blank">pour les
+                                bricoleurs..</a></li>
+                        </ul>
+                        <p align="center"><a
+                        href="http://electricite.aceboard.fr/226794-6409-0-installations-electriques.htm"
+                        target="_blank"><img
+                        src="../Divers/Fond/forum.GIF"
+                        alt="forum.GIF (957 octets)" width="32"
+                        height="36"></a></p>
+                        </td>
+                    </tr>
+                </table>
+                </center></div></td>
+            </tr>
+        </table>
+        </center></div><hr size="1" width="50%" color="#0000FF">
+        <!--webbot bot="HTMLMarkup" startspan tag="XBOT1"
+        endspan-- -->
+<IFRAME src="../Divers/menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1800" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot bot="HTMLMarkup" endspan --><p>&nbsp;.
+        </p>
+        <hr size="1" width="50%" color="#0000FF">
+        <p align="center"><a href="schema.htm" target="_parent"><img
+        src="../../Divers/Fond/titre.gif"
+        alt="titre.gif (1044 octets)" width="40" height="40"></a></p>
+        </td>
+        <td valign="top" width="80%"><!-- ******  1er moteur asynchrone //--> <div align="center"><center><table
+        border="0" cellpadding="0" cellspacing="1" width="100%"
+        class="bordure">
+            <tr>
+                <td width="100%"><div align="center"><center><table
+                border="0" cellpadding="5" cellspacing="1"
+                width="100%">
+                    <tr>
+                        <td valign="top" width="100%"
+                        class="tbl1"><h1 align="center"
+                        class="titre"><a name="montage">Introduction
+                        </a></h1>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="100%" class="tbl2">Dans la
+                        norme il est prévu de vérifier ( entre
+                        autres) que le temps de réaction des
+                        coupe-surintensité soit inférieur à 0,4
+                        ou 5 secondes selon les cas pour
+                        protéger les personnes en cas de tension
+                        de défaut supérieure à 50 volts et
+                        avant que l'isolation des câbles ne
+                        surchauffe trop en cas de court-circuit (max
+                        150 ou 160 °C pour les câbles isolé au
+                        PVC).<p>Lorsque l'installation est
+                        protégée par un DDR A, B HI, ces temps
+                        de coupures sont toujours assez court (moins
+                        de 300 ms) pour assurer la protetcion des
+                        personnes. <br>
+                        Mais qu'en est-il en cas de court-circuit
+                        phase-neutre (si l'installation est
+                        conforme avec un c.-c L-N elle sera
+                        toujours aussi en ordre avec uun c.-c L-L)
+                        du point de vue de l'échauffement des
+                        conducteurs ? Vous trouverez la réponse
+                        ci-dessous</p>
+                        </td>
+                    </tr>
+                </table>
+                </center></div></td>
+            </tr>
+        </table>
+        </center></div><div align="center"><center><table
+        border="0" cellpadding="0" cellspacing="1" width="100%"
+        class="bordure">
+            <tr>
+                <td width="100%"><div align="center"><center><table
+                border="0" cellpadding="5" cellspacing="1"
+                width="100%">
+                    <tr>
+                        <td valign="top" width="100%"
+                        class="tbl1"><p align="center"
+                        class="titre">analyse pour des sections de
+                        1,5 à 10 mm<sup>2</sup> et des
+                        disjoncteurs de 10 à 63 A</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="100%" class="tbl2"><table
+                        border="0" cellspacing="1">
+                            <tr>
+                                <td align="center" width="518"><strong>Voir
+                                les caractéristiques des
+                                disjonteurs de :</strong> <a
+                                href="150_disj_10.jpg"
+                                target="zone5">10</a>, <a
+                                href="150_disj_13.jpg"
+                                target="zone5">13</a>, <a
+                                href="150_disj_16.jpg"
+                                target="zone5">16</a>, <a
+                                href="150_disj_20.jpg"
+                                target="zone5">20</a>, <a
+                                href="150_disj_25.jpg"
+                                target="zone5">25</a>, <a
+                                href="150_disj_32.jpg"
+                                target="zone5">32</a>;<a
+                                href="150_disj_40.jpg"
+                                target="zone5">40</a> et <a
+                                href="150_disj_63.jpg"
+                                target="zone5">63</a>[A]</td>
+                                <td>&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td width="518" height="570"><!--webbot
+                                bot="HTMLMarkup" startspan
+                                tag="XBOT1" endspan-- -->
+<IFRAME src="150_disj_10.jpg" name="zone5" frameborder="0" scrolling="no" width="518" height="570">
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot
+                                bot="HTMLMarkup" endspan --></td>
+                                <td>Les courbes de section
+                                représentent le temps qu'il faut
+                                à ces fils pour atteindre 150°C
+                                en fonction du courant qui les
+                                traverse.<p>Les courbes de
+                                disjonteur représentent le temps
+                                maximum de réaction d'un
+                                disjoncteur avec une
+                                caractéristique B (bleu), C (brun)
+                                ou D ( kaki).</p>
+                                <p>On constate que pour
+                                canalisation qui doit être
+                                protégée contre les surcharges
+                                ( donc qu'il y a un lien entre l'instensité
+                                assignée du coupe-surintensité
+                                et la section de la ligne) </p>
+                                <p>- la mesure du I<sub>kmin</sub>
+                                n'est pas utile pour une
+                                carcatéristique B,</p>
+                                <p>- avec une carcatéritique C,
+                                seule une section de 1,5 mm<sup>2</sup>
+                                protégée avec du 16A peut poser
+                                un problème pour un courant
+                                entre 100 et 160 A.</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <p align="center">Ci-dessus un tableau
+                        qui résume quand la mesure du I<sub>kmin</sub>
+                        est utile.</p>
+                        <table border="1" width="100%">
+                            <tr>
+                                <td>&nbsp; </td>
+                                <td><p align="center">Ia</p>
+                                </td>
+                                <td colspan="3"><p align="center"><font
+                                color="#FF0000">10</font></p>
+                                </td>
+                                <td colspan="3"><p align="center">13</p>
+                                </td>
+                                <td align="center" colspan="3"><p
+                                align="center"><font
+                                color="#808080">16</font></p>
+                                </td>
+                                <td align="center" colspan="3"><p
+                                align="center"><font
+                                color="#0000FF">20</font></p>
+                                </td>
+                                <td align="center" colspan="3"><p
+                                align="center"><font
+                                color="#FFFF00">25</font></p>
+                                </td>
+                                <td align="center" colspan="3">32</td>
+                                <td align="center" colspan="3"><p
+                                align="center">40</p>
+                                </td>
+                                <td align="center" colspan="3"><p
+                                align="center"><font
+                                color="#FF8000">63</font></p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><p align="center">A <br>
+                                mm<sup>2</sup></p>
+                                </td>
+                                <td>&nbsp; </td>
+                                <td><p align="center"><font
+                                color="#FF0000">B</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FF0000">C</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FF0000">D</font></p>
+                                </td>
+                                <td><p align="center">B</p>
+                                </td>
+                                <td><p align="center">C</p>
+                                </td>
+                                <td><p align="center">D</p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#808080">B</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#808080">C</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#808080">D</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#000080">B</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#000080">C</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#000080">D</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FFFF00">B</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FFFF00">C</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FFFF00">D</font></p>
+                                </td>
+                                <td>B</td>
+                                <td>C</td>
+                                <td>D</td>
+                                <td><p align="center">B</p>
+                                </td>
+                                <td><p align="center">C</p>
+                                </td>
+                                <td><p align="center">D</p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FF8000">B</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FF8000">C</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FF8000">D</font></p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center">1,5</p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF">&nbsp;
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 260</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 160</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 320</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 100</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 200</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 400</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 125</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 250</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 500</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><font
+                                color="#FF0000" size="2">&lt; 160</font></td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><font
+                                color="#FF0000" size="2">&lt; 320</font></td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><font
+                                color="#FF0000" size="2">&lt; 640</font></td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 200</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 400</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 800</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 315</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 630</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt;
+                                1260</font></p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><p align="center"><font
+                                size="2">2,5</font></p>
+                                </td>
+                                <td>&nbsp; </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FF0000" size="2">&lt; 400</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FF0000" size="2">&lt; 250</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FF0000" size="2">&lt; 500</font></p>
+                                </td>
+                                <td><font color="#FF0000"
+                                size="2">&lt; 140</font></td>
+                                <td><font color="#FF0000"
+                                size="2">&lt; 320</font></td>
+                                <td><font color="#FF0000"
+                                size="2">&lt; 640</font></td>
+                                <td><p align="center"><font
+                                color="#FF0000" size="2">&lt; 200</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FF0000" size="2">&lt; 400</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FF0000" size="2">&lt; 800</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FF0000" size="2">&lt; 315</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FF0000" size="2">&lt; 630</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FF0000" size="2">&lt;
+                                1260</font></p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font size="2">4</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF">&nbsp;
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><font
+                                color="#00FF00" size="2">OK</font></td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><font
+                                color="#FF0000" size="2">&lt; 640</font></td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 400</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 800</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 315</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt; 630</font></p>
+                                </td>
+                                <td bordercolor="#0000FF"
+                                bordercolordark="#0000FF"
+                                bordercolorlight="#0000FF"><p
+                                align="center"><font
+                                color="#FF0000" size="2">&lt;
+                                1260</font></p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><p align="center"><font
+                                size="2">6</font></p>
+                                </td>
+                                <td>&nbsp; </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><font color="#00FF00"
+                                size="2">OK</font></td>
+                                <td><font color="#00FF00"
+                                size="2">O</font><font
+                                color="#00FF00" size="1">K</font></td>
+                                <td><font color="#00FF00"
+                                size="2">O</font><font
+                                color="#00FF00" size="1">K</font></td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FF0000" size="2">&lt; 630</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#FF0000" size="2">&lt;
+                                1260</font></p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><p align="center"><font
+                                size="2">10</font></p>
+                                </td>
+                                <td>&nbsp; </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><font color="#00FF00"
+                                size="2">OK</font></td>
+                                <td><font color="#00FF00"
+                                size="2">O</font><font
+                                color="#00FF00" size="1">K</font></td>
+                                <td><font color="#00FF00"
+                                size="2">O</font><font
+                                color="#00FF00" size="1">K</font></td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">OK</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                                <td><p align="center"><font
+                                color="#00FF00" size="2">O</font><font
+                                color="#00FF00" size="1">K</font></p>
+                                </td>
+                            </tr>
+                        </table>
+                        <ul>
+                            <li><font color="#00FF00">OK</font> =&gt;
+                                mesure I<sub>kmin</sub> pas utile
+                                ( du point de vue de l'échauffement)</li>
+                            <li><font color="#FF0000" size="2">&lt;
+                                260 </font>=&gt; mesure I<sub>kmin</sub>
+                                souvent utile pour des
+                                intensités inférieures à celle
+                                indiquée ( p.e. 260 A)</li>
+                        </ul>
+                        <p><br>
+                        </p>
+                        </td>
+                    </tr>
+                </table>
+                </center></div></td>
+            </tr>
+        </table>
+        </center></div><p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+        <div align="center"><center><table border="0"
+        cellspacing="5" width="100%">
+            <tr>
+                <td width="50%"><a href="corpus_installation.htm"
+                target="_self"><img
+                src="../Divers/Fond/titre.gif"
+                alt="titre.gif (1044 octets)" width="40"
+                height="40"></a></td>
+                <td width="50%"><p align="right"><a
+                href="../index.htm" target="_parent"><img
+                src="../Divers/Fond/dsdem.gif"
+                alt="dsdem.gif (1088 octets)" width="40"
+                height="40"></a></p>
+                </td>
+            </tr>
+        </table>
+        </center></div><p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+        </td>
+    </tr>
+</table>
+</body>
+</html>

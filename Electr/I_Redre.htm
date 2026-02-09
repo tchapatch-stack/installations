@@ -1,0 +1,398 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur le triphasé</title>
+<meta NAME="description" CONTENT=" tout savoir sur le triphasé   ">
+<meta NAME="Keywords" CONTENT="MAGNETISME, triphasé, étoile, triangle, puissance, energie,
+ champ tournant">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="DS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20160105">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+</head>
+
+<body><table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><big><a name="mono1">le redresseur mono-alternance, 1 diode</a></big></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left">Un moyen simple d'obtenir une tension
+            continue, à partir d'une source alternative, est de placer une<a href="I_Eln.htm#DIODE" target="_parent"> diode </a>en série dans le circuit (voir schéma de gauche).</p>
+            <div align="center"><center><table cellSpacing="1" width="100%" border="0">
+<tbody>
+              <tr>
+                <td width="33%"><img height="276" alt="redrmono.gif (2682 octets)" src="redrmono.gif" width="290"></td>
+                <td width="44%"><p align="center">&nbsp;</p>
+                <p align="center">La tension efficace aux bornes de la résistance sera plus de la moitié
+                inférieure à celle de l'alimentation (voir schéma de droite).</p>
+                <p align="center">Sa valeur de crête sera d'environs 0,7 V (Ud) inférieur à celle
+                d'alimentation.</td>
+                <td width="34%"><img height="324" alt="Uftredremono.gif (19961 octets)" src="Uftredremono.gif" width="366"></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p align="left">Un récepteur alimenté par ce redresseur voit son nombre
+            d'alternances diminuer de 2 - par exemple, pour une alimentation réseau à 50 Hz, soit
+            100 alternances, le redresseur n'en laisse passer que 50. Le rendement n'est que de 30%. </p>
+            <p align="left">&nbsp;</p>
+            <p align="left">Ce type de redressement est difficile à lisser à cause de la forte
+            ondulation ( également si l'intensité du courant dépasse 1 ampère).</p>
+            <p align="left">&nbsp;</p>
+            <p align="left">Pour effectuer des mesures sur ce type de signaux, il faut faire attention
+            à quel type d'appareil on utilise car la plus part ne peuvent pas &quot;lire&quot; un
+            continu pulsé de cette sorte.</p>
+            <p align="left">&nbsp;</p>
+            <p align="left"><em><strong>note :</strong> pour la réalisation du schéma U = f(t), j'ai
+            utilisé le modèle à coude de la diode.</em></p>
+            <p align="left">&nbsp;<p align="left"> <i>Démonstration : variez la tension et la fréquence !</i>&nbsp;</p>
+			 <p align="left"> &nbsp;</p>
+			<p align="center">&nbsp;
+			<canvas id ="canvredr1" width ="760" height ="270" onclick="voirsouris(event)">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<P><script>
+
+
+var canvredr1 = document.getElementById('canvredr1');
+var contextredr1 = canvredr1.getContext('2d');
+
+
+var Ox = 10;
+var Oy = 150;
+var Ual = 3;
+var fre=50;
+ech = Ual/100;
+var t=0;
+var i;
+var Fx; var Fy;
+var signal=1;
+var sourisX; var sourisY;
+
+function voirsouris(event) {
+	var XYrect = canvredr1.getBoundingClientRect(); //**
+	sourisX = Math.round(event.clientX- XYrect.left);
+	sourisY = Math.round(event.clientY - XYrect.top);
+	if (sourisX > 180 && sourisX < 199 && sourisY < 11 )
+	{Ual = Ual * 2;}
+	if (sourisX > 200 && sourisX < 210 && sourisY < 11 )
+	{Ual = Ual / 2;}
+	if (sourisX > 430 && sourisX < 449 && sourisY < 11 )
+	{fre = fre * 1.1;}
+	if (sourisX > 450 && sourisX < 460 && sourisY < 11 )
+	{fre = fre / 1.1;}
+traceAM();	
+}
+
+function traceAM(){
+
+ech = Ual/100;
+contextredr1.clearRect(0, 0, canvredr1.width, canvredr1.height);
+tracecredre1();
+//choix de la source
+contextredr1.beginPath(); 
+contextredr1.fillStyle  = "rgba(0,0,0,1)";
+contextredr1.font = "12pt Times, Arial";
+contextredr1.textAlign = "right";
+contextredr1.fillText("tension source :  +   -",210 , 10); //signal =2
+contextredr1.fillText("fréquence source :  +   -" ,460 , 10); // signal =1
+contextredr1.stroke()
+
+t=0;
+
+contextredr1.beginPath(); // signal source
+contextredr1.fillStyle  = "rgba(0,0,250,1)";
+contextredr1.font = "12pt Times, Arial";
+contextredr1.textAlign = "left";
+contextredr1.fillText("Û",Ox+10 , Oy-110);
+contextredr1.fillText("alimentation = "+ Ual+"[V]",Ox+20 , Oy-108);
+contextredr1.stroke()
+
+contextredr1.beginPath();  // axe 1
+contextredr1.lineWidth  = 1;
+contextredr1.strokeStyle   = "rgba(0,0,0,1)"
+contextredr1.moveTo( Ox, Oy-90);
+contextredr1.lineTo( Ox, Oy+80) ;
+Fx=Ox; Fy=Oy-90; flechev();
+contextredr1.moveTo( Ox, Oy);
+contextredr1.lineTo( Ox+500, Oy) ;
+Fx=Ox+500; Fy=Oy;
+flecheh();
+contextredr1.stroke();
+
+
+contextredr1.beginPath(); // affiche axes
+contextredr1.fillStyle  = "rgba(0,0,00,1)";
+contextredr1.textAlign = "left";	
+contextredr1.fillText("t = 45 [ms]",450, Oy+20);
+contextredr1.fillText("u",1, Oy-100);
+contextredr1.fillText("fréquence = "+ Math.round(fre)+ "[Hz]",Ox+10, Oy+120);
+contextredr1.stroke();
+
+contextredr1.beginPath();   // sinusiode
+contextredr1.lineWidth  = 2;
+contextredr1.strokeStyle   = "rgba(0,0,250,1)"
+contextredr1.moveTo( Ox, Oy);
+
+for (i=0; i<fre*0.09*Math.PI; i+=0.0006*fre) {
+	t +=1;
+	contextredr1.lineTo( Ox +t, Oy  - Ual/ech*Math.sin(i)) ;
+}
+contextredr1.stroke();
+
+contextredr1.beginPath();   // diode
+contextredr1.strokeStyle   = "rgba(250,0,250,1)"
+t=0;
+contextredr1.moveTo( Ox, Oy);
+
+for (i=0; i<fre*0.09*Math.PI; i+=0.0006*fre) {
+	t +=1;
+	if (Ual*Math.sin(i) > 0.7) {
+		contextredr1.lineTo( Ox +t, Oy  - 0.7/ech) ;
+	} else {
+		contextredr1.lineTo( Ox +t, Oy  - Ual/ech*Math.sin(i)) ;
+	}
+}
+contextredr1.stroke();
+
+contextredr1.beginPath();   // Uc
+contextredr1.strokeStyle   = "rgba(150,150,250,1)";
+t=0;
+contextredr1.moveTo( Ox, Oy);
+//contextredr1.lineTo( Ox +t, Oy  +i) ;
+
+for (i=0; i<fre*0.09*Math.PI; i+=0.0006*fre) {
+	t +=1;
+	if (Ual*Math.sin(i) > 0.7) {
+		contextredr1.lineTo( Ox +t, Oy  - (Ual*Math.sin(i)-0.7)/ech) ;
+	} else {
+		contextredr1.lineTo( Ox +t, Oy) ;
+	}
+}
+contextredr1.stroke();
+
+contextredr1.stroke();
+
+
+} // fin traceAM
+
+
+traceAM();
+function flechev () { // flèche verti
+	contextredr1.moveTo( Fx-5,Fy+10);
+	contextredr1.lineTo( Fx, Fy) ;
+	contextredr1.lineTo( Fx+5, Fy+10) ;
+} // fin fleche verticale
+function flecheh () { // flèche hori
+	contextredr1.moveTo( Fx-10,Fy-5);
+	contextredr1.lineTo( Fx, Fy) ;
+	contextredr1.lineTo( Fx-10, Fy+5) ;
+} // fin fleche hori
+
+function tracecredre1() {
+	contextredr1.beginPath(); 
+	var Oxr = Ox + 530;
+	var Oyr = Oy - 80;
+	contextredr1.lineWidth  = 2;
+	contextredr1.strokeStyle = "black";
+	contextredr1.arc( Oxr,Oyr+70,20, 0, 2*Math.PI) // source U
+	
+	contextredr1.moveTo(Oxr,Oyr+140);  // circuit
+	contextredr1.lineTo(Oxr,Oyr);
+	contextredr1.lineTo(Oxr+200,Oyr) ;
+	contextredr1.lineTo(Oxr+200,Oyr+30) ;
+	contextredr1.moveTo(Oxr,Oyr+140) ;
+	contextredr1.lineTo(Oxr+200,Oyr+140) ;
+	contextredr1.lineTo(Oxr+200,Oyr+110) ;
+	contextredr1.rect(Oxr+190,Oyr+30,20,80); // résistance
+	
+	contextredr1.moveTo(Oxr+80,Oyr-10) ;  // doide
+	contextredr1.lineTo(Oxr+80,Oyr+10) ;
+	contextredr1.lineTo(Oxr+100,Oyr) ;
+	contextredr1.lineTo(Oxr+80,Oyr-10) ;
+	contextredr1.moveTo(Oxr+100,Oyr-10) ;
+	contextredr1.lineTo(Oxr+100,Oyr+10) ;
+    contextredr1.font = "12pt Times, Arial";
+	contextredr1.textAlign = "left";
+	contextredr1.fillStyle  = "rgba(0,0,250,1)";
+	contextredr1.fillText("Û = "+ Ual+"[V]",Oxr+25 , Oyr+65);
+	contextredr1.fillStyle  = "rgba(250,0,250,1)";
+	contextredr1.fillText("tension de seuil de la diode : 0,7 [V]",Oxr-15 , Oyr-25);
+	contextredr1.fillStyle  = "rgba(0,0,0,1)";
+	contextredr1.fillText("diode selon le modèle à coude",Oxr , Oyr+165);
+	contextredr1.fillStyle  = "rgba(150,150,250,1)";
+	contextredr1.textAlign = "right";
+	var Ucc = Ual-0.7
+	contextredr1.fillText("Ûc = "+ Ucc + "[V]",Oxr+180 , Oyr+85);
+	contextredr1.stroke();
+	
+	
+} // fin trace redresseur 1
+
+      </script>voir le <a href="I_Lissage.htm">lissage</a></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><big><a name="mono2">le redresseur à 2 alternances, 2 diode</a>s - à point milieu</big></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left">Ce couplage est en fait composé de deux
+            couplages mono-alternance à 1<a href="I_Eln.htm#DIODE" target="_parent"> diode </a>raccordés
+            au secondaire d'un <a href="../Apelm/I_Transfo.htm" target="_parent">transformateur</a> avec
+            point milieu (voir schéma de gauche).</p>
+            <div align="center"><center><table cellSpacing="1" width="100%" border="0">
+<tbody>
+              <tr>
+                <td width="33%"><img height="276" alt="redrmono2.gif (2937 octets)" src="redrmono2.gif" width="290"></td>
+                <td width="44%"><p align="center">La tension efficace aux bornes de la résistance sera
+                plus de la moitié (-0,7V) inférieure à celle de l'alimentation (voir schéma de
+                droite). </td>
+                <td width="34%"><img height="310" alt="Uftredresbi.gif (20459 octets)" src="Uftredresbi.gif" width="367"></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p align="left">La tension maximum inverse de chaque diode est à la valeur
+            de crête de la tension d'alimentation (en jaune) moins les 0,7 V aux bornes de la diode
+            en conduction.</p>
+            <p align="left">&nbsp;</p>
+            <p align="left">En comparaison au redresseur <a href="#mono1" target="_parent">mono-alternance
+            à 1 diode</a>, ce montage à l'avantage de présenter le même nombre d'alternances que
+            la tension d'alimentation et d'être plus facile à lisser.. Par contre la tension est
+            diminuée de (environs) moitié. Le rendement n'est que de 75%. </p>
+            <p align="left">&nbsp;</p>
+            <p align="left">Ce type de redressement est utilisé pour des récepteurs électriques de
+            moyenne puissance.</p>
+            <p align="left">&nbsp;</p>
+            <p align="left"><em><strong>note :</strong> pour la réalisation du schéma U = f(t), j'ai
+            utilisé le modèle à coude de la diode.</em></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <div align="center"><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><big><a name="mono4">le redresseur à 2 alternances, 4 diode</a>s - pont Graetz</big></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left">Avec ce montage, le courant de l'alternance
+            positive passe par les 2<a href="I_Eln.htm#DIODE" target="_parent"> diodes </a>bleu foncé
+            alors que le courant de l'alternance négative passe par celles en bleu clair.</p>
+            <div align="center"><center><table cellSpacing="1" width="100%" border="0">
+<tbody>
+              <tr>
+                <td width="33%"><img height="276" alt="redrmono4.gif (3231 octets)" src="redrmono4.gif" width="290"></td>
+                <td width="44%"><p align="center">Le courant dans le dipôle est toujours de même sens.</p>
+                <p align="center">Il s'agit d'un courant continu pulsé. Sa valeur maximum est celle de
+                l'alimentation moins 1,4 V (2*U<sub>d</sub>)</td>
+                <td width="34%"><img height="313" alt="Uftredres4d.gif (21627 octets)" src="Uftredres4d.gif" width="361"></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p align="left">La tension efficace aux bornes de la résistance sera
+            environs celle de l'alimentation&nbsp; moins 1,4 V. (voir schéma de droite).</p>
+            <p align="left">&nbsp;</p>
+            <p align="left">Les valeurs positives indiquées (représentation temporelle) sont celles
+            qui correspondent au sens des flèches. Les valeurs positives des diodes (courbes en bleu)
+            &nbsp; sont à 0,7 V. Leurs valeurs de crêtes négatives sont à la valeur de crête de
+            l'alimentation (courbe jaune)&nbsp; moins la tension de conduction (0,7 V) d'une diode.</p>
+            <p align="left">&nbsp;</p>
+            <p align="left">En pratiquant un lissage, le taux d'ondulation peut être très petit. </p>
+            <p align="left">&nbsp;</p>
+            <p align="left"><em><strong>note :</strong> pour la réalisation du schéma U = f(t), j'ai
+            utilisé le modèle à coude de la diode.</em></p>
+            <p align="left"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><a name="tri3"><big>le
+            redresseur triphasé étoile - 3 diodes</big></a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <p align="left">Utile pour des puissances supérieures à 1 kW</p>
+            <p align="left">&nbsp;</p>
+            <p align="left">Les diodes ne conduisent que lorsque la tension à leurs bornes est
+            supérieur à 0,7 V.</p>
+            <div align="center"><center><table cellSpacing="1" width="100%" border="0">
+<tbody>
+              <tr>
+                <td width="33%"><img height="276" alt="redrtri3.gif (3412 octets)" src="redrtri3.gif" width="290"></td>
+                <td width="44%"><p align="center">Il n'y a donc qu'une diode qui conduit pendant un tiers
+                d'alternance. Même si une tension d'alimentation est positive et supérieure à 0,7V,
+                lorsqu'une autre diode conduit, son potentiel à la sortie (cathode) est plus élevé.</p>
+                <p align="center">Par exemple&nbsp; au point 30 (à droite), <em>U</em><sub>2</sub> est
+                plus grand que <em>U</em><sub>1</sub>, donc la diode 1 est bloquée, et la diode 2
+                conduit.</td>
+                <td width="34%"><img height="314" alt="Uftredrestri3d.gif (40365 octets)" src="Uftredrestri3d.gif" width="356"></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p align="left">On constate également que la fréquence des oscillations
+            est le triple de celles du réseau, avec une ondulation moindre facilitant le lissage par
+            rapport <a href="#TITRE" target="_parent">aux redresseurs monophasés</a>.</p>
+            <p align="left">&nbsp;</p>
+            <p align="left">La tension inverse aux bornes d'une diode atteint 2,41 * U<sub>n</sub> -
+            0,7 V; voir même 2* U<sub>ncrête</sub> - 0,7 V en cas de lissage parfait.</p>
+            <p align="left">&nbsp;</p>
+            <p align="left"><em><strong>note :</strong> pour la réalisation du schéma U = f(t), j'ai
+            utilisé le modèle à coude de la diode.</em></p>
+            <p align="left">&nbsp;</p>
+            <p align="center"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><a href="Corpus_electro.htm" target="_parent"><img src="../Divers/Fond/titre.gif" WIDTH="96" HEIGHT="108" alt="titre.gif (1044 octets)"></a></td>
+           <td width="50%"><p align="right"><a href="../index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" WIDTH="96" HEIGHT="108" alt="dsdem.gif (1088 octets)"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

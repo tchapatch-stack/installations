@@ -1,0 +1,240 @@
+<html>
+
+<head>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<meta NAME="Keywords" CONTENT="zone texte, TextField, Java,Applet">
+<meta NAME="description" CONTENT="TOUT CE QUE VOUS VOULIEZ SAVOIR sur les zones textes en Applet Java SANS JAMAIS OSER LE DEMANDER">
+<meta NAME="auteur" CONTENT="dS_de_M/2002">
+<title>les joies des TextField en Java Applet</title>
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body><IFRAME src="../titre_logique.htm"," name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../Divers/tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h3>exemples de traitement des zones textes en Java</h3>
+<div align="center"><center>
+
+<table border="2" width="103%">
+  <tr>
+    <td width="79%"><h4>Mise en place :</h4>
+    <p><span class="code"><font COLOR="#ff0000">i</font>mport java.awt.*;<br>
+    import java.applet.*;<br>
+    <br>
+    public class </span><span class="var">Textf</span><span class="code"> extends Applet {<br>
+    String </span><span class="var">affiche</span><span class="code">;<br>
+    TextField </span><span class="var">Champ1</span><span class="code"> = new TextField
+    (&quot;</span><span class="var">ceci est un texte contenu dans un champ</span><span class="code">&quot;);<br>
+    TextField </span><span class="var">Champ2</span><span class="code"> = new TextField
+    (&quot;</span><span class="var">0123456789abcd</span><span class="code">&quot;,</span><span class="var">10</span><span class="code">);<br>
+    TextField </span><span class="var">Champ3</span><span class="code"> = new TextField (</span><span class="var">15</span><span class="code">);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>création du champ<span class="code"><br>
+    Label </span><span class="var">texte2</span><span class="code"> = new Label (&quot;</span><span class="var">test en 10 lettres</span><span class="code">&quot;);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>création du label<span class="code"><br>
+    Label </span><span class="var">texte3</span><span class="code"> = new Label (&quot;</span><span class="var">mot de passe</span><span class="code">&quot;);<br>
+    <br>
+    &nbsp;&nbsp;&nbsp; public void init(){<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; add (</span><span class="var">Champ1</span><span class="code">);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>mise en place du champ<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; add (</span><span class="var">texte2</span><span class="code">);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>mise en place du label<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; add (</span><span class="var">Champ2</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; add (</span><span class="var">texte3</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; add (</span><span class="var">Champ3</span><span class="code">);<br>
+    &nbsp;&nbsp; <strong>&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Champ3</span><span class="code">.setEchoChar</strong>('</span><span class="var">*</span><span class="code">');
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>entrée de carcatère cachée<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; } <br>
+    &nbsp;&nbsp;&nbsp; public void paint(Graphics</span><span class="var"> g</span><span class="code">)<br>
+    &nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">affiche</span><span class="code">=Integer.toString (</span><strong><span class="var">Champ1</span><span class="code">.getColumns</strong>());
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>le nombre de caractères<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.drawString(&quot;</span><span class="var">le champ 1 a</span><span class="code"> &quot;+</span><span class="var">affiche</span><span class="code">+&quot;
+    caractères&quot;, </span><span class="var">10</span><span class="code">, </span><span class="var">130</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">. drawString(&quot;</span><span class="var">le signe de remplacement dans </span><span class="code">&quot;, </span><span class="var">10</span><span class="code">, </span><span class="var">150</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">. drawString(&quot;</span><span class="var">champs 3 est : </span><span class="code">&quot;+ </span><strong><span class="var">Champ3</span><span class="code">.getEchoChar</strong>(),
+    </span><span class="var">10</span><span class="code">, </span><span class="var">170</span><span class="code">); // </span>le symbole de remplacement<span class="code"><br>
+    <br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }&nbsp;&nbsp; </span></td>
+    <td width="24%"><p align="center">
+    <applet width="250" height="200" code="Textf.class">
+    </applet>
+    </td>
+  </tr>
+  <tr>
+    <td width="79%"><span class="code"><h3></span>gestion du contenu<span class="code"></h3>
+    </span><p><span class="code">import java.awt.*;<br>
+    import java.applet.*;<br>
+    import java.awt.event.*;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>pour la gestion des événements<span class="code"><br>
+    <br>
+    public class </span><span class="var">Textf2</span><span class="code"> extends Applet
+    implements ActionListener {<br>
+    String </span><span class="var">affiche</span><span class="code"> = &quot;</span><span class="var">change ce texte et presse 'enter</span><span class="code">'&quot;;<br>
+    String </span><span class="var">affiche2</span><span class="code"> = &quot;</span><span class="var">0</span><span class="code">&quot;;<br>
+    TextField </span><span class="var">Champ1</span><span class="code"> = new TextField
+    (&quot;</span><span class="var">Champ1</span><span class="code">&quot;, </span><span class="var">13</span><span class="code">);&nbsp;&nbsp;&nbsp; // </span>crée le champ<span class="code"><br>
+    <br>
+    &nbsp;&nbsp;&nbsp; public void init()&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; add (</span><span class="var">Champ1</span><span class="code">);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>met en place le champ<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">&nbsp;&nbsp;&nbsp;&nbsp; Champ1</span><span class="code">.addActionListener(this);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>met en place la gestion de l'événement<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; } <br>
+    &nbsp;&nbsp;&nbsp; public void paint(Graphics g)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; g.drawString(</span><span class="var">affiche</span><span class="code">, </span><span class="var">10</span><span class="code">, </span><span class="var">130</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; g.drawString(</span><span class="var">affiche2</span><span class="code">, </span><span class="var">10</span><span class="code">, </span><span class="var">50</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void actionPerformed(ActionEvent evt) {
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // </span>traitement des
+    événements<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">affiche</span><span class="code"> = &quot;</span><span class="var">BRAVO</span><span class="code">&quot;;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">affiche2</span><span class="code">= &quot;</span><span class="var">tu as écrit :</span><span class="code">&quot;
+    + </span><span class="var">Champ1</span><span class="code">.<strong>getText</strong>();
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // </span>lit
+    le contenu du champ<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">&nbsp;&nbsp;&nbsp; Champ1</span><span class="code">.<strong>setText</strong>(&quot;</span><span class="var">merci</span><span class="code">&quot;);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>écrit dans le&nbsp; champ<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; repaint();
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }&nbsp;&nbsp;&nbsp; </span></td>
+    <td width="24%">
+    <applet width="250" height="200" code="Textf2.class">
+    </applet>
+    </td>
+  </tr>
+  <tr>
+    <td width="79%"><span class="code"><h4></span>mise en place<span class="code"></h4>
+    </span><p><span class="code">import java.awt.*;<br>
+    import java.applet.*;<br>
+    <br>
+    public class </span><span class="var">Textf3</span><span class="code"> extends Applet {<br>
+    TextField </span><span class="var">Champ1</span><span class="code"> = new TextField
+    (&quot;</span><span class="var">champ1</span><span class="code">&quot;,5);<br>
+    TextField </span><span class="var">Champ2</span><span class="code"> = new TextField
+    (&quot;</span><span class="var">champ2</span><span class="code">&quot;,6);<br>
+    Button </span><span class="var">bouton1</span><span class="code"> = new Button (&quot;</span><span class="var">presse1</span><span class="code">&quot;); <br>
+    Label </span><span class="var">texte1</span><span class="code"> = new Label (&quot;</span><span class="var">texte 1</span><span class="code">&quot;);<br>
+    Label </span><span class="var">texte2</span><span class="code"> = new Label (&quot;</span><span class="var">texte 2</span><span class="code">&quot;);<br>
+    &nbsp;&nbsp;&nbsp; public void init(){<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; setLayout(new GridLayout(1,0)); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Panel </span><span class="var">p1, p2, p3, p4, p5</span><span class="code">;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>défini 5 zones<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">&nbsp;&nbsp; p1</span><span class="code"> =
+    new Panel(new BorderLayout()); <br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">&nbsp;&nbsp; p2</span><span class="code"> =
+    new Panel (new BorderLayout()); <br>
+    </span><span class="var">&nbsp;&nbsp; </span><span class="code">&nbsp;&nbsp;&nbsp; </span><span class="var">p3</span><span class="code"> = new Panel(); <br>
+    &nbsp;&nbsp; </span><span class="var">&nbsp;&nbsp; </span><span class="code"></span><span class="var">p4</span><span class="code"> = new Panel();<br>
+    </span><span class="var">&nbsp;&nbsp; </span><span class="code">&nbsp;&nbsp;&nbsp; </span><span class="var">p5</span><span class="code"> = new Panel();<br>
+    &nbsp;&nbsp; </span><span class="var">&nbsp;&nbsp; </span><span class="code"></span><span class="var">p1</span><span class="code">.setBackground(Color.yellow);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // </span>met une couleur de fond (pour les différencier)<span class="code"><br>
+    </span><span class="var">&nbsp;&nbsp; </span><span class="code">&nbsp;&nbsp;&nbsp; </span><span class="var">p2</span><span class="code">.setBackground(Color.gray); <br>
+    &nbsp;&nbsp; </span><span class="var">&nbsp;&nbsp; </span><span class="code"></span><span class="var">p3</span><span class="code">.setBackground(Color.red); <br>
+    </span><span class="var">&nbsp;&nbsp; </span><span class="code">&nbsp;&nbsp;&nbsp; </span><span class="var">p5</span><span class="code">.setBackground(Color.black); <br>
+    &nbsp;&nbsp; </span><span class="var">&nbsp;&nbsp; </span><span class="code">add(</span><span class="var">p1</span><span class="code">);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>met en place la zone 1<span class="code"><br>
+    </span><span class="var">&nbsp;&nbsp; </span><span class="code">&nbsp;&nbsp;&nbsp; add(</span><span class="var">p2</span><span class="code">); <br>
+    &nbsp;&nbsp; </span><span class="var">&nbsp;&nbsp; </span><span class="code"></span><span class="var">p3</span><span class="code">.setSize(</span><span class="var">150</span><span class="code">,</span><span class="var">150</span><span class="code">); <br>
+    </span><span class="var">&nbsp;&nbsp; </span><span class="code">&nbsp;&nbsp;&nbsp; </span><span class="var">p4</span><span class="code">.setSize(</span><span class="var">100</span><span class="code">,</span><span class="var">40</span><span class="code">); <br>
+    &nbsp;&nbsp; </span><span class="var">&nbsp;&nbsp; </span><span class="code"></span><span class="var">p5</span><span class="code">.setSize(</span><span class="var">50</span><span class="code">,</span><span class="var">50</span><span class="code">);<br>
+    </span><span class="var">&nbsp;&nbsp; </span><span class="code">&nbsp;&nbsp;&nbsp; </span><span class="var">p2</span><span class="code">.add(&quot;North&quot;, </span><span class="var">p3</span><span class="code">);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>met en place la zone 3 au haut de la zone 2<span class="code"><br>
+    &nbsp;&nbsp; </span><span class="var">&nbsp;&nbsp; </span><span class="code"></span><span class="var">p2</span><span class="code">.add(&quot;South&quot;,</span><span class="var">
+    p4</span><span class="code">);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>met en place la zone 4 au bas de la zone 2<span class="code"><br>
+    </span><span class="var">&nbsp;&nbsp; </span><span class="code">&nbsp;&nbsp;&nbsp; </span><span class="var">p1</span><span class="code">.add(&quot;North&quot;,</span><span class="var">texte1</span><span class="code">);<br>
+    &nbsp;&nbsp; </span><span class="var">&nbsp;&nbsp; </span><span class="code"></span><span class="var">p1</span><span class="code">.add(&quot;Center&quot;,</span><span class="var">
+    p5</span><span class="code">);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>met en place la zone 5 au centre de la zone 1<span class="code"><br>
+    </span><span class="var">&nbsp;&nbsp; </span><span class="code">&nbsp;&nbsp;&nbsp; </span><span class="var">p1</span><span class="code">.add(&quot;South&quot;,</span><span class="var">texte2</span><span class="code">);<br>
+    &nbsp;&nbsp; </span><span class="var">&nbsp;&nbsp; </span><span class="code"></span><span class="var">p2</span><span class="code">.add(</span><span class="var">Champ2</span><span class="code">);<br>
+    </span><span class="var">&nbsp;&nbsp; </span><span class="code">&nbsp;&nbsp;&nbsp; </span><span class="var">p3</span><span class="code">.add(</span><span class="var">Champ1</span><span class="code">);<br>
+    &nbsp;&nbsp; </span><span class="var">&nbsp;&nbsp; </span><span class="code"></span><span class="var">p5</span><span class="code">.add(</span><span class="var">bouton1</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; } <br>
+    }&nbsp;&nbsp;&nbsp; </span></td>
+    <td width="24%">
+    <applet width="250" height="200" code="Textf3.class">
+    </applet>
+    </td>
+  </tr>
+  <tr>
+    <td width="79%"><h4><a name="mise2">mise</a> en place 2</h4>
+    <p><span class="code">import java.awt.*;<br>
+    import java.applet.*;<br>
+    <br>
+    public class </span><span class="var">Textf4</span><span class="code"> extends Applet {<br>
+    private Label </span><span class="var">etiquette1</span><span class="code"> = null; <br>
+    private TextField </span><span class="var">Champ1</span><span class="code"> = null;<br>
+    <br>
+    &nbsp;&nbsp;&nbsp; public </span><span class="var">Textf4</span><span class="code"> (){<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; super();<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; <br>
+    &nbsp;&nbsp;&nbsp; private java.awt.Label get</span><span class="var">etiquette1</span><span class="code">() { <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if (</span><span class="var">etiquette1</span><span class="code"> == null) { <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">etiquette1</span><span class="code"> = new Label(); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">etiquette1</span><span class="code">.setName(&quot;</span><span class="var">Texte
+    1</span><span class="code">&quot;); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">etiquette1</span><span class="code">.setText(&quot;</span><span class="var">Test</span><span class="code">&quot;);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">etiquette1</span><span class="code">.setBounds(</span><span class="var">50</span><span class="code">, </span><span class="var">50</span><span class="code">, </span><span class="var">100</span><span class="code">, </span><span class="var">20</span><span class="code">); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">etiquette1</span><span class="code">.setAlignment(java.awt.Label.LEFT);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; return </span><span class="var">etiquette1</span><span class="code">; <br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; private TextField get</span><span class="var">Champ1</span><span class="code">() {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if (</span><span class="var">Champ1</span><span class="code"> == null) {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Champ1</span><span class="code"> = new TextField();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Champ1</span><span class="code">.setName(&quot;</span><span class="var">Champ1</span><span class="code">&quot;); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Champ1</span><span class="code">.setText(&quot;</span><span class="var">droite</span><span class="code">&quot;); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Champ1</span><span class="code">.setBounds(</span><span class="var">90</span><span class="code">, </span><span class="var">170</span><span class="code">, </span><span class="var">150</span><span class="code">, </span><span class="var">20</span><span class="code">); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Champ1</span><span class="code">.setColumns(</span><span class="var">8</span><span class="code">); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; return </span><span class="var">Champ1</span><span class="code">; <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br>
+    &nbsp;&nbsp;&nbsp; public void init(){<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; super.init(); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this.setName(&quot;</span><span class="var">Texte
+    4</span><span class="code">&quot;); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this.setLayout(null); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this.setSize(</span><span class="var">250</span><span class="code">, </span><span class="var">200</span><span class="code">); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this.add(this.get</span><span class="var">etiquette1</span><span class="code">(), this.get</span><span class="var">etiquette1</span><span class="code">().getName());
+    <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this.add(this.get</span><span class="var">Champ1</span><span class="code">(), this.get</span><span class="var">Champ1</span><span class="code">().getName());
+    <br>
+    &nbsp;&nbsp;&nbsp; } <br>
+    }<br>
+    </span></td>
+    <td width="24%">
+    <applet width="250" height="200" code="Textf4.class">
+    </applet>
+    </td>
+  </tr>
+</table>
+</center></div><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%"><a href="JavaA131.htm#BOUTC"><img src="../../Divers/Fond/titre.gif" alt="titre.gif (1044 octets)" WIDTH="40" HEIGHT="40"></a></td>
+    <td width="50%"><p align="right"><a href="../../index.htm"><img src="../../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" WIDTH="40" HEIGHT="40"></a></td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="../../../Electr/Code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title>tout savoir en installation électrique</title>
+<meta NAME="description" CONTENT="mini traité d'électricité">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="dS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20110924">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+
+<base target="second">
+<title>les joies du dimensionnement des diff&#65533;renciels de protection</title>
+<script language="JavaScript">
+function calculT4(form)
+{
+if (form.T3.value==1)
+	form.T4.value=1;
+if (form.T3.value>1 && form.T3.value <4)
+	form.T4.value=0.8;
+if (form.T3.value>3 && form.T3.value <6)
+	form.T4.value=0.7;
+if (form.T3.value>5 && form.T3.value <10)
+	form.T4.value=0.6;
+if (form.T3.value>9)
+	form.T4.value=0.5;
+form.T1.value = voir(form.T2.value*form.T4.value);
+}
+
+function calculT3(form)
+{
+if ( form .T4.value ==1)
+	form.T3.value ="1";
+else
+{
+if ( form .T4.value ==0.8)
+	form.T3.value ="2 ou 3";
+else
+{
+if ( form .T4.value ==0.7)
+	form.T3.value ="4 ou 5";
+else{
+
+if ( form .T4.value ==0.6)
+	form.T3.value ="6, 7, 8 ou 9";
+else
+{
+if ( form .T4.value ==0.5)
+	form.T3.value =" > 10 ";
+else
+{
+form.T3.value="impossible";
+}
+}
+}
+}
+}
+form.T1.value = voir(form.T2.value*form.T4.value);
+}
+
+function calculDDR1(form)
+{
+form.T1.value = voir(form.T2.value*form.T4.value);
+}
+
+function voir (In)
+{
+if (In <=10 )
+	In=10;
+if (In >10 && In<= 13 )
+	In=13;
+if (In >13 && In<= 16 )
+	In=16;
+if (In >16 && In<= 20 )
+	In=20;
+if (In >20 && In<= 25 )
+	In=25;
+if (In >25 && In<= 32 )
+	In=32;
+if (In >32 && In<= 40 )
+	In=40;
+if (In>40 && In<= 63)
+	In=63;
+if (In>63 && In<= 80 )
+	In=80;
+if (In>80 && In<= 100)
+	In=100;
+return In;
+}
+
+ // .......................deuxieme fonction ..............
+
+function calculDDR2(form)
+{
+form.T11.value = voir(form.T12.value);
+}
+
+</script>
+
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body>
+<div align="center"><center>
+
+<table border="0" width="761">
+  <tr>
+    <td width="50">&nbsp;</td>
+    <td width="883" colspan="2"><h2 align="center">dimensionnement des DDR 
+	(anciennement FI)</h2>
+    <p align="center">dispositif diff&#65533;renciel r&#65533;siduel</td>
+    <td width="40"><p align="right">&nbsp;</td>
+  </tr>
+  <tr>
+    <td colspan="2"><h4>le DDR&nbsp; pr&#65533;c&#65533;de des c/s :&nbsp;</h4>
+    <form name="C1">
+      <div align="center"><center><p>somme des <em>I</em><sub>n c/s</sub> <input type="text" name="T2" value="20" size="5" onchange="calculDDR1(C1)" onfocus="this.select()"> 
+		  [A],&nbsp;&nbsp;&nbsp; nombre de c/s. <input type="text" name="T3" value="4 &#65533; 5" size="9" onchange="calculT4(C1)" onfocus="this.select()"> 
+		  &nbsp;facteur de simultan&#65533;it&#65533; : <input type="text" name="T4" value="0.7" size="3" onchange="calculT3(C1)" onfocus="this.select()">
+      	&nbsp;&nbsp;<br>
+      	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>&nbsp;&nbsp;&nbsp;
+      <em>I</em><span class="ind">n DDR</span><input type="text" name="T1" value="20" size="5" onchange="form.T2.value= form.T1.value/form.T4.value" onfocus="this.select()"> 
+		  [A], </strong></p>
+      </center></div>
+    </form>
+    <p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <h4><strong>le DDR&nbsp; pr&#65533;c&#65533;de des r&#65533;cepteurs </strong>: &nbsp;</h4>
+    <form name="C2">
+      <div align="center"><center><p>&nbsp;&nbsp;&nbsp; somme des <em>I</em><span class="ind">n 
+		  des r&#65533;cepteurs</span> : <input type="text" name="T12" value="20" size="5" onchange="calculDDR2(this.form)" onfocus="this.select()"> 
+		  [A], </p>
+      </center></div><div align="center"><center><p><strong><em>I</em><span class="ind">n 
+			DDR</span><input type="text" name="T11" value="20" size="5" onchange="form.T2.value= form.T1.value" onfocus="this.select()"> 
+			[A], </strong></p>
+      </center></div>
+    </form>
+    </td>
+    <td width="377" colspan="2"><img src="DDR.gif" width="559" height="432" alt="DDR.gif (3792 octets)"></td>
+  </tr>
+</table>
+</center></div><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="100%" align="center">&nbsp;<p>&nbsp;</p>
+    <p>&nbsp;</td>
+  </tr>
+</table>
+</center></div>
+
+<p>&nbsp;</p>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<html>
+
+<head><script language="JavaScript">
+
+var A2 = 11.2;
+var A3 = 10.4;
+var n2 = 0.6118;
+var n3 = 0.605;
+var Iadm;
+
+function calcul_mrA(form) {
+	A2 = 11.2;
+	A3 = 10.4;
+	n2 = 0.6118;
+	n3 = 0.605;
+	form.mp.value="fils -> conduit ENC l'isolation thermique";
+	calculI (form);
+}
+
+function calcul_mrB(form) {
+	A2 = 13.5;
+	A3 = 11.84;
+	n2 = 0.625;
+	n3 = 0.628;
+	form.mp.value="fils -> conduit AP bois ou dans une goulotte";
+	calculI (form);
+}
+function calcul_mrA2(form) {
+	if (form.S.selectedIndex <12 ) { // <150mm2
+		A2 = 10.8;
+		A3 = 10.1;
+		n2 = 0.6015;
+		n3 = 0.592;
+	}
+	else {
+		n2 = 0.6118;
+		n3 = 0.605;
+		A2 = 10.19;
+		A3 = 9.46;
+	}
+	form.mp.value="câble -> conduit ENC l'isolation thermique";
+	calculI (form);
+}
+function calcul_mrB2(form) {
+	A2 = 13.1;
+	A3 = 11.65;
+	n2 = 0.6;
+	n3 = 0.6005;
+	form.mp.value="câble -> conduit AP bois ou dans une goulotte";
+	calculI (form);
+}
+function calcul_mrC(form) {
+	A2 = 15;
+	n2 = 0.625;
+	if (form.S.selectedIndex < 6) {  // < 25 mm2
+		A3 = 13.5;
+		n3 = 0.625;
+	}
+	else {
+		A3 = 12.4;
+		n3 = 0.635;
+	}
+	form.mp.value="câble -> AP  ou dans chemin de câbles";
+	calculI (form);
+}
+function calcul_mrE(form) {
+	if (form.S.selectedIndex < 6) {
+		A2 = 16.8;
+		n2 = 0.62;
+		A3 = 14.3;
+		n3 = 0.62;
+	}
+	else {
+		A2 = 14.9;
+		n2 = 0.646;
+		A3 = 12.9;
+		n3 = 0.64;
+	}
+	form.mp.value="câble multiconducteur à l'air libre :  dans corbeaux ou échelle à câbles ou suspendu";
+	calculI (form);
+}
+function calcul_mrF(form) {
+	A2 = 17.1;
+	A3 = 13.28;
+	n2 = 0.632;
+	n3 = 0.6564;
+	form.mp.value="câble monoconducteur jointif à l'air libre :  dans corbeaux ou échelle à câbles ou suspendu -- dès 25 mm2 --";
+	calculI (form);
+}
+function calcul_mrFc(form) {
+	A2 = 13.75;
+	A3 = 13.75;
+	n2 = 0.6581;
+	n3 = 0.6581;
+	form.mp.value="câble monoconducteur jointif à l'air libre : câble dans corbeaux ou échelle à câbles -- dès 25 mm2 --";
+	calculI (form);
+}
+function calcul_mrGh(form) {
+	A2 = 18.75;
+	A3 = 18.75;
+	n2 = 0.637;
+	n3 = 0.637;
+	form.mp.value="câble monoconducteur espacé à l'air libre :  dans corbeaux ou sur isolateur -- dès 25 mm2 --";
+	calculI (form);
+}
+function calcul_mrGv(form) {
+	A2 = 15.8;
+	A3 = 15.8;
+	n2 = 0.654;
+	n3 = 0.654;
+	form.mp.value="câble monoconducteur espacé à l'air libre : dans corbeaux ou échelle à câbles -- dès 25 mm2 --";
+	calculI (form);
+}
+function changeI (form) {
+	if (form.MR[1].checked)
+		calcul_mrA2 (form);
+	if (form.MR[4].checked)
+		calcul_mrC (form);
+	if (form.MR[5].checked)
+		calcul_mrE (form);
+	if (form.MR[0].checked || form.MR[2].checked || form.MR[3].checked || form.MR[6].checked || form.MR[7].checked || form.MR[8].checked)
+		calculI(form);
+}
+
+function calculI(form) {
+	S =form.S.options[form.S.selectedIndex].value;
+	temp = form.T.options[form.T.selectedIndex].value;
+	Iadm=temp * A2 * Math.pow(S,n2);
+	arrondi();
+	form.Ia2.value =Iadm
+	Iadm=temp * A3 * Math.pow(S,n3);
+	arrondi();
+	form.Ia3.value =Iadm
+
+}
+
+
+function arrondi() {
+	deci = Iadm - Math.floor(Iadm)
+	if (Iadm <20) {
+		if (deci > 0.74999)
+			Iadm =Math.ceil (Iadm);
+		else {
+			if (deci < 0.25 )
+				Iadm = Math.floor (Iadm)
+			else
+				Iadm = Iadm - deci + 0.5;
+		}
+	}
+	else {         // plus grand que 20
+		if (deci > 0.4999)
+			Iadm = Math.ceil(Iadm);
+		else
+			Iadm = Math.floor(Iadm);
+	}
+
+}
+
+</script>
+
+<title>calcul du courant admissible</title>
+<base target="principal">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="33%"><a href="C_Iadm.htm" target="_parent"><img src="../../Divers/Fond/agran.gif" alt="agran.gif (1031 octets)" WIDTH="40" HEIGHT="40"></a></td>
+    <td width="33%"><h3 align="center">Calcul du courant admissible </h3>
+    </td>
+    <td width="34%"></td>
+  </tr>
+</table>
+</center></div>
+
+<form name="C1">
+  <div align="center"><center><table border="1" width="100%">
+    <tr>
+      <th width="33%">1° choisisez une méthode de réference</th>
+      <td width="33%">&nbsp;<div align="center"><center><table border="0" width="100%">
+        <tr>
+          <td width="50%"><input type="radio" name="MR" value="A" CHECKED ONCLICK="calcul_mrA(this.form)"> A1</td>
+          <td width="50%"><input type="radio" name="MR" value="A2" ONCLICK="calcul_mrA2(this.form)">A2</td>
+        </tr>
+        <tr>
+          <td width="50%"><input type="radio" name="MR" value="B" ONCLICK="calcul_mrB(this.form)">B1</td>
+          <td width="50%"><input type="radio" name="MR" value="B2" ONCLICK="calcul_mrB2(this.form)">B2</td>
+        </tr>
+        <tr>
+          <td width="50%"><input type="radio" name="MR" value="C" ONCLICK="calcul_mrC(this.form)">C</td>
+          <td width="50%"><input type="radio" name="MR" value="E" ONCLICK="calcul_mrE(this.form)">E</td>
+        </tr>
+        <tr>
+          <td width="50%"><input type="radio" name="MR" value="F" ONCLICK="calcul_mrF(this.form)">F</td>
+          <td width="50%"><input type="radio" name="MR" value="Fc" ONCLICK="calcul_mrFc(this.form)">Fcontigus</td>
+        </tr>
+        <tr>
+          <td width="50%"><input type="radio" name="MR" value="Gh" ONCLICK="calcul_mrGh(this.form)">G
+          horizontal</td>
+          <td width="50%"><input type="radio" name="MR" value="Gv" ONCLICK="calcul_mrGv(this.form)">G
+          vertical</td>
+        </tr>
+      </table>
+      </center></div></td>
+      <td width="34%">ce qui correspond à ces modes de pose :<p><textarea name="mp" ROWS="5" COLS="25"> fils -&gt; conduit ENC l'isolation thermique </textarea> </td>
+    </tr>
+    <tr>
+      <th width="33%">2° choisissez une section de ligne</th>
+      <td width="33%"><div align="center"><center><p><select Name="S" size="1" onchange="changeI(this.form)">
+        <option value="1.5" selected>1,5 </option>
+        <option value="2.5"> 2,5</option>
+        <option value="4">4 </option>
+        <option value="6">6 </option>
+        <option value="10">10 </option>
+        <option value="16">16 </option>
+        <option value="25">25 </option>
+        <option value="35">35 </option>
+        <option value="47.5">50 </option>
+        <option value="70">70 </option>
+        <option value="95">95 </option>
+        <option value="120">120 </option>
+        <option value="150">150 </option>
+        <option value="185">185</option>
+        <option value="240">240</option>
+        <option value="300">300 </option>
+      </select></td>
+      <td align="center">&nbsp;</td>
+    </tr>
+    <tr align="center">
+      <th width="33%">3° modifiez si nécessaire la température ambiante</th>
+      <td width="33%"><div align="center"><center><p><select Name="T" size="1" onchange="calculI(this.form)">
+        <option value="1.22">10 </option>
+        <option value="1.17">15 </option>
+        <option value="1.12">20 </option>
+        <option value="1.06" selected>25 </option>
+        <option value="1">30 </option>
+        <option value="0.94">35 </option>
+        <option value="0.87">40 </option>
+        <option value="0.79">45 </option>
+        <option value="0.71">50 </option>
+        <option value="0.61">55 </option>
+        <option value="0.5">60 </option>
+      </select></td>
+      <td width="34%" align="center">Dans ces calculs, je ne tiens pas compte des facteurs de
+      groupements qui peuvent amener une diminution du courant admissible</td>
+    </tr>
+    <tr align="center">
+      <td width="33%"><font color="#FF0000">I max admissible : </font></td>
+      <td width="33%"><font color="#FF0000">en monophasé : <input type="text" name="Ia2" value="15" size="3">[A]</font><p><font color="#FF0000">en triphasé :
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <input type="text" name="Ia3" value="14" size="3">[A]</font></td>
+      <td width="34%">Si vous devez protéger la ligne contre les surcharges, choisisez un
+      coupe-surintensité d'un I<sub>n</sub> plus petit ou égale à I<sub>adm</sub>.<p>Si vous
+      ne devez protéger la ligne que contre les c.-c., son choix doit être fait pour qu'il
+      coupe en 5 s et avant l'endommagement de la ligne (calcul du I<sub>k</sub>)</td>
+    </tr>
+    <tr align="center">
+      <td width="33%"><div align="center"><center><p>Ces calculs sont fait avec la formules <br>
+      I<sub>adm</sub> = A . a<sup>n</sup></td>
+      <td width="33%" align="center">Ces valeurs sont valables pour des canalisations en cuivre
+      isolées en PVC </td>
+      <td width="34%" align="center">&nbsp;</td>
+    </tr>
+  </table>
+  </center></div>
+</form>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%"><ul>
+      <li><a href="Nibt2kfra.htm" target="_parent">NIBT</a></li>
+      <li><a href="facteur_T.htm">coéficent de température</a></li>
+      <li>facteur de groupement ( et simultanéïté) kg ou kgh</li>
+      <li><a href="cDim_IK.htm">calcul de Ik</a></li>
+      <li><a href="lstcs.htm" target="V1">liste des courbes de coupe-surintensité</a></li>
+      <li><a href="fusion_t.htm">courant et temps de coupure des coupe-surintensité</a></li>
+    </ul>
+    </td>
+    <td width="50%"><a href="../../index.htm" target="_parent"><img src="../../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" align="right" WIDTH="40" HEIGHT="40"></a></td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

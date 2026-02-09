@@ -1,0 +1,195 @@
+<html>
+
+<head>
+<meta content="text/html; charset=windows-1252" http-equiv="Content-Type"></meta>
+</head>
+	<body>
+	
+	
+	<canvas id ="canvredr1" width ="760" height ="270" onclick="voirsouris(event)">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<P><script>
+
+
+var canvredr1 = document.getElementById('canvredr1');
+var contextredr1 = canvredr1.getContext('2d');
+
+
+var Ox = 10;
+var Oy = 150;
+var Ual = 3;
+var fre=50;
+ech = Ual/100;
+var t=0;
+var i;
+var Fx; var Fy;
+var signal=1;
+var sourisX; var sourisY;
+
+function voirsouris(event) {
+	var XYrect = canvredr1.getBoundingClientRect(); //**
+	sourisX = Math.round(event.clientX- XYrect.left);
+	sourisY = Math.round(event.clientY - XYrect.top);
+	if (sourisX > 180 && sourisX < 199 && sourisY < 11 )
+	{Ual = Ual * 2;}
+	if (sourisX > 200 && sourisX < 210 && sourisY < 11 )
+	{Ual = Ual / 2;}
+	if (sourisX > 430 && sourisX < 449 && sourisY < 11 )
+	{fre = fre * 1.1;}
+	if (sourisX > 450 && sourisX < 460 && sourisY < 11 )
+	{fre = fre / 1.1;}
+traceAM();	
+}
+
+function traceAM(){
+
+ech = Ual/100;
+contextredr1.clearRect(0, 0, canvredr1.width, canvredr1.height);
+tracecredre1();
+//choix de la source
+contextredr1.beginPath(); 
+contextredr1.fillStyle  = "rgba(0,0,0,1)";
+contextredr1.font = "12pt Times, Arial";
+contextredr1.textAlign = "right";
+contextredr1.fillText("tension source :  +   -",210 , 10); //signal =2
+contextredr1.fillText("fréquence source :  +   -" ,460 , 10); // signal =1
+contextredr1.stroke()
+
+t=0;
+
+contextredr1.beginPath(); // signal source
+contextredr1.fillStyle  = "rgba(0,0,250,1)";
+contextredr1.font = "12pt Times, Arial";
+contextredr1.textAlign = "left";
+contextredr1.fillText("Û",Ox+10 , Oy-110);
+contextredr1.fillText("alimentation = "+ Ual+"[V]",Ox+20 , Oy-108);
+contextredr1.stroke()
+
+contextredr1.beginPath();  // axe 1
+contextredr1.lineWidth  = 1;
+contextredr1.strokeStyle   = "rgba(0,0,0,1)"
+contextredr1.moveTo( Ox, Oy-90);
+contextredr1.lineTo( Ox, Oy+80) ;
+Fx=Ox; Fy=Oy-90; flechev();
+contextredr1.moveTo( Ox, Oy);
+contextredr1.lineTo( Ox+500, Oy) ;
+Fx=Ox+500; Fy=Oy;
+flecheh();
+contextredr1.stroke();
+
+
+contextredr1.beginPath(); // affiche axes
+contextredr1.fillStyle  = "rgba(0,0,00,1)";
+contextredr1.textAlign = "left";	
+contextredr1.fillText("t = 25 [ms]",450, Oy+20);
+contextredr1.fillText("u",1, Oy-100);
+contextredr1.fillText("fréquence = "+ Math.round(fre)+ "[Hz]",Ox+10, Oy+120);
+contextredr1.stroke();
+
+contextredr1.beginPath();   // sinusiode
+contextredr1.lineWidth  = 2;
+contextredr1.strokeStyle   = "rgba(0,0,250,1)"
+contextredr1.moveTo( Ox, Oy);
+
+for (i=0; i<fre*0.09*Math.PI; i+=0.0006*fre) {
+	t +=1;
+	contextredr1.lineTo( Ox +t, Oy  - Ual/ech*Math.sin(i)) ;
+}
+contextredr1.stroke();
+
+contextredr1.beginPath();   // diode
+contextredr1.strokeStyle   = "rgba(250,0,250,1)"
+t=0;
+contextredr1.moveTo( Ox, Oy);
+
+for (i=0; i<fre*0.09*Math.PI; i+=0.0006*fre) {
+	t +=1;
+	if (Ual*Math.sin(i) > 0.7) {
+		contextredr1.lineTo( Ox +t, Oy  - 0.7/ech) ;
+	} else {
+		contextredr1.lineTo( Ox +t, Oy  - Ual/ech*Math.sin(i)) ;
+	}
+}
+contextredr1.stroke();
+
+contextredr1.beginPath();   // Uc
+contextredr1.strokeStyle   = "rgba(150,150,250,1)";
+t=0;
+contextredr1.moveTo( Ox, Oy);
+//contextredr1.lineTo( Ox +t, Oy  +i) ;
+
+for (i=0; i<fre*0.09*Math.PI; i+=0.0006*fre) {
+	t +=1;
+	if (Ual*Math.sin(i) > 0.7) {
+		contextredr1.lineTo( Ox +t, Oy  - (Ual*Math.sin(i)-0.7)/ech) ;
+	} else {
+		contextredr1.lineTo( Ox +t, Oy) ;
+	}
+}
+contextredr1.stroke();
+
+contextredr1.stroke();
+
+
+} // fin traceAM
+
+
+traceAM();
+function flechev () { // flèche verti
+	contextredr1.moveTo( Fx-5,Fy+10);
+	contextredr1.lineTo( Fx, Fy) ;
+	contextredr1.lineTo( Fx+5, Fy+10) ;
+} // fin fleche verticale
+function flecheh () { // flèche hori
+	contextredr1.moveTo( Fx-10,Fy-5);
+	contextredr1.lineTo( Fx, Fy) ;
+	contextredr1.lineTo( Fx-10, Fy+5) ;
+} // fin fleche hori
+
+function tracecredre1() {
+	contextredr1.beginPath(); 
+	var Oxr = Ox + 530;
+	var Oyr = Oy - 80;
+	contextredr1.lineWidth  = 2;
+	contextredr1.strokeStyle = "black";
+	contextredr1.arc( Oxr,Oyr+70,20, 0, 2*Math.PI) // source U
+	
+	contextredr1.moveTo(Oxr,Oyr+140);  // circuit
+	contextredr1.lineTo(Oxr,Oyr);
+	contextredr1.lineTo(Oxr+200,Oyr) ;
+	contextredr1.lineTo(Oxr+200,Oyr+30) ;
+	contextredr1.moveTo(Oxr,Oyr+140) ;
+	contextredr1.lineTo(Oxr+200,Oyr+140) ;
+	contextredr1.lineTo(Oxr+200,Oyr+110) ;
+	contextredr1.rect(Oxr+190,Oyr+30,20,80); // résistance
+	
+	contextredr1.moveTo(Oxr+80,Oyr-10) ;  // doide
+	contextredr1.lineTo(Oxr+80,Oyr+10) ;
+	contextredr1.lineTo(Oxr+100,Oyr) ;
+	contextredr1.lineTo(Oxr+80,Oyr-10) ;
+	contextredr1.moveTo(Oxr+100,Oyr-10) ;
+	contextredr1.lineTo(Oxr+100,Oyr+10) ;
+    contextredr1.font = "12pt Times, Arial";
+	contextredr1.textAlign = "left";
+	contextredr1.fillStyle  = "rgba(0,0,250,1)";
+	contextredr1.fillText("Û = "+ Ual+"[V]",Oxr+25 , Oyr+65);
+	contextredr1.fillStyle  = "rgba(250,0,250,1)";
+	contextredr1.fillText("tension de seuil de la diode : 0,7 [V]",Oxr-15 , Oyr-25);
+	contextredr1.fillStyle  = "rgba(0,0,0,1)";
+	contextredr1.fillText("diode selon le modèle à coude",Oxr , Oyr+165);
+	contextredr1.fillStyle  = "rgba(150,150,250,1)";
+	contextredr1.textAlign = "right";
+	var Ucc = Ual-0.7
+	contextredr1.fillText("Ûc = "+ Ucc + "[V]",Oxr+180 , Oyr+85);
+	contextredr1.stroke();
+	
+	
+} // fin trace redresseur 1
+
+      </script>
+			
+			
+			
+	</body>
+</html>

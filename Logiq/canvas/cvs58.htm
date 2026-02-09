@@ -1,0 +1,281 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=ProgId content=Word.Document>
+<link rel=File-List href="img/filelist.xml">
+<link rel=Edit-Time-Data href="img/editdata.mso">
+<link rel=themeData href="img/themedata.thmx">
+<link rel=colorSchemeMapping href="img/colorschememapping.xml">
+
+
+<style type="text/css">
+.auto-style2 {
+	border-collapse: collapse;
+	border: 2px solid #000080;
+}
+.auto-style15 {
+	text-align: center;
+}
+
+			.code dt
+			{
+				color:#B9BDB6;
+			}
+
+			.blue
+			{
+				color:#4FA1CF;
+			}
+		
+			.code dd
+			{
+				color:#B9BDB6;
+			}
+			
+			.auto-style17 {
+	color: #800000;
+}
+			
+			</style>
+
+
+</head>
+
+<body lang=FR-CH style='tab-interval:35.45pt' bgcolor='#F9F9F9'>
+
+		<span style='mso-spacerun:yes'>
+
+<table class="auto-style2" style="width: 80%" align="center">
+	<tr>
+		<td style="width: 627px; height: 95px;"><span style='mso-spacerun:yes'>
+
+
+		<dt>var soleilPosX = canv58.width/2;&nbsp;&nbsp;
+
+		<span style='mso-spacerun:yes' class="auto-style17">
+
+		// Soleil&nbsp; au centre</span></dt>
+		<dt>var soleilPosY = canv58.height/2;
+		</dt>
+		<dt>var soleilDiametre = 100;
+		</dt>
+		<dt>var soleilCouleur = 
+		&quot;yellow&quot;;</dt>
+		<dt>var planete1PosX = 70;
+		<span class="auto-style17">&nbsp;</span><span style='mso-spacerun:yes' class="auto-style17">//Planète 1
+
+
+</span>
+
+		</dt>
+		<dt>var planete1PosY = 70;
+		</dt>
+		<dt>var planete1Diametre = 
+		20; </dt>
+		<dt>var planete1Couleur = 
+		&quot;forestgreen&quot;; </dt>
+		<dt>var planete1Vitesse = 2;</dt>
+		<dt>var planete2PosX = 180;&nbsp;
+
+		<span style='mso-spacerun:yes' class="auto-style17">
+
+		//Planète 2
+
+
+</span>
+
+		</dt>
+		<dt>var planete2PosY = 0;
+		</dt>
+		<dt>var planete2Diametre = 
+		30; </dt>
+		<dt>var planete2Couleur = 
+		&quot;blue&quot;; </dt>
+		<dt>var planete2Vitesse = 
+		1.5;</dt>
+		<dt>var satellitePosX = 30;
+		
+		<span style='mso-spacerun:yes' class="auto-style17">
+
+		//Satellite de la planète 2
+
+
+</span>
+
+		</dt>
+		<dt>var satellitePosY = 0;
+		</dt>
+		<dt>var satelliteDiametre = 
+		10; </dt>
+		<dt>var satelliteCouleur = &quot;Coral&quot;; </dt>
+		<dt>var satelliteVitesse = 
+		10;</dt>
+		<dt>var i = 0;</dt>
+		<dt>function animate(){ </dt>
+		<dd>context58.clearRect(0, 0, 
+		canv58.width, canv58.height);</dd>
+		<dd>context58.fillStyle = &quot;black&quot;;&nbsp;
+
+		<span style='mso-spacerun:yes' class="auto-style17">
+
+		//Fond noir
+
+
+</span>
+
+		</dd>
+		<dd>context58.fillRect(0, 0, 
+		canv58.width, canv58.height);</dd>
+		<dd>context58.beginPath(); <span class="auto-style17">&nbsp;</span><span style='mso-spacerun:yes' class="auto-style17">//Dessin du soleil
+
+
+</span> </dd>
+		<dd>context58.arc(soleilPosX, soleilPosY, soleilDiametre/2,
+		0, Math.PI*2); </dd>
+		<dd>context58.fillStyle = soleilCouleur; </dd>
+		<dd>context58.fill();</dd>
+		<dd>context58.save();&nbsp;
+
+		<span style='mso-spacerun:yes' class="auto-style17">
+
+		//Dessin de la planète 1</span></dd>
+		<dd>context58.translate(canv58.width/2,canv58.height/2);
+		</dd>
+		<dd>context58.rotate(i * planete1Vitesse);</dd>
+		<dd>context58.beginPath(); </dd>
+		<dd>context58.arc(planete1PosX, planete1PosY, planete1Diametre/2,
+		0, Math.PI*2); </dd>
+		<dd>context58.fillStyle = planete1Couleur; </dd>
+		<dd>context58.fill();</dd>
+		<dd>context58.restore();</dd>
+		<dd>context58.save(); 
+
+		<span style='mso-spacerun:yes'>
+
+		<span class="auto-style17">//Dessin de la planète 2</span>
+
+
+</span>
+
+		</dd>
+		<dd>context58.translate(canv58.width/<font color="red">2</font>,canv58.height/<font color="red">2</font>);
+		</dd>
+		<dd>context58.rotate(i * planete2Vitesse);</dd>
+		<dd>context58.beginPath(); </dd>
+		<dd>context58.arc(planete2PosX, planete2PosY, planete2Diametre/2,
+		0, Math.PI*2); </dd>
+		<dd>context58.fillStyle = planete2Couleur; </dd>
+		<dd>context58.fill();</dd>
+		<dd>context58.save(); 
+
+		<span style='mso-spacerun:yes'>
+
+		<span class="auto-style17">// Dessin du satellite de la planète 2</span>
+
+
+</span>
+
+		</dd>
+		<dd>context58.translate(planete2PosX, planete2PosY); </dd>
+		<dd>context58.rotate(i * satelliteVitesse);</dd>
+		<dd>context58.beginPath(); </dd>
+		<dd>context58.arc(satellitePosX, satellitePosY, satelliteDiametre/2,
+		0, Math.PI*2); </dd>
+		<dd>context58.fillStyle = soleilCouleur; </dd>
+		<dd>context58.fill();</dd>
+		<dd>context58.restore(); <span class="auto-style17">// Restaure le contexte que le 
+		sauvegarger pour le satellite</span></dd>
+		<dd>context58.restore();</dd>
+		<dd>i += <font color="red">0.01</font>;</dd>
+		<dd>window.requestAnimFrame(function() { 
+		animate() }); </dd>
+		<dt>} </dt>
+		<dt>animate(); </dt>
+		<dt></span></td>
+		<td class="auto-style15" >
+
+		<span style='mso-spacerun:yes'>
+		<br>&nbsp;
+		<canvas id ="canv58" width ="500" height = "500">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<script>
+ var canv58 = document.getElementById('canv58');
+ var context58 = canv58.getContext('2d');
+window.requestAnimFrame = (function() {
+return window.requestAnimationFrame || // La forme standardisée
+window.webkitRequestAnimationFrame || // Pour Chrome et Safari
+window.mozRequestAnimationFrame|| //Pour Firefox
+ window.oRequestAnimationFrame || // Pour Opera 
+ window.msRequestAnimationFrame  || // Pour Internet Explorer
+ function(callback){ //pour un autre
+     window.setTimeout(callback, 1000 / 60); }; 
+} )(); 
+// Soleil 
+var soleilPosX = canv58.width/2; 
+var soleilPosY = canv58.height/2; 
+var soleilDiametre = 100; 
+var soleilCouleur = "yellow";
+//Planète 1 
+var planete1PosX = 70; 
+var planete1PosY = 70; 
+var planete1Diametre = 20; 
+var planete1Couleur = "forestgreen"; 
+var planete1Vitesse = 2;
+//Planète 2 
+var planete2PosX = 180; 
+var planete2PosY = 0; 
+var planete2Diametre = 30; 
+var planete2Couleur = "green"; 
+var planete2Vitesse = 1.5;
+//Satellite de la planète 2 
+var satellitePosX = 30; 
+var satellitePosY = 0; 
+var satelliteDiametre = 10; 
+var satelliteCouleur = "lime"; 
+var satelliteVitesse = 10;
+var i = 0;
+function animate(){ 
+context58.clearRect(0, 0, canv58.width, canv58.height);//Fond de couleur noir
+ context58.fillStyle = "black";
+ context58.fillRect(0, 0, canv58.width, canv58.height);//Dessin du soleil
+ context58.beginPath();
+ context58.arc(soleilPosX, soleilPosY, soleilDiametre/2, 0, Math.PI*2);
+ context58.fillStyle = soleilCouleur;
+ context58.fill();//Dessin de la planète 1
+ context58.save();
+ context58.translate(canv58.width/2,canv58.height/2);
+ context58.rotate(i * planete1Vitesse);
+ context58.beginPath();
+ context58.arc(planete1PosX, planete1PosY, planete1Diametre/2, 0, Math.PI*2);
+ context58.fillStyle = planete1Couleur; context58.fill();context58.restore();//Dessin de la planète 2
+  context58.save();
+  context58.translate(canv58.width/2,canv58.height/2);
+  context58.rotate(i * planete2Vitesse);
+  context58.beginPath();
+  context58.arc(planete2PosX, planete2PosY, planete2Diametre/2, 0, Math.PI*2);
+  context58.fillStyle = planete2Couleur; context58.fill();// Dessin du satellite de la planète 2
+   context58.save(); context58.translate(planete2PosX, planete2PosY);
+   context58.rotate(i * satelliteVitesse);
+   context58.beginPath();
+   context58.arc(satellitePosX, satellitePosY, satelliteDiametre/2, 0, Math.PI*2);
+   context58.fillStyle = soleilCouleur;
+   context58.fill();
+   context58.restore(); // Restaure le contexte que le sauvegarger pour le satellite
+   context58.restore();i += 0.01;
+   window.requestAnimFrame(function() { animate() }); } 
+animate(); 
+
+   </script>
+  </script>
+</td>
+	</tr>
+</table>
+
+
+</span>
+
+</body>
+
+</html>

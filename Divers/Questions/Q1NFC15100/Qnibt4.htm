@@ -1,0 +1,94 @@
+<html>
+
+<head>
+<title>Question 4</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"A toi de jouer.. "+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute >= 10)
+	{window.open ("Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if (form1.reponse.selectedIndex==1)
+	{
+	form1.resultat.value ="OK cliques donc sur"+ "\r"+"le S de suivante"+ "\r"+"et en route pour la"+ "\r"+" question suivante." ;
+		form1.nfautes.value = "";
+	window.open ("Qnibt5.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "je ne sais pas non plus...";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "voir partie 5";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "voir règles complémentaires...";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "voir art. 525";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h2>Chute de tension</h2>
+<font COLOR="white">
+
+<table>
+  <tr>
+    <td><img src="../Q1nibt2K/sources.jpg" alt="sources.jpg (39802 octets)" WIDTH="397" HEIGHT="554"> </td>
+    <td><form NAME="form1">
+      <p><br>
+      Quelle est la valeur admissible maximale de la chute de tension pour de l'éclairage ( alimenté depuis le réseau) ?<br>
+      <select NAME="reponse" SIZE="1">
+        <option> 2 %</option>
+        <option> 3 %</option>
+        <option> 4 %</option>
+        <option> 5 %</option>
+        <option> 6 %</option>
+        <option> 7 %</option>
+		 <option> 8 %</option>
+      </select></p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que MOI, j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute à cette question : <textarea NAME="nfautes" ROWS="1" COLS="3"></textarea>
+      </p>
+    </form>
+    </td>
+  </tr>
+</table>
+</font>
+</body>
+</html>

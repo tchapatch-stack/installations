@@ -1,0 +1,279 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="../../Electr/code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur les moteurs électriques </title>
+<meta NAME="description" CONTENT=" tout savoir sur les moteurs électriques   ">
+<meta NAME="keywords" CONTENT="moteur universel, moteur dc, moteur a courant continu, moteur bipolaire, brushless">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="DS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20110821">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<meta NAME="revisit-after" CONTENT="days">
+<base target="principal">
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body><table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre"><a name="titre">moteurs</a> monophasés à 2 <a name="MONOP">enroulements</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><table border="1" cellpadding="4" cellspacing="4" width="100%">
+              <tr>
+                <td width="73%"><span class="corps">Ce type de moteur est constitué de deux enroulements,
+                un principal ( U1-U2) et un auxiliaire (Z1 - Z2). le rôle de l'enroulement auxiliaire est
+                de créer un <a href="../../Magnb/I_Chatoa.htm" target="_parent">champ magnétique tournant.</a>
+                Pour cela il faut non seulement que physiquement il soit décalé d'un quart de tour, mais
+                aussi électriquement. Pour cela on branche un <a href="../../Electr/I_Condo.htm" target="_parent">condensateur</a> (env. 8 µF pour un moteur de 200 W) en série avec cet
+                enroulement.<p><br>
+                Pour augmenter le couple au démarrage, il faut augmenter la capacité du <a href="../../Electr/I_Condo.htm" target="_parent">condensateur</a> soit en mettre en deuxième
+                (env. 16 µF pour un moteur de 200 W) en parallèle au premier et le déconnecter une fois
+                que le rotor tourne.</span></td>
+                <td width="28%"><img src="Mot2en.gif" alt="Mot2en.gif (1917 octets)" WIDTH="187" HEIGHT="182"></td>
+              </tr>
+            </table>
+            <p>Attention, il ne faut pas confondre ce moteur avec un 
+			<a href="I_Corpus_Moteu.htm#MONOP" target="_parent">moteur triphasé alimenté en monophasé.</a></p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <h4><a name="champmono">Champ tournant dans le moteur monophasé à 2 enroulements :</a></h4>
+            <p align="center">
+            
+				<canvas id ="canvmot1AC" width ="500" height = "500">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<script>
+var canvmot1AC = document.getElementById('canvmot1AC');
+var contextmot1AC = canvmot1AC.getContext('2d');
+window.requestAnimFrame = (function(){
+   return window.requestAnimationFrame || // La forme standardisée
+   window.webkitRequestAnimationFrame || // Pour Chrome et Safari
+   window.mozRequestAnimationFrame || //Pour Firefox 
+   window.oRequestAnimationFrame  || // Pour Opera 
+   window.msRequestAnimationFrame || // Pour Internet Explorer
+   function(callback){ // Dans le cas où le navigateur n'est pas un des précédents.
+     window.setTimeout(callback, 1000 / 60); 
+   };
+})();  
+
+var Ox = 150;
+var Oy = 350;
+var angle = 0;
+
+
+function animate(){
+  contextmot1AC.clearRect(0, 0, canvmot1AC.width, canvmot1AC.height);//Dessin de la balle
+  contextmot1AC.beginPath();
+  
+  contextmot1AC.lineWidth  = 2;
+contextmot1AC.strokeStyle =  "rgba(128,0,0,1)";
+contextmot1AC.beginPath();
+contextmot1AC.moveTo( 450, 10);
+contextmot1AC.lineTo( 450, 90) ;
+contextmot1AC.moveTo( 450, 100);
+contextmot1AC.lineTo( 450, 350) ;
+contextmot1AC.lineTo( 430, 350) ;
+contextmot1AC.moveTo( 440, 100) ;
+contextmot1AC.lineTo( 460, 100) ;
+contextmot1AC.moveTo( 440, 90) ;//condo
+contextmot1AC.lineTo( 460, 90) ;
+contextmot1AC.moveTo( 450, 40) ;
+contextmot1AC.lineTo( 160, 40) ;
+contextmot1AC.lineTo( 160, 60) ;
+contextmot1AC.stroke();
+contextmot1AC.beginPath();
+contextmot1AC.strokeStyle ="rgba(0,200,0,1)";
+contextmot1AC.moveTo(Ox,Oy);   // flux principal
+contextmot1AC.lineTo(Ox,Oy- 150 * Math.sin(angle));
+	contextmot1AC.moveTo( 185, 60); // noyau pôle principal
+	contextmot1AC.lineTo( 185, 140);
+	contextmot1AC.stroke();
+    contextmot1AC.fillStyle = "rgba(0,200,0,1)"; //pôle principal
+    contextmot1AC.fillRect(140,60,40,80);
+	 contextmot1AC.font = "12pt Arial, Times";
+   contextmot1AC.textAlign = "left";
+   contextmot1AC.fillText ("pôle",200, 90);
+   contextmot1AC.fillText ("principal",200,110);
+	contextmot1AC.stroke();
+	contextmot1AC.beginPath();
+	contextmot1AC.fillStyle = "rgba(89,82,38,1)"; //pôle auxilière
+    contextmot1AC.fillRect(430,330,-80,40);
+	 contextmot1AC.font = "12pt Arial, Times";
+   contextmot1AC.textAlign = "center";
+   contextmot1AC.fillText ("pôle",390, 250);
+   contextmot1AC.fillText ("auxilaire",390, 270);
+	contextmot1AC.stroke();
+	contextmot1AC.beginPath();
+	contextmot1AC.strokeStyle ="rgba(89,82,38,1)";
+	contextmot1AC.moveTo( 430, 325);
+	contextmot1AC.lineTo( 350, 325);
+	contextmot1AC.strokeStyle ="rgba(89,82,38,0.1)";
+	contextmot1AC.moveTo(Ox,Oy- 150 * Math.sin(angle));   // flux auxilière
+	contextmot1AC.lineTo(Ox- 150 * Math.sin(angle-Math.PI/2),Oy- 150 * Math.sin(angle));
+	contextmot1AC.stroke();
+	contextmot1AC.beginPath();
+	contextmot1AC.strokeStyle ="rgba(89,82,38,1)";
+	contextmot1AC.moveTo(Ox,Oy);   // flux auxilière
+contextmot1AC.lineTo(Ox- 150 * Math.sin(angle-Math.PI/2),Oy);
+	contextmot1AC.stroke();
+	contextmot1AC.beginPath();
+	contextmot1AC.strokeStyle ="rgba(0,0,250,1)"; // neutre
+	contextmot1AC.moveTo( 160, 140);
+	contextmot1AC.lineTo( 160, 160);
+	contextmot1AC.lineTo( 330, 160);
+	contextmot1AC.moveTo( 330, 10);
+	contextmot1AC.lineTo( 330, 350);
+	contextmot1AC.lineTo( 350, 350);
+	contextmot1AC.stroke();
+	contextmot1AC.beginPath();
+	contextmot1AC.strokeStyle ="rgba(0,0,250,1)"; // neutre
+	contextmot1AC.fillStyle = "rgba(0,0,250,1)";
+	contextmot1AC.font = "12pt Arial, Times";
+   contextmot1AC.textAlign = "left";
+   contextmot1AC.fillText ("champ tournant résultant",300, 450);
+	contextmot1AC.moveTo( Ox, Oy);
+	contextmot1AC.lineTo(Ox-150 * Math.sin(angle-Math.PI/2),Oy - 150 * Math.sin(angle));
+	
+	contextmot1AC.stroke();
+angle = angle +0.02;
+
+ 
+   window.requestAnimFrame(function() { 
+      animate() 
+   });
+ };
+ animate(); 
+      </script>
+			
+			
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p>&nbsp;</p>
+    <div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">moteurs
+            monophasés à pôles <a name="bague">bagués</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><span class="corps"><table border="0" width="100%">
+              <tr>
+                <td><img src="monobague1.jpg" width="284" height="213" alt="monobague1.jpg (39744 octets)"><p><img src="monobague2.JPG" width="279" height="264" alt="monobague2.JPG (71863 octets)"></td>
+                <td><h3>construction :</h3>
+                <p>Ce type de moteur est constitué d'une bobine d'induction , un noyau en fer à cheval
+                &nbsp; et d'un rotor à cage qui n'est pas représenté sur ces 2 images afin que vous
+                puissiez voir le détail des bagues. de chaque coté de l'entrefer se trouve des bagues
+                décalée de l'axe en en face les unes des autres&nbsp; (en cuivre sur l'image du haut et
+                en gris clair sur celle du bas ). Le rotor a sa place à l'intérieur du cercle
+                &quot;vide&quot; à coté de la bobine.</p>
+                <p>&nbsp;</p>
+                <h3>Fonctionnement :</h3>
+                <p>La bobine du stator alimentée en tension alternative est parcourue par un courant
+                alternatif. Ce courant induit un champ magnétique pulsant dans son noyau et dans
+                l'entrefer prévu pour le rotor.&nbsp; </p>
+                <p>Les bagues que l'on aperçoit sur les images&nbsp; sont des conducteurs électriques.
+                Soumises au flux magnétique variable, elles seront traversées par un courant induit qui
+                lui-même produira un nouveau champ magnétique variable (de même fréquence) qui sera
+                décalé temporellement par rapport au champ initial.</p>
+                <p>Ces deux champs pulsants légèrement décaler dans le temps et dans leur axes ont une
+                résultante magnétique tournante. Le sens de rotation du champ tournant est de la partie
+                non baguée à la partie baguée (sens anti-horaire sur la photo du bas et sens horaire
+                sur la photo du haut).</p>
+                <p>Ce champ magnétique variable induit des courants dans le rotor qui sont le siège de
+                forces induites dont la direction&nbsp; est celle du champ tournant. </p>
+                <p>Il n'est pas possible de changer le sens de rotation de ce moteur (sauf si on démonte
+                le moteur et que l'on tourne l'enroulement).</p>
+                <p>&nbsp;</p>
+                <p>&nbsp;</td>
+              </tr>
+            </table>
+            <p></span>&nbsp;</p>
+            <h3>Caractéristiques :</h3>
+            <ul>
+              <li>couple au démarrage environs la moitié du couple nominal</li>
+              <li>mauvais rendement</li>
+              <li>mauvais facteur de puissance</li>
+            </ul>
+            <h3>Applications:</h3>
+            <ul>
+              <li>petites puissances (jusqu'à environs 100W)</li>
+              <li>petits ventilateurs ( par exemple micro-condes)</li>
+              <li>pompes de machine à laver</li>
+            </ul>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">moteurs
+            monophasés&nbsp; <a name="simple">simples</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><table border="0" width="100%">
+              <tr>
+                <td width="50%"><h3>construction : </h3>
+                <p>Ce type de moteur est constitué d'une bobine d'induction (a), un noyau en fer à
+                cheval (b) et d'un rotor à cage (c).</p>
+                <p>&nbsp;</p>
+                <h3>Fonctionnement :</h3>
+                <p>La bobine alimentée en alternatif monophasé produit un champ magnétique . Dans
+                l'entrefer le champ est toujours dans l'axe (vertical sur l'image) mais varie d'amplitude
+                et de sens selon l'intensité instantanée du courant électrique et de la fréquence.
+                &nbsp; Le rotor lui traduit se champ axial comme deux champs tournant de sens opposés (la
+                somme de deux champs tournant en sens opposé est égale à un seul champ axial variant de
+                sens et d'amplitude). Ce champ magnétique variable induit des courants dans le rotor qui
+                sont le siège de forces induites dont la direction&nbsp; est celle du champ tournant. Il
+                prend alors aléatoirement un sens ou l'autre comme sens de rotation. </td>
+                <td width="50%"><img src="monoAC.JPG" width="519" height="389" alt="monoAC.JPG (41311 octets)"></td>
+              </tr>
+            </table>
+            <p>Sur l'image il s'agit du moteur d'un presse-agrumes de 20 W. Le sens de rotation n'a
+            aucune importance.</p>
+            <p>Il est toutefois possible de forcer mécaniquement un sens de rotation.</p>
+            <p>&nbsp;</p>
+            <h3>Particularité :</h3>
+            <p>Ce moteur peut aléatoirement tourner dans les deux sens.</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><p class="auto-style1"><a href="../../I_index.htm" target="_parent"><img src="../../Divers/Fond/dsdem.gif" WIDTH="96" HEIGHT="108" alt="dsdem.gif (1088 octets)"></a></td>
+      </tr>
+    </table>
+    </center></div>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

@@ -1,0 +1,75 @@
+<html>
+
+<head><script language="JavaScript">
+
+var APE;
+var AL1;
+var AEQ;
+
+function voirDimPE(form)
+{
+AL1 = form.TL1.value;
+
+if (AL1 <=16)
+	{
+	APE=AL1;
+	AEQ="6/10";
+	}
+if (AL1 >16 && AL1<=35)
+	{
+	APE=16;
+	AEQ=10;
+	}
+if (AL1==50)
+		{
+		APE=25;
+		AEQ=16;
+		}
+	if (AL1 >= 70)
+		AEQ=25;
+	if (AL1==70)
+		APE=35;
+	if (AL1==95)
+		APE=50;
+	if (AL1==120)
+		APE=70;
+	if (AL1==150)
+		APE=95;
+	if (AL1==185)
+		APE=95;
+	if (AL1==240)
+		APE=120;
+	if (AL1==300)
+		APE=150;
+	if (AL1==400)
+		APE=240;
+	if (AL1==500)
+		APE=300;
+	if (AL1==630)
+		APE=400;
+
+form.TPE.value=APE
+form.TEQp.value=AEQ
+}
+
+</script>
+
+<title>dim de l'èquipo</title>
+<base target="principal">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body>
+
+<form name="C1">
+  <p><strong><em>A</em><sub>Equipotentielle</sub>&nbsp;</strong>&nbsp; section conducteurs
+  polaires&nbsp; <input type="text" name="TL1" value="35" size="3"
+  onfocus="this.select()" onchange="voirDimPE (this.form)"> [mm<sup>2</sup>]&nbsp;&nbsp; &nbsp; pour info : section
+  du cond. de protection<input type="text" name="TPE" value="16" size="5"> [mm<sup>2</sup>]&nbsp;<br>
+  section du cond. principal d'équipotentielle <input type="text" name="TEQp" value="10"
+  size="5"> (min 6 mm<sup>2</sup> -&nbsp; 10 avec parfoudre) max. : 25 mm<sup>2</sup></p>
+</form>
+
+<p>&nbsp;</p>
+</body>
+</html>

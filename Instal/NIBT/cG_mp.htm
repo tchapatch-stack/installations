@@ -1,0 +1,239 @@
+<html>
+
+<head><script language="JavaScript">
+
+var In;
+var Iz
+var Imax;
+var If;
+var TT;// température
+var KT;
+var HV;// horizontal ou verti.
+
+function calculIn(form)
+{
+HV = form.HV.value;
+Iz = form.T1.value;
+TT = form.TT.value;
+voirTT (TT);
+
+In = Iz /KT;
+
+voirA3f (In)
+form.T2.value=Amin;// section
+form.T3.value=In;// Icalculé
+form.T4.value=If;//Ifusible
+}
+
+function voirA3f (In)
+{
+if (HV==1) // horizontal :
+{
+if (In <=146 )
+	{
+	Amin =25;
+	If=125;
+	}
+if (In>146 && In<= 181)
+	{
+	Amin =35;
+	If=160;
+	}
+if (In>181 && In<= 219)
+	{
+	Amin =50;
+	If=200;
+	}
+if (In>219 && In<=281 )
+	{
+	Amin =70;
+	If=250;
+	}
+if (In>281 && In<= 341)
+	{
+	Amin =95;
+	If=315;
+	}
+if (In>341 && In<= 396)
+	{
+	Amin =120;
+	If=400;
+	}
+if (In>396 && In<= 456)
+	{
+	Amin =150;
+	If="??";
+	}
+if (In>456 && In<= 521)
+	{
+	Amin =185;
+	If=500;
+	}
+if (In>521 && In<= 615)
+	{
+	Amin =240;
+	If=630;
+	}
+if (In>615 && In<= 709)
+	{
+	Amin =300;
+	If="??";
+	}
+if (In>709 && In<= 852)
+	{
+	Amin =400;
+	If="??";
+	}
+if (In>852 && In<= 982)
+	{
+	Amin =500;
+	If="??";
+	}
+if (In>982 && In<= 1138)
+	{
+	Amin =630;
+	If="??";
+	}
+if (In>1138)
+	{
+	Amin="In/2";
+	Imax="-";
+	If="revoir";
+	}
+}
+if (HV == 2) // vertical :
+{
+if (In <=130 )
+	{
+	Amin =25;
+	If=125;
+	}
+if (In>130 && In<=162 )
+	{
+	Amin =35;
+	If=160;
+	}
+if (In>162 && In<= 197)
+	{
+	Amin =50;
+	If=200;
+	}
+if (In>197 && In<= 254)
+	{
+	Amin =70;
+	If=250;
+	}
+if (In>254 && In<=311 )
+	{
+	Amin =95;
+	If=315;
+	}
+if (In>311 && In<= 362)
+	{
+	Amin =120;
+	If="??";
+	}
+if (In>362 && In<= 419)
+	{
+	Amin =150;
+	If=400;
+	}
+if (In>419 && In<= 480)
+	{
+	Amin =185;
+	If=500;
+	}
+if (In>480 && In<= 569)
+	{
+	Amin =240;
+	If="??";
+	}
+if (In>569 && In<= 659)
+	{
+	Amin =300;
+	If=630;
+	}
+if (In>659 && In<= 795)
+	{
+	Amin =400;
+	If="??";
+	}
+if (In>795 && In<= 920)
+	{
+	Amin =500;
+	If="??";
+	}
+if (In>920 && In<= 1070)
+	{
+	Amin =630;
+	If="??";
+	}
+if (In>1070 )
+	{
+	Amin="In/2";
+	Imax="-";
+	If="revoir";
+	}
+}
+return Amin;
+return Imax;
+return If;
+}
+
+function voirTT (TT) // températue
+{
+
+if (TT <=10)
+	KT = 1.22;
+if (TT >10 && TT <= 15)
+	KT = 1.17;
+if (TT >15 && TT <= 20)
+	KT = 1.12;
+if (TT >20 && TT <= 25)
+	KT = 1.06;
+if (TT >25 && TT <= 30)
+	KT = 1;
+if (TT >30 && TT <= 35)
+	KT = 0.94;
+if (TT >35 && TT <= 40)
+	KT = 0.87;
+if (TT >40 && TT <= 45)
+	KT = 0.79;
+if (TT >45 && TT <= 50)
+	KT = 0.71;
+if (TT >50 && TT <= 55)
+	KT = 0.61;
+if (TT >55 && TT <= 60)
+	KT = 0.5;
+}
+
+
+</script>
+
+<title>calcul de In d'une ligne</title>
+<base target="principal">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body>
+
+<form name="C1">
+  <p>réf <strong>G&nbsp;&nbsp; :</strong> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  I =<input type="text" name="T1" value="110" size="5" onfocus="this.select()" onchange="calculIn(this.form)"> [A],
+  &nbsp;<span class="sym">Q</span> :<input type="text" name="TT" value="30" size="3"
+  onfocus="this.select()" onchange="calculIn(this.form)">°C&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  nombre de cond.chargé: 3;
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  placés : (horizontal =1, vertical =2)<input type="text" name="HV" value="1" size="1"
+  onfocus="this.select()" onchange="calculIn(this.form)"><br>
+  &nbsp; section de la ligne <input type="text" name="T2" value="25" size="3">
+  [mm2]&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;<em>&nbsp;I</em><span class="ind">ref</span><input
+  type="text" name="T3" value="110" size="3"> [A] &nbsp;&nbsp;&nbsp;fusible :<input
+  type="text" name="T4" value="125" size="5"> [A] (coupe à 1,45<em> I</em><span class="ind">n</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  isolation<strong> PVC</strong> max 70 °C&nbsp;âme <strong>Cu</strong>, </p>
+</form>
+
+<p>&nbsp;</p>
+</body>
+</html>

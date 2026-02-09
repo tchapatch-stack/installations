@@ -1,0 +1,111 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=ProgId content=Word.Document>
+<link rel=File-List href="img/filelist.xml">
+<link rel=Edit-Time-Data href="img/editdata.mso">
+<link rel=themeData href="img/themedata.thmx">
+<link rel=colorSchemeMapping href="img/colorschememapping.xml">
+
+
+<style type="text/css">
+.auto-style2 {
+	border-collapse: collapse;
+	border: 2px solid #000080;
+}
+.auto-style3 {
+	color: #0066CC;
+}
+.auto-style4 {
+	color: #FF3333;
+}
+.auto-style5 {
+	color: #800080;
+}
+.auto-style7 {
+	color: #008000;
+}
+.auto-style8 {
+	color: #FF00FF;
+}
+.auto-style19 {
+	text-align: center;
+}
+</style>
+
+
+</head>
+
+<body lang=FR-CH style='tab-interval:35.45pt' bgcolor='#F9F9F9'>
+
+
+<table class="auto-style2" style="width: 80%" align="center">
+	<tr>
+		<td style="width: 573px; height: 95px;"><span style='mso-spacerun:yes'>
+
+
+		<span class="auto-style3">&lt;canvas&nbsp; <span class="auto-style4">id</span> =<span class="auto-style5">&quot;cvs49&quot;</span>
+		<span class="auto-style4">width</span> =<span class="auto-style5">&quot;150&quot;</span>
+		<span class="auto-style4">height</span> =<span class="auto-style5"> 
+		&quot;150</span><span class="auto-style7">&quot;<i>
+		<span class="auto-style5"></span><span class="auto-style4">onclick=</span>&quot;gereclick(</span>event<span class="auto-style7">)&quot;&gt;</span></i><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+
+		</span>votre navigateur n'accepte pas Canvas
+
+
+		<span class="auto-style3">  <br>
+		&lt;/canvas&gt;<br>
+		&lt;script&gt;<br>
+
+
+		</span><strong>var</strong> canv1<span class="auto-style7"> = 
+		document.getElementById(</span><span class="auto-style8">'cvs49'</span><span class="auto-style7">);<br></span>
+		<strong>var</strong> context1<span class="auto-style7"> = 
+		canv1.getContext(</span><span class="auto-style8">'2d</span><span class="auto-style7">');<br>
+		context1.fillStyle=</span><span class="auto-style5"> &quot;#0110A0</span><span class="auto-style7">&quot;;<br>
+		context1.fillRect(</span><span class="auto-style8">0, 0,150,150</span><span class="auto-style7">);<br>
+		function gereclick(<span class="auto-style3">event</span>) { </i><br>
+		&nbsp; </span>var<span class="auto-style7"> imageD = context1.getImageData(</span><span class="auto-style5">0,0,150,150</span><span class="auto-style7">)<br>&nbsp; </span>
+		var<span class="auto-style7"> mapP=imageD.data;<br></span>
+		<span class="auto-style3">&nbsp; alert(</span><span class="auto-style7">&quot;</span><span class="auto-style8">code 
+		RGBA du second pixel : R= &quot;+mapP[4]+&quot;, V= &quot;+mapP[5]+&quot;, B= &quot; +mapP[6]+&quot;, 
+		A= &quot;+mapP[7]</span><span class="auto-style7">);</span>>  
+
+		
+		<br>
+		&nbsp;<span class="auto-style7">&nbsp; };<br></span>&nbsp<span class="auto-style3">&lt;/script&gt;</span></span></td>
+		<td style="height: 95px" class="auto-style19">
+
+cliquez pour affiche les couleurs du second pixel!
+		<canvas id ="cvs49" width ="150" height = "150"  onclick="gereclick(event)">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<script>
+var canv1 = document.getElementById('cvs49');
+var context1 = canv1.getContext('2d');
+context1.fillStyle="#0110A0";
+context1.fillRect(0, 0,150,150);
+function gereclick(event) { 
+var imageD = context1.getImageData(0,0,150,150)
+var mapP=imageD.data;
+alert("code RGBA du second pixel : R= "+mapP[4]+", V= "+mapP[5]+", B= " +mapP[6]+", A= "+mapP[7]);
+     }
+
+  </script>
+	</td>
+	</tr>
+</table>
+
+
+
+
+	
+
+
+
+</body>
+
+</html>

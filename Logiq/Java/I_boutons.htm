@@ -1,0 +1,158 @@
+<html>
+
+<head>
+<title>les joies des boutons en Java Applet</title>
+<link rel="stylesheet" Type="Text/css" href="../../Electr/Code11s.css">
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body><p>exemples de traitement des boutons en Java</p>
+<div align="center"><center>
+
+<table border="2" width="100%">
+  <tr>
+    <td width="76%"><span class="code"><font COLOR="#ff0000">i</font>mport java.awt.*;<br>
+    import java.awt.event.*;<br>
+    public class </span><span class="var">Bouton1</span><span class="code"> extends Applet
+    implements <strong>ActionListener</strong>&nbsp;&nbsp; {</span><blockquote>
+      <p><span class="code">String </span><span class="var">message</span><span class="code">=&quot;</span><span class="var">presses-donc</span><span class="code">&quot;;<br>
+      Button </span><span class="var">presse1</span><span class="code"> = new Button (&quot;</span><span class="var">oui</span><span class="code">&quot;);
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      // </span>cr�ation d'un objet &quot;bouton&quot;<span class="code"><br>
+      Button </span><span class="var">presse2</span><span class="code"> = new Button (&quot;</span><span class="var">non</span><span class="code">&quot;); <br>
+      public void init()&nbsp; {</span></p>
+      <blockquote>
+        <p><span class="code">add (</span><span class="var">presse1</span><span class="code">);
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        // </span>mise en&nbsp; place des boutons<span class="code"><br>
+        add (</span><span class="var">presse2</span><span class="code">);<br>
+        </span><span class="var">presse1</span><span class="code">.addActionListener(this); </span><br>
+        <span class="var">presse1</span><span class="code">.setActionCommand(&quot;</span><span class="var">oui</span><span class="code">&quot;); </span><br>
+        <span class="var">presse2</span><span class="code">.addActionListener(this); </span><br>
+        <span class="var">presse2</span><span class="code">.setActionCommand(&quot;non&quot;); </span></p>
+      </blockquote>
+      <p><span class="code">}<br>
+      public void <strong>actionPerformed(ActionEvent </span><span class="var">evt</span></strong><span class="code">)&nbsp;&nbsp;&nbsp; {
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // </span>gestion
+      des �v�nements &quot;bouton&quot;<span class="code"><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if (</span><span class="var">evt</span><span class="code">.getActionCommand().equals(&quot;</span><span class="var">oui</span><span class="code">&quot;)) </span><br>
+      <span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      </span><span class="var">message</span><span class="code">=&quot; </span><span class="var">tu
+      as press� le oui</span><span class="code">&quot;;<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; else</span><br>
+      <span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      </span><span class="var">message</span><span class="code">=&quot; </span><span class="var">tu
+      as press� le non</span><span class="code">&quot;;<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; repaint();<br>
+      }<br>
+      public void paint(Graphics </span><span class="var">g</span><span class="code">) {</span><br>
+      <span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      </span><span class="var">g</span><span class="code">.drawString(</span><span class="var">message</span><span class="code">,</span><span class="var">10</span><span class="code">,</span><span class="var">150</span><span class="code">);<br>
+      }</span></p>
+    </blockquote>
+    <p><span class="code">}</span></p>
+    <blockquote>
+      <font FACE="Courier New" SIZE="2"><p></font>&nbsp;</p>
+    </blockquote>
+    </td>
+    <td width="24%"><p align="center">
+    <applet width="128" height="200" code="Bouton1.class">
+    </applet>
+    </td>
+  </tr>
+  <tr>
+    <td width="76%"><h4>mise en place de boutons</h4>
+    <p><span class="code">import java.awt.*;<br>
+    import java.awt.event.*;<br>
+    import java.applet.*;<br>
+    <br>
+    public class </span><span class="var">Bouton2</span><span class="code"> extends Applet
+    implements <strong>ActionListener</strong> {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; private Label </span><span class="var">etiquette1</span><span class="code"> = null; <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; private Button </span><span class="var">Bouton1</span><span class="code"> = null;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp; private Button </span><span class="var">Bouton3</span><span class="code"> = null;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp; String </span><span class="var">message</span><span class="code">=
+    &quot;</span><span class="var">presse sur un bouton</span><span class="code">&quot;;<br>
+    &nbsp;&nbsp;&nbsp; public </span><span class="var">Bouton2</span><span class="code"> (){<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; super();<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; private java.awt.Label get</span><span class="var">etiquette1</span><span class="code">() { <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if (</span><span class="var">etiquette1</span><span class="code"> == null) { <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">etiquette1</span><span class="code"> = new Label(); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">
+    &nbsp;&nbsp;&nbsp; etiquette1</span><span class="code">.setName(&quot;</span><span class="var">Texte 1</span><span class="code">&quot;); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">
+    &nbsp;&nbsp;&nbsp; etiquette1</span><span class="code">.setText(&quot;</span><span class="var">Test boutons</span><span class="code">&quot;);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">etiquette1</span><span class="code">.setBounds(</span><span class="var">10</span><span class="code">, </span><span class="var">10</span><span class="code">, </span><span class="var">100</span><span class="code">, </span><span class="var">20</span><span class="code">); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">etiquette1</span><span class="code">.setAlignment(Label.LEFT);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; return </span><span class="var">etiquette1</span><span class="code">; <br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; private Button get</span><span class="var">Bouton1</span><span class="code">() {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if (</span><span class="var">Bouton1</span><span class="code"> == null) {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Bouton1</span><span class="code"> = new Button();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Bouton1</span><span class="code">.setName(&quot;</span><span class="var">Bouton1</span><span class="code">&quot;);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Bouton1</span><span class="code">.setLabel(&quot;</span><span class="var">droite</span><span class="code">&quot;); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Bouton1</span><span class="code">.setBounds(</span><span class="var">65, 170,
+    55, 20</span><span class="code">); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; return </span><span class="var">Bouton1</span><span class="code">; <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; private Button get</span><span class="var">Bouton3</span><span class="code">() {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if (</span><span class="var">Bouton3</span><span class="code"> == null) {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Bouton3</span><span class="code"> = new Button();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Bouton3</span><span class="code">.setName(&quot;</span><span class="var">Bouton3</span><span class="code">&quot;);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Bouton3</span><span class="code">.setLabel(&quot;</span><span class="var">gauche</span><span class="code">&quot;); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Bouton3</span><span class="code">.setBounds(</span><span class="var">1, 170,
+    55, 20</span><span class="code">); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; return </span><span class="var">Bouton3</span><span class="code">; <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br>
+    &nbsp;&nbsp;&nbsp; public void init(){<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; super.init(); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this.setName(&quot;</span><span class="var">Texte
+    4</span><span class="code">&quot;); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this.setLayout(null); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this.setSize(</span><span class="var">128</span><span class="code">, </span><span class="var">200</span><span class="code">); <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this.add(this.get</span><span class="var">etiquette1</span><span class="code">(), this.get</span><span class="var">etiquette1</span><span class="code">().getName());
+    <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>this.add(this.get</span><span class="var">Bouton1</span><span class="code">(), this.get</span><span class="var">Bouton1</span><span class="code">().getName());</strong><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong> this.get</span><span class="var">Bouton1</span><span class="code">().addActionListener(this); </strong><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this.add(this.get</span><span class="var">Bouton3</span><span class="code">(), this.get</span><span class="var">Bouton3</span><span class="code">().getName());<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this.get</span><span class="var">Bouton3</span><span class="code">().addActionListener(this); <br>
+    &nbsp;&nbsp;&nbsp; } <br>
+    &nbsp;&nbsp;&nbsp; public void actionPerformed(ActionEvent </span><span class="var">e</span><span class="code">) {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if (</span><span class="var">e</span><span class="code">.<strong>getSource</strong>() == this.<strong>get</span><span class="var">Bouton1</span></strong><span class="code">()) <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; message
+    =&quot; </span><span class="var">bouton de droite</span><span class="code">&quot;;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; else<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">message</span><span class="code">=&quot;</span><span class="var">bouton de
+    gauche</span><span class="code">&quot;;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; repaint();<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void paint (Graphics g) {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; g.drawString ( </span><span class="var">message</span><span class="code">, </span><span class="var">10</span><span class="code">,</span><font face="�"><span class="var">50</span></font><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }<br>
+    </span></td>
+    <td width="24%"><p align="center">
+    <applet width="128" height="200" code="Bouton2.class">
+    </applet>
+    </td>
+  </tr>
+</table>
+</center></div><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%"><p class="auto-style1"><a href="../../I_index.htm"><img src="../../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

@@ -1,0 +1,454 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> en savoir un peu plus ..</title>
+<meta NAME="description" CONTENT=" en savoir un peu plus">
+<meta NAME="Keywords"
+CONTENT="nombre complexe, vecteurs, condensateur, transformteur, nombre, nom,">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 12.0">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20060805">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+</head>
+
+<body><IFRAME src="titre_math.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0"
+    cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5"
+        width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">Math ++</td>
+          </tr>
+          <tr>
+            <td class="tbl2"><p align="left"><a href="Log1.htm" target="_parent">Les logarithmes </a></p>
+            <ul>
+              <li><p align="left">estimation d'un log sans machine</p>
+              </li>
+              <li><p align="left">extraire n'importe quelle racine de n'importe quel nombre - sans machine</p>
+              </li>
+            </ul>
+            <p align="left"><a href="vecteur1.htm" target="_parent">calcul vetoriel</a></p>
+            <ul>
+              <li><p align="left"><a href="#introduction" target="_parent">introduction</a> </p>
+              </li>
+              <li><p align="left"><a href="#2" target="_parent">changement de notation</a></p>
+              </li>
+              <li><p align="left"><a href="#3" target="_parent">addition</a></p>
+              </li>
+              <li><p align="left"><a href="#4" target="_parent">soustraction</a></p>
+              </li>
+              <li><p align="left"><a href="#5" target="_parent">produit</a> scalaire</p>
+              </li>
+            </ul>
+            <p align="left"><a href="Complexe1.htm" target="_parent">nombres complexes</a></p>
+            <ul>
+              <li><p align="left">addition / soustraction</p>
+              </li>
+              <li><p align="left">produit / quotient</p>
+              </li>
+            </ul>
+            <p align="left">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1"
+    width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5"
+        width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">thèmes associés</td>
+          </tr>
+          <tr>
+            <td class="tbl2" onmouseover="this.className = 'tbl2';"
+            onmouseout="this.className = 'tbl2';" width="10%">&nbsp;<p>c<a href="../../Magnb/champlus.htm"
+            target="_parent">alcul de l'amplitude du champ tournant triphasé</a></p>
+            <p>&nbsp;</p>
+            <p>Comment dit-on<a href="Nombre.htm" target="_parent"> les grands nombres ?</a> </p>
+            <p>et les très <a href="Nombre2.htm" target="_parent">grands nombres ?</a></p>
+            <p>&nbsp;<p>diaporama sur la résolution par le
+			<a href="../../cours/trigo.ppt" target="_blank">cercle unitaire</a></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1"
+    width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5"
+        width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">liens sur le web</td>
+          </tr>
+          <tr>
+            <td class="tbl2" onmouseover="this.className = 'tbl2';"
+            onmouseout="this.className = 'tbl2';" width="10%">-</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </div><hr width="50%" color="#0000FF" size="1">
+    </div><!--webbot bot="HTMLMarkup" startspan TAG="XBOT1" endspan-- -->
+<IFRAME src="../menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1700" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot
+    bot="HTMLMarkup" endspan -->
+<p>&nbsp;. </p>
+    <hr width="50%" color="#0000FF" size="1">
+    <p align="center"><a target="_parent" href="Math.htm"><img src="../Fond/titre.gif"
+    alt="titre.gif (1044 octets)" width="40" height="40"></a></td>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table
+    class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5"
+        cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">introduction
+            au calcul vectoriel : leçon 1</span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<h3><a name="introduction">introduction</a> :</h3>
+            <p><br>
+            Un vecteur est une flèche placée dans un espace à 2 (ou plus) dimensions</p>
+            <p>&nbsp;</p>
+            <p align="left">Le calcul vectoriel est utilisé par exemple pour la calcul de force, de
+            courant ( électricité) ou autre.</p>
+            <p align="left">Un vecteur est caractérisé par une longueur, un sens et une direction.
+            Il peut aussi représenter un nombre à deux dimensions (l'une selon l'axe des réels et
+            l'autre selon l'axe des imaginaires : on parle alors de notation complexe et de <a
+            href="Complexe1.htm" target="_parent">nombre complexe</a>).</p>
+            <p align="left">Il se note soit :</p>
+            <div align="center"><center><table cellSpacing="4" cellPadding="4" width="95%" border="1"
+            bordercolorlight="#0000FF" bordercolordark="#0000FF">
+<TBODY>
+              <tr>
+                <td width="50%"><p align="center"><em>notation polaire</em></p>
+                <p align="center"><u><strong>V</strong> </u>= amplitude . e<sup> j angle </sup></p>
+                <p align="center">exemple : <em><u><strong>S</strong> </u>= S</em>&nbsp; e<sup> j phi</sup></p>
+                <p align="center"><img alt="Vectphi.gif (2103 octets)" src="Vectphi.gif" width="312"
+                height="212"></td>
+                <td width="50%"><p align="center"><em>notation rectangulaire</em></p>
+                <p align="center"><u><strong>V</strong></u> = (Vx; Vy)</p>
+                <p align="center">exemple . <em><u><strong>S</strong></u> = (P; Q</em>)</p>
+                <p align="center"><img alt="Vectrect.gif (2141 octets)" src="Vectrect.gif" width="312"
+                height="212"></td>
+              </tr>
+</TBODY>
+            </table>
+            </center></div><p align="left"><br>
+            note : la notation d'un vecteur ce fait habituellement avec une flèche sur la lettre
+            symbolisant le vecteur. Ici j'utilise un caractère gras souligné.</p>
+            <p align="left">&nbsp;</p>
+            <p align="left"><a href="#2" target="_parent">leçon 2</a> </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p>.</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%"
+    cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5"
+        cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">introduction
+            au calcul vectoriel : leçon<a name="2"> 2</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<h3>passer d'une notation à l'autre</h3>
+            <p>&nbsp;</p>
+            <div align="center"><center><table cellSpacing="4" cellPadding="4" width="100%" border="1"
+            bordercolorlight="#0000FF" bordercolordark="#0000FF">
+<TBODY>
+              <tr>
+                <td width="50%"><p align="center"><em>notation polaire -&gt; rectangle</em></p>
+                <p align="center"><sup>Vx&nbsp; = | V| . cos angle </sup></p>
+                <p align="center"><sup>Vy = | V| . sin angle </sup></p>
+                <p align="center">exemple :P = |S| .cos phi , Q = |S| . sin phi</p>
+                <p align="center">&nbsp;</p>
+                <p align="center">&nbsp;</td>
+                <td width="50%"><p align="center"><em>notation rectangulaire-&gt; polaire</em></p>
+                <p align="center">|V| = ( Vx<sup>2</sup> + Vy<sup>2</sup>)<sup>0,5</sup> </p>
+                <p align="center">angle = arctangente Vy/Vx +k*<font face="Symbol">p</font>
+                [rad]&nbsp;&nbsp; </p>
+                <p align="center">exemple :|S| = ( P<sup>2</sup> + Q<sup>2</sup>)<sup>0,5</sup> </p>
+                <p align="center">angle = arctangente Q/P +k *<font face="Symbol"> p</font></p>
+                <p align="center">&nbsp;</td>
+              </tr>
+              <tr>
+                <td width="50%"><p align="center"><strong>utilisation de la machine à calculer : P -&gt;
+                R</strong></p>
+                <div align="center"><center><table cellSpacing="4" cellPadding="4" width="100%" border="1">
+<TBODY>
+                  <tr>
+                    <td width="50%"><p align="center"><strong>Casio</strong></p>
+                    <p align="center">entrez l'amplitude</p>
+                    <p align="center">P -&gt; R</p>
+                    <p align="center">entrez l'angle</p>
+                    <p align="center">= (affiche X)</p>
+                    <p align="center">X-&gt;Y (affiche Y)</td>
+                    <td width="50%"><p align="center"><strong>TI</strong></p>
+                    <p align="center">entrez l'amplitude</p>
+                    <p align="center">X-&gt;Y</p>
+                    <p align="center">entrez l'angle</p>
+                    <p align="center">P-&gt;R (affiche X)</p>
+                    <p align="center">X-&gt;Y (affiche Y)</td>
+                  </tr>
+</TBODY>
+                </table>
+                </center></div></td>
+                <td width="50%"><p align="center"><strong>utilisation de la machine à calculer : R -&gt;
+                P</strong></p>
+                <div align="center"><center><table cellSpacing="4" cellPadding="4" width="100%" border="1">
+<TBODY>
+                  <tr>
+                    <td width="50%"><p align="center"><strong>Casio</strong></p>
+                    <p align="center">entrez X</p>
+                    <p align="center">R -&gt; P</p>
+                    <p align="center">entrez Y</p>
+                    <p align="center">= (affiche amplitude)</p>
+                    <p align="center">X-&gt;Y (affiche angle)</td>
+                    <td width="50%"><p align="center"><strong>TI</strong></p>
+                    <p align="center">entrez X</p>
+                    <p align="center">X-&gt;Y</p>
+                    <p align="center">entrez Y</p>
+                    <p align="center">R-&gt;P (affiche amplitude)</p>
+                    <p align="center">X-&gt;Y (affiche angle)</td>
+                  </tr>
+</TBODY>
+                </table>
+                </center></div></td>
+              </tr>
+</TBODY>
+            </table>
+            </center></div><form name="Vecteur">
+              <p>notation rectangulaire : Vx =<input onchange="vecteursrp(this.form)" value="10"
+              name="Vx" size="20"> Vy =<input onchange="vecteursrp(this.form)" value="10" name="Vy"
+              size="20"> </p>
+              <div align="left"><p>notation polaire &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+              :&nbsp;&nbsp;&nbsp;&nbsp; |V| =<input onchange="vecteurspr(this.form)" value="14.14"
+              name="Vam" size="20"> angle =<input onchange="vecteurspr(this.form)" value="45"
+              name="Vang" size="20">degrés </p>
+              </div>
+            </form>
+            <p><br>
+            <a href="#3" target="_parent">leçon 3 </a></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p>.</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%"
+    cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5"
+        cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">introduction
+            au calcul vectoriel : leçon<a name="3"> 3</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><big><strong><h3></strong></big>opérations d'addition :</h3>
+            <p>&nbsp;</p>
+            <p align="left">Pour additionner des vecteurs, il faut additionner les valeurs selon X et
+            les valeurs selon Y :&nbsp;&nbsp; </p>
+            <div align="center"><center><table border="0" width="90%">
+              <tr>
+                <td width="33%" align="center"><span class="corps"><u><strong>A</strong></u> = (a , b)</span></td>
+                <td width="33%" align="center"><span class="corps">&nbsp; <u><strong>B</strong></u> = (c ,
+                d)</span></td>
+                <td width="34%" align="center"><p align="left"><span class="corps"><u><strong>A</strong></u>
+                + <u><strong>B</strong></u> =( a+c , b+d)</span></td>
+              </tr>
+              <tr>
+                <td width="33%" align="center">&nbsp;<p><strong><span class="corps">exemples :</span></strong></td>
+                <td width="33%" align="center"><span class="corps"></span></td>
+                <td width="34%" align="center"><span class="corps"></span></td>
+              </tr>
+              <tr>
+                <td width="33%" align="center"><span class="corps"><strong><u><em>I</em></u><sub>1</sub></strong>
+                = (3 , 5)</span></td>
+                <td width="33%" align="center"><span class="corps"><strong><u><em>I</em></u><sub>2 </sub></strong>=
+                (9 , 2)&nbsp; </span></td>
+                <td width="34%" align="center"><span class="corps"><strong><u><em>I</em></u><sub>1</sub></strong>
+                +:<em> <strong><u>I</u></em><sub>2</sub></strong> = (3+9&nbsp; , 5+2)&nbsp; = (12 , 7)</span></td>
+              </tr>
+            </table>
+            </center></div><p align="left">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </p>
+            <p align="left">&nbsp;&nbsp;&nbsp;calcul du courant dans le neutre:<em> <strong><u>I</u></em><sub>n</sub></strong><big>=
+            -(</big>:<em> <strong><u>I</u></em><sub>1</sub></strong> + :<em> <strong><u>I</u></em><sub>2</sub></strong>
+            + :<em> <strong><u>I</u></em><sub>3 </sub>)</strong></p>
+            <p align="left">&nbsp;</p>
+            <p align="left">avec :<em> </em></p>
+            <ul>
+              <li><p align="left"><strong><u><em>I</em></u><sub>1</sub></strong> = (0 , 10) ;&nbsp;&nbsp;</p>
+              </li>
+              <li><p align="left"><strong><u><em>I</em></u><sub>2</sub></strong><small> </small>= (8,66 ,
+                - 5) </p>
+              </li>
+              <li><p align="left"><strong><u><em>I</em></u><sub>3</sub></strong><small> </small>= (-8.66,
+                - 5)&nbsp; <small>( courant triphasé 10A en phase avec les tensions)</small></p>
+              </li>
+            </ul>
+            <blockquote>
+              <p align="left"><strong><em><u>I</u></em><sub>n</sub></strong>= (8,66 - 8.66 , 10-5-5) = (
+              <strong>0, 0)&nbsp;&nbsp; </strong></p>
+            </blockquote>
+            <p><a href="#4" target="_parent">leçon 4</a></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p>.</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%"
+    cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5"
+        cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">introduction
+            au calcul vectoriel : leçon <a name="4">4</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><h3 align="left">opérations de soustraction <big>:</big></h3>
+            <p align="left">Pour soustraire deux vecteurs, il faut soustraire les valeur selon X et
+            les valeurs selon Y :</p>
+            <table border="0" width="90%">
+              <tr>
+                <td width="33%" align="center"><span class="corps"><u><strong>A</strong></u> = (a , b)</span></td>
+                <td width="33%" align="center"><span class="corps"><u><strong>B</strong></u> = (c , d) ; </span></td>
+                <td width="34%" align="center"><span class="corps"><u><strong>A</strong></u> -<u> <strong>B</strong>
+                </u>=( a-c &nbsp;, b-d)</span></td>
+              </tr>
+              <tr>
+                <td width="33%" align="center">&nbsp;<p><strong><span class="corps">exemples :</span></strong></td>
+                <td width="33%" align="center"><span class="corps"></span></td>
+                <td width="34%" align="center"><span class="corps"></span></td>
+              </tr>
+              <tr>
+                <td width="33%" align="center"><span class="corps"><u><strong>F1 </strong></u>= (3 , 5);</span></td>
+                <td width="33%" align="center"><span class="corps"><u><strong>F2 </strong></u>= (9 , - 2)
+                &nbsp; ;</span></td>
+                <td width="34%" align="center"><span class="corps"><u><strong>F1 </strong></u>-<u><strong>
+                F2</strong></u> = (3-9&nbsp;, 5+2)&nbsp; = (-6 , 7)</span></td>
+              </tr>
+            </table>
+            <p align="left"><span class="corps">calcul d'une tension composée :</span>&nbsp;&nbsp; </p>
+            <ul>
+              <li><strong><em><u>U</u></em><sub>ph1</sub></strong> =(0, 230 ) </li>
+              <li><strong><u><em>U</em></u><sub>ph2</sub></strong> = (200 , -115 ) </li>
+            </ul>
+            <p align="left">&nbsp;</p>
+            <p align="left"><strong><u><em>U</em></u><sub>12</sub></strong> = <strong><u><em>U</em></u><sub>ph1</sub></strong>
+            - <strong><u><em>U</em></u><sub>ph2</sub></strong> =( -200&nbsp; + 230 , 115) = (-20<a
+            href="#5" target="_parent">#5</a>0 , 345) [= 398 e<sup> j120</sup> ]</p>
+            <p align="left">&nbsp;</p>
+            <p align="left">&nbsp;</p>
+            <form name="complexe">
+              <div align="center"><center><p><u><strong>N</strong></u>1 = (<input
+              onchange="form.X.value = form.Vx.value-form.Wx.value" size="4" value="10" name="Vx"> , <input
+              onchange="form.Y.value = form.Vy.value-form.Wy.value" size="4" value="10" name="Vy">
+              )&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+              - <u><strong>N</strong></u>2 =( <input
+              onchange="form.X.value = form.Vx.value-form.Wx.value" size="4" value="10" name="Wx">&nbsp;
+              ,&nbsp; <input onchange="form.Y.value = form.Vy.value-form.Wy.value" size="4" value="10"
+              name="Wy">
+              )&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+              = &nbsp;&nbsp;(&nbsp;&nbsp;&nbsp; <input size="4" value="20" name="X">&nbsp;, <input
+              size="4" value="20" name="Y"> )</p>
+              </center></div><div align="left"><p><a href="#5" target="_parent">leçon 5 </a></p>
+              </div><div align="center"><center><p>&nbsp;</p>
+              </center></div>
+            </form>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p>.</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%"
+    cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5"
+        cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">introduction
+            au calcul vectoriel : leçon <a name="5">5</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<h3 align="left">Produit scalaire :</h3>
+            <p align="left">Pour faire le produit d'un nombre réel et d'un vecteur, on fait le
+            produit des coordonées du vecteur par le réel.</p>
+            <p align="left">&nbsp;</p>
+            <table border="0" width="90%">
+              <tr>
+                <td width="33%" align="center"><span class="corps"><u><strong>A</strong></u> = (a , b)</span></td>
+                <td width="33%" align="center"><span class="corps">e</span></td>
+                <td width="34%" align="center"><span class="corps">e * <u><strong>A</strong></u>&nbsp; =(
+                e* a , e*b) = (ae, be)</span></td>
+              </tr>
+              <tr>
+                <td width="33%" align="center">&nbsp;<p><span class="corps">exemple :</span></td>
+                <td width="33%" align="center"><span class="corps"></span></td>
+                <td width="34%" align="center"><span class="corps"></span></td>
+              </tr>
+              <tr>
+                <td width="33%" align="center"><span class="corps"><u><strong>Z </strong></u>= (3 , 5);</span></td>
+                <td width="33%" align="center"><span class="corps">n =2</span></td>
+                <td width="34%" align="center"><span class="corps">n *<u><strong> Z</strong></u> = (2 * 3
+                , 2 * 5)&nbsp; = (6 , 10)</span></td>
+              </tr>
+            </table>
+            <p align="left">&nbsp;</p>
+            <p align="left">On distingue 2 types de produit de vecteur : le produit vectoriel (dont je
+            ne vous direz rien ) et le produit scalaire (dont je ne vous direz rien non plus)...</p>
+            <p align="left">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p>..</p>
+    <div align="center"><div align="center"><center><table border="0" cellspacing="5"
+    width="100%">
+      <tr>
+        <td width="50%"><a href="Math.htm" target="_parent"><img src="../Fond/titre.gif"
+        alt="titre.gif (1044 octets)" width="40" height="40"></a></td>
+         <td width="50%"><p align="right"><a href="../../index.htm" target="_parent"><img
+        src="../Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" width="40" height="40"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+</html>

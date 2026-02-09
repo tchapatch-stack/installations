@@ -1,0 +1,317 @@
+<html>
+
+<head>
+<meta content="text/html; charset=windows-1252" http-equiv="Content-Type"></meta>
+</head>
+	<body>
+	<table>
+	<TR>
+	<TD>
+	P<sub>1</sub> = <input type="text" value="100" id="P11" size ="5" onChange="MAJ2()"> [W] </P><P>
+	Q<sub>1</sub> = <input type="text" value="-200" id="Q11" size ="5" onChange="MAJ2()"> [var] <i>(valeur positive <=> inductif; valeur négative <=> capacitif)</i></P><P>
+P<sub>2</sub> = <input type="text" value="100" id="P12" size ="5" onChange="MAJ2()"> [W] </P><P>
+	Q<sub>2</sub> = <input type="text" value="100" id="Q12" size ="5" onChange="MAJ2()"> [var] <i>(valeur positive <=> inductif; valeur négative <=> capacitif)</i></P><P>
+	</TD></TR><TR>
+	<TD>
+		<canvas id ="canvPQS3" width ="700" height ="840">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<P><script>
+
+
+var canvPQS3 = document.getElementById('canvPQS3');
+var contextPQS3 = canvPQS3.getContext('2d');
+
+
+var Ox2 = 50;
+var Oy2 = 400;
+var P11 = 100;
+var Q11 = -200;
+var P12 = 100;
+var Q12 = 100;
+var S11 = 223.6;
+var S12 = 223.6;
+var St = 223.6;
+var Echelle1 = 1;
+var Px1;
+var Qy1;
+var Px2;
+var Qy2;
+
+
+function MAJ2(){
+P11=document.getElementById('P11').value;
+Q11=document.getElementById('Q11').value;
+P12=document.getElementById('P12').value;
+Q12=document.getElementById('Q12').value;
+S11= Math.round(1000*(Math.pow(P11*P11 + Q11*Q11,0.5)))/1000;	
+S12= Math.round(1000*(Math.pow(P12*P12 + Q12*Q12,0.5)))/1000;
+	
+trace2();
+}
+
+function trace2(){
+contextPQS3.clearRect(0, 0, canvPQS3.width, canvPQS3.height);
+contextPQS3.beginPath(); // note les valeurs P en noir
+var angle1 = Math.atan(Q11/P11);
+var angle2 = Math.atan(Q12/P12);
+var Pt= (2*P12+2*P11)/2;
+var Qt= (2*Q12+2*Q11)/2;
+var anglet = Math.atan(Qt/Pt);
+var h = 14;
+var angledegre1 =  (Math.round (angle1 *180000/Math.PI) )/1000;
+var angledegre2 =  (Math.round (angle2 *180000/Math.PI) )/1000;
+var angledegret =  (Math.round (anglet *180000/Math.PI) )/1000;
+	if (Q11>0) {h	=5500;}
+	contextPQS3.fillStyle = "rgba(50,50,50,1)"; // P1
+	contextPQS3.font = "12pt Times, Arial";
+	contextPQS3.textAlign = "left";
+	contextPQS3.fillText("P1 = " + P11+ " [W] ",10,h);
+	contextPQS3.fillText("P2 = " + P12+ " [W] ",250,h);
+	contextPQS3.fillStyle = "rgba(0,0,0,1)"; 
+	contextPQS3.fillText("Préseau = " + Pt + " [W] ",450,h);
+	contextPQS3.stroke();
+	contextPQS3.beginPath(); // note les valeurs de Q11 en bleu
+	contextPQS3.fillStyle  = "rgba(50,0,255,0.8)";
+	contextPQS3.fillText("Q1 = " + Q11+ " [var] ",10,h+16);
+	contextPQS3.fillText("Q2 = " + Q12+ " [var] ",250,h+16);
+	contextPQS3.fillStyle  = "rgba(0,0,255,1)";
+	contextPQS3.fillText("Qréseau = " + Qt+ " [var] ",450,h+16);
+	contextPQS3.stroke();
+	contextPQS3.beginPath(); // note les valeurs en rouge
+	contextPQS3.fillStyle  = "rgba(255,0,0,0.6)";
+	contextPQS3.fillText("S1 = " + S11+ " [VA] ",10,h+32);
+	contextPQS3.fillText("S2 = " + S12+ " [VA] ",250,h+32);
+	St= Math.round(1000*(Math.pow(Pt*Pt + Qt*Qt,0.5)))/1000	
+	contextPQS3.fillStyle  = "rgba(255,0,0,1)";
+	contextPQS3.fillText("Sréseau = " + St+ " [VA] ",450,h+32);
+contextPQS3.stroke();
+contextPQS3.fillStyle  = "rgba(250,25,250,1)";
+	contextPQS3.font = "12pt Times, Arial";
+	contextPQS3.textAlign = "left";
+	contextPQS3.fillText("angle = " + angledegre1 + " [°] ",10,h+48);
+	contextPQS3.fillText("angle = " + angledegre2 + " [°] ",250,h+48);
+	contextPQS3.fillText("angle = " + angledegret + " [°] ",450,h+48);
+	contextPQS3.stroke();
+
+	Echelle1 = 400/(Math.pow(Qt*Qt,0.5));
+	if (Q11 > Qt && Q11 >0){
+	Echelle1 = 400 / Q11;}
+	if (Q12 > Qt && Q12>0){
+	Echelle1 = 400 / Q12;}
+	if (-Q11 > Qt && Q11<0 && Q12>0){
+	Echelle1 = -(400 / Q11);}
+	if (-Q12 > Qt && Q12<0 && Q11>0){
+	Echelle1 = -(400 / Q12);}
+	
+	if (Pt > Qt  && Q11 >0  && Q12>0) {
+	Echelle1 = 400/Pt;
+	}
+	if (Pt > Qt  && Q11 >0  && Q12<0 && Qt<=Q12) {
+	Echelle1 = 600/Pt;
+	}
+		if (Pt > Qt  && Q11 >0  && Q12<0 && Qt<=Q11) {
+	Echelle1 = 600/Pt;
+	}if (Pt > Qt  && Q11 >0  && Q12<0 && Qt>=Q12 && (Q11>P11 || Q11 >P12 )) {
+	Echelle1 = 400/Q11;
+	}
+	
+	if (-Pt < Qt  && Q11 <0  && Q12<=0) {
+	Echelle1 = 400/Pt;
+	}
+   if (Pt > Qt  && Q11 <0  && Q12>0 && Qt<Q12) {
+	Echelle1 = 600/Pt;
+}
+  if (Pt > Qt  && Q11<0  && Q12>0 && (-Q11<=P11 || -Q11>=P12)) {
+	Echelle1 = 400/-Q11;
+}
+
+	
+Px1 = Ox2+P11*Echelle1;
+Qy1 = Oy2 - Q11*Echelle1;
+Px2 = P12*Echelle1;
+Qy2 = Oy2 - Q12*Echelle1;
+contextPQS3.beginPath();  //Dessine P11 
+	contextPQS3.lineWidth  = 2;
+	contextPQS3.strokeStyle = "rgba(10,10,10,0.8)"; // axe
+	contextPQS3.moveTo( Ox2, Oy2);
+	contextPQS3.lineTo( Px1, Oy2) ;
+	contextPQS3.moveTo( Px1-10, Oy2-5);
+	contextPQS3.lineTo( Px1, Oy2) ;
+	contextPQS3.lineTo( Px1-10, Oy2+5) ;
+	contextPQS3.moveTo( Px1, Oy2); // dessine P12
+	contextPQS3.lineTo( Px1+Px2, Oy2) ;
+	contextPQS3.moveTo( Px1+Px2-10, Oy2-5);
+	contextPQS3.lineTo( Px1+Px2, Oy2) ;
+	contextPQS3.lineTo( Px1+Px2-10, Oy2+5) ;
+contextPQS3.stroke();
+contextPQS3.beginPath();  //Dessine Q11 au bout de P11,
+	contextPQS3.lineWidth  = 2;
+	contextPQS3.strokeStyle = "rgba(50,0,255,0.6)"; 
+	contextPQS3.moveTo( Px1, Oy2);
+	contextPQS3.lineTo( Px1, Qy1) ;
+	if (Q11>0){
+		contextPQS3.moveTo( Px1-5, Qy1+10);
+		contextPQS3.lineTo( Px1, Qy1) ;
+		contextPQS3.lineTo( Px1+5, Qy1+10) ;
+	}
+	if (Q11<0){
+		contextPQS3.moveTo( Px1+5, Qy1-10);
+		contextPQS3.lineTo( Px1, Qy1) ;
+		contextPQS3.lineTo( Px1-5, Qy1-10) ;
+	}
+	contextPQS3.fillStyle = "rgba(50,50,50,1)"; // P1
+	contextPQS3.font = "12pt Times, Arial";
+	contextPQS3.textAlign = "right";
+	contextPQS3.fillText("P1 ",Px1-8,Oy2-10);
+	contextPQS3.fillText("P2 ",Px1+Px2-10,Oy2-10);
+	contextPQS3.stroke();
+	contextPQS3.fillStyle = "rgba(50,50,50,1)"; // P1
+	contextPQS3.font = "14pt Times, Arial";
+	contextPQS3.textAlign = "right";
+	contextPQS3.fillText("Préseau",Px1+Px2-10,Oy2+16);
+	contextPQS3.stroke();
+	contextPQS3.moveTo( Px1+Px2, Oy2); // dessine Q12 au bout de P12
+	contextPQS3.lineTo( Px1+Px2, Qy2) ;
+	if (Q12>0){
+		contextPQS3.moveTo( Px1+Px2-5, Qy2+10);
+		contextPQS3.lineTo( Px1+Px2, Qy2) ;
+		contextPQS3.lineTo( Px1+Px2+5, Qy2+10) ;
+	}
+	if (Q12<0){
+		contextPQS3.moveTo( Px1+Px2+5, Qy2-10);
+		contextPQS3.lineTo( Px1+Px2, Qy2) ;
+		contextPQS3.lineTo( Px1+Px2-5, Qy2-10) ;
+	}
+	contextPQS3.stroke();
+	contextPQS3.fillStyle = "rgba(0,60,255,0.7)"; // écrit Q1
+	contextPQS3.font = "12pt Times, Arial";
+	contextPQS3.textAlign = "right";
+	if(Q11>0){
+	contextPQS3.fillText("Q1",Px1-2,Qy1+40);
+	}
+	if(Q11<0){
+	contextPQS3.fillText("Q1",Px1-2,Qy1-40);
+	}
+contextPQS3.stroke();
+contextPQS3.fillStyle = "rgba(0,60,255,1)"; // écrit Q1
+	contextPQS3.font = "12pt Times, Arial";
+	contextPQS3.textAlign = "right";
+	if(Q11>0){
+	contextPQS3.fillText("Q1",Px1+Px2+28,Qy1+40);
+	}
+	if(Q11<0){
+	contextPQS3.fillText("Q1",Px1+Px2+28,Qy1-40);
+	}
+contextPQS3.stroke();
+contextPQS3.fillStyle = "rgba(0,60,255,0.7)"; // écrit Q2
+	contextPQS3.font = "12pt Times, Arial";
+	contextPQS3.textAlign = "right";
+	if(Q12>0){
+	contextPQS3.fillText("Q2",Px1+Px2-2,Qy2+40);
+	}
+	if(Q12<0){
+	contextPQS3.fillText("Q2",Px1+Px2-2,Qy2-40);
+	}
+contextPQS3.stroke();
+
+contextPQS3.fillStyle = "rgba(0,60,255,1)"; // écrit Q2
+	contextPQS3.font = "12pt Times, Arial";
+	contextPQS3.textAlign = "right";
+	if(Q12>0){
+	contextPQS3.fillText("Q2",Px1+Px2+28,Qy1+Qy2-Oy2+40);
+	}
+	if(Q12<0){
+	contextPQS3.fillText("Q2",Px1+Px2+28,Qy1+Qy2-Oy2-40);
+	}
+contextPQS3.stroke();
+contextPQS3.fillStyle = "rgba(0,60,255,1)"; // écrit Qt
+	contextPQS3.font = "14pt Times, Arial";
+	contextPQS3.textAlign = "left";
+	if(Qt>0){
+	contextPQS3.fillText("Qréseau",Px1+Px2+8,Qy1+Qy2-Oy2+20);
+	}
+	if(Qt<0){
+	contextPQS3.fillText("Qréseau",Px1+Px2+8,Qy1+Qy2-Oy2-20);
+	}
+contextPQS3.stroke();
+contextPQS3.fillStyle = "rgba(255,0,0,1)"; // écrit S
+	contextPQS3.font = "14pt Times, Arial";
+	contextPQS3.textAlign = "right";
+	if(Qt>0){
+	contextPQS3.fillText("Sréseau",Px1+Px2-8,Qy1+Qy2-Oy2-10);
+	}
+	if(Qt<0){
+	contextPQS3.fillText("Sréseau",Px1+Px2-8,Qy1+Qy2-Oy2+10);
+	}
+contextPQS3.stroke();
+	contextPQS3.beginPath();  //Dessine Q11 au bout de P12,
+	contextPQS3.lineWidth  = 3;
+	contextPQS3.strokeStyle = "rgba(0,60,255,1)"; // axe
+	contextPQS3.moveTo( Px1+Px2+3, Oy2);
+	contextPQS3.lineTo( Px1+Px2+3, Qy1) ;
+	if (Q11>0){
+		contextPQS3.moveTo( Px1+Px2+3-5, Qy1+10);
+		contextPQS3.lineTo( Px1+Px2+3, Qy1) ;
+		contextPQS3.lineTo( Px1+Px2+3+5, Qy1+10) ;
+	}
+	if (Q11<0){
+		contextPQS3.moveTo( Px1+Px2+3+5, Qy1-10);
+		contextPQS3.lineTo( Px1+Px2+3, Qy1) ;
+		contextPQS3.lineTo( Px1+Px2+3-5, Qy1-10) ;
+	}
+	
+	contextPQS3.moveTo( Px1+Px2+6, Qy1); // dessine Q12 au bout de Q11
+	contextPQS3.lineTo( Px1+Px2+6, Qy1+Qy2-Oy2) ;
+	if (Q12>0){
+		contextPQS3.moveTo( Px1+Px2+6-5, Qy1+Qy2-Oy2+10);
+		contextPQS3.lineTo( Px1+Px2+6, Qy1+Qy2-Oy2) ;
+		contextPQS3.lineTo( Px1+Px2+6+5, Qy1+Qy2-Oy2+10) ;
+	}
+	if (Q12<0){
+		contextPQS3.moveTo( Px1+Px2+6+5, Qy1+Qy2-Oy2-10);
+		contextPQS3.lineTo( Px1+Px2+6, Qy1+Qy2-Oy2) ;
+		contextPQS3.lineTo( Px1+Px2+6-5, Qy1+Qy2-Oy2-10) ;
+	}
+	contextPQS3.stroke();
+	
+contextPQS3.beginPath();  //Dessine S1,
+contextPQS3.lineWidth  = 3;
+	contextPQS3.strokeStyle = "rgba(255,0,0,1)"; // axe
+	contextPQS3.moveTo( Ox2, Oy2); // dessine St
+	contextPQS3.lineTo( Px1+Px2+6, Qy1+Qy2-Oy2) ;
+	contextPQS3.lineTo(Px1+Px2+6+10*Math.cos(anglet+8*Math.PI/9),Qy1+Qy2-Oy2-10*Math.sin(anglet+8*Math.PI/9)); 
+contextPQS3.lineTo(Px1+Px2+6, Qy1+Qy2-Oy2);
+contextPQS3.lineTo(Px1+Px2+6+10*Math.cos(anglet+10*Math.PI/9),Qy1+Qy2-Oy2-10*Math.sin(anglet+10*Math.PI/9)); 
+
+	contextPQS3.stroke();
+	
+contextPQS3.beginPath();  //Dessine S1,
+angle1 = Math.atan(Q11/P11);
+	contextPQS3.lineWidth  = 2;
+	contextPQS3.strokeStyle = "rgba(255,0,0,0.6)"; // axe
+	contextPQS3.moveTo( Ox2, Oy2);
+	contextPQS3.lineTo( Px1, Qy1) ;
+	contextPQS3.lineTo(Px1+10*Math.cos(angle1+8*Math.PI/9),Qy1-10*Math.sin(angle1+8*Math.PI/9)); 
+contextPQS3.lineTo(Px1,Qy1);
+contextPQS3.lineTo(Px1+10*Math.cos(angle1+10*Math.PI/9),Qy1-10*Math.sin(angle1+10*Math.PI/9)); 
+
+contextPQS3.moveTo(  Px1, Oy2); // dessine S2
+	contextPQS3.lineTo( Px1+Px2, Qy2) ;
+	contextPQS3.lineTo(Px1+Px2+10*Math.cos(angle2+8*Math.PI/9),Qy2-10*Math.sin(angle2+8*Math.PI/9)); 
+contextPQS3.lineTo(Px1+Px2,Qy2);
+contextPQS3.lineTo(Px1+Px2+10*Math.cos(angle2+10*Math.PI/9),Qy2-10*Math.sin(angle2+10*Math.PI/9)); 
+
+contextPQS3.stroke();
+
+}
+trace2();
+      </script>
+		</TD>
+		
+</TR>
+</table>			
+			
+			
+	</body>
+</html>

@@ -1,0 +1,80 @@
+<html>
+
+<head>
+<title>Question 29</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"dimensionnemet des conducteurs"+"\r";
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute == 5)
+	{window.open ("../Q1nibt2K/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la réponse est juste :
+	if (parseInt(form1.reponse.value)==6 )
+	{window.open ("Qnibt30.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");	}
+	else
+// si la réponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "polaires (canalisations fixes)";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "voir art. 5.2..."+"\n";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "voir art. 5.2.4"+"\n";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "voir art.tableau 5.2.4.3";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h1>Section minimale des conducteurs : </h1>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+      Quelle est la section (en mm<sup>2</sup>) minimum des fils d'une ligne principale ? <br>
+      <input TYPE="text" NAME="reponse" SIZE="10" onfocus="this.value=''"> mm<sup>2</sup></p>
+      <p><input TYPE="button" VALUE="ce doit Ítre juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voil‡ ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute ‡ cette question : <textarea NAME="nfautes" ROWS="1" COLS="10"></textarea>
+      </p>
+    </form>
+    </td>
+    <td><img src="filscol.jpg" alt="filscol.jpg (35399 octets)" WIDTH="440" HEIGHT="442"> </td>
+  </tr>
+</table>
+</body>
+</html>

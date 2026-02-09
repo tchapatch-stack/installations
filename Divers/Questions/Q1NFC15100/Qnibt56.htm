@@ -1,0 +1,97 @@
+<html>
+
+<head>
+<title>Question 56</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"Tu n'sais plus rien "+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = form1.nfautes.value;
+	if (nombre_faute == 3)
+	{
+	window.open ("Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if (form1.reponse.selectedIndex==8)
+	{
+	window.open ("Qnibt57.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "Meuh non";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "pas du tout !!";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "tu n'y es pas";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "il te faut refaire ta 1ère";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+
+<h2>Protection contre les contacts indirects</h2>
+
+<table>  
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+    quel est le nom de ce conducteur ? <br>
+      <select NAME="reponse" SIZE="3">
+        <option>j'sais pas</option>
+        <option> d'amenée</option>
+        <option>de départ</option>
+		 <option>d'abonné</option>
+        <option>de neutre</option>
+		<option>de protection</option>
+	<option>principal de protection</option>
+	<option>de terre</option>
+	<option>d'équipotentialité principal</option>
+	<option>d'équipotentialité supplémentaire</option>
+	<option>polaire</option>
+	<option>de bus</option>
+      </select></p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>max: 3 essais <textarea NAME="nfautes" ROWS="1" COLS="3"></textarea>
+      </p>
+    </form>
+    </td>
+    <td><img src="../Q1nibt2K/../Q1nibt2K/Qnibt56.gif" WIDTH="381" HEIGHT="283"> </td>
+  </tr>
+</table>
+</body>
+</html>

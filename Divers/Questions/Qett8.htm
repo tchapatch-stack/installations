@@ -1,0 +1,343 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur les moteurs électriques </title>
+<meta NAME="description" CONTENT=" tout savoir sur les schéma des moteurs électriques   ">
+<meta NAME="Keywords" CONTENT="moteur triphase asynchrone,universel, moteur à courant continu, explications et schemas, frein, frein">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20060824">
+<script Language="JavaScript">
+
+function voir2 (form)
+{
+var Q =form.numero.value;
+
+
+if (Q=="1")
+{
+form.rep.value="piles, accumulateurs, électrolyse";
+form.question.value="Quelles sont les propriétés électrochimiques des métaux ?";
+form.numero.value="2";
+}
+if (Q=="2")
+{
+form.rep.value="Ils peuvent donner facilement des ions (+) en libérant des électrons.";
+form.question.value="Qu'est-ce que la dissociation ?";
+form.numero.value="3";
+}
+if (Q=="3")
+{
+form.rep.value="séparation en ions + et - des molécules d'acide.";
+form.question.value="Qu'est-ce qu'un électrolyte ?";
+form.numero.value="4"
+}
+if (Q=="4")
+{
+form.rep.value="bain (acide) dans lequel sont plongées les électrodes.";
+form.question.value="Qu'est-ce que l'électolyse ?";
+form.numero.value="5";
+}
+if (Q=="5")
+{
+form.rep.value="la séparation en ions + et -  contenu dans l'électrolyte due  au passage du courant.";
+form.question.value="Quelle différence entre le passage du courant dans un conducteur et un électrolyte ?";
+form.numero.value="6";
+}
+if (Q=="6")
+{
+form.rep.value="dans un conducteur => effet Joule; dans l'électrolyte => électrolyse.";
+form.question.value="D'où vient la corrosion électrochimique ?";
+form.numero.value="7";
+}
+
+if (Q=="7")
+{
+form.rep.value="Courants vagabonds";
+form.question.value="A quelle polarité doit-on raccorder un objet à protéger contre cette corrosion électrochimique ?";
+form.numero.value="8";
+}
+if (Q=="8")
+{
+form.rep.value="Au pôle négatif !";
+form.question.value="unité symbole et grandeur de la quantité d'électricité ?";
+form.numero.value="9";
+}
+if (Q=="9")
+{
+form.rep.value="la quantité d'électricité Q s'exprime en As soit en coulomb C";
+form.question.value="Quelle est la relation entre C et Ah";
+form.numero.value="10";
+}
+if (Q=="10")
+{
+form.rep.value="1 Ah = 3600 C";
+form.question.value="de quoi dépend la FCEM ?";
+form.numero.value="11";
+}
+if (Q=="11")
+{
+form.rep.value="elle dépend de la nature des électrodes et de l'électrolyte. ";
+form.question.value="Qu'est-ce qu'une pile ?";
+form.numero.value="12";
+}
+if (Q=="12")
+{
+form.rep.value="Un générateur de tension continue ";
+form.question.value="Comment est construite une pile ?";
+form.numero.value="13";
+}
+if (Q=="13")
+{
+form.rep.value="Un pôle + baigne dans un électrolyte contenu dans une cuve :pôle -";
+form.question.value="Quel est le rôle du dépolarisant ?";
+form.numero.value="14";
+}
+if (Q=="14")
+{
+form.rep.value="activé la dépolaristation - diminuer la résistance interne.";
+form.question.value="Quelles sont les applications des piles ?";
+form.numero.value="15";
+}
+if (Q=="15")
+{
+form.rep.value="récepteur de faible puissance, jouet, rasoir, lampes de poches, etc..";
+form.question.value="Pourquoi place t'on les éléments de piles en série ?";
+form.numero.value="16";
+}
+if (Q=="16")
+{
+form.rep.value="pour augmenter la tension";
+form.question.value="Quelle différence y a-t-il entre une pile et un accumulateur ?";
+form.numero.value="17";
+}
+if (Q=="17")
+{
+form.rep.value="la pile =>pas de recharge possible; accumulateur => rechargeable";
+form.question.value="Pourquoi ne faut-il pas court-cicuiter un accumulateur ?";
+form.numero.value="18";
+}
+if (Q=="18")
+{
+form.rep.value="sa résistance interne est très petite";
+form.question.value="de quoi la capacité d'un accumulateur dépend-elle ?";
+form.numero.value="19";
+}
+if (Q=="19")
+{
+form.rep.value="de la dimensions des plaques et de la température";
+form.question.value="Comment exprimer le rendement d'un accumulateur ?";
+form.numero.value="20";
+}
+if (Q=="20")
+{
+form.rep.value="le rapport    Qdécharge / Qcharge   ou   Wdécharge / Wcharge.";
+form.question.value="Pour quoi les élément des accu. sont-ils coupés en série ?";
+form.numero.value="21";
+}
+if (Q=="21")
+{
+form.rep.value="pour augmenter la tension ."
+form.question.value="Pourquoi ne peut-on pas mettre des accu. en parallèle ?";
+form.numero.value="22";
+}
+if (Q=="22")
+{
+form.rep.value="Car ils se déchargearaient les uns dans les autres .";
+form.question.value="Quels sont les indices de fin de charge d'un accumulateur ?";
+form.numero.value="23";
+}
+if (Q=="23")
+{
+form.rep.value="FEM = 2,7 V/élément, densité atteind 1,28, dégagement gazeux";
+form.question.value="En quel unité s'exprime la densité d'un électrolyte ?";
+form.numero.value="24";
+}
+if (Q=="24")
+{
+form.rep.value="en degrés Baumé";
+form.question.value="Quel type d'eau rajoute-t-on dans un accumulateur au plomb ?";
+form.numero.value="25";
+}
+if (Q=="25")
+{
+form.rep.value="cde l'eau distilée";
+form.question.value="Pouquoi ne peut-on pas mettre directement l'eau du robinet ?";
+form.numero.value="26";
+}
+if (Q=="26")
+{form.rep.value="ses impuretés se déposeraient au fond et court-circuiteraient les plaques.";
+form.question.value="Comment peut-on charger un accumulateur ?";
+form.numero.value="27";
+}
+if (Q=="27")
+{
+form.rep.value="On l'alimente avec un générateur de tension plus élevée (+ sur le + et le - sur le -)";
+form.question.value="Comment calculer le courant de charge ?";
+form.numero.value="28";
+}
+if (Q=="28")
+{
+form.rep.value="il doit être le dixième de la capacité ";
+form.question.value="Quelle est la durée de la charge complète d'un accumulateur ?";
+form.numero.value="29";
+}
+if (Q=="29")
+{
+form.rep.value="10 heures..";
+form.question.value="C'est fini, choisi un autre questionnaire ou recommence ?";
+form.numero.value="1";
+}
+} 
+</script>
+</head>
+<body>
+<IFRAME src="titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >
+.
+</IFRAME>
+<IFRAME src="../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >
+.
+</IFRAME>
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">révision</td>
+          </tr>
+          <tr>
+            <td class="tbl2">&nbsp;<ul>
+              <li><a href="revifra.htm" target="_parent">questionnaire</a></li>
+            </ul>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">thèmes associés</td>
+          </tr>
+          <tr>
+            <td class="tbl2" width="10%">&nbsp;<ul>
+              <li><a href="Crrs.htm" target="_parent">exercices</a></li>
+            </ul>
+            <hr width="80%" color="#0000FF">
+            <p><a href="../../cours/CFC.htm" target="_parent">anciens examens CFC </a></p>
+            <hr width="80%" color="#0000FF">
+            <ul>
+              <li><p align="left"><a href="Jeux/calc1.htm" target="_parent"><span class="corps">mathématique</span></a></p>
+              </li>
+              <li><p align="left"><span class="corps"><a href="Jeux/Jeu1.htm" target="_parent">électro </a>1</span></p>
+              </li>
+              <li><p align="left"><span class="corps"><a href="Jeux/Jeu21.htm" target="_parent">électro</a>
+                2</span></p>
+              </li>
+              <li><p align="left"><span class="corps"><a href="Jeux/Aprotec/jeu.htm" target="_parent">sauvez-les
+                vite</a>!</span></p>
+              </li>
+              <li><p align="left"><a href="../../Logiq/Java/demineur.html" target="_blank"><span class="corps">démineur</span></a></p>
+              </li>
+            </ul>
+            <p align="left">&nbsp;</p>
+            <p align="center"><em>spécial <a href="controleurs.htm" target="_parent">brevets chef
+            monteur/contrôleur</a></em></p>
+            <p align="left"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">liens sur le web</td>
+          </tr>
+          <tr>
+               <td class="tbl2" width="10%"><p class="corps"><a href="http://exercices.cpnv-automation.ch/biblio.htm" target="_blank">encore des exercices</a></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </div><hr width="50%" color="#0000FF" size="1">
+    </div><!--webbot bot="HTMLMarkup" TAG="XBOT1" endspan-- StartSpan -->
+<IFRAME src="../../Divers/menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1700" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot BOT="HTMLMarkup" endspan -->
+<p>&nbsp;. </p>
+    <hr width="50%" color="#0000FF" size="1">
+    <p align="center"><a href="Corpus_jeux.htm" target="_parent"><img src="../Fond/titre.gif" width="40" height="40" alt="titre.gif (1044 octets)"></a></td>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h1 align="center" class="titre">Révision de
+            vos connaissances&nbsp; d'électrotechnique : </h1>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><font size="-1"><i><p align="left">Ci-dessous, il y une
+            réponse ( à la question précédente) et une question. Comme le questionnaire existe
+            pour que tu puisses savoir où tu en est, inutile de m'indiquer la ré ponse. Tu te la
+            gardes ta réponse. En cliquant sur &quot;voir réponse&quot;, moi je te dis ce que j'en
+            sais. Tu en fais ce que tu veux, mais ça devrait te permettre de vérifier ton savoir. Il
+            y a aussi une case qui contient le numéro de la question. Si tu veux aller plus vite (
+            sauter une partie que tu maîtrise parfaitement...) tu changes ce numéro et cliques sur
+            &quot;voir réponse&quot;... </p>
+            <p>&nbsp;</p>
+            <p></i></font>&nbsp;</p>
+            <i><font size="-1"><h3><!--START CLICKABLE IMAGEMAP--> </font><font size="1">29 questions&nbsp; :&nbsp; </font>Effets
+            chimiques<br>
+            <font size="-1"></h3>
+            </font></i><form>
+              <div align="center"><center><p>Et voilà ce que je pense de la question précédente : <input size="80" name="rep"> </p>
+              </center></div><div align="center"><center><p>. </p>
+              </center></div><div align="center"><center><p>Question numero <input size="10" value="1" name="numero"></p>
+              </center></div><div align="center"><center><p><input size="80" value="Quelles sont les applications de l'effet chimiques en électrotechnique '" name="question"></p>
+              </center></div><div align="center"><center><p><input onclick="voir2 (this.form)" type="button" value="voir la réponse" name="NOM"></p>
+              </center></div>
+            </form>
+            <p align="center">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><div align="center"><p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="33%"><a href="Corpus_jeux.htm" target="_parent"><img src="../Fond/titre.gif" alt="titre.gif (1044 octets)" width="40" height="40"></a></td>
+        <td width="33%">
+		</td>
+        <td width="33%"><p align="right"><a href="../../index.htm" target="_parent"><img src="../Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" width="40" height="40"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+</html>

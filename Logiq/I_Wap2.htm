@@ -1,0 +1,153 @@
+<html>
+
+<head>
+<title>programmation WML</title>
+<meta NAME="GENERATOR" CONTENT="dS_de_Mo">
+<meta NAME="description" CONTENT="Tout ce que vous voulez savoir sur WAP sans oser le demander">
+<meta NAME="Keywords" CONTENT="WAP, Wap,wap, wml,protocoles,OSI">
+<link rel="stylesheet" Type="Text/css" href="../Electr/Code11s.css">
+</head>
+
+<body>
+<h2 align="center">Le WAP</h2>
+
+<p>Lorsqu'on parle de WAP ( Wirless Application Protocol) on parle d'un syst�me utilis�
+par les t�l�phones cellulaires (terminaux) pour obtenir des informations de la part de
+serveurs.&nbsp; </p>
+
+<p>Le langage utilis� est le <a href="Wap.htm">WML</a>. Il s'agit d'un langage
+tr�s proche du HTML pour les pages Internet. Toutefois le nombre de TAGs (instructions)
+est tr�s limit�. Les images (de type .wbmp) sont - comme le texte - monochrome, et
+souvent peu atractives.</p>
+
+<p>Le fichier contenant des donn�es se nomme un <em>deck</em> et contient une ou
+plusieurs <em>card</em> . Une <em>card</em> est une partie visible du deck. Une seule <em>card</em>
+peut �tre visible � la fois.</p>
+
+<p>La vitesse de transmission est de 9,6 kbp/s ce qui est tr�s lent. Toutefois le
+protocole WAP sera compatible avec les protocoles � venir soit 
+
+<ul>
+  <li><strong>GSM</strong> 9,6 kbp/s (puis 14,4 kps -&nbsp; 2001)</li>
+  <li><a href="../telec/Hscsd.htm"><strong>HSCSD</strong></a> 56 kbp/s ( 2000)</li>
+  <li><a href="../telec/Gprs.htm"><strong>GPRS</strong></a> 112 kbp/s (&nbsp; 2000 -2001)</li>
+  <li><strong>CDCE</strong> 300 kbp/s (2003)</li>
+  <li><strong>UMTS</strong> 2Mbp/s&nbsp; (2002 ?)</li>
+</ul>
+
+<p>&nbsp;</p>
+
+<h3 align="center">protocole WAP</h3>
+<div align="center"><div align="center"><center>
+
+<table border="0" cellpadding="2" width="100%">
+  <tr>
+    <td width="15%">&nbsp;</td>
+    <td width="35%"><p align="center">mod�le OSI</td>
+    <td width="25%"><p align="center">Programmation <a href="Wap.htm">wml</a></td>
+    <td width="25%">&nbsp;</td>
+  </tr>
+</table>
+</center></div>
+<li><p align="left">&nbsp;</p>
+</li>
+</div>
+
+<p>&nbsp;</p>
+
+<p>Le protocole de communication des serveurs wap est bas� sur le mod�le normalis� OSI
+(<small><em>Open System Interconnection - interconnexion des syst�mes ouverts</em></small>).
+Celui pour le Wap est protocole � 5 couches :</p>
+<div align="center"><center>
+
+<table border="1" cellpadding="2" width="100%">
+  <tr>
+    <td width="19%" align="center" bgcolor="#FFFF00"><strong>W A E</strong></td>
+    <td width="81%" align="center" rowspan="2"><p align="left">Couche 1 : permet l'utilisation
+    de diff�rentes applications sur les terminaux et comprend:</p>
+    <ul>
+      <li><p align="left">mod�le d'adressage (URL + URI)</p>
+      </li>
+      <li><p align="left">langage <a href="Wap.htm">WML</a> ( comme le HTML pour
+        Internet)</p>
+      </li>
+      <li><p align="left">langage WMLScript&nbsp; (comme JavaScript pour une page HTML)</p>
+      </li>
+    </ul>
+    <p class="MsoNormal"><strong>&nbsp;&nbsp; </strong></td>
+  </tr>
+  <tr>
+    <td width="19%" align="center"><em>Wireless Application Environment</em></td>
+  </tr>
+  <tr>
+    <td width="19%" align="center" bgcolor="#FFFF00"><strong>W S P</strong></td>
+    <td width="81%" align="center" rowspan="2"><p align="left">couche 2:&nbsp; 2 type de
+    service de transfert </p>
+    <ul>
+      <li><p align="left">connect� : transport (WTP) service de session, pull, push</p>
+      </li>
+      <li><p align="left">non connect� : service pull et push (au-dessus&nbsp; de la couche
+        Datagram -WDP)</p>
+      </li>
+    </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="19%" align="center"><em>Wireless Session Protocol</em></td>
+  </tr>
+  <tr>
+    <td width="19%" align="center" bgcolor="#FFFF00"><strong>W T P</strong></td>
+    <td width="81%" align="center" rowspan="2"><p align="left">couche 3 : 3 services de
+    fiabilisation de transaction</p>
+    <ul>
+      <li><p align="left">niveau 0, invocation non fiabilis� sans message de r�sultat</p>
+      </li>
+      <li><p align="left">niveau 1, invocation fiabilis� sans message de r�sultat</p>
+      </li>
+      <li><p align="left">niveau 2, invocation fiabilis� avec message de r�sultat.</p>
+      </li>
+    </ul>
+    <p align="left">Ainsi que des servcices tels que :</p>
+    <ul>
+      <li><p align="left">confirmation optionnelle de chaque message re�u</p>
+      </li>
+      <li><p align="left">transactions asynchrones</p>
+      </li>
+      <li><p align="left">concat�nation des PDU et acquittement diff�r� (r�duction du nombre
+        de messages �chang�s).</p>
+      </li>
+    </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="19%" align="center"><em>Wireless Transport Protocol</em></td>
+  </tr>
+  <tr>
+    <td width="19%" align="center" bgcolor="#FFFF00"><strong>W T L S</strong></td>
+    <td width="81%" align="left" rowspan="2">couche 4 :couche de transport qui assure le
+    contr�le de fiabilit�<ul>
+      <li>int�grit� de l'information transmise</li>
+      <li>non violabilit� du contenu (cod�)</li>
+      <li>l'authentification du terminal qui re�oit les donn�es</li>
+      <li>protection (recherche et rejet des donn�es d�j� envoy�es et non authentifi�e)</li>
+    </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="19%" align="center">Wireless Transport Layer Security<br>
+    </td>
+  </tr>
+  <tr>
+    <td width="19%" align="center" bgcolor="#FFFF00"><strong>WDP / UDP</strong></td>
+    <td width="81%" align="left" rowspan="2">couche 5 : G�re l'�change de donn�es entre les
+    applications et assure l'ind�pendence des autres couches du mod�le Wap vis � vis des
+    divers types de r�seaux mobiles existants (GSM Data, GPRS, UMTS, ...)</td>
+  </tr>
+  <tr>
+    <td width="19%" align="center">Wireless Datagram Protocol<br>
+    User Datagram Protocol</td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

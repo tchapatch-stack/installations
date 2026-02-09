@@ -1,0 +1,154 @@
+<html>
+
+<head>
+<meta content="text/html; chaRset=windows-1252" http-equiv="Content-Type"></meta>
+</head>
+	<body>
+	<table>
+	<TR>
+	<TD>
+	note : il est souvent plus facile dans les circuits RLC parallèles de parler de :<br>
+conductante [S]	: B = 1/R<BR>
+admittance [S] : Y =1/Z<BR>
+susceptance [S] : Z =1/X<P>
+<i>leur unité [S] est le siemens<P>	R = <input type="text" value="10" id="Rp" size ="5" onChange="MAJp()"> [ohms] </P><P>
+	X<sub>l</sub> = <input type="text" value="20" id="Xlp" size ="5" onChange="MAJp()"> [ohms] </P><P>
+X<sub>c</sub> = <input type="text" value="10" id="Xcp" size ="5" onChange="MAJp()"> [ohms] </P><P>
+	Echelle : 1 / <input type="text" value="2000" id="Echp" size ="3" onChange="MAJp()"> </P><P>
+	</TD>
+	<TD>
+		<canvas id ="canvRLCp" width ="450" height ="410">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<P><script>
+
+
+var canvRLCp = document.getElementById('canvRLCp');
+var contextRLCp = canvRLCp.getContext('2d');
+
+
+var Oxp = 50;
+var Oyp = 200;
+var Rp = 10;
+var Xlp = 20;
+var Xcp = 10;
+var Gxp;
+var Blyp;
+var Bcyp;
+var Zs = 282.8;
+var Echellep=2000;
+var h = 14;
+var anglep;
+var angledegrep;
+
+function MAJp(){
+Rp=document.getElementById('Rp').value;
+Xlp=document.getElementById('Xlp').value;
+Xcp=document.getElementById('Xcp').value;
+Echellep =document.getElementById('Echp').value;
+if (Xcp < 0) {Xcp = -Xcp;}
+if (Xlp < 0) {Xlp = -Xlp;}
+
+
+
+tracep();
+}
+
+function tracep(){
+contextRLCp.clearRect(0, 0, canvRLCp.width, canvRLCp.height);
+anglep = Math.atan((1/Xlp-1/Xcp)*Rp);
+angledegrep =  (Math.round (anglep *1800/Math.PI)/10 );
+Gxp = Oxp+Echellep/Rp;
+Blyp = Oyp - Echellep/Xlp; // coordonnée Y de Xl
+Bcyp = Echellep/Xcp;  // longueur en pixel de Xc
+Zs =Math.round(1000*Rp* Math.cos(anglep))/1000;
+contextRLCp.beginPath(); // note les valeuRp  en noir
+
+
+	contextRLCp.fillStyle = "rgba(50,50,50,1)"; // P1
+	contextRLCp.font = "12pt Times, Arial";
+	contextRLCp.textAlign = "left";
+	contextRLCp.fillText("R = " + Rp + " [ohms] ",10,h);
+	contextRLCp.fillText("G (1/R)",Gxp-55,Oyp+14);
+		contextRLCp.stroke();
+		contextRLCp.beginPath();
+		contextRLCp.fillStyle = "rgba(50,0,255,1)";
+	contextRLCp.fillText("Xl = " + Xlp + " [ohms] + 90°",10,h +18);
+	contextRLCp.fillText("Yl (1/Xl)",Gxp-22,Blyp-10);
+	contextRLCp.stroke();
+		contextRLCp.beginPath();
+		contextRLCp.fillStyle = "rgba(255,0,0,1)";
+	contextRLCp.fillText("Xc = " + Xcp+ " [ohms] - 90° ",10,h+36);
+	contextRLCp.fillText("Yc (1/Xc",Gxp+10,Blyp+Bcyp-10);
+	contextRLCp.stroke();
+		contextRLCp.beginPath();
+		contextRLCp.fillStyle = "rgba(0,255,200,1)";
+	contextRLCp.fillText("Z = " + Zs+ " [ohms] ",10,h+54);
+	contextRLCp.fillText("angle phi = " + angledegrep + " [°] ",10,h+70);
+	contextRLCp.fillText("B (1/Z)",Gxp-100,Blyp+Bcyp-10);
+	contextRLCp.stroke();
+	contextRLCp.beginPath();
+	contextRLCp.fillStyle = "rgba(255,0,0,1)";
+	contextRLCp.fillText("I = Iz " + Math.round (23000/Zs)/100+ " [A] ",10,274);
+	contextRLCp.fillText("Ir = " + Math.round (23000/Rp)/100+ " [A] ",10,294);
+	contextRLCp.fillText("IXl = " + Math.round (23000/Xlp)/100+ " [A] ",10,314);
+	contextRLCp.fillText("IXc = " + Math.round (23000/Xcp)/100+ " [A] ",10,334);
+	contextRLCp.stroke();
+	contextRLCp.fillStyle = "rgba(0,0,255,1)";	
+	contextRLCp.fillText("avec U = Uz =230 V 50Hz : ",10,254);
+
+	contextRLCp.stroke();
+
+
+	
+contextRLCp.beginPath();  //Dessine Rp 
+	contextRLCp.lineWidth  = 2;
+	contextRLCp.strokeStyle = "rgba(10,10,10,0.8)"; // axe
+	contextRLCp.moveTo( Oxp, Oyp);
+	contextRLCp.lineTo( Gxp, Oyp) ;
+	contextRLCp.moveTo( Gxp-10, Oyp-5);
+	contextRLCp.lineTo( Gxp, Oyp) ;
+	contextRLCp.lineTo( Gxp-10, Oyp+5) ;
+	contextRLCp.moveTo( Gxp, Oyp); // dessine P12
+contextRLCp.stroke();
+
+contextRLCp.beginPath();  //Dessine Xlp au bout de Rp,
+	contextRLCp.lineWidth  = 2;
+	contextRLCp.strokeStyle = "rgba(50,0,255,0.6)"; 
+	contextRLCp.moveTo( Gxp, Oyp);
+	contextRLCp.lineTo( Gxp, Blyp) ;
+		contextRLCp.moveTo( Gxp-5, Blyp+10);
+		
+		contextRLCp.lineTo( Gxp, Blyp) ;
+		contextRLCp.lineTo( Gxp+5, Blyp+10) ;
+contextRLCp.stroke();
+contextRLCp.beginPath();  //Dessine Xcp au bout de Rp,
+	contextRLCp.lineWidth  = 2;
+	contextRLCp.strokeStyle = "rgba(255,0,0,1)"; 
+	contextRLCp.moveTo( Gxp+3, Blyp);
+	contextRLCp.lineTo( Gxp+3, Blyp+Bcyp) ;
+		contextRLCp.moveTo( Gxp-3, Blyp+Bcyp-10);
+		contextRLCp.lineTo( Gxp, Blyp+Bcyp) ;
+		contextRLCp.lineTo( Gxp+8	, Blyp+Bcyp-10) ;
+contextRLCp.stroke();
+contextRLCp.beginPath();  //Dessine Zcs au bout de Rp,
+	contextRLCp.lineWidth  = 2;
+	contextRLCp.strokeStyle = "rgba(0,255,200,1)"; 
+	contextRLCp.moveTo( Oxp, Oyp);
+	contextRLCp.lineTo( Gxp, Blyp+Bcyp) ;// angle
+	contextRLCp.lineTo(Gxp+10*Math.cos(anglep+8*Math.PI/9),Blyp+Bcyp-10*Math.sin(anglep+8*Math.PI/9)); 
+contextRLCp.lineTo(Gxp,Blyp+Bcyp);
+contextRLCp.lineTo(Gxp+10*Math.cos(anglep+10*Math.PI/9),Blyp+Bcyp-10*Math.sin(anglep+10*Math.PI/9)); 
+contextRLCp.stroke();
+
+}
+tracep();
+      </script>
+		</TD>
+		
+</TR>
+</table>			
+			
+			
+	</body>
+</html>

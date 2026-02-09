@@ -1,0 +1,2799 @@
+"attention
+I: 4.1.3Protection contre les contacts 
+I: 4.6.3Coupure pour entretien
+I: 5.2.2Choix et mise en oeuvre en .
+II: 4Protection pour assurer la sécurité 
+II: 5.2.3Courants admissibles
+II: 5.2.6Connexions électriques
+II: 5.3Appareillage
+"difficilement
+I: 2.1Définitions harmonisées
+I: 2.2Définitions nationales
+I: 4.2.2Protection contre l'incendie
+I: 4.7.2Mesures de protection contre .
+I: 4.8.2Protection contre l'incendie .  
+I: 5.1.3Accessibilité
+I: 5.1.5Indépendance des matériels
+abat-jour
+II: 4.8.2Protection contre l'incendie
+abattoir
+II: 4.6.3Coupure pour entretien
+dispositifs
+I: 1.6.5Protection contre les dangers   
+I: 2.1.4Mises à la terre [826-04]
+I: 2.1.5Circuits électriques [826-05]
+I: 2.1.7Autres matériels [826-07]
+I: 2.2Définitions nationales
+I: 4.1Protection contre les tensions de   
+I: 4.1.2Protection contre les contacts .  
+I: 4.1.3Protection contre les contacts .  
+I: 4.1.4Protection contre les contacts .  
+I: 4.2.4Protection contre les .
+I: 4.3Protection contre les surintensité  
+I: 4.3.2Nature des dispositifs de .
+I: 4.3.3Protection contre les courants .  
+I: 4.3.4Protection contre les courants .  
+I: 4.3.5Coordination entre la .
+I: 4.4.1Principe
+I: 4.4.3Protection contre les .
+I: 4.5.1Exigences générales
+I: 4.6.1Généralités
+I: 4.6.3Coupure pour entretien
+I: 4.6.4Coupure d'urgence
+I: 4.6.5Commande fonctionnelle
+I: 4.7Application des mesures de .
+I: 4.7.1Généralités
+I: 4.7.2Mesures de protection contre .  
+I: 4.7.3Mesures de protection contre .  
+I: 4.8.2Protection contre l'incendie .  
+I: 5Choix et mise en oeuvre des .
+I: 5.1Règles communes
+I: 5.1.1Généralités
+I: 5.1.2Conditions de service et .
+I: 5.1.4Identification
+I: 5.2.1Généralités et types de .
+I: 5.3Appareillage
+I: 5.3.2Dispositifs de protection .
+I: 5.3.3Dispositifs de protection .
+I: 5.3.4Dispositifs de protection .
+I: 5.3.5Dispositifs de protection .
+I: 5.3.6Coordination entre les .
+I: 5.3.7Dispositifs de sectionnement et   
+I: 5.3.9Ensembles d'appareillage
+I: 5.4Mises à la terre et conducteurs   
+I: 5.4.3Conducteurs de protection
+I: 5.4.4Mise à la terre pour des .
+I: 5.5.1Groupes générateurs à basse 
+tension 
+I: 5.6.3Circuits
+I: 6.1.2Vérification par examen visuel
+I: 6.1.3Essais
+I: 7.3.5Choix et mise en oeuvre des .
+I: 7.5.4Protection pour assurer la sécurité 
+I: 7.5.5Choix et mise en oeuvre des .
+I: 7.6.4Protection pour assurer la sécurité 
+I: 7.8.4Protection pour assurer la sécurité 
+I: 7.10.4Protection pour assurer la .
+I: 7.10.5Choix et mise en oeuvre des .  
+I: 7.21.4Protection pour assurer la .
+II: 1.6.5Protection contre les dangers .  
+II: 3Détermination des caractéristiques   
+II: 4Protection pour assurer la sécurité  
+II: 4.2Protection contre les effets .
+II: 4.2.4Protection contre les .
+II: 4.3Protection contre les surintensit  
+II: 4.3.3Protection contre les courants   
+II: 4.3.4Protection contre les courants   
+II: 4.6.3Coupure pour entretien
+II: 4.6.5Commande fonctionnelle
+II: 4.7Application des mesures de .
+II: 4.7.3Mesures de protection contre   
+II: 4.8Choix des mesures de protection .  
+II: 5Choix et mise en oeuvre des .
+II: 5.2.3Courants admissibles
+II: 5.3Appareillage
+II: 5.3.7Dispositifs de sectionnement et  
+II: 5.3.9Ensembles d'appareillage
+II: 5.6Alimentations pour services de   
+II: 7.10Installations électriques dans .  
+II: 7.10.4Protection pour assurer la .  
+II: 7.21.4Protection pour assurer la .  
+III: Chapitre premier: Dispositions gé
+III: Chapitre 2: Principes de sécurité .  
+III: Chapitre 3: Installations de .
+aboutir
+III: Chapitre 3: Installations de .
+aboutissant
+II: 4.1.3Protection contre les contacts
+abrégée
+I: 3.3Classification des influences .
+abreuvoirs
+II: 4.1.3Protection contre les contacts
+abréviations
+I: 3.3.2Conditions d'environnement
+II: 5Choix et mise en oeuvre des .
+II: 5.4Mises à la terre et conducteurs .
+II: 5.4.3Conducteur de protection
+abritant
+II: 3Détermination des caractéristiques
+abrogation
+III: Chapitre 7: Dispositions finales
+abrogée
+III: Chapitre 7: Dispositions finales
+absence
+I: 3.3.2Conditions d'environnement
+absolue
+II: 3.3.2Conditions d'environnement
+absolument
+II: 4.1.3Protection contre les contacts
+ac1, ac2
+I: 3.3.2Conditions d'environnement
+I: 3.3Classification des influences .
+accédant
+I: 4.6.2Sectionnement
+accéder
+II: 4.8Choix des mesures de protection 
+II: 5.3.9Ensembles d'appareillage
+accélération
+I: 3.3.2Conditions d'environnement
+II: 3.3.2Conditions d'environnement
+acceptable
+I: 4.3.3Protection contre les courants
+I: 4.5.1Exigences générales
+acceptant
+III: Chapitre 2: Autorisations pour .
+acceptation
+I: 0Installations à basse tension .
+accepte
+II: 4Protection pour assurer la sécurité
+accepter
+I: 4.7.2Mesures de protection contre 
+accès
+I: 4.8Choix des mesures de protection 
+I: 4.8.1Locaux affectés à un service .
+II: 4.8Choix des mesures de protection .
+II: 5.3.9Ensembles d'appareillage
+III: Chapitre 2: Principes de sécurité .
+III: Chapitre 3: Installations de .
+III: Chapitre 4: Mesures de protection
+accessibilité
+I: 5.1Règles communes
+I: 5.1.1Généralités
+I: 5.1.3Accessibilité
+I: 5.2.9Choix et mise en oeuvre en .
+I: 7.21.5Choix et mise en oeuvre des .
+II: 5.1.3Accessibilité
+accessible*
+I: 2.1Définitions harmonisées
+I: 2.1.2Tensions [826-02]
+I: 2.1.3Chocs électriques [826-03]
+I: 2.1.6Canalisations électriques .
+I: 2.2Définitions nationales
+I: 4.1.2Protection contre les contacts .
+I: 4.1.3Protection contre les contacts .
+I: 4.1.4Protection contre les contacts .
+I: 4.2.3Protection contre les brûlures
+I: 4.3.2Nature des dispositifs de .
+I: 4.4.2Protection contre la haute tension
+I: 4.6.1Généralités
+I: 4.6.3Coupure pour entretien
+I: 4.8.1Locaux affectés à un service .
+I: 5.1.1Généralités
+I: 5.1.3Accessibilité
+I: 5.2.6Connexions électriques
+I: 5.3.7Dispositifs de sectionnement et 
+I: 5.3.9Ensembles d'appareillage
+I: 5.4.2Liaisons à la terre
+I: 5.4.3Conducteurs de protection
+I: 5.6.3Circuits
+I: 6.1.3Essais
+I: 7.2.3Détermination des .
+I: 7.2.3Détermination des .
+I: 7.5.5Choix et mise en oeuvre des .
+I: 7.10.4Protection pour assurer la .
+II: 4.1.3Protection contre les contacts 
+II: 4.6.3Coupure pour entretien
+II: 4.7Application des mesures de .
+II: 4.8Choix des mesures de protection .
+II: 5Choix et mise en oeuvre des .
+II: 5.2.6Connexions électriques
+II: 5.3Appareillage
+II: 5.3Appareillage
+II: 5.4.3Conducteur de protection
+II: 5.6Alimentations pour services de 
+II: 5.6Alimentations pour services de 
+II: 5.6Alimentations pour services de 
+III: Chapitre 1: Dispositions générales
+accessoire*
+I: 5.2.2 Choix et mise en oeuvre en .
+I: 5.4.6 Mise à la terre pour des .
+II: 0 Exemples et commentaires
+II: 4.8 Choix des mesures de protection .
+III: Chapitre premier: Dispositions 
+générales
+III: Chapitre 3: Installations de .
+accident*
+I: 4.1.2Protection contre les contacts .
+I: 4.2.3Protection contre les brûlures
+I: 5.1.1Généralités
+I: 5.3.7Dispositifs de sectionnement et 
+II: 3Détermination des caractéristiques 
+II: 4.1.3Protection contre les contacts 
+II: 4.8Choix des mesures de protection .
+II: 5Choix et mise en oeuvre des .
+III: Chapitre 2: Principes de sécurité .
+III: Chapitre 4: Vérification par les 
+accompagnée*
+I: 5.1.1Généralités
+III: Chapitre 3: Exécution des travaux .
+accompli*
+III: Chapitre 5: Travaux sur les .
+accord*
+I: 4.1.3Protection contre les contacts .
+I: 7.10.3Détermination des .
+III: Chapitre 3: Installations de .
+III: Chapitre 2: Autorisations pour .
+accouchements
+I: 2.2.3Installations situées dans les .
+accouplés
+II: 3.2.4Division des installations
+accréditée
+II: 1.4Dérogations
+accru*
+II: 4.7Application des mesures de .
+II: 7.10.4Protection pour assurer la .
+II: 7.21.4Protection pour assurer la .
+III: Chapitre premier: Dispositions génér.
+III: Chapitre 2: Autorisations pour .
+accueillir
+III: Chapitre 4: Vérification par les .
+accumulat*
+I: 4.1.4Protection contre les contacts .
+I: 4.2.1Généralités
+I: 4.2.4Protection contre les .
+I: 5.5.1Groupes générateurs à basse 
+tension
+II: 3.6Services de sécurité
+II: 4.2Protection contre les effets .
+II: 4.7.3Mesures de protection contre 
+II: 5.6Alimentations pour services de 
+II: 5.6.2Sources de courant
+II: 7.10Installations électriques dans .
+II: 7.53Unités de chauffage intégrées 
+achevé
+III: Chapitre 2: Autorisations pour .
+acier
+I: 5.4.2Liaisons à la terre
+II: 5.4.3Conducteur de protection
+acoustique
+II: 7.10Installations électriques dans .
+II: 7.10.4Protection pour assurer la .
+acquises
+III: Chapitre 6: Dispositions finales
+actif*
+I: 2.1.3Chocs électriques [826-03]
+I: 2.1.5Circuits électriques [826-05]
+I: 3.2.2Types de systèmes de distribution
+I: 4.1.3Protection contre les contacts .
+I: 4.3.1Généralités
+I: 4.6.2Sectionnement
+I: 4.6.5Commande fonctionnelle
+I: 4.7.3Mesures de protection contre .
+I: 5.2.4Sections minimales des 
+conducteurs
+I: 5.3.7Dispositifs de sectionnement et 
+I: 5.4.3Conducteurs de protection
+I: 5.4.4Mise à la terre pour des .
+I: 6.1.3Essais
+II: 5Choix et mise en oeuvre des .
+II: 5.2.3Courants admissibles
+II: 6.1.3Essais
+action*
+I: 0Installations à basse tension .
+I: 2.1.3Chocs électriques [826-03]
+I: 2.1.8Sectionnement et commande [826-
+I: 4.1.3Protection contre les contacts 
+I: 5.3.7Dispositifs de sectionnement et 
+I: 5.6.1Généralités
+I: 6.1.3Essais
+II: 4.1.3Protection contre les contacts
+II: 6.1.3Essais
+II: 7.21Installations électriques dans .
+activ*
+I: 2.1Définitions harmonisées
+I: 2.1.3Chocs électriques [826-03]
+I: 2.2Définitions nationales
+I: 2.2.3Installations situées dans les .
+I: 3.2.2Types de systèmes de distribution
+I: 4.1Protection contre les tensions de 
+I: 4.1.2Protection contre les contacts .
+I: 4.1.3Protection contre les contacts .
+I: 4.1.4Protection contre les contacts .
+I: 4.6.2Sectionnement
+I: 5.3.9Ensembles d'appareillage
+I: 6.1.3Essais
+II: 4Protection pour assurer la sécurité
+II: 6Vérifications
+III: Chapitre premier: Dispositions 
+général
+III: Chapitre 5: Travaux sur les .
+III: Chapitre 2: Autorisations pour .
+actuel*
+I: 0Installations à basse tension .
+II: 5.2Canalisations
+adapt*
+I: 5.1.2Conditions de service et .
+I: 5.2.1Généralités et types de .
+I: 5.2.2Choix et mise en oeuvre en .
+I: 5.4.3Conducteurs de protection
+I: 5.4.7Conducteurs d'équipotentialité
+I: 7.8.2Définitions
+II: 7.21.4Protection pour assurer la .
+III: Chapitre 3: Installations de .
+III: Chapitre 4: Mesures de protection
+add*
+I: 2.2.3Installations situées dans les .
+II: 4.3.4Protection contre les courants
+II: 7.21Installations électriques dans .
+adéq*
+I: 0Installations à basse tension .
+I: 5.6.3Circuits
+I: 7.10.5Choix et mise en oeuvre des .
+II: 4Protection pour assurer la sécurité
+II: 5Choix et mise en oeuvre des .
+II: 5.2.6Connexions électriques
+II: 5.3.9Ensembles d'appareillage
+II: 7.21Installations électriques dans .
+II: 7.21.4Protection pour assurer la .
+III: Chapitre 3: Installations de .
+adj*
+I: 2.2Définitions nationales
+I: 5.3.7Dispositifs de sectionnement et 
+II: 5.2.3Courants admissibles
+adme*
+I: 4.3.2Nature des dispositifs de .
+I: 4.5.1Exigences générales
+II: 5.6.2Sources de courant
+III: Chapitre 3: Exécution des travaux .
+admin*
+I: 0Installations à basse tension .
+I: 1Domaine d'application, but, principe
+I: 1.5Dispositions administratives
+II: 3Détermination des caractéristiques 
+III: Chapitre 5: Emoluments, recours, 
+III: Documents du Département DETEC
+admis*
+I: 1Domaine d'application, but, principes
+I: 1.3.2Autres prescriptions
+I: 1.4Dérogations
+I: 1.6Principes
+I: 1.6.3Protection des personnes
+I: 2.1Définitions harmonisées
+I: 2.1.2Tensions [826-02]
+I: 2.1.5Circuits électriques [826-05]
+I: 2.2Définitions nationales
+I: 4.1.3Protection contre les contacts .
+I: 4.1.4Protection contre les contacts .
+I: 4.2.2Protection contre l'incendie
+I: 4.2.4Protection contre les .
+I: 4.3.2Nature des dispositifs de .
+I: 4.3.3Protection contre les courants .
+I: 4.3.4Protection contre les courants .
+I: 4.3.6Limitation des surintensités .
+I: 4.6.2Sectionnement
+I: 4.6.3Coupure pour entretien
+I: 4.6.5Commande fonctionnelle
+I: 4.7.2Mesures de protection contre .
+I: 4.7.3Mesures de protection contre .
+I: 4.7.3Mesures de protection contre .
+I: 5.1.1Généralités
+I: 5.1.4Identification
+I: 5.1.4Identification
+I: 5.1.4Identification
+I: 5.2.3Courants admissibles
+I: 5.2.4Sections minimales des 
+conducteurs
+I: 5.2.5Chute de tension dans les .
+I: 5.3.7Dispositifs de sectionnement et 
+I: 5.3.9Ensembles d'appareillage
+I: 5.4.2Liaisons à la terre
+I: 5.6.2Sources de courant
+I: 6.1.2Vérification par examen visuel
+I: 7.2.4Protection pour assurer la sécurité
+I: 7.2.5Choix et mise en oeuvre des .
+I: 7.3.4Protection pour assurer la sécurité
+I: 7.3.5Choix et mise en oeuvre des .
+I: 7.6.4Protection pour assurer la sécurité
+I: 7.10.1Domaine d'application, but, .
+I: 7.21.5Choix et mise en oeuvre des .
+I: 7.53.5Choix et mise en oeuvre des .
+II: 1.6Principes
+II: 3.2.4Division des installations
+II: 4.1.3Protection contre les contacts
+II: 4.3.3Protection contre les courants
+II: 4.3.4Protection contre les courants
+II: 4.7Application des mesures de .
+II: 4.7.3Mesures de protection contre 
+II: 4.7.3Mesures de protection contre 
+II: 4.8.2Protection contre l'incendie 
+II: 5.1.3Accessibilité
+II: 5.1.3Accessibilité
+II: 5.2.3Courants admissibles
+II: 5.2.6Connexions électriques
+II: 5.3Appareillage
+II: 5.3.9Ensembles d'appareillage
+II: 5.4.3Conducteur de protection
+II: 5.6Alimentations pour services de 
+II: 6Vérifications
+II: 7.10.4Protection pour assurer la .
+II: 7.21.5Choix et mise en oeuvre des 
+III: Chapitre 2: Principes de sécurité .
+III: Chapitre 3: Installations de .
+III: Chapitre 4: Mesures de protection
+III: Annexe
+adopt*
+I: 0Installations à basse tension .
+I: 2Définitions
+I: 3Détermination des caractéristiques
+I: 4Protection pour assurer la sécurité
+I: 5Choix et mise en oeuvre des .
+I: 5.2.2Choix et mise en oeuvre en .
+I: 6Vérifications
+I: 7Règles pour les installations et
+II: 3.2.4Division des installations
+II: 5.2.3Courants admissibles
+III: Chapitre 3: Installations de .
+III: Chapitre 4: Mesures de protection
+adres*
+I: 1.2.2Entrée en vigueur et .
+II: 7.21.5Choix et mise en oeuvre des
+III: Chapitre 4: Vérification par les
+III: Adresses
+III: Documents ASE
+III: Documents du Département DETEC
+III: Documents d'autres organisations
+aér*, aériennes, aérauliques, aération, 
+aérochauffeurs
+I: 3.3.2Conditions d'environnement
+I: 4.1.3Protection contre les contacts .
+I: 4.3.2Nature des dispositifs de .
+I: 4.8.2Protection contre l'incendie .
+I: 7.5.5Choix et mise en oeuvre des .
+I: 7.8.5Choix et mise en oeuvre des .
+I: 7.21.4Protection pour assurer la .
+II: 4.2Protection contre les effets .
+II: 4.2.4Protection contre les .
+II: 7.21Installations électriques dans .
+III: Chapitre premier: Dispositions 
+générales
+III: Chapitre 3: Installations de .
+III: Chapitre 4: Mesures de protection
+III: Chapitre 5: Travaux sur les .
+affectant,affectation, affecte, affecté, 
+affectée, affectées, affecter, affectés
+affec*
+I: 2.1Définitions harmonisées
+I: 2.2Définitions nationales
+I: 3.2.4Division des installations
+I: 4.1.1Généralités
+I: 4.1.2Protection contre les contacts .
+I: 4.6.3Coupure pour entretien
+I: 4.8Choix des mesures de protection 
+I: 4.8.1Locaux affectés à un service .
+I: 5.2.2Choix et mise en oeuvre en .
+I: 5.3.9Ensembles d'appareillage
+I: 5.4.2Liaisons à la terre
+I: 5.5.1Groupes générateurs à basse 
+tension
+I: 5.6.2Sources de courant
+I: 5.6.3Circuits
+I: 5.6.4Matériels d'utilisation
+I: 7.10.3Détermination des .
+II: 3Détermination des caractéristiques 
+II: 4.1.3Protection contre les contacts 
+II: 4.2Protection contre les effets .
+II: 4.8Choix des mesures de protection .
+III: Chapitre premier: Dispositions 
+générales
+III: Chapitre 3: Installations de .
+III: Chapitre 3: Exécution des travaux .
+III: Chapitre 4: Vérification par les 
+affichera
+I: 4.6.5Commande fonctionnelle
+affilié
+III: Chapitre 2: Autorisations pour .
+agissant
+II: 4.3Protection contre les surintensité
+agrandir
+I: 2.2Définitions nationales
+agressive
+I: 3.3.2Conditions d'environnement
+agricoles
+I: 0Installations à basse tension .
+I: 5.2.1Généralités et types de .
+I: 5.2.4Sections minimales des 
+conducteurs
+I: 7Règles pour les installations et .
+I: 7.5Installations électriques dans .
+I: 7.5.1Domaine d'application, but, .
+I: 7.5.4Protection pour assurer la sécurité
+I: 7.5.5Choix et mise en oeuvre des .
+II: 5.2.2Choix et mise en oeuvre en .
+II: 7.5Installations électriques dans 
+III: Chapitre 1: Dispositions générales
+III: Chapitre 4: Vérification par les 
+aide
+III: Chapitre 2: Principes de sécurité 
+aiguille*
+I: 5.1.1Généralités
+II: 5Choix et mise en oeuvre des .
+II: 5Choix et mise en oeuvre des .
+II: 6Vérifications
+aiguisage*
+II: 5.2.2Choix et mise en oeuvre en .
+ailleurs
+I: 0Installations à basse tension .
+I: 7.8.4Protection pour assurer la sécurité
+I: 7.8.4Protection pour assurer la sécurité
+II: 4.8Choix des mesures de protection .  
+II: 5.1.3Accessibilité
+air
+I: 3.3.2Conditions d'environnement
+I: 4.2.1Généralités
+I: 4.2.4Protection contre les .
+I: 4.6.3Coupure pour entretien
+I: 4.7.2Mesures de protection contre .  
+I: 7.3.1Domaine d'application, but, .
+I: 7.3.2Définitions
+II: 4.2.4Protection contre les .
+II: 4.7Application des mesures de .
+III: Chapitre 3: Installations de .
+aisément
+I: 5.1.4Identification
+I: 5.3.7Dispositifs de sectionnement et   
+II: 4.1.3Protection contre les contacts   
+ajusté
+II: 5.2.3Courants admissibles
+alarme*
+I: 4.8.2Protection contre l'incendie .  
+II: 1.6Principes
+alentours
+I: 4.7.2Mesures de protection contre .  
+II: 4.2Protection contre les effets .
+II: 5.3.9Ensembles d'appareillage
+algébrique
+I: 2.1.3Chocs électriques [826-03]
+aliment*, alimentant, alimentation, 
+alimentations, alimente, alimenté, 
+alimentée, alimentées, alimentent, 
+alimenter, alimentés
+I: 0Installations à basse tension .
+I: 1.2Validité
+I: 2.1Définitions harmonisées
+I: 2.1.1Caractéristiques des .
+I: 2.1.5Circuits électriques [826-05]
+I: 2.1.8Sectionnement et commande [826-
+0]
+I: 2.2Définitions nationales
+I: 3Détermination des caractéristiques .  
+I: 3.1Généralités
+I: 3.2But, alimentation et structure
+I: 3.2.2Types de systèmes de distribution
+I: 3.2.3Alimentations
+I: 3.2.4Division des installations
+I: 3.3.2Conditions d'environnement
+I: 3.3.3Utilisation
+I: 3.6Services de sécurité
+I: 3.6.2Classification
+I: 4.1.2Protection contre les contacts .  
+I: 4.1.3Protection contre les contacts .  
+I: 4.1.4Protection contre les contacts .  
+aliment*
+I: 4.3.6Limitation des surintensités .  
+I: 4.4.2Protection contre la haute tensi  
+I: 4.6.3Coupure pour entretien
+I: 4.7.2Mesures de protection contre .  
+I: 4.7.3Mesures de protection contre .  
+I: 4.8.2Protection contre l'incendie .  
+I: 5Choix et mise en oeuvre des .
+I: 5.2.6Connexions électriques
+I: 5.3.9Ensembles d'appareillage
+I: 5.5Autres matériels
+I: 5.5.1Groupes générateurs à basse 
+tension 
+I: 5.6Alimentations pour services de .  
+I: 5.6.1Généralités
+I: 5.6.2Sources de courant
+I: 5.6.3Circuits
+I: 5.6.4Matériels d'utilisation
+I: 7.2.4Protection pour assurer la sécurité  
+I: 7.2.5Choix et mise en oeuvre des .
+I: 7.5.5Choix et mise en oeuvre des .
+I: 7.6.1Domaine d'application, but, .
+I: 7.6.4Protection pour assurer la sécurité  
+I: 7.8Installations électriques des .
+I: 7.8.3Détermination des .
+I: 7.10Installations électriques dans   
+I: 7.10.3Détermination des .
+I: 7.10.4Protection pour assurer la .
+I: 7.10.5Choix et mise en oeuvre des .  
+I: 7.21.4Protection pour assurer la .
+I: 7.21.5Choix et mise en oeuvre des .  
+II: 1.6Principes
+I: 7.21.4Protection pour assurer la .
+I: 7.21.5Choix et mise en oeuvre des .  
+II: 1.6Principes
+II: 3Détermination des caractéristiques   
+II: 3.2.4Division des installations
+II: 3.6Services de sécurité
+II: 4.1.3Protection contre les contacts   
+II: 4.3.4Protection contre les courants   
+II: 4.8Choix des mesures de protection .  
+II: 5.1.4Identification
+II: 5.2.2Choix et mise en oeuvre en .
+II: 5.2.3Courants admissibles
+II: 5.2.6Connexions électriques
+II: 5.6Alimentations pour services de   
+II: 5.6.2Sources de courant
+II: 5.6.3Circuits
+II: 5.6.4Matériels d'utilisation
+II: 7.10.3Détermination des .
+II: 7.10.4Protection pour assurer la .  
+III: Chapitre premier: Dispositions géné  
+III: Chapitre 3: Installations de .
+III: Chapitre 4: Mesures de protection
+III: Chapitre 5: Travaux sur les .
+III: Chapitre 1: Dispositions générales
+III: Chapitre 4: Vérification par les   
+alinéa*
+I: 4.1.3Protection contre les contacts .  
+III: Chapitre premier: Dispositions géné  
+III: Chapitre 2: Principes de sécurité .  
+III: Chapitre 3: Installations de .
+III: Chapitre 4: Mesures de protection
+III: Chapitre 5: Travaux sur les .
+III: Chapitre 1: Dispositions générales
+III: Chapitre 2: Autorisations pour .
+III: Chapitre 3: Exécution des travaux .  
+III: Chapitre 4: Vérification par les   
+allégées
+II: 4.8Choix des mesures de protection .  
+allemande
+II: 7.21Installations électriques dans .  
+III: Chapitre premier: Dispositions géné  
+allum*
+I: 2.2Définitions nationales
+I: 4.2.1Généralités
+II: 7.21.5Choix et mise en oeuvre des   
+alphabétique
+I: 2.1Définitions harmonisées
+I: 2.2.3Installations situées dans les .  
+altérer
+III: Chapitre 2: Principes de sécurité .  
+alterna*, alternatifs, alternative
+I: 1.6.2Tensions normales
+I: 2.2Définitions nationales
+I: 3.2.2Types de systèmes de distribution  
+I: 3.4Compatibilité
+I: 4.1.3Protection contre les contacts .  
+I: 4.1.4Protection contre les contacts .  
+I: 4.7.2Mesures de protection contre .  
+I: 5.2Canalisations
+I: 5.2.1Généralités et types de .
+I: 5.2.3Courants admissibles
+I: 5.2.4Sections minimales des 
+conducteurs  
+I: 5.3.2Dispositifs de protection .
+I: 5.5.1Groupes générateurs à basse 
+tension 
+I: 6.1.3Essais
+I: 7.2.4Protection pour assurer la sécurité  
+I: 7.5.4Protection pour assurer la sécurité  
+I: 7.10.4Protection pour assurer la .
+II: 1.6Principes
+II: 4.1.3Protection contre les contacts   
+II: 5.2.3Courants admissibles
+II: 5.3Appareillage
+III: Chapitre premier: Dispositions géné  
+III: Chapitre 4: Mesures de protection
+III: Annexe
+III: Chapitre 1: Dispositions générales
+altitude
+I: 3.3Classification des influences .
+I: 3.3.2Conditions d'environnement
+aluminium
+I: 4.3.4Protection contre les courants .  
+I: 5.2.4Sections minimales des 
+conducteurs  
+I: 5.4.6Mise à la terre pour des .
+II: 5.2.3Courants admissibles
+II: 5.4.3Conducteur de protection
+II: 6.1.3Essais
+alvéole*
+I: 5.1.1Généralités
+II: 5Choix et mise en oeuvre des .
+II: 5.2.6Connexions électriques
+II: 6Vérifications
+amande*
+II: 4.7Application des mesures de .
+ambiant*
+I: 2.1Définitions harmonisées
+I: 2.1.1Caractéristiques des .
+I: 3.3.2Conditions d'environnement
+I: 5.2Canalisations
+I: 5.2.2Choix et mise en oeuvre en .
+I: 5.2.3Courants admissibles
+I: 5.2.4Sections minimales des 
+conducteurs  
+I: 5.3.9Ensembles d'appareillage
+I: 7.3.5Choix et mise en oeuvre des .
+I: 7.10.3Détermination des .
+I: 7.21.3Détermination des .
+II: 4.3Protection contre les surintensités  
+II: 4.7.3Mesures de protection contre   
+II: 5.2.3Courants admissibles
+II: 5.2.6Connexions électriques
+II: 5.3.9Ensembles d'appareillage
+II: 7.3Locaux contentant des radiateurs   
+ambiguïté*
+I: 0Installations à basse tension .
+ambulatoire
+I: 2.1Définitions harmonisées
+I: 2.2.3Installations situées dans les .  
+âme*
+I: 2.1Définitions harmonisées
+I: 2.2Définitions nationales
+I: 4.8.2Protection contre l'incendie .  
+I: 5.2.6Connexions électriques
+I: 7.10.4Protection pour assurer la .
+I: 7.21.5Choix et mise en oeuvre des .  
+II: 4.1.3Protection contre les contacts   
+II: 4.2Protection contre les effets .
+II: 4.8Choix des mesures de protection .  
+II: 5.2.3Courants admissibles
+II: 5.2.6Connexions électriques
+III: Chapitre 2: Principes de sécurité .  
+III: Chapitre 3: Installations de .
+III: Chapitre 6: Installations provisoires  
+améliore*
+I: 4.8.2Protection contre l'incendie .  
+II: 4.1.3Protection contre les contacts   
+aménag*, aménagement, 
+aménagements, aménager, aménagés
+II: 4.2Protection contre les effets .
+III: Chapitre 2: Principes de sécurité .  
+III: Chapitre 3: Installations de .
+III: Chapitre 6: Installations provisoires  
+amen*, amené, amenée, amenées, 
+amenés
+I: 7.10.4Protection pour assurer la .
+I: 7.21.5Choix et mise en oeuvre des .  
+II: 4.1.3Protection contre les contacts   
+II: 4.2Protection contre les effets .
+II: 4.8Choix des mesures de protection .  
+II: 5.2.6Connexions électriques
+III: Chapitre 2: Principes de sécurité .  
+III: Chapitre 3: Installations de .
+III: Chapitre 6: Installations provisoires  
+amont
+I: 4.3.4Protection contre les courants .  
+I: 4.7.3Mesures de protection contre .  
+I: 5.3.2Dispositifs de protection .
+I: 5.3.9Ensembles d'appareillage
+I: 5.5.1Groupes générateurs à basse 
+tension 
+II: 4.2.4Protection contre les .
+II: 4.3.3Protection contre les courants   
+II: 4.3.4Protection contre les courants   
+II: 4.7.3Mesures de protection contre   
+II: 5.2.3Courants admissibles
+II: 5.3Appareillage
+II: 5.3.9Ensembles d'appareillage
+amovible*
+I: 2.1.6Canalisations électriques .
+II: 4.8Choix des mesures de protection .  
+II: 5.3.9Ensembles d'appareillage
+ampères*
+I: 4.3.4Protection contre les courants .  
+I: 5.4.3Conducteurs de protection
+II: 4.3Protection contre les surintensités  
+amplificateur*
+II: 4.7Application des mesures de .
+II: 5Choix et mise en oeuvre des .
+an
+I: 3.3.2Conditions d'environnement
+II: 5.2.3Courants admissibles
+II: 5.3.9Ensembles d'appareillage
+analgésies*
+I: 2.2.3Installations situées dans les .  
+analogie*
+I: 1.2Validité
+I: 4.1.4Protection contre les contacts .  
+I: 5.1.1Généralités
+II: 3.2.4Division des installations
+II: 5.2.6Connexions électriques
+III: Chapitre 2: Principes de sécurité .  
+III: Chapitre 1: Dispositions générales
+analogu*
+I: 2.2Définitions nationales
+I: 3.3.2Conditions d'environnement
+I: 3.3.3Utilisation
+I: 4.1.2Protection contre les contacts .  
+I: 4.2.1Généralités
+I: 4.7.3Mesures de protection contre .  
+I: 4.8.2Protection contre l'incendie .  
+I: 5.1.5Indépendance des matériels
+I: 5.2.1Généralités et types de .
+I: 5.2.2Choix et mise en oeuvre en .
+I: 5.2.3Courants admissibles
+I: 5.2.6Connexions électriques
+I: 5.2.8Voisinage avec d'autres .
+I: 5.2.9Choix et mise en oeuvre en .
+I: 5.3.9Ensembles d'appareillage
+I: 5.4Mises à la terre et conducteurs   
+I: 5.4.7Conducteurs d'équipotentialité
+I: 6.1.1Généralités
+I: 6.1.2Vérification par examen visuel
+I: 6.1.3Essais
+I: 7.2.4Protection pour assurer la sécurité  
+I: 7.3.5Choix et mise en oeuvre des .
+I: 7.8.5Choix et mise en oeuvre des .
+I: 7.53.5Choix et mise en oeuvre des .  
+II: 0Exemples et commentaires
+II: 3Détermination des caractéristiques   
+II: 4Protection pour assurer la sécurité  
+II: 4.1.3Protection contre les contacts   
+II: 4.2Protection contre les effets .
+II: 4.3.3Protection contre les courants   
+II: 4.3.4Protection contre les courants   
+II: 4.7.3Mesures de protection contre   
+II: 4.8Choix des mesures de protection .  
+II: 5.1.3Accessibilité
+II: 5.2Canalisations
+II: 5.2.3Courants admissibles
+II: 5.2.6Connexions électriques
+II: 5.3Appareillage
+II: 5.3.7Dispositifs de sectionnement et  
+II: 5.3.9Ensembles d'appareillage
+II: 5.4.3Conducteur de protection
+II: 7.10.4Protection pour assurer la .  
+II: 7.21Installations électriques dans .  
+II: 7.21.4Protection pour assurer la .  
+II: 7.21.5Choix et mise en oeuvre des   
+analysent
+III: Chapitre 2: Principes de sécurité .  
+ancien*
+II: 4.3Protection contre les surintensités  
+II: 5.1.4Identification
+II: 5.2.6Connexions électriques
+anesthési*
+I: 2.2.3Installations situées dans les .  
+I: 7.10.1Domaine d'application, but, .  
+II: 7.10Installations électriques dans .  
+angiographies*
+I: 2.1Définitions harmonisées
+I: 2.2.3Installations situées dans les .  
+anglais*
+I: 2.1.7Autres matériels [826-07]
+II: 5.4Mises à la terre et conducteurs .  
+angle*
+II: 3.3Classification des influences .  
+II: 4.8Choix des mesures de protection .  
+II: 5Choix et mise en oeuvre des .
+anima*
+I: 2.1.3Chocs électriques [826-03]
+I: 2.2Définitions nationales
+I: 3.3.2Conditions d'environnement
+I: 4.1.1Généralités
+I: 7.5.1Domaine d'application, but, .
+I: 7.5.4Protection pour assurer la sécurité 
+I: 7.5.5Choix et mise en oeuvre des .
+III: Chapitre 3: Installations de .
+anneau*
+I: 5.4.2Liaisons à la terre
+année*
+II: 4.2Protection contre les effets .
+III: Chapitre 6: Installations provisoires  
+III: Chapitre 2: Autorisations pour .
+III: Chapitre 4: Vérification par les   
+annexe*
+I: 1.1Bases juridiques
+I: 1.2Validité
+I: 7.10.3Détermination des .
+I: 7.10.4Protection pour assurer la .
+I: 7.10.5Choix et mise en oeuvre des .  
+II: 0Exemples et commentaires
+II: 1.3.2Autres prescriptions
+II: 4.1.3Protection contre les contacts   
+II: 7.10.3Détermination des .
+III: Annexe
+III: Notes
+III: Chapitre 2: Autorisations pour .
+annonc*
+III: Chapitre 2: Principes de sécurité .
+III: Chapitre 2: Autorisations pour .
+III: Chapitre 3: Exécution des travaux .
+annulent*
+I: 7Règles pour les installations et .
+anormale*
+I: 5.1.2Conditions de service et .
+ans*
+I: 0Installations à basse tension .
+III: Chapitre 2: Principes de sécurité .
+III: Chapitre 2: Autorisations pour .
+III: Chapitre 4: Vérification par les ÿÿÿ
+III: Chapitre 6: Dispositions finales
+antidéflagrant*
+I: 2.2.2Installations situées dans les 
+I: 7.21.4Protection pour assurer la .
+I: 7.21.5Choix et mise en oeuvre des .˜i(c) 
+II: 4.1.3Protection contre les contacts A 
+II: 7.21.5Choix et mise en oeuvre des  ˜¸ 
+antifeu*
+I: 5.1.5Indépendance des matériels
+ap2*
+appara*
+I: 2.1.2Tensions [826-02]
+I: 2.2Définitions nationales
+I: 4.1.2Protection contre les contacts .
+I: 4.7.2Mesures de protection contre .
+I: 5.2.6Connexions électriques
+I: 5.3.7Dispositifs de sectionnement et 
+I: 5.5.1Groupes générateurs à basse 
+tension
+II: 4.3Protection contre les surintensités
+II: 4.3.4Protection contre les courants
+II: 5.2.3Courants admissibles
+II: 5.3.7Dispositifs de sectionnement et
+II: 7.10Installations électriques dans .
+II: 7.21.5Choix et mise en oeuvre des .
+III: Chapitre premier: Dispositions géné
+appareil*
+I: 0Installations à basse tension .
+I: 2.1Définitions harmonisées
+I: 2.1.5Circuits électriques [826-05]
+I: 2.1.7Autres matériels [826-07]
+I: 2.2Définitions nationales
+I: 2.2.3Installations situées dans les .
+I: 4.1.2Protection contre les contacts .
+I: 4.1.3Protection contre les contacts .
+I: 4.2.4Protection contre les .
+I: 4.6.3Coupure pour entretien
+I: 4.6.5Commande fonctionnelle
+I: 4.7.3Mesures de protection contre .
+I: 4.8.1Locaux affectés à un service .
+I: 4.8.2Protection contre l'incendie .
+I: 5Choix et mise en oeuvre des .
+I: 5.1.4Identification
+I: 5.2.1Généralités et types de .
+I: 5.2.2Choix et mise en oeuvre en .
+I: 5.2.4Sections minimales des 
+conducteu1+
+I: 5.2.6Connexions électriques
+I: 5.3Appareillage
+I: 5.3.1Généralités
+I: 5.3.2Dispositifs de protection .
+I: 5.3.3Dispositifs de protection .
+I: 5.3.4Dispositifs de protection .
+I: 5.3.5Dispositifs de protection .
+I: 5.3.6Coordination entre les .
+I: 5.3.7Dispositifs de sectionnement et 
+I: 5.3.9Ensembles d'appareillage
+I: 5.4.3Conducteurs de protection
+I: 6.1.3Essais
+I: 7.2.4Protection pour assurer la sécurité
+appareil*
+I: 7.3Locaux contenant des radiateurs ¸
+I: 7.3.1Domaine d'application, but, .
+I: 7.3.5Choix et mise en oeuvre des .
+I: 7.5Installations électriques dans 
+I: 7.5.4Protection pour assurer la sécurité
+I: 7.5.5Choix et mise en oeuvre des .
+I: 7.6.4Protection pour assurer la sécurité
+I: 7.8Installations électriques des .
+I: 7.8.5Choix et mise en oeuvre des .
+I: 7.10Installations électriques dans ¸
+I: 7.10.1Domaine d'application, but, 
+I: 7.10.4Protection pour assurer la .
+I: 7.10.5Choix et mise en oeuvre des 
+I: 7.21.4Protection pour assurer la .
+II: 0Exemples et commentaires
+II: 3.3.2Conditions d'environnement
+II: 4Protection pour assurer la sécurité¸
+II: 4.1.3Protection contre les contacts 
+II: 4.1.4Protection contre les contacts 
+II: 4.2Protection contre les effets .
+II: 4.2.4Protection contre les .
+II: 4.3Protection contre les surintensités
+II: 4.3.4Protection contre les courants 
+II: 4.7Application des mesures de .
+II: 4.8Choix des mesures de protection .
+II: 5Choix et mise en oeuvre des .
+II: 5.2.6Connexions électriques
+II: 5.3Appareillage
+II: 5.3.7Dispositifs de sectionnement et
+II: 5.3.9Ensembles d'appareillage
+II: 5.4.3Conducteur de protection
+II: 7.10Installations électriques dans .
+II: 7.10.4Protection pour assurer la .
+II: 7.21.4Protection pour assurer la .
+III: Chapitre premier: Dispositions 
+générales
+III: Chapitre 3: Installations de .
+III: Chapitre 1: Dispositions générales
+III: Chapitre 3: Exécution des travaux .
+III: Ordonnance sur les appareils et les
+apparent*
+I: 4.1.3Protection contre les contacts 
+I: 4.6.3Coupure pour entretien
+I: 5.2.6Connexions électriques
+I: 5.3.9Ensembles d'appareillage
+I: 7.2.5Choix et mise en oeuvre des .
+II: 4.3.4Protection contre les courants ¸
+II: 5.2.2Choix et mise en oeuvre en .
+apparition*
+I: 4.2.2Protection contre l'incendie
+appartement*
+II: 2Définitions
+II: 3.2.4Division des installations
+II: 5.2.6Connexions électriques
+appartena*
+I: 2.2Définitions nationales
+I: 4.1.4Protection contre les contacts 
+I: 4.6.1Généralités
+I: 4.6.3Coupure pour entretien
+I: 4.7.2Mesures de protection contre 
+I: 4.8.2Protection contre l'incendie 
+I: 5.3.7Dispositifs de sectionnement et ¸
+I: 5.3.9Ensembles d'appareillage
+I: 7.3.5Choix et mise en oeuvre des .
+I: 7.21.5Choix et mise en oeuvre des 
+II: 5.2.3Courants admissibles
+II: 5.6Alimentations pour services de ¸
+appartien*
+I: 3.3Classification des influences .
+I: 7.5.1Domaine d'application, but, .
+I: 7.10.3Détermination des .
+I: 7.21.3Détermination des .
+II: 1.6Principes
+II: 1.6.5Protection contre les dangers 
+II: 3Détermination des caractéristiques ¸
+II: 3.2.4Division des installations
+II: 5.2.6Connexions électriques
+II: 7.21.5Choix et mise en oeuvre des 
+applicable*
+I: 0Installations à basse tension .
+I: 1.2Validité
+I: 1.6.3Protection des personnes
+I: 2Définitions
+I: 3Détermination des caractéristiques .L
+I: 3.1Généralités
+I: 4Protection pour assurer la sécurité
+I: 4.1.3Protection contre les contacts
+I: 4.1.4Protection contre les contacts
+I: 4.4.2Protection contre la haute tension
+I: 4.8.2Protection contre l'incendie
+I: 5.1.1Généralités
+I: 5.3.9Ensembles d'appareillage
+I: 5.4.3Conducteurs de protection
+I: 6Vérifications
+I: 6.1.3Essais
+I: 7Règles pour les installations et .L
+I: 7.2.4Protection pour assurer la sécurité
+I: 7.6.4Protection pour assurer la sécurité
+I: 7.21.5Choix et mise en oeuvre des
+II: 1.3.2Autres prescriptions
+II: 4.1.3Protection contre les contacts
+II: 5.1.3Accessibilité
+II: 5.4.3Conducteur de protection
+II: 6.1.3Essais
+III: Chapitre 2: Principes de sécurité
+III: Chapitre 3: Installations de .
+III: Chapitre 4: Mesures de protection
+III: Chapitre 5: Travaux sur les .
+III: Chapitre 1: Dispositions générales
+applique*
+I: 0Installations à basse tension .
+I: 1.6.3Protection des personnes
+I: 2.2.2Installations situées dans les .
+I: 2.2.3Installations situées dans les .
+I: 4.1.1Généralités
+I: 4.1.2Protection contre les contacts .
+I: 4.1.3Protection contre les contacts .
+I: 4.6.2Sectionnement
+I: 4.6.3Coupure pour entretien
+I: 4.7.1Généralités
+I: 4.7.2Mesures de protection contre .
+I: 4.7.3Mesures de protection contre .
+I: 5.2.8Voisinage avec d'autres .
+I: 5.2.8Voisinage avec d'autres .
+I: 5.4.6Mise à la terre pour des .
+I: 7.10.4Protection pour assurer la .
+I: 7.21.4Protection pour assurer la .
+I: 7.53.4Protection pour assurer la .
+II: 3.2.4Division des installations
+II: 4Protection pour assurer la sécurité
+II: 4.8.2Protection contre l'incendie .
+II: 5.2.3Courants admissibles
+II: 5.2.6Connexions électriques
+II: 6.1.3Essais
+II: 7.10.3Détermination des .
+III: Chapitre premier: Dispositions géné
+III: Chapitre 3: Installations de .
+III: Chapitre 4: Mesures de protection
+apport*
+I: 0Installations à basse tension .
+I: 1.3.2Autres prescriptions
+I: 1.4Dérogations
+I: 2.2Définitions nationales
+I: 5.1.1Généralités
+I: 5.2.2Choix et mise en oeuvre en .
+I: 5.3.9Ensembles d'appareillage
+I: 5.4.2Liaisons à la terre
+II: 1.4Dérogations
+II: 5.2.3Courants admissibles
+appose*
+I: 4.1.2Protection contre les contacts .
+II: 4.8Choix des mesures de protection .
+II: 5Choix et mise en oeuvre des .
+II: 5.3.9Ensembles d'appareillage
+III: Chapitre 2: Principes de sécurité .
+III: Chapitre 3: Installations de .
+apprentis*
+III: Chapitre premier: Dispositions géné
+III: Chapitre 3: Exécution des travaux .
+appropri*
+I: 1.4Dérogations
+I: 2.1.9Compétence des personnes [826-09
+I: 3.3Classification des influences .
+I: 3.5Maintenabilité
+I: 4.1.1Généralités
+I: 4.1.2Protection contre les contacts .
+I: 4.1.3Protection contre les contacts .
+I: 4.1.4Protection contre les contacts .
+I: 4.2.2Protection contre l'incendie
+I: 4.3.2Nature des dispositifs de .
+I: 4.3.4Protection contre les courants .
+I: 4.5.1Exigences générales
+I: 4.6.2Sectionnement
+I: 4.6.2Sectionnement
+I: 4.7.3Mesures de protection contre .
+I: 4.8.2Protection contre l'incendie .
+I: 5.1.2Conditions de service et .
+I: 5.1.4Identification
+I: 5.2.1Généralités et types de .
+I: 5.2.2Choix et mise en oeuvre en .
+I: 5.2.3Courants admissibles
+I: 5.2.6Connexions électriques
+I: 5.2.7Choix et mis en oeuvre pour .
+I: 5.2.8Voisinage avec d'autres .
+I: 5.2.9Choix et mise en oeuvre en .
+I: 5.3.7Dispositifs de sectionnement et 
+I: 5.4.2Liaisons à la terre
+I: 5.4.3Conducteurs de protection
+I: 5.4.6Mise à la terre pour des .
+I: 5.5.1Groupes générateurs à basse 
+tension
+I: 5.6.1Généralités
+I: 5.6.2Sources de courant
+I: 6.1.2Vérification par examen visuel
+I: 7.5.4Protection pour assurer la sécurité
+I: 7.5.5Choix et mise en oeuvre des .
+I: 7.6.4Protection pour assurer la sécurité
+I: 7.21.1Domaine d'application, but, .
+I: 7.21.5Choix et mise en oeuvre des .se
+II: 4Protection pour assurer la sécurité
+II: 4.1.3Protection contre les contacts 
+II: 4.1.3Protection contre les contacts 
+II: 5.1.3Accessibilité
+II: 5.2.2Choix et mise en oeuvre en .
+II: 5.2.3Courants admissibles
+II: 5.2.6Connexions électriques
+II: 5.3Appareillage
+II: 5.3.7Dispositifs de sectionnement et
+II: 5.4.3Conducteur de protection
+II: 7.10Installations électriques dans .
+II: 7.21.5Choix et mise en oeuvre des 
+III: Chapitre 3: Installations de .
+III: Chapitre 4: Mesures de protection
+III: Chapitre 5: Travaux sur les .
+III: Chapitre 6: Installations provisoires
+III: Chapitre 4: Vérification par les 
+approuvé*
+I: 2.1Définitions harmonisées
+I: 4Protection pour assurer la sécurité
+I: 5Choix et mise en oeuvre des .
+I: 5.6.1Généralités
+I: 6Vérifications
+I: 7Règles pour les installations et .
+approximati*
+I: 4.3.4Protection contre les courants .
+I: 5.2.3Courants admissibles
+II: 4.3.4Protection contre les courants 
+II: 5.2.3Courants admissibles
+aptes*
+I: 5.2.1Généralités et types de .
+III: Chapitre 2: Principes de sécurité .
+aptitude*
+I: 3.2.3Alimentations
+III: Chapitre premier: Dispositions géné
+aq*
+I: 3.3.2Conditions d'environnement
+ar1*
+I: 3.3.2Conditions d'environnement
+aratoire*
+I: 7.53.5Choix et mise en oeuvre des .
+arc*
+I: 1.6.4Danger d'incendie
+I: 2.1.8Sectionnement et commande [826-
+0
+I: 2.2.2Installations situées dans les .
+I: 4.2.2Protection contre l'incendie
+I: 4.8.2Protection contre l'incendie .
+I: 7.21.1Domaine d'application, but, .
+II: 4.8Choix des mesures de protection .
+II: 7.21Installations électriques dans .
+III: Chapitre premier: Dispositions géné
+III: Chapitre 3: Installations de .
+III: Chapitre 4: Mesures de protection
+III: Chapitre 5: Travaux sur les .
+III: Chapitre 2: Autorisations pour .
+architecte*
+III: Chapitre 2: Autorisations pour .
+arête*
+I: 5.2.2Choix et mise en oeuvre en .
+armature*
+I: 4.1.3Protection contre les contacts .
+I: 4.8.2Protection contre l'incendie .
+III: Chapitre premier: Dispositions géné
+armé*
+I: 4.1.3Protection contre les contacts .
+II: 4.8.2Protection contre l'incendie 
+II: 5.2.3Courants admissibles
+armoire*
+II: 2.2Définitions nationales
+II: 4.2Protection contre les effets .
+II: 4.8Choix des mesures de protection .
+II: 5Choix et mise en oeuvre des .
+II: 5.1.3Accessibilité
+II: 5.3.9Ensembles d'appareillage
+II: 5.4.3Conducteur de protection
+III: Chapitre 3: Installations de .
+armure*
+I: 5.2.1Généralités et types de .
+I: 5.2.3Courants admissibles
+I: 5.3.2Dispositifs de protection .
+I: 5.4.3Conducteurs de protection
+II: 5.2.2Choix et mise en oeuvre en .
+II: 5.2.3Courants admissibles
+II: 5.4.3Conducteur de protection
+III: Chapitre 5: Travaux sur les .
+arrêt*
+I: 2.1Définitions harmonisées
+I: 2.1.8Sectionnement et commande [826-
+0
+I: 4.2.4Protection contre les .
+I: 5.3.7Dispositifs de sectionnement et 
+II: 5.6.4Matériels d'utilisation
+II: 7.21.4Protection pour assurer la .
+III: Ordonnance sur les installations 
+arrière*
+II: 5.3.9Ensembles d'appareillage
+arrive*
+II: 5Choix et mise en oeuvre des .
+II: 5.4.3Conducteur de protection
+arrondie*
+II: 4.7.3Mesures de protection contre 
+II: 5.2.3Courants admissibles
+arsenaux*
+III: Chapitre 4: Vérification par les 
+articulée*
+I: 0Installations à basse tension .
+artificiel*
+I: 2.1.4Mises à la terre [826-04]
+I: 2.2Définitions nationales
+I: 2.2.3Installations situées dans les .
+I: 4.1.3Protection contre les contacts .
+I: 4.7.3Mesures de protection contre .
+II: 4.1.3Protection contre les contacts 
+artisan*
+I: 4.1.2Protection contre les contacts .
+II: 1.6Principes
+II: 1.6.5Protection contre les dangers .
+II: 3Détermination des caractéristiques 
+III: Chapitre 4: Vérification par les 
+as1*
+I: 3.3.2Conditions d'environnement
+ascenseur*
+I: 4.1.2Protection contre les contacts .
+II: 2.2Définitions nationales
+II: 3Détermination des caractéristiques 
+III: Chapitre 2: Autorisations pour .
+asiles*
+III: Chapitre 4: Vérification par les 
+assemb*
+I: 2.2Définitions nationales
+I: 5.2.2Choix et mise en oeuvre en .
+I: 5.2.7Choix et mis en oeuvre pour .
+I: 5.3.2Dispositifs de protection .
+II: 5.4.3Conducteur de protection
+II: 7.21.5Choix et mise en oeuvre des 
+assign*
+I: 2.1.5Circuits électriques [826-05]
+II: 4.3Protection contre les surintensités
+assimil*
+II: 2.2Définitions nationales
+II: 5.2.2Choix et mise en oeuvre en .
+III: Chapitre 1: Dispositions générales
+associ*
+I: 2.1.1Caractéristiques des .
+I: 2.2Définitions nationales
+I: 4.3.2Nature des dispositifs de .
+I: 5.1.2Conditions de service et .
+I: 5.5.1Groupes générateurs à basse 
+tension
+II: 1.3.2Autres prescriptions
+III: Documents ASE
+III: Documents de l'Inspection fédérale 
+assujettissement*
+III: Chapitre 2: Autorisations pour .
+assuran*
+I: 2.1.3Chocs électriques [826-03]
+I: 2.1.4Mises à la terre [826-04]
+I: 2.1.6Canalisations électriques .
+I: 4.1.3Protection contre les contacts .
+I: 4.1.4Protection contre les contacts .
+I: 4.3Protection contre les surintensité
+I: 4.3.2Nature des dispositifs de .
+I: 4.3.4Protection contre les courants .
+I: 4.3.5Coordination entre la .
+I: 4.6.5Commande fonctionnelle
+I: 4.7.3Mesures de protection contre .
+I: 5.2.2Choix et mise en oeuvre en .
+I: 5.2.2Choix et mise en oeuvre en .
+I: 5.4.2Liaisons à la terre
+I: 5.4.6Mise à la terre pour des .
+I: 7.21.5Choix et mise en oeuvre des .
+II: 4.3Protection contre les surintensités
+II: 4.7Application des mesures de .
+II: 6.1.3Essais
+II: 7.21.5Choix et mise en oeuvre des 
+astreinte*
+I: 1.2Validité
+I: 1.2.2Entrée en vigueur et .
+I: 1.3Prescriptions émanant de tiers
+I: 1.6.3Protection des personnes
+I: 3.3Classification des influences .
+I: 4.1.3Protection contre les contacts .
+I: 5.1.1Généralités
+I: 5.4.2Liaisons à la terre
+I: 5.5.1Groupes générateurs à basse 
+tension
+III: Chapitre 1: Dispositions générales
+III: Chapitre 2: Autorisations pour .
+III: Chapitre 3: Exécution des travaux .
+III: Chapitre 4: Vérification par les 
+III: Chapitre 5: Emoluments, recours, 
+asynchrone*
+I: 5.5.1Groupes générateurs à basse 
+tension
+atelier*
+I: 4.7.2Mesures de protection contre .Ý6
+I: 4.8.2Protection contre l'incendie .
+I: 5.1.5Indépendance des matériels
+II: 2Définitions
+II: 4.8Choix des mesures de protection .
+II: 5.2.2Choix et mise en oeuvre en .
+II: 7.21.3Détermination des .
+III: Chapitre 4: Vérification par les 
+atmosphère*
+I: 2.1Définitions harmonisées
+I: 2.2.2Installations situées dans les .
+I: 7.21.1Domaine d'application, but, .
+I: 7.21.3Détermination des .
+II: 7.21Installations électriques dans .
+II: 7.21.5Choix et mise en oeuvre des 
+atteindr*
+I: 2.1.3Chocs électriques [826-03]
+I: 4.2.2Protection contre l'incendie
+I: 4.2.3Protection contre les brûlures
+I: 7.53.5Choix et mise en oeuvre des .
+II: 3.2.4Division des installations
+II: 5Choix et mise en oeuvre des .
+II: 5.3.9Ensembles d'appareillage
+II: 5.4.3Conducteur de protection
+II: 6.1.3Essais
+III: Chapitre 3: Installations de .
+atteint*
+I: 2.2.2Installations situées dans les .
+I: 4.2.1Généralités
+I: 5.2.6Connexions électriques
+I: 5.3.7Dispositifs de sectionnement et 
+I: 5.3.9Ensembles d'appareillage
+I: 7.21.4Protection pour assurer la .
+II: 1.6.5Protection contre les dangers .
+II: 4.1.3Protection contre les contacts 
+II: 4.2Protection contre les effets .
+II: 4.3Protection contre les surintensités
+II: 5Choix et mise en oeuvre des .
+II: 5.2.6Connexions électriques
+II: 5.3.7Dispositifs de sectionnement et
+attente*
+II: 5.6.4Matériels d'utilisation
+attention*
+I: 4.1.3Protection contre les contacts .
+I: 4.6.3Coupure pour entretien
+I: 5.2.2Choix et mise en oeuvre en .
+II: 4Protection pour assurer la sécurité
+II: 5.2.3Courants admissibles
+II: 5.2.6Connexions électriques
+II: 5.3Appareillage
+attestation*
+II: 7.21.5Choix et mise en oeuvre des 
+attirant*
+I: 4.1.2Protection contre les contacts .
+I: 4.6.3Coupure pour entretien
+I: 5.1.1Généralités
+II: 4Protection pour assurer la sécurité
+III: Chapitre 2: Principes de sécurité .
+III: Chapitre 3: Installations de .
+attirée*
+I: 4.1.3Protection contre les contacts .
+augment*
+I: 0Installations à basse tension .
+I: 4.1.2Protection contre les contacts .
+I: 7.2.1Domaine d'application, but, .
+II: 4.2Protection contre les effets .
+II: 4.3.4Protection contre les courants 
+II: 4.7.3Mesures de protection contre 
+II: 5.2.6Connexions électriques
+II: 5.4.3Conducteur de protection
+II: 7.21Installations électriques dans .
+II: 7.21.5Choix et mise en oeuvre des 
+III: Chapitre 3: Installations de .
+autocommutation*
+I: 5.5.1Groupes générateurs à basse 
+tension
+auto-excitation*
+I: 5.5.1Groupes générateurs à basse tens
+automatique*
+I: 2.2Définitions nationales
+I: 3.6.2Classification
+I: 4.1Protection contre les tensions de 
+I: 4.1.3Protection contre les contacts .
+I: 4.2.4Protection contre les .
+I: 4.3.1Généralités
+I: 4.5.1Exigences générales
+I: 4.7.2Mesures de protection contre .
+I: 5.1.1Généralités
+I: 5.5.1Groupes générateurs à basse 
+tension
+I: 5.6.1Généralités
+I: 6.1Vérifications à la mise en service
+I: 6.1.3Essais
+I: 6.1.3Essais
+I: 7.5.4Protection pour assurer la sécurité
+I: 7.6.4Protection pour assurer la sécurité
+I: 7.10.4Protection pour assurer la .
+I: 7.21.4Protection pour assurer la .
+I: 7.53.4Protection pour assurer la .
+II: 3Détermination des caractéristiques 
+II: 3.6Services de sécurité
+II: 4.1.3Protection contre les contacts 
+II: 4.1.4Protection contre les contacts 
+II: 4.2.4Protection contre les .
+II: 4.7Application des mesures de .
+II: 4.8Choix des mesures de protection .
+II: 5.3Appareillage
+II: 5.6Alimentations pour services de 
+II: 7.10.3Détermination des .
+III: Chapitre 3: Installations de .
+autonome*
+I: 2.1Définitions harmonisées
+I: 2.2.2Installations situées dans les .
+I: 5.5.1Groupes générateurs à basse 
+tension
+I: 7.21.1Domaine d'application, but, .
+II: 3.6Services de sécurité
+II: 4.1.3Protection contre les contacts 
+II: 5.6Alimentations pour services de 
+III: Chapitre 2: Autorisations pour .
+III: Chapitre 3: Exécution des travaux .
+autoporteuses*
+I: 3.3.4Construction des bâtiments
+autoproductrices*
+III: Chapitre 1: Dispositions générales
+III: Chapitre 4: Vérification par les 
+auto-régulateurs*
+I: 7.53.4Protection pour assurer la .
+autoris*
+I: 1.5Dispositions administratives
+I: 4.6.1Généralités
+I: 4.6.2Sectionnement
+I: 5.3.7Dispositifs de sectionnement et 
+I: 5.5.1Groupes générateurs à basse tens
+II: 5.3.7Dispositifs de sectionnement et
+II: 7.21.4Protection pour assurer la .
+III: Chapitre 2: Principes de sécurité .
+III: Chapitre 3: Installations de .
+III: Chapitre 5: Travaux sur les .
+III: Chapitre 1: Dispositions générales
+III: Chapitre 2: Autorisations pour .
+III: Chapitre 3: Exécution des travaux .
+III: Chapitre 3: Exécution des travaux .
+III: Chapitre 6: Dispositions finales
+autorité*
+I: 3.2.3Alimentations
+I: 3.5Maintenabilité
+I: 3.6Services de sécurité
+II: 1.3.2Autres prescriptions
+II: 1.4Dérogations
+auto-tamponneuses*
+II: 4.7Application des mesures de .
+autotransformateur*
+I: 2.1Définitions harmonisées
+I: 2.2Définitions nationales
+I: 4.1.3Protection contre les contacts .
+auxiliaire*
+I: 2.1.3Chocs électriques [826-03]
+I: 2.2Définitions nationales
+I: 4.1.3Protection contre les contacts .
+I: 4.1.4Protection contre les contacts .
+I: 4.3.2Nature des dispositifs de .
+I: 4.6Sectionnement et commande
+I: 4.6.5Commande fonctionnelle
+I: 5.1.3Accessibilité
+II: 4.6.5Commande fonctionnelle
+II: 4.7Application des mesures de .
+II: 4.8Choix des mesures de protection .
+II: 5.1.3Accessibilité
+II: 5.3.9Ensembles d'appareillage
+II: 5.3.9Ensembles d'appareillage
+III: Chapitre 2: Principes de sécurité
+III: Chapitre 3: Installations de .
+III: Chapitre 5: Travaux sur les .
+III: Chapitre 3: Exécution des travaux 
+aval*
+I: 4.3.4Protection contre les courants .
+I: 4.3.5Coordination entre la .
+I: 4.7.3Mesures de protection contre 
+I: 5.3.2Dispositifs de protection .
+I: 5.3.9Ensembles d'appareillage
+I: 5.4.6Mise à la terre pour des .
+I: 5.5.1Groupes générateurs à basse tens
+I: 7.10.5Choix et mise en oeuvre des .
+I: 7.21.4Protection pour assurer la .
+II: 4.3.4Protection contre les courants z
+II: 4.6Sectionnement et commande
+II: 4.7.3Mesures de protection contre 
+II: 5.2.6Connexions électriques
+II: 5.2.6Connexions électriques
+II: 7.21.4Protection pour assurer la
+III: Chapitre 2: Autorisations pour .
+avantages*
+II: 4.1.3Protection contre les contacts 
+avaries*
+I: 3.2.4Division des installations
+averti*
+I: 2.1Définitions harmonisées
+I: 2.1.9Compétence des personnes [826-09
+I: 2.2Définitions nationales
+I: 4.3.1Généralités
+I: 4.3.2Nature des dispositifs de .
+I: 4.8.1Locaux affectés à un service .
+I: 5.3.2Dispositifs de protection .
+I: 5.3.9Ensembles d'appareillage
+I: 5.4.2Liaisons à la terre
+I: 5.6.2Sources de courant
+I: 5.6.3Circuits
+I: 7.8.4Protection pour assurer la sécurité
+I: 7.21.4Protection pour assurer la .
+I: 7.21.4Protection pour assurer la .
+II: 4Protection pour assurer la sécurité
+II: 4.3Protection contre les surintensités
+II: 4.8Choix des mesures de protection .
+II: 5Choix et mise en oeuvre des .
+II: 5.3Appareillage
+II: 5.3.9Ensembles d'appareillage
+II: 7.10Installations électriques dans .
+II: 7.10.4Protection pour assurer la .
+II: 7.21.4Protection pour assurer la .
+III: Chapitre 6: Installations provisoires
+III: Chapitre 2: Autorisations pour .
+III: Chapitre 3: Exécution des travaux .
+III: Chapitre 4: Vérification par les 
+I: 2.1Définitions harmonisées
+I: 2.1.9Compétence des personnes [826-09
+I: 2.2Définitions nationales
+I: 4.3.1Généralités
+I: 4.3.2Nature des dispositifs de .
+I: 4.8.1Locaux affectés à un service .
+I: 5.3.2Dispositifs de protection .
+I: 5.4.2Liaisons à la terre
+I: 5.6.2Sources de courant
+I: 5.6.3Circuits
+I: 7.21.4Protection pour assurer la .
+II: 4Protection pour assurer la sécurité
+II: 5Choix et mise en oeuvre des .
+II: 5.3Appareillage
+II: 5.3.9Ensembles d'appareillage
+II: 7.10Installations électriques dans .
+II: 7.10.4Protection pour assurer la .
+II: 7.21.4Protection pour assurer la .
+III: Chapitre 6: Installations provisoires
+III: Chapitre 2: Autorisations pour .
+III: Chapitre 3: Exécution des travaux  
+III: Chapitre 4: Vérification par les
+avis*
+II: 4.3.3Protection contre les courants 
+III: Chapitre 3: Exécution des travaux .
+III: Chapitre 4: Vérification par les
+avoisinantes*
+I: 4.2.2Protection contre l'incendie
+b2*
+II: 5.2.3Courants admissibles
+II: 5.3.9Ensembles d'appareillage
+back-up"*
+II: 4.3.4Protection contre les courants
+bague*
+II: 5Choix et mise en oeuvre des .
+baignoire*, bain*
+I: 4.7.2Mesures de protection contre .
+I: 5.1.3Accessibilité
+I: 7Règles pour les installations et .
+I: 7.1Locaux contenant une baignoire où 
+II: 4Protection pour assurer la sécurité
+II: 4.1.3Protection contre les contacts 
+II: 4.2Protection contre les effets .
+II: 5Choix et mise en oeuvre des .
+II: 5.1.3Accessibilité
+bail*
+III: Chapitre premier: Dispositions 
+générales
+baisse*
+I: 0Installations à basse tension .
+I: 4Protection pour assurer la sécurité
+I: 4.5Protection contre les baisses de .
+I: 4.5.1Exigences générales
+I: 5.3Appareillage
+I: 5.3.5Dispositifs de protection .
+II: 5.3Appareillage
+baladeuses*
+I: 5.1.5Indépendance des matériels
+I: 7.6.4Protection pour assurer la sécurité
+balais*
+II: 4.7.3Mesures de protection contre
+balles*
+II: 4.7Application des mesures de .
+bals*
+II: 3Détermination des caractéristiques
+banc*
+II: 4.2Protection contre les effets .
+bandages*
+I: 2.2.3Installations situées dans les
+bande*
+II: 4Protection pour assurer la sécurité
+III: Chapitre 2: Autorisations pour .
+baraques*
+I: 2.2Définitions nationales
+barbe-à-papa*
+II: 4.7Application des mesures de .
+barre*
+I: 2.1Définitions harmonisées
+I: 2.1.4Mises à la terre [826-04]
+I: 4.1.3Protection contre les contacts .
+I: 4.8.2Protection contre l'incendie .
+I: 5.2Canalisations
+I: 5.2.1Généralités et types de .
+I: 5.3.7Dispositifs de sectionnement et 
+I: 5.3.9Ensembles d'appareillage
+I: 5.4Mises à la terre et conducteurs 
+I: 5.4.2Liaisons à la terre
+II: 4.1.3Protection contre les contacts 
+II: 4.6Sectionnement et commande
+II: 5.3.9Ensembles d'appareillage
+II: 5.3.9Ensembles d'appareillage
+II: 5.4.3Conducteur de protection
+III: Chapitre 3: Installations de .
+III: Annexe
+barricader*
+III: Chapitre 5: Travaux sur les .
+barrière*
+I: 0Installations à basse tension .
+I: 2.1Définitions harmonisées
+I: 2.1.3Chocs électriques [826-03]
+I: 4.1Protection contre les tensions de 
+I: 4.1.2Protection contre les contacts .
+I: 4.1.3Protection contre les contacts .
+I: 4.1.4Protection contre les contacts .
+I: 4.7.2Mesures de protection contre .
+I: 5.2Canalisations
+I: 5.2.7Choix et mis en oeuvre pour .
+I: 6.1.2Vérification par examen visuel
+I: 7.2.4Protection pour assurer la sécur
+I: 7.3.4Protection pour assurer la sécur
+I: 7.6.4Protection pour assurer la sécur
+I: 7.53.4Protection pour assurer la .
+II: 4.8Choix des mesures de protection .
+II: 5.1.3Accessibilité
+II: 7.21.4Protection pour assurer la .
+III: Chapitre 3: Installations de .
+III: Chapitre 4: Mesures de protection
+III: Chapitre 5: Travaux sur les .
+III: Chapitre 6: Installations provisoir
+III: Annexe
+bas
+I: 3.3.3Utilisation
+II: 5Choix et mise en oeuvre des .
+III: Annexe
+base*
+I: 0Installations à basse tension .
+I: 1Domaine d'application, but, principe
+I: 1.1Bases juridiques
+I: 2Définitions
+I: 2.1Définitions harmonisées
+I: 2.1.6Canalisations électriques .
+I: 3Détermination des caractéristiques .
+I: 4Protection pour assurer la sécurité
+I: 4.2.2Protection contre l'incendie
+I: 5Choix et mise en oeuvre des .
+I: 5.1.5Indépendance des matériels
+I: 5.3.9Ensembles d'appareillage
+I: 6Vérifications
+I: 6Vérifications
+II: 1.4Dérogations
+II: 4.3.4Protection contre les courants 
+II: 5.2.2Choix et mise en oeuvre en .
+II: 5.2.3Courants admissibles
+II: 5.3.9Ensembles d'appareillage
+II: 5.4.7Conducteurs d'équipotentialité
+II: 7.21.5Choix et mise en oeuvre des 
+III: Chapitre premier: Dispositions géné
+III: Chapitre 3: Installations de .
+basse*
+I: 0Installations à basse tension .
+I: 1.1Bases juridiques
+I: 1.2Validité
+I: 1.5Dispositions administratives
+I: 1.6Principes
+I: 1.6.3Protection des personnes
+I: 2.1Définitions harmonisées
+I: 2.2Définitions nationales
+I: 2.2.2Installations situées dans les .
+I: 4.1Protection contre les tensions de 
+I: 4.1.4Protection contre les contacts .
+I: 4.4.2Protection contre la haute tensi
+I: 4.6.3Coupure pour entretien
+I: 4.6.3Coupure pour entretien
+I: 5Choix et mise en oeuvre des .
+I: 5.1.1Généralités
+I: 5.1.2Conditions de service et .
+I: 5.2.2Choix et mise en oeuvre en .
+I: 5.2.4Sections minimales des conducteu
+I: 5.2.8Voisinage avec d'autres .
+I: 5.3.9Ensembles d'appareillage
+I: 5.5Autres matériels
+I: 5.5.1Groupes générateurs à basse tens
+I: 6.1.2Vérification par examen visuel
+I: 6.1.3Essais
+I: 7.2.4Protection pour assurer la sécur
+I: 7.3.2Définitions
+I: 7.3.4Protection pour assurer la sécurité
+I: 7.5.4Protection pour assurer la sécurité
+I: 7.6.4Protection pour assurer la sécurité
+I: 7.10.4Protection pour assurer la .
+I: 7.53.4Protection pour assurer la .
+II: 3.3.2Conditions d'environnement
+II: 4.1.4Protection contre les contacts 
+II: 4.7Application des mesures de .
+II: 5.2.3Courants admissibles
+II: 5.6.2Sources de courant
+II: 6Vérifications
+II: 7.5Installations électriques dans 
+II: 7.10.4Protection pour assurer la .
+III: Chapitre premier: Dispositions géné
+III: Chapitre premier: Dispositions géné
+III: Chapitre 4: Mesures de protection
+III: Chapitre 5: Travaux sur les .
+III: Annexe
+III: Notes
+III: Ordonnance sur les installations 
+III: Chapitre 1: Dispositions générales
+III: Chapitre 2: Autorisations pour .
+III: Chapitre 3: Exécution des travaux .
+III: Chapitre 4: Vérification par les 
+III: Chapitre 5: Emoluments, recours, 
+III: Chapitre 6: Dispositions finales
+III: Notes
+III: Ordonnance sur les matériels .
+III: Ordonnance sur les installations
+bateau-balançoire*
+II: 4.7Application des mesures de .
+bateaux*
+III: Chapitre 1: Dispositions générales
+III: Chapitre 2: Autorisations pour .
+III: Chapitre 4: Vérification par les 
+batellerie*
+III: Chapitre 1: Dispositions générales
+bâti
+II: 4.8Choix des mesures de protection .
+II: 5.4.3Conducteur de protection
+III: Chapitre premier: Dispositions géné
+bâtimen*
+I: 0Installations à basse tension .
+I: 2Définitions
+I: 2.1Définitions harmonisées
+I: 2.1.1Caractéristiques des .
+I: 2.1.5Circuits électriques [826-05]
+I: 2.1.6Canalisations électriques .
+I: 2.2Définitions nationales
+I: 3Détermination des caractéristiques .
+I: 3.2.3Alimentations
+I: 3.2.4Division des installations
+I: 3.3Classification des influences .
+I: 3.3.2Conditions d'environnement
+I: 3.3.3Utilisation
+I: 3.3.3Utilisation
+I: 4Protection pour assurer la sécurité
+I: 4.1.3Protection contre les contacts .
+I: 4.1.4Protection contre les contacts .
+I: 4.2.2Protection contre l'incendie
+I: 4.4.1Principe
+I: 4.4.2Protection contre la haute tensi
+I: 4.4.3Protection contre les .
+I: 4.7.2Mesures de protection contre .
+I: 4.8.1Locaux affectés à un service .
+I: 4.8.2Protection contre l'incendie .
+I: 5Choix et mise en oeuvre des .
+I: 5.1.3Accessibilité
+I: 5.1.5Indépendance des matériels
+I: 5.2Canalisations
+I: 5.2.1Généralités et types de .
+I: 5.2.2Choix et mise en oeuvre en .
+I: 5.2.7Choix et mis en oeuvre pour .
+I: 5.3.9Ensembles d'appareillage
+I: 5.4.2Liaisons à la terre
+I: 5.4.3Conducteurs de protection
+I: 5.4.7Conducteurs d'équipotentialité
+I: 5.5.1Groupes générateurs à basse tens
+I: 6Vérifications
+I: 7Règles pour les installations et .
+I: 7.2.5Choix et mise en oeuvre des .
+I: 7.21.4Protection pour assurer la .
+I: 7.53Unités de chauffage intégrées .
+I: 7.53Unités de chauffage intégrées .
+I: 7.53.4Protection pour assurer la .
+I: 7.53.5Choix et mise en oeuvre des .
+II: 0Exemples et commentaires
+II: 1.6.5Protection contre les dangers .
+II: 2Définitions
+II: 3Détermination des caractéristiques 
+II: 4.1.3Protection contre les contacts 
+II: 4.2Protection contre les effets .
+II: 4.8Choix des mesures de protection .
+II: 4.8.2Protection contre l'incendie 
+II: 5Choix et mise en oeuvre des .
+II: 5.1.2Conditions de service et .
+II: 5.2.2Choix et mise en oeuvre en .
+II: 5.2.6Connexions électriques
+II: 5.3.9Ensembles d'appareillage
+II: 7.10.3Détermination des .
+II: 7.53Unités de chauffage intégrées 
+III: Chapitre premier: Dispositions géné
+III: Chapitre 3: Installations de .
+III: Chapitre 4: Mesures de protection
+III: Chapitre 6: Installations provisoir
+III: Chapitre 1: Dispositions générales
+III: Chapitre 4: Vérification par les 
+battantes*
+II: 4.8Choix des mesures de protection 
+batterie*
+I: 3.6Services de sécurité
+I: 4.7.3Mesures de protection contre .
+I: 5.6.2Sources de courant
+II: 3.6Services de sécurité
+II: 4.2.4Protection contre les .
+II: 5.1.4Identification
+II: 5.6Alimentations pour services de 
+II: 6.1.3Essais
+III: Chapitre 3: Installations de .
+bc1, bd1, be, be1
+I: 3.3.3Utilisation
+bêches*
+I: 7.53.5Choix et mise en oeuvre des .
+bénéfice*, bénéficiant*
+III: Chapitre 2: Autorisations pour .
+III: Chapitre 3: Exécution des travaux .
+III: Chapitre 4: Vérification par les 
+besoin*
+I: 3.2.4Division des installations
+I: 5.1.1Généralités
+I: 5.4.2Liaisons à la terre
+II: 4.3.3Protection contre les courants 
+II: 4.3.4Protection contre les courants 
+II: 5.3.9Ensembles d'appareillage
+II: 5.6.4Matériels d'utilisation
+II: 7.21.4Protection pour assurer la .
+III: Chapitre 2: Principes de sécurité .
+III: Chapitre 3: Installations de .
+III: Chapitre 4: Mesures de protection
+béton*
+I: 4.1.3Protection contre les contacts .
+I: 5.2.2Choix et mise en oeuvre en .
+I: 5.4.2Liaisons à la terre
+II: 4.1.3Protection contre les contacts 
+II: 4.2Protection contre les effets .
+II: 4.8.2Protection contre l'incendie 
+II: 5Choix et mise en oeuvre des .
+II: 5.2.2Choix et mise en oeuvre en .
+bien-fonds*
+I: 3.2.3Alimentations
+I: 5.2.1Généralités et types de .
+I: 7.5.1Domaine d'application, but, .
+bimétal*
+II: 4.7.3Mesures de protection contre 
+biphasé*
+I: 3.2.2Types de systèmes de distributio
+bipolaire*
+II: 4.3.4Protection contre les courants 
+II: 5.6Alimentations pour services de 
+blanc*
+II: 4Protection pour assurer la sécurité
+blessure*
+I: 2.2.3Installations situées dans les .
+I: 7.10.3Détermination des .
+bleu*
+I: 5.1.4Identification
+II: 4.1.3Protection contre les contacts 
+II: 5.1.4Identification
+II: 5.4.6Mise à la terre pour des .
+blindage*
+I: 7.10.4Protection pour assurer la .
+II: 7.10.4Protection pour assurer la .
+blindée*
+III: Chapitre premier: Dispositions géné
+III: Chapitre 3: Installations de .
+bloc*
+I: 2.1Définitions harmonisées
+I: 2.2.3Installations situées dans les .
+I: 3.3.3Utilisation
+I: 4.7.3Mesures de protection contre .
+I: 5.2.8Voisinage avec d'autres .
+II: 4.7.3Mesures de protection contre 
+bloqué*
+I: 5.3.7Dispositifs de sectionnement et 
+II: 4.3.3Protection contre les courants 
+bobine*
+II: 4.2Protection contre les effets .
+bois*
+I: 3.3.4Construction des bâtiments
+I: 4.8.2Protection contre l'incendie .
+II: 4.2Protection contre les effets .
+II: 4.7Application des mesures de .
+II: 4.8Choix des mesures de protection .
+II: 5.2.2Choix et mise en oeuvre en .
+II: 5.2.3Courants admissibles
+II: 6.1.3Essais
+boît*
+I: 2.2Définitions nationales
+I: 4.1.2Protection contre les contacts .
+I: 4.8.2Protection contre l'incendie .
+I: 5.1.1Généralités
+I: 5.2.1Généralités et types de .
+I: 5.2.2Choix et mise en oeuvre en .
+I: 5.2.6Connexions électriques
+I: 5.3.2Dispositifs de protection .
+I: 5.3.9Ensembles d'appareillage
+I: 5.4.3Conducteurs de protection
+I: 7.2.5Choix et mise en oeuvre des .
+I: 7.53.5Choix et mise en oeuvre des .
+II: 3.2.4Division des installations
+II: 3.2.4Division des installations
+II: 4.2Protection contre les effets .
+II: 4.8.2Protection contre l'incendie 
+II: 5Choix et mise en oeuvre des .
+II: 5.2.6Connexions électriques
+II: 5.3Appareillage
+II: 5.4.3Conducteur de protection
+II: 7.3Locaux contentant des radiateurs 
+II: 7.5Installations électriques dans 
+II: 7.21.5Choix et mise en oeuvre des 
+II: 7.53Unités de chauffage intégrées 
+III: Chapitre 1: Dispositions générales
+bon*
+I: 5.2.1Généralités et types de .
+II: 5.2.2Choix et mise en oeuvre en .
+II: 5.4.3Conducteur de protection
+III: Chapitre 2: Principes de sécurité .
+III: Chapitre 3: Installations de .
+III: Chapitre 5: Travaux sur les .
+III: Chapitre 2: Autorisations pour .
+bord*
+I: 7.2.3Détermination des .
+I: 7.2.4Protection pour assurer la sécur
+II: 4.8Choix des mesures de protection .
+II: 5.1.3Accessibilité
+borne*
+I: 2.1Définitions harmonisées
+I: 2.1.1Caractéristiques des .
+I: 2.1.4Mises à la terre [826-04]
+I: 2.2Définitions nationales
+I: 4.1.3Protection contre les contacts .
+I: 4.1.4Protection contre les contacts .
+I: 4.6.2Sectionnement
+I: 4.8.2Protection contre l'incendie .
+I: 5.2.3Courants admissibles
+I: 5.2.6Connexions électriques
+I: 5.3.7Dispositifs de sectionnement et 
+I: 5.3.9Ensembles d'appareillage
+I: 5.4Mises à la terre et conducteurs 
+I: 5.4Mises à la terre et conducteurs 
+I: 5.4.3Conducteurs de protection
+I: 5.5.1Groupes générateurs à basse tens
+I: 6.1.2Vérification par examen visuel
+II: 0Exemples et commentaires
+II: 3.2.4Division des installations
+II: 4.1.3Protection contre les contacts 
+II: 4.3.4Protection contre les courants 
+II: 4.6Sectionnement et commande
+II: 4.8Choix des mesures de protection .
+II: 5Choix et mise en oeuvre des .
+II: 5.2.6Connexions électriques
+II: 5.3Appareillage
+II: 5.3.7Dispositifs de sectionnement et
+II: 5.3.9Ensembles d'appareillage
+II: 5.3.9Ensembles d'appareillage
+II: 5.4Mises à la terre et conducteurs .
+II: 5.4.3Conducteur de protection
+II: 6.1.3Essais
+II: 7.10Installations électriques dans .
+II: 7.21.5Choix et mise en oeuvre des 
+III: Chapitre 1: Dispositions générales
+boucl*
+I: 4.1.3Protection contre les contacts .
+I: 4.3Protection contre les surintensité
+I: 4.3.3Protection contre les courants .
+II: 4.3.4Protection contre les courants 
+II: 5.2.2Choix et mise en oeuvre en .
+II: 5.6.2Sources de courant
+II: 6Vérifications
+boue*
+I: 2.2.3Installations situées dans les .
+bouilloire*
+II: 5Choix et mise en oeuvre des .
+boulevard*
+II: 5.4.3Conducteur de protection
+bouteille*
+II: 7.10.4Protection pour assurer la .
+bouton*
+I: 5.3.7Dispositifs de sectionnement et 
+branch*
+I: 4.7.2Mesures de protection contre .
+I: 5.1.1Généralités
+II: 4.6.5Commande fonctionnelle
+II: 5Choix et mise en oeuvre des .
+II: 5.2.6Connexions électriques
+II: 7.10.4Protection pour assurer la .
+III: Chapitre 2: Autorisations pour .
+brasage*
+II: 5.4.2Liaisons à la terre
+bref*
+I: 6.1.3Essais
+II: 4.7.3Mesures de protection contre 
+bre*, brièveté*
+I: 3.3Classification des influences .
+I: 3.6.2Classification
+I: 6.1.3Essais
+III: Chapitre 1: Dispositions générales
+bri*
+I: 3.3Classification des influences .
+I: 3.3.3Utilisation
+bronchoscopie*
+I: 2.2.3Installations situées dans les .
+brouillard*
+I: 2.2.2Installations situées dans les 
+bruit*
+I: 5.4Mises à la terre et conducteurs 
+I: 5.4.5Mise à la terre pour des .
+brûl*
+I: 2.2Définitions nationales
+I: 4.2Protection contre les effets .
+I: 4.2.1Généralités
+I: 4.2.3Protection contre les brûlures
+I: 4.6.3Coupure pour entretien
+I: 4.8.2Protection contre l'incendie .
+I: 7.5.4Protection pour assurer la sécurité
+brut*
+II: 7.53Unités de chauffage intégrées 
+bureau*
+II: 5.2.6Connexions électriques
+butyle*
+I: 4.3.4Protection contre les courants .
+II: 5.4.3Conducteur de protection
+cabine*
+I: 2.1Définitions harmonisées
+I: 2.2.3Installations situées dans les .
+II: 2.2Définitions nationales
+II: 3Détermination des caractéristiques 
+câblage*
+II: 5.2.2Choix et mise en oeuvre en .
+II: 5.3.9Ensembles d'appareillage
+II: 5.4.3Conducteur de protection
+câble*
+I: 2.1Définitions harmonisées
+I: 2.1.6Canalisations électriques .
+I: 2.2Définitions nationales
+I: 4.1.3Protection contre les contacts .
+I: 4.1.4Protection contre les contacts .
+I: 4.4.2Protection contre la haute tension
+I: 4.8.2Protection contre l'incendie .
+I: 5.2.1Généralités et types de .
+I: 5.2.2Choix et mise en oeuvre en .
+I: 5.2.3Courants admissibles
+I: 5.2.6Connexions électriques
+I: 5.2.7Choix et mis en oeuvre pour .
+I: 5.2.8Voisinage avec d'autres .
+I: 5.2.8Voisinage avec d'autres .
+I: 5.4.2Liaisons à la terre
+I: 5.4.3Conducteurs de protection
+I: 5.4.6Mise à la terre pour des .
+I: 7.8.2Définitions
+I: 7.21.4Protection pour assurer la .
+I: 7.21.5Choix et mise en oeuvre des .
+I: 7.53.4Protection pour assurer la .
+I: 7.53.5Choix et mise en oeuvre des .
+II: 4.1.3Protection contre les contacts 
+II: 4.3.4Protection contre les courants 
+II: 5.2Canalisations
+II: 5.2.2Choix et mise en oeuvre en .
+II: 5.2.3Courants admissibles
+II: 5.2.6Connexions électriques
+II: 5.3.9Ensembles d'appareillage
+II: 5.4.3Conducteur de protection
+II: 5.6.3Circuits
+II: 7.21.4Protection pour assurer la .
+III: Chapitre premier: Dispositions 
+générales
+III: Chapitre 3: Installations de .
+III: Chapitre 4: Mesures de protection
+III: Chapitre 5: Travaux sur les .
+cache*
+II: 5.1.3Accessibilité
+II: 5.2.2Choix et mise en oeuvre en .
+cadenas*
+I: 4.6.3Coupure pour entretien
+cadre*
+I: 2.1.2Tensions [826-02]
+I: 4.1.2Protection contre les contacts .
+II: 1.4Dérogations
+II: 4Protection pour assurer la sécurité
+II: 4.2Protection contre les effets .
+II: 4.8.2Protection contre l'incendie 
+II: 5.3.9Ensembles d'appareillage
+III: Chapitre 2: Principes de sécurité
+cafés*
+III: Chapitre 4: Vérification par les 
+cage*
+II: 4.2Protection contre les effets .
+II: 4.8Choix des mesures de protection .
+II: 5.2.6Connexions électriques
+cahier*
+II: 7.21Installations électriques dans .
+caillebotis*
+II: 4.2Protection contre les effets .
+caisse*
+II: 1.3.2Autres prescriptions
+II: 3Détermination des caractéristiques
+calcul*
+I: 4.3.4Protection contre les courants 
+I: 5.2.3Courants admissibles
+I: 5.4.3Conducteurs de protection
+II: 2.2Définitions nationales
+II: 4.3.4Protection contre les courants
+II: 5.2.3Courants admissibles
+II: 5.4.3Conducteur de protection
+II: 6Vérifications
+III: Chapitre 3: Installations de .
+calibrage*
+I: 4.3.1Généralités
+I: 4.3.2Nature des dispositifs de .
+I: 5.3.9Ensembles d'appareillage
+calorif*
+I: 2.1Définitions harmonisées
+I: 2.1.7Autres matériels [826-07]
+I: 2.2Définitions nationales
+I: 4.2.2Protection contre l'incendie
+I: 4.2.4Protection contre les .
+I: 4.8.2Protection contre l'incendie
+I: 5.3.9Ensembles d'appareillage
+II: 2.2Définitions nationales
+II: 4.2Protection contre les effets .
+II: 5.1.2Conditions de service et .
+II: 5.3.9Ensembles d'appareillage
+campement*
+III: Chapitre 1: Dispositions générales
+camping*
+III: Chapitre 4: Vérification par les
+canal*
+I: 0Installations à basse tension .
+I: 2Définitions
+I: 2.1Définitions harmonisées
+I: 2.1.6Canalisations électriques .
+I: 2.1.7Autres matériels [826-07]
+I: 2.2Définitions nationales
+I: 3.3.4Construction des bâtiments
+I: 4.1.2Protection contre les contacts
+I: 4.1.3Protection contre les contacts 
+I: 4.3.1Généralités
+I: 4.3.3Protection contre les courants
+I: 4.3.4Protection contre les courants
+I: 4.3.5Coordination entre la .
+I: 4.3.5Coordination entre la .
+I: 4.7.3Mesures de protection contre
+I: 4.8.2Protection contre l'incendie
+I: 5Choix et mise en oeuvre des .
+I: 5.1Règles communes
+I: 5.1.4Identification
+I: 5.2Canalisations
+I: 5.2.1Généralités et types de .
+I: 5.2.2Choix et mise en oeuvre en .
+I: 5.2.3Courants admissibles
+I: 5.2.4Sections minimales des 
+conducteurs
+I: 5.2.5Chute de tension dans les .
+I: 5.2.6Connexions électriques
+I: 5.2.7Choix et mis en oeuvre pour .
+I: 5.2.8Voisinage avec d'autres .
+I: 5.2.9Choix et mise en oeuvre en .
+I: 5.3.2Dispositifs de protection .
+I: 5.3.9Ensembles d'appareillage
+I: 5.4.2Liaisons à la terre
+I: 5.4.3Conducteurs de protection
+I: 5.4.4Mise à la terre pour des .
+I: 5.5.1Groupes générateurs à basse 
+tension
+I: 5.6.3Circuits
+I: 7.2Piscines
+I: 7.2.5Choix et mise en oeuvre des .
+I: 7.3Locaux contenant des radiateurs
+I: 7.3.5Choix et mise en oeuvre des .
+I: 7.8Installations électriques des .
+I: 7.8Installations électriques des .
+I: 7.10Installations électriques dans 
+I: 7.10.4Protection pour assurer la .
+I: 7.10.5Choix et mise en oeuvre des 
+I: 7.21Installations électriques dans .
+I: 7.21.5Choix et mise en oeuvre des .
+I: 7.53Unités de chauffage intégrées 
+I: 7.53.5Choix et mise en oeuvre des 
+II: 0Exemples et commentaires
+II: 3.2.4Division des installations
+II: 4.1.3Protection contre les contacts
+II: 4.3Protection contre les surintensités
+II: 4.3.3Protection contre les courants
+II: 4.3.4Protection contre les courants
+II: 4.7Application des mesures de .
+II: 4.7.3Mesures de protection contre
+II: 4.8Choix des mesures de protection
+II: 5.1.3Accessibilité
+II: 5.1.4Identification
+II: 5.2Canalisations
+II: 5.2.2Choix et mise en oeuvre en .
+II: 5.2.3Courants admissibles
+II: 5.2.6Connexions électriques
+II: 5.3Appareillage
+II: 5.3.7Dispositifs de sectionnement et
+II: 5.4.3Conducteur de protection
+II: 7.21.5Choix et mise en oeuvre des
+canaux*
+I: 4.8.2Protection contre l'incendie
+I: 5.2.1Généralités et types de .
+caniveau*
+I: 2.1Définitions harmonisées
+I: 2.1.6Canalisations électriques .
+II: 5.6.3Circuits
+cantona*
+I: 3.3Classification des influences .
+I: 4.2.4Protection contre les .
+I: 7.21.3Détermination des .
+II: 1.3.2Autres prescriptions
+II: 2.2Définitions nationales
+II: 3.6Services de sécurité
+II: 4.2Protection contre les effets .
+II: 4.8.2Protection contre l'incendie 
+II: 5.6Alimentations pour services de 
+II: 5.6.2Sources de courant
+II: 5.6.3Circuits
+II: 7.21.5Choix et mise en oeuvre des
+III: Chapitre 2: Principes de sécurité 
+III: Chapitre 2: Principes de sécurité 
+III: Notes
+caoutchouc*
+I: 4.3.4Protection contre les courants
+II: 5.2Canalisations
+II: 5.4.3Conducteur de protection
+II: 6.1.3Essais
+capable*
+I: 2.2Définitions nationales
+I: 4.1.2Protection contre les contacts
+I: 4.1.3Protection contre les contacts
+I: 4.3.3Protection contre les courants
+I: 5.1.2Conditions de service et .
+I: 5.3.7Dispositifs de sectionnement et
+I: 6.1.3Essais
+II: 3.6Services de sécurité
+II: 4.3Protection contre les surintensit
+II: 4.3.4Protection contre les courants
+III: Chapitre 2: Principes de sécurité 
+III: Chapitre 5: Travaux sur les .
+capacit*
+I: 2.1.3Chocs électriques [826-03]
+I: 3.2.3Alimentations
+I: 7.53.4Protection pour assurer la .
+II: 3.6Services de sécurité
+II: 5.2.6Connexions électriques
+II: 5.4.3Conducteur de protection
+II: 5.6.2Sources de courant
+III: Chapitre premier: Dispositions 
+générales
+III: Chapitre 3: Installations de .
+III: Chapitre 5: Travaux sur les .
+III: Chapitre 2: Autorisations pour .
+III: Chapitre 3: Exécution des travaux
+III: Chapitre 5: Emoluments, recours
+III: Chapitre 5: Emoluments, recours
+III: Chapitre 6: Dispositions finales
+capsule*
+III: Chapitre premier: Dispositions 
+générales
+capte*
+II: 4.1.3Protection contre les contacts
+II: 4.7.3Mesures de protection contre 
+II: 4.8.2Protection contre l'incendie
+caract*
+I: 0Installations à basse tension .
+I: 2Définitions
+I: 2.1.1Caractéristiques des .
+I: 2.1.3Chocs électriques [826-03]
+I: 2.2Définitions nationales
+I: 3Détermination des caractéristiques
+I: 3.1Généralités
+I: 3.2But, alimentation et structure
+I: 3.2.2Types de systèmes de distribution
+I: 3.2.3Alimentations
+I: 3.2.4Division des installations
+I: 3.3Classification des influences .
+I: 3.3.2Conditions d'environnement
+I: 3.3.2Conditions d'environnement
+I: 3.3.4Construction des bâtiments
+I: 3.4Compatibilité
+I: 3.5Maintenabilité
+I: 3.6Services de sécurité
+I: 3.6.2Classification
+I: 4.1.3Protection contre les contacts
+I: 4.3Protection contre les surintensités
+I: 4.3.2Nature des dispositifs de .
+I: 4.3.3Protection contre les courants
+I: 4.3.4Protection contre les courants
+I: 4.3.5Coordination entre la .
+I: 4.3.6Limitation des surintensités
+I: 4.5.1Exigences générales
+I: 4.7.3Mesures de protection contre 
+I: 4.8.2Protection contre l'incendie 
+I: 5.1.2Conditions de service et .
+I: 5.2.1Généralités et types de .
+I: 5.2.3Courants admissibles
+I: 5.2.7Choix et mis en oeuvre pour .
+I: 5.4.2Liaisons à la terre
+I: 5.5.1Groupes générateurs à basse 
+tension
+I: 7.2Piscines
+I: 7.2.3Détermination des .
+I: 7.8Installations électriques des .
+I: 7.8.3Détermination des .
+I: 7.10Installations électriques dans
+I: 7.10.3Détermination des .
+I: 7.10.3Détermination des .
+I: 7.21.3Détermination des .
+I: 7.21.5Choix et mise en oeuvre des 
+II: 2Définitions
+II: 3Détermination des caractéristiques
+II: 3.2.4Division des installations
+II: 3.3Classification des influences
+II: 3.3.2Conditions d'environnement
+II: 3.6Services de sécurité
+II: 4.3Protection contre les surintensités
+II: 4.3.3Protection contre les courants
+II: 4.3.4Protection contre les courants
+II: 4.7Application des mesures de .
+II: 4.7.3Mesures de protection contre
+II: 5Choix et mise en oeuvre des .
+II: 5.2.3Courants admissibles
+II: 7Règles pour les installations et
+II: 7.10.3Détermination des .
+II: 7.21.3Détermination des .
+caravane*
+I: 0Installations à basse tension
+I: 7Règles pour les installations et
+I: 7.8Installations électriques des
+I: 7.8.1Domaine d'application, but
+I: 7.8.2Définitions
+I: 7.8.3Détermination des ...
+I: 7.8.4Protection pour assurer la sécur
+carbura*
+I: 2.1Définitions harmonisées
+I: 2.2.2Installations situées dans les
+I: 7.21.1Domaine d'application, but
+I: 7.21.3Détermination des ...
+II: 1.3.2Autres prescriptions
+II: 4.1.3Protection contre les contacts
+II: 7.21Installations électriques dans
+III: Chapitre 1: Dispositions générales
+III: Chapitre 4: Vérification par les
+cardiaque*
+I: 2.1Définitions harmonisées
+I: 2.2.3Installations situées dans les
+carénage*
+I: 5.3.9Ensembles d'appareillage
+carré*
+I: 5.1.1Généralités
+II: 5.2.3Courants admissibles
+II: 6Vérifications
+II: 6.1.3Essais
+carrossable*
+III: Chapitre 3: Installations de ...
+carrousels*
+I: 2.2Définitions nationales
+carter*
+III: Chapitre 3: Installations de ...
+cartouche*
+I: 4.3.1Généralités
+cascade*
+II: 0Exemples et commentaires
+case*
+III: Notes
+III: Chapitre 4: Vérification par les
+caserne*
+III: Chapitre 4: Vérification par les
+catégorie*
+I: 2.2.3Installations situées dans les
+I: 3.3Classification des influences ...
+I: 5.2.1Généralités et types de ...
+I: 7.10.1Domaine d'application, but
+I: 7.10.3Détermination des ...
+I: 7.10.4Protection pour assurer la ...
+I: 7.10.5Choix et mise en oeuvre des 
+I: 7.21.5Choix et mise en oeuvre des 
+II: 4.7Application des mesures de ...
+II: 7.10Installations électriques dans 
+II: 7.10.3Détermination des ...
+II: 7.10.4Protection pour assurer la 
+II: 7.21.5Choix et mise en oeuvre des ..
+II: 7.21.5Choix et mise en oeuvre des ..
+III: Chapitre 4: Vérification par les .
+cathétérisme*
+I: 2.1Définitions harmonisées
+I: 2.2.3Installations situées dans les
+cathodique*
+I: 4.1.3Protection contre les contacts
+II: 4.1.3Protection contre les contacts
+cause*
+I: 4.1.3Protection contre les contacts
+I: 4.2.2Protection contre l'incendie
+I: 4.4.1Principe
+I: 4.5.1Exigences générales
+I: 5.1.2Conditions de service et ...
+I: 5.1.4Identification
+I: 5.2.2Choix et mise en oeuvre en ...
+I: 5.2.7Choix et mis en oeuvre pour ...
+II: 4.2Protection contre les effets ...
+II: 4.7Application des mesures de ...
+II: 5Choix et mise en oeuvre des ...
+II: 5.2.2Choix et mise en oeuvre en
+II: 7.10Installations électriques dans
+II: 7.10Installations électriques dans
+III: Chapitre 2: Principes de sécurité
+III: Chapitre 4: Mesures de protection
+III: Chapitre 5: Travaux sur les ...
+caution*
+III: Chapitre 2: Autorisations pour ...
+caverne*
+III: Chapitre 4: Vérification par les
+cavité*
+I: 5.4.2Liaisons à la terre
+cb1*
+I: 3.3.4Construction des bâtiments
+cei*
+I: 0Installations à basse tension ...
+I: 2Définitions
+I: 2.1.7Autres matériels [826-07]
+I: 2.2.2Installations situées dans les
+I: 3Détermination des caractéristiques
+I: 3.1Généralités
+I: 3.3.2Conditions d'environnement
+I: 4Protection pour assurer la sécurité
+I: 4.1.3Protection contre les contacts
+I: 4.1.4Protection contre les contacts
+I: 4.3.2Nature des dispositifs de ...
+I: 4.3.5Coordination entre la ...
+I: 4.5.1Exigences générales
+I: 4.5.1Exigences générales
+I: 5Choix et mise en oeuvre des ...
+I: 5.1.4Identification
+I: 5.2.1Généralités et types de ...
+I: 5.2.3Courants admissibles
+I: 5.2.7Choix et mis en oeuvre pour ...
+I: 5.4.2Liaisons à la terre
+I: 6Vérifications
+I: 7Règles pour les installations et
+I: 7.8.5Choix et mise en oeuvre des ...
+II: 5.2Canalisations
+II: 5.2.3Courants admissibles
+II: 5.4Mises à la terre et conducteurs
+II: 5.4.3Conducteur de protection
+II: 5.6.3Circuits
+ceinturer*
+I: 5.4.2Liaisons à la terre
+cellule*
+I: 5.5.1Groupes générateurs à basse tens
+II: 4.8Choix des mesures de protection .
+cem*
+II: 4.1.3Protection contre les contacts
+cenelec*
+I: 0Installations à basse tension ...
+I: 1Domaine d'application, but, principe
+I: 1.4Dérogations
+I: 2Définitions
+I: 3Détermination des caractéristiques .
+I: 3.3.3Utilisation
+I: 4Protection pour assurer la sécurité
+I: 4.2.3Protection contre les brûlures
+I: 5Choix et mise en oeuvre des ...
+I: 6Vérifications
+I: 6.1.3Essais
+I: 7Règles pour les installations et
+II: 5.2Canalisations
+II: 5.2Canalisations
+III: Chapitre 2: Principes de sécurité
+III: Chapitre 1: Dispositions générales
+III: Chapitre 2: Autorisations pour ...
+central*
+I: 4.1.3Protection contre les contacts .
+I: 5.4.2Liaisons à la terre
+II: 1.3.2Autres prescriptions
+II: 3Détermination des caractéristiques 
+II: 4.7Application des mesures de ...
+II: 5.2.6Connexions électriques
+II: 5.6Alimentations pour services de 
+II: 7.10.3Détermination des ...
+III: Chapitre 2: Principes de sécurité .
+III: Chapitre 3: Installations de ...
+III: Notes
+III: Documents du Département DETEC
+centre*
+I: 2.2Définitions nationales
+II: 3Détermination des caractéristiques
+III: Notes
+cérébrale*
+I: 2.2.3Installations situées dans les
+certifi*
+II: 5Choix et mise en oeuvre des ...
+II: 7.21.5Choix et mise en oeuvre des 
+III: Chapitre 2: Autorisations pour ...
+III: Chapitre 3: Exécution des travaux
+III: Chapitre 5: Emoluments, recours
+III: Chapitre 6: Dispositions finales
+cff*
+III: Chapitre 1: Dispositions générales
+III: Chapitre 4: Vérification par les
+chaîne*
+II: 4.7Application des mesures de ...
+chaleur*
+I: 2.2Définitions nationales
+I: 4.2.1Généralités
+I: 4.2.2Protection contre l'incendie
+I: 4.3.4Protection contre les courants
+I: 4.8.2Protection contre l'incendie
+I: 5.2Canalisations
+I: 5.2.2Choix et mise en oeuvre en ...
+I: 5.2.8Voisinage avec d'autres ...
+I: 7.3.5Choix et mise en oeuvre des ...
+I: 7.53.5Choix et mise en oeuvre des
+II: 4.2Protection contre les effets ...
+II: 5Choix et mise en oeuvre des ...
+II: 5.2.3Courants admissibles
+II: 5.2.3Courants admissibles
+II: 7.53Unités de chauffage intégrées
+III: Chapitre 2: Principes de sécurité
+chambranle*
+I: 2.1.6Canalisations électriques ...
+chambre*
+I: 2.1Définitions harmonisées
+I: 2.2.3Installations situées dans les
+II: 3.2.4Division des installations
+III: Chapitre 4: Vérification par les
+champ*
+I: 3.3.2Conditions d'environnement
+I: 4.7.2Mesures de protection contre ..
+II: 4.7Application des mesures de ...
+II: 7.10.4Protection pour assurer la 
+III: Chapitre premier: Dispositions géné
+III: Chapitre 3: Installations de ...
+III: Chapitre 1: Dispositions générales
+chang*
+I: 4.7.3Mesures de protection contre ..
+I: 5.4.2Liaisons à la terre
+II: 1.6.5Protection contre les dangers
+II: 4.7.3Mesures de protection contre
+II: 5Choix et mise en oeuvre des ...
+III: Chapitre 2: Principes de sécurité .
+III: Chapitre 4: Mesures de protection
+chantier*
+I: 2.1Définitions harmonisées
+I: 2.2Définitions nationales
+I: 4.7.2Mesures de protection contre 
+I: 5.3.9Ensembles d'appareillage
+I: 5.4.3Conducteurs de protection
+II: 1.6.5Protection contre les dangers 
+II: 4.7Application des mesures de ...
+II: 5Choix et mise en oeuvre des ...
+II: 5.4.3Conducteur de protection
+III: Chapitre 3: Installations de ...
+III: Chapitre 5: Travaux sur les ...
+III: Chapitre 1: Dispositions générales
+III: Chapitre 4: Vérification par les 
+chape*
+II: 7.53Unités de chauffage intégrées 
+charge*
+I: 5.1.1Généralités
+I: 5.2Canalisations
+I: 5.2.3Courants admissibles
+I: 5.2.4Sections minimales des conducteu
+I: 5.2.7Choix et mis en oeuvre pour ...
+I: 5.3.7Dispositifs de sectionnement et
+I: 5.3.9Ensembles d'appareillage
+I: 5.5.1Groupes générateurs à basse tens
+I: 7.21.5Choix et mise en oeuvre des ...
+II: 0Exemples et commentaires
+II: 2.2Définitions nationales
+II: 3.6Services de sécurité
+II: 4.2Protection contre les effets ...
+II: 4.2Protection contre les effets ...
+II: 4.3.3Protection contre les courants 
+II: 4.6.4Coupure d'urgence
+II: 5Choix et mise en oeuvre des ...
+II: 5.2.2Choix et mise en oeuvre en ...
+II: 5.2.3Courants admissibles
+II: 5.3.7Dispositifs de sectionnement et
+II: 5.6Alimentations pour services de 
+II: 6.1.3Essais
+II: 7.21Installations électriques dans .
+III: Chapitre 2: Principes de sécurité .
+III: Chapitre 3: Installations de ...
+III: Chapitre 5: Travaux sur les ...
+III: Chapitre 2: Autorisations pour ...
+III: Chapitre 4: Vérification par les 
+chariot*
+III: Chapitre 3: Installations de ...
+charnière*
+I: 5.3.9Ensembles d'appareillage
+II: 5.3.9Ensembles d'appareillage
+II: 5.4.3Conducteur de protection
+charpente*
+I: 5.4.7Conducteurs d'équipotentialité
+II: 4.8.2Protection contre l'incendie .
+III: Chapitre 3: Installations de ...
+chassi*
+I: 4.2.4Protection contre les ...
+I: 7.8.2Définitions
+II: 4.8Choix des mesures de protection
+III: Chapitre 4: Mesures de protection
+chaud*
+I: 2.2.3Installations situées dans les
+I: 3.3.3Utilisation
+I: 4.2.1Généralités
+I: 4.2.4Protection contre les ...
+I: 4.6.3Coupure pour entretien
+I: 4.6.5Commande fonctionnelle
+I: 4.8.2Protection contre l'incendie 
+I: 5.2.2Choix et mise en oeuvre en ...
+I: 7.3.1Domaine d'application, but, ...
+I: 7.3.2Définitions
+II: 4.2.4Protection contre les ...
+II: 4.8.2Protection contre l'incendie
+chaudière*
+I: 3.3.3Utilisation
+I: 4.6.3Coupure pour entretien
+chauffa*
+I: 0Installations à basse tension ...
+I: 2.1Définitions harmonisées
+I: 2.2Définitions nationales
+I: 4.1.3Protection contre les contacts
+I: 4.2.1Généralités
+I: 4.2.4Protection contre les ...
+I: 4.6Sectionnement et commande
+I: 4.6.3Coupure pour entretien
+I: 4.8.2Protection contre l'incendie ..
+I: 5.2.6Connexions électriques
+I: 5.4.2Liaisons à la terre
+I: 7Règles pour les installations et ..
+I: 7.2.5Choix et mise en oeuvre des ...
+I: 7.2.5Choix et mise en oeuvre des ...
+I: 7.5.4Protection pour assurer la sécur
+I: 7.21.4Protection pour assurer la ...
+I: 7.53Unités de chauffage intégrées .
+I: 7.53.1Domaine d'application, but
+I: 7.53.4Protection pour assurer la ...
+I: 7.53.5Choix et mise en oeuvre des 
+II: 1.6.5Protection contre les dangers
+II: 4.1.3Protection contre les contacts
+II: 4.2Protection contre les effets ...
+II: 4.2.4Protection contre les ...
+II: 4.8.2Protection contre l'incendie .
+II: 5Choix et mise en oeuvre des ...
+II: 7.21.4Protection pour assurer la ...
+II: 7.21.5Choix et mise en oeuvre des ..
+II: 7.53Unités de chauffage intégrées
+chauffe*
+I: 4.2.2Protection contre l'incendie
+I: 4.2.4Protection contre les ...
+I: 7.3.2Définitions
+II: 0Exemples et commentaires
+II: 3.2.4Division des installations
+II: 4.2Protection contre les effets ...
+II: 4.2.4Protection contre les ...
+II: 4.7.3Mesures de protection contre ..
+II: 5Choix et mise en oeuvre des ...
+chef*
+III: Chapitre 3: Exécution des travaux
+chemin*
+I: 2.1Définitions harmonisées
+I: 2.1.6Canalisations électriques ...
+I: 3.3.4Construction des bâtiments
+I: 4.6.3Coupure pour entretien
+I: 4.8.2Protection contre l'incendie 
+I: 5.2.1Généralités et types de ...
+II: 3Détermination des caractéristiques
+II: 3.6Services de sécurité
+II: 4.1.3Protection contre les contacts
+II: 5.2.3Courants admissibles
+II: 5.6Alimentations pour services de 
+II: 7.21Installations électriques dans 
+III: Chapitre premier: Dispositions gén
+III: Chapitre premier: Dispositions gén
+III: Chapitre 7: Dispositions finales
+III: Notes
+III: Chapitre 1: Dispositions générales
+III: Chapitre 6: Dispositions finales
+III: Ordonnance sur les installations
+chéneaux*
+II: 4.1.3Protection contre les contacts
+cherche*
+III: Chapitre 2: Principes de sécurité
+III: Chapitre 3: Installations de ...
+III: Chapitre 1: Dispositions générales
+chevauchement*
+I: 5.5.1Groupes générateurs à basse tens
+cheveux*
+II: 4.2Protection contre les effets ...
+chiffre*
+I: 3.3Classification des influences ...
+I: 5.1.4Identification
+I: 5.2.1Généralités et types de ...
+I: 7Règles pour les installations et 
+II: 5Choix et mise en oeuvre des ...
+II: 5.2.3Courants admissibles
+III: Chapitre premier: Dispositions géné
+III: Ordonnance sur les installations ..géné
+III: Chapitre 5: Emoluments, recours
+chimique*
+I: 4.1.2Protection contre les contacts 
+I: 5.4.3Conducteurs de protection
+I: 7.21.1Domaine d'application, but
+II: 5.4.2Liaisons à la terre
+II: 5.4.3Conducteur de protection
+II: 7.21Installations électriques dans
+II: 7.21.4Protection pour assurer la 
+chirurgicale*
+I: 2.2.3Installations situées dans les
+I: 7.10.3Détermination des ...

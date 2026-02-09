@@ -1,0 +1,342 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="../Electr/code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur le magnétisme</title>
+<meta NAME="description" CONTENT=" tout savoir sur le magnétisme   ">
+<meta NAME="Keywords" CONTENT="MAGNETISME, exitation magnétique,solénation, champ magnétique, induction magnétique, flux magnétique,
+ champ tournant">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="dS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20110831">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<meta NAME="revisit-after" CONTENT="days">
+<base target="principal">
+<script language="JavaScript">
+var Ac= 1; // Tole d'acier
+var B = 0; //induction
+var A =0;
+
+function courbeB() {
+	if (Ac ==1) {                        // tole
+		if (B <= 100)
+			A= 1/666 * B;
+		if (B > 100 && B <= 215)
+			A= 0.15 + 1/164 * (B-100);
+		if (B > 215 && B <= 464)
+			A= 0.85 + 1/1310 * (B-215);
+		if (B > 464 && B <= 1000)
+			A= 1.04 + 1/2436 * (B-464);
+		if (B > 1000 && B <= 2150)
+			A= 1.26 + 1/5750 * (B-1000);
+		if (B > 2150 && B <= 4640)
+			A= 1.46 + 1/13105 * (B-2150);
+		if (B > 4640 && B <= 10000)
+			A= 1.65 + 1/31529 * (B-4640);
+		if (B > 10000 && B <= 21500)
+			A= 1.82 + 1/88461 * (B-10000);
+		if (B > 21500 && B <= 46400)
+			A= 1.95 + 1/166000 * (B-21500);
+		if (B > 46400 && B <= 100000)
+			A= 2.1 + 1/233043 * (B-46400);
+		if (B > 100000)
+			A= 2.33 + 1/350000 * (B-100000);
+	}
+	if (Ac ==2) {                           // acier
+		if (B <= 100)
+			A= 1/285 * B;
+		if (B > 100 && B <= 215)
+			A= 0.35 + 1/360 * (B-100);
+		if (B > 215 && B <= 464)
+			A= 0.67 + 1/922 * (B-215);
+		if (B > 464 && B <= 1000)
+			A= 0.94 + 1/2061 * (B-464);
+		if (B > 1000 && B <= 2150)
+			A= 1.2 + 1/4792 * (B-1000);
+		if (B > 2150 && B <= 4640)
+			A= 1.44 + 1/13105 * (B-2150);
+		if (B > 4640 && B <= 10000)
+			A= 1.63 + 1/35733 * (B-4640);
+		if (B > 10000 && B <= 21500)
+			A= 1.78 + 1/95833 * (B-10000);
+		if (B > 21500 && B <= 46400)
+			A= 1.9 + 1/191538 * (B-21500);
+		if (B > 46400&& B <= 100000)
+			A= 2.03 + 1/357333 * (B-46400);
+		if (B > 100000)
+			A= 2.18 + 1/500000 * (B-100000);
+	}
+	if (Ac ==3) {                            // fonte
+		if (B <= 100)
+			A= 1/10000 * B;
+		if (B > 100 && B <= 215)
+			A= 0.01 + 1/7666 * (B-100);
+		if (B > 215 && B <= 464)
+			A= 0.025 + 1/3830 * (B-215);
+		if (B > 464 && B <= 1000)
+			A= 0.09 + 1/3350 * (B-464);
+		if (B > 1000 && B <= 2150)
+			A= 0.25 + 1/3593 * (B-1000);
+		if (B > 2150 && B <= 4640)
+			A= 0.57 + 1/12450 * (B-2150);
+		if (B > 4640 && B <= 10000)
+			A= 0.77 + 1/23304 * (B-4640);
+		if (B > 10000 && B <= 21500)
+			A= 1 + 1/76666 * (B-10000);
+		if (B > 21500 && B <= 46400)
+			A= 1.15 + 1/155625 * (B-21500);
+		if (B > 46400 && B <= 100000)
+			A= 1.31 + 1/595555 * (B-46400);
+		if (B > 100000)
+			A= 1.40 + 1/700000 * (B-100000);
+	}
+}
+
+function courbeH() {
+	if (Ac ==1) {                   // tole
+		if (B <= 0.15)
+			A= 666 * B;
+		if (B > 0.15 && B <= 0.85)
+			A= 100 + 164 * (B-0.15);
+		if (B > 0.85 && B <= 1.04)
+			A= 215 + 1310 * (B-0.85);
+		if (B > 1.04 && B <= 1.26)
+			A= 464 + 2436 * (B-1.04);
+		if (B > 1.26 && B <= 1.46)
+			A= 1000 + 5750 * (B-1.26);
+		if (B > 1.46 && B <= 1.65)
+			A= 2150 + 13105 * (B-1.46);
+		if (B > 1.65 && B <= 1.82)
+			A= 4640 + 31529 * (B-1.65);
+		if (B > 1.82 && B <= 1.95)
+			A= 10000 + 88461 * (B-1.82);
+		if (B > 1.95 && B <= 2.1)
+			A= 21500 + 166000 * (B-1.95);
+		if (B > 2.1 && B <= 2.33)
+			A= 46400 + 233043 * (B-2.1);
+		if (B > 2.33)
+			A= 100000 + 350000 * (B-2.33);
+	}
+	if (Ac ==2) {                       // acier
+		if (B <= 0.35)
+			A= 285 * B;
+		if (B > 0.35 && B <= 0.67)
+			A= 100 + 360 * (B-0.35);
+		if (B > 0.67 && B <= 0.94)
+			A= 215 + 922 * (B-0.67);
+		if (B > 0.94 && B <= 1.2)
+			A= 464 + 2061 * (B-0.94);
+		if (B > 1.2 && B <= 1.44)
+			A= 1000 + 4792 * (B-1.2);
+		if (B > 1.44 && B <= 1.63)
+			A= 2150 + 13105 * (B-1.44);
+		if (B > 1.63 && B <= 1.78)
+			A= 4640 + 35733 * (B-1.63);
+		if (B > 1.78 && B <= 1.9)
+			A= 10000 + 95833 * (B-1.78);
+		if (B > 1.9 && B <= 2.03)
+			A= 21500 + 191538 * (B-1.9);
+		if (B > 2.03 && B <= 2.18)
+			A= 46400 + 35733 * (B-2.03);
+		if (B > 2.18)
+			A= 100000 + 400000 * (B-2.18);
+	}
+	if (Ac ==3) {                            // fonte
+		if (B <= 0.01)
+			A= 285 * B;
+		if (B > 0.001 && B <= 0.025)
+			A= 100 + 10000 * (B-0.01);
+		if (B > 0.025 && B <= 0.09)
+			A= 215 + 7666 * (B-0.025);
+		if (B > 0.09 && B <= 0.25)
+			A= 464 + 3830 * (B-0.09);
+		if (B > 0.25 && B <= 0.57)
+			A= 1000 + 3350 * (B-0.25);
+		if (B > 0.57 && B <= 0.77)
+			A= 2150 + 3593 * (B-0.57);
+		if (B > 0.77 && B <= 1)
+			A= 4640 + 12450 * (B-0.77);
+		if (B > 1 && B <= 1.15)
+			A= 10000 + 76666 * (B-1);
+		if (B > 1.15 && B <= 1.31)
+			A= 46400 + 155625 * (B-1.15);
+		if (B > 1.31)
+			A= 100000 + 200000 * (B-1.31);
+	}
+}
+
+
+function voirto(form)  {
+if (form.to[0].checked)
+	Ac=1;
+if (form.to[1].checked)
+	Ac=2;
+if (form.to[2].checked)
+	Ac=3;
+B=form.B1.value;
+courbeH();
+rondi();
+form.H1.value=A;
+A= form.B1.value * 10000000/(4* Math.PI* A);
+rondi();
+form.Mr.value=A;
+}
+
+
+function voirH1(form)  {
+B=form.H1.value;
+courbeB();
+rondi();
+form.B1.value=A;
+A= form.B1.value * 10000000/(4* Math.PI* B);
+rondi();
+form.Mr.value=A;
+}
+function rondi(){
+if (A<1)
+	A= 0.0001 * Math.ceil(10000*A);
+if (A<10 && A>=1)
+	A= 0.001 * Math.ceil(1000*A);
+if (A<100 && A>=10)
+	A= 0.01 * Math.ceil(100*A);
+if (A<1000 && A>=100)
+	A= 0.1 * Math.ceil(10*A);
+if (A>=1000)
+	A=Math.ceil(A);
+}
+</script>
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body>
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">La
+            perméabilité <a name="muo">de l'air</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p class="corps">La perméabilité <a name="muo">de l'air </a>exprime
+            le coefficient à utiliser pour calculer l'induction magnétique à partir de son <a href="http://denis_epsic/epsicnet/Magnb/Magn.htm#INTE">intensité</a> de champ</p>
+            <p class="corps">&nbsp;</p>
+            <p>La perméabilité de l'air (du vide) est une constante<span class="evid"> <strong>µ<sub>o</sub></strong></span>
+            &nbsp;&nbsp; vaut&nbsp; <span class="bleu"><strong>4 . p . 10<sup>-7</sup>&nbsp; [ Tm/A ]</strong></span></p>
+            <p>&nbsp;</p>
+            <form name="cout">
+              <p id="form">induction magnétique :&nbsp;&nbsp;
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; <strong><em>B </em>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+              = &nbsp; µ<sub>o
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+              . &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </sub><em>H</em></strong></p>
+              <div align="center"><center><p>&nbsp;<input onchange="form.H.value= form.B.value/(3.1416 *0.0004)" size="15" value=" B " name="B">
+              [mT] &nbsp;&nbsp; = 4 . <span class="sym">p</span> . &nbsp;10<sup>-7</sup>&nbsp;&nbsp;
+              .&nbsp; <input onchange="form.B.value= form.H.value *3.1416 *0.0004" size="15" value=" H " name="H">[A/m]</p>
+              </center></div>
+            </form>
+            <p>&nbsp;</p>
+            <p><em>note : indiquez soit B ou H en remplaçant le contenu de champ text et l'autre
+            valeur sera automatiquement calculée</em></p>
+            <p><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">La
+            perméabilité <a name="mur">avec un noyau ferromagnétique</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<div align="center"><center><table cellPadding="2" width="100%" border="0">
+<tbody>
+              <tr>
+                <td width="50%"><img alt="mu_rel.GIF (3868394 octets)" src="mu_rel.GIF" width="500" height="737"></td>
+                <td width="50%" class="corps">Les noyaux ferromagnétiques ont une perméabilité non
+                constante (ce qui donne le cycle d'hystéresis).&nbsp; <p>Sur le graphique ci-contre, sont
+                représentées plusieurs courbes d'aimantation. (<em>B</em> = f(<em>H</em>) )</p>
+                <p>&nbsp;</p>
+                <p>&nbsp;</p>
+                <p>&nbsp;</p>
+                <p>&nbsp;</p>
+                <p>&nbsp;</p>
+                <p><em>Note : vous pouvez charger cette image (format A4) en cliquant sur le bouton de
+                droite de la souri lorsque le pointeur est sur l'image et choisissez &quot;enregistrer
+                l'image sous&quot;..</em></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>Le plus souvent ont n'emploie pas directement la perméabilité du
+            matériaux mais sa valeur relative <strong>(<span class="evid"> µ<sub>r</sub></strong> </span>)
+            par rapport à celle de&nbsp; l'air <strong>µ<sub>o</sub></strong>&nbsp;&nbsp; (combien
+            de fois ce&nbsp;&nbsp; matériaux soumis à cette intensité de champ magnétique conduit
+            plus - mieux- les lignes de force magnétiques que l'air .</p>
+            <p>&nbsp;</p>
+            <p><a name="Calcul">Les formules</a> exprimant le rapport&nbsp; <em>B</em> = f(<em>H</em>)
+            sont donc :<ul>
+              <li><p id="form"><font color="#0000FF"><big><em>B</em> = <em>H</em> . µ</big></font></p>
+              </li>
+              <li><p id="form"><font color="#0000FF"><big><em>B</em> = <em>H</em> .<strong>µ<sub>o</sub></strong>
+                . <strong>µ<sub>r</sub></strong></big></font></p>
+              </li>
+            </ul>
+            <p id="form">&nbsp;</p>
+            <form name="calcul2" align="center">
+              <table cellSpacing="0" cellPadding="0" width="100%" border="0">
+<tbody>
+                <tr>
+                  <td width="25%">c<span class="corps">hoix de la matières :&nbsp; </span></td>
+                  <td width="25%"><span class="corps"><input onclick="voirto(this.form)" type="radio" CHECKED value="radi1" name="to">tôle magnétique</span></td>
+                  <td width="25%"><span class="corps"><input onclick="voirto(this.form)" type="radio" value="radi2" name="to">acier coulé</span></td>
+                  <td width="25%"><span class="corps"><input onclick="voirto(this.form)" type="radio" value="radi3" name="to">fonte</span></td>
+                </tr>
+</tbody>
+              </table>
+              <div align="center"><center><p><span class="corps"><font face="Symbol">m</font><sub>r</sub>
+              =&nbsp; <input onblur="voirto(this.form)" size="8" value="600" name="Mr"> [-] pour : soit
+              B= <input onblur="voirto(this.form)" onfocus="this.select()" size="8" value="600" name="B1"> [T]soit H = <input onblur="voirH1(this.form)" onfocus="this.select()" size="8" value="600" name="H1">[A/m]]</span></p>
+              </center></div><div align="center"><center><p>&nbsp;</p>
+              </center></div><div align="left"><p><em>note : modifez l'une des trois valeurs </em><span class="corps"><font face="Symbol">m</font><sub>r</sub> </span><em>, B ou H en remplaçant
+              le contenu de champ text ou la naturel du noyau </em></p>
+              </div>
+            </form>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+<td width="50%"><p class="auto-style1"><a href="../I_index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" width="96" height="108" alt="dsdem.gif (1088 octets)"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+</html>

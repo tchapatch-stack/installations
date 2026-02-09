@@ -1,0 +1,48 @@
+<html>
+
+<head><script language="JavaScript">
+
+var APE;
+var AL1;
+
+
+function voirDimPE(form)
+{
+AL1 = form.TL1.value;
+
+if (AL1 <=16)
+	APE=16;
+if (AL1==35)
+	APE=25;
+if (AL1==50)
+		APE=25;
+	if (AL1==70)
+		APE=35;
+	if (AL1>=95)
+		APE=50;
+	form.TPE.value=APE
+}
+
+</script>
+
+<title>dim du E</title>
+<base target="principal">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body>
+
+<form name="C1">
+  <p><strong><em>A</em><sub>terre</sub> </strong>&nbsp;&nbsp;&nbsp; &nbsp; Entrez la&nbsp;
+  section des cond.&nbsp; polaires&nbsp;à l'aval du c.-s. général <input type="text"
+  name="TL1" value="35" size="3" onfocus="this.select()" onchange="voirDimPE (this.form)"> [mm<sup>2</sup>]&nbsp;&nbsp;
+  &nbsp;=&gt; section du cond. de terre <input type="text" name="TPE" value="25" size="5">
+  [mm<sup>2</sup>]&nbsp;<br>
+  un flou existe&nbsp; pour du&nbsp; 35mm<sup>2</sup> polaire: selon<a
+  href="Nibt2k_5.htm#5.4.2.3" target="V2"> 5.4.2.3.1</a> on peut poser du 16mm<sup>2</sup> ;
+  mais pour pour le 5.4.2.3.2 on doit poser du 25 mm<sup>2</sup> .....</p>
+</form>
+
+<p>&nbsp;</p>
+</body>
+</html>

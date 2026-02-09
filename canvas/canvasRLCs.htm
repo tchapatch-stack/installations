@@ -1,0 +1,144 @@
+<html>
+
+<head>
+<meta content="text/html; charset=windows-1252" http-equiv="Content-Type"></meta>
+</head>
+	<body>
+	<table>
+	<TR>
+	<TD><P>	R = <input type="text" value="400" id="Rs" size ="5" onChange="MAJs()"> [ohms] </P><P>
+	X<sub>l</sub> = <input type="text" value="200" id="Xls" size ="5" onChange="MAJs()"> [ohms] </P><P>
+X<sub>c</sub> = <input type="text" value="100" id="Xcs" size ="5" onChange="MAJs()"> [ohms] </P><P>
+	Echelle : 1 / <input type="text" value="" id="Echs" size ="2	" onChange="MAJs()"> [ohms/pixel]</P><P>
+	</TD>
+	<TD>
+		<canvas id ="canvRLCs" width ="440" height ="410">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<P><script>
+
+
+var canvRLCs = document.getElementById('canvRLCs');
+var contextRLCs = canvRLCs.getContext('2d');
+
+
+var Oxs = 50;
+var Oys = 200;
+var Rs = 400;
+var Xls = 400;
+var Xcs = 200;
+
+var Zs = 282.8;
+var Echelles=2;
+
+
+
+function MAJs(){
+Rs=document.getElementById('Rs').value;
+Xls=document.getElementById('Xls').value;
+Xcs=document.getElementById('Xcs').value;
+Echelles =document.getElementById('Echs').value;
+if (Xcs < 0) {Xcs = -Xcs;}
+if (Xls < 0) {Xls = -Xls;}
+Zs= Math.round(1000*(Math.pow(Rs*Rs + (Xls-1*Xcs)*(Xls-1*Xcs),0.5)))/1000;	
+
+traces();
+}
+
+function traces(){
+contextRLCs.clearRect(0, 0, canvRLCs.width, canvRLCs.height);
+
+contextRLCs.beginPath(); // note les valeurs  en noir
+var angles = Math.atan((Xls-Xcs)/Rs);
+var h = 14;
+var angledegres =  (Math.round (angles *1800/Math.PI)/10 );
+Rxs = Oxs+Rs/Echelles;
+Xlys = Oys - Xls/Echelles; // coordonnée Y de Xl
+Xcys = Xcs/Echelles;  // longueur en pixel de Xc
+
+	contextRLCs.fillStyle = "rgba(50,50,50,1)"; // P1
+	contextRLCs.font = "12pt Times, Arial";
+	contextRLCs.textAlign = "left";
+	contextRLCs.fillText("R = " + Rs + " [ohms] ",10,h);
+	contextRLCs.fillText("R",Rxs-20,Oys+14);
+		contextRLCs.stroke();
+		contextRLCs.beginPath();
+		contextRLCs.fillStyle = "rgba(50,0,255,1)";
+	contextRLCs.fillText("Xl = " + Xls + " [ohms] + 90°",10,h +18);
+	contextRLCs.fillText("Xl",Rxs-22,Xlys+10);
+	contextRLCs.stroke();
+		contextRLCs.beginPath();
+		contextRLCs.fillStyle = "rgba(255,0,0,1)";
+	contextRLCs.fillText("Xc = " + Xcs+ " [ohms] - 90° ",10,h+36);
+	contextRLCs.fillText("Xc",Rxs+10,Xlys+Xcys-10);
+	contextRLCs.stroke();
+		contextRLCs.beginPath();
+		contextRLCs.fillStyle = "rgba(0,255,200,1)";
+	contextRLCs.fillText("Z = " + Zs+ " [ohms] ",10,h+54);
+	contextRLCs.fillText("angle phi = " + angledegres + " [°] ",10,h+70);
+	contextRLCs.fillText("Z",Rxs-50,Xlys+Xcys-10);
+	contextRLCs.stroke();
+	contextRLCs.beginPath();
+	contextRLCs.fillStyle = "rgba(255,0,0,1)";
+	contextRLCs.fillText("I = " + Math.round (23000/Zs)/100+ " [A] ",10,274);
+	contextRLCs.stroke();
+	contextRLCs.fillStyle = "rgba(0,0,255,1)";	
+	contextRLCs.fillText("avec U = Uz =230 V 50Hz : ",10,254);
+	contextRLCs.fillText("Ur = " + Math.round (23000*Rs/Zs)/100+ " [V] ",10,294);
+	contextRLCs.fillText("UXl = " + Math.round (23000*Xls/Zs)/100+ " [V] ",10,314);
+	contextRLCs.fillText("UXc = " + Math.round (23000*Xcs/Zs)/100+ " [V] ",10,334);
+	contextRLCs.stroke();
+
+
+	
+contextRLCs.beginPath();  //Dessine Rs 
+	contextRLCs.lineWidth  = 2;
+	contextRLCs.strokeStyle = "rgba(10,10,10,0.8)"; // axe
+	contextRLCs.moveTo( Oxs, Oys);
+	contextRLCs.lineTo( Rxs, Oys) ;
+	contextRLCs.moveTo( Rxs-10, Oys-5);
+	contextRLCs.lineTo( Rxs, Oys) ;
+	contextRLCs.lineTo( Rxs-10, Oys+5) ;
+	contextRLCs.moveTo( Rxs, Oys); // dessine P12
+contextRLCs.stroke();
+
+contextRLCs.beginPath();  //Dessine Xls au bout de Rs,
+	contextRLCs.lineWidth  = 2;
+	contextRLCs.strokeStyle = "rgba(50,0,255,0.6)"; 
+	contextRLCs.moveTo( Rxs, Oys);
+	contextRLCs.lineTo( Rxs, Xlys) ;
+		contextRLCs.moveTo( Rxs-5, Xlys+10);
+		
+		contextRLCs.lineTo( Rxs, Xlys) ;
+		contextRLCs.lineTo( Rxs+5, Xlys+10) ;
+contextRLCs.stroke();
+contextRLCs.beginPath();  //Dessine Xcs au bout de Rs,
+	contextRLCs.lineWidth  = 2;
+	contextRLCs.strokeStyle = "rgba(255,0,0,1)"; 
+	contextRLCs.moveTo( Rxs+3, Xlys);
+	contextRLCs.lineTo( Rxs+3, Xlys+Xcys) ;
+		contextRLCs.moveTo( Rxs-3, Xlys+Xcys-10);
+		contextRLCs.lineTo( Rxs, Xlys+Xcys) ;
+		contextRLCs.lineTo( Rxs+8	, Xlys+Xcys-10) ;
+contextRLCs.stroke();
+contextRLCs.beginPath();  //Dessine Zcs au bout de Rs,
+	contextRLCs.lineWidth  = 2;
+	contextRLCs.strokeStyle = "rgba(0,255,200,1)"; 
+	contextRLCs.moveTo( Oxs, Oys);
+	contextRLCs.lineTo( Rxs, Xlys+Xcys) ;// angle
+	contextRLCs.lineTo(Rxs+10*Math.cos(angles+8*Math.PI/9),Xlys+Xcys-10*Math.sin(angles+8*Math.PI/9)); 
+contextRLCs.lineTo(Rxs,Xlys+Xcys);
+contextRLCs.lineTo(Rxs+10*Math.cos(angles+10*Math.PI/9),Xlys+Xcys-10*Math.sin(angles+10*Math.PI/9)); 
+contextRLCs.stroke();
+
+}
+traces();
+      </script>
+		</TD>
+		
+</TR>
+</table>			
+			
+			
+	</body>
+</html>

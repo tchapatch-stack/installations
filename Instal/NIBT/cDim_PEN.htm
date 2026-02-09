@@ -1,0 +1,74 @@
+<html>
+
+<head><script language="JavaScript">
+
+var AN2;
+var AL1;
+
+
+function voirDimPE(form)
+{
+AL1 = form.TL1.value;
+if (AL1 <=10)
+	{
+	AN2=10;
+	AL1=10;
+	}
+if (AL1 >10 && AL1<=35)
+	AN2=16;
+if (AL1>35)
+	{
+	if (AL1==50)
+		AN2=25;
+	if (AL1==70)
+		AN2=35;
+	if (AL1==95)
+		AN2=50;
+	if (AL1==120)
+		AN2=70;
+	if (AL1==150)
+		AN2=95;
+	if (AL1==185)
+		AN2=95;
+	if (AL1==240)
+		AN2=120;
+	if (AL1==300)
+		AN2=150;
+	if (AL1==400)
+		AN2=240;
+	if (AL1==500)
+		AN2=300;
+	if (AL1==630)
+		AN2=400;
+	}
+form.TN2.value=AN2;
+form.TN0.value=AN2;
+form.TN.value = AL1;
+}
+
+</script>
+
+<title>dim du PEN</title>
+<base target="principal">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body>
+
+<form name="C1">
+  <p><em>&nbsp;<strong>&nbsp;A</em><sub>PEN</sub></strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  section conducteurs polaires&nbsp; <input type="text" name="TL1" value="25" size="3"
+  onfocus="this.select()" onchange="voirDimPE (this.form)"> [mm<sup>2</sup>]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  Si<em> I</em><sub>PEN </sub>= 0 [A] =&gt;<input type="text" name="TN0" value="16" size="5">[mm<sup>2</sup>]&nbsp;;
+  <br>
+  &nbsp; si<em> I</em><sub>PEN </sub>&lt; ou =&nbsp; <em>I</em><sub>polaire </sub>/ 2 =&gt;<input
+  type="text" name="TN2" value="16" size="5">[mm<sup>2</sup>]&nbsp;;&nbsp; si <em>I</em><sub>polaire
+  </sub>/ 2&nbsp; &lt;&nbsp; <em>I</em><sub>PEN</sub> &lt; ou =&nbsp;<em> I</em><sub>polaire
+  </sub>=&gt;<input type="text" name="TN" value="25" size="5">[mm<sup>2</sup>]&nbsp;,
+  &nbsp;&nbsp;&nbsp;note :<em> I</em><sub>PEN </sub>peut être &gt;&nbsp;<em> I</em><sub>polaire</sub>
+  !!</p>
+</form>
+
+<p>&nbsp;</p>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<html>
+
+<head>
+<title>Question 32</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"partie 5"+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = form1.nfautes.value;
+	if (nombre_faute == 5)
+	{
+	window.open ("../Q2NFC15100/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if (form1.reponse.selectedIndex==4)
+	{
+	window.open ("Qnibt33.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "NF C15-100 , tu sais que ça existe ??";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "voir art 51x";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "512";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "tableau 512.2.4";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h2>Choix et mise en oeuvre des matériels électriques</h2>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+      A quel indice de protection doit <br>
+      correspondre un matériel étanche à la lance ? <br>
+      <select NAME="reponse" SIZE="5">
+        <option>IP X1</option>
+        <option>IP X2</option>
+        <option>IP X3</option>
+        <option>IP X4</option>
+        <option>IP X5</option>
+        <option>IP X6</option>
+        <option>IP X7</option>
+        <option>IP X8 .</option>
+      </select></p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute à cette question : <textarea NAME="nfautes" ROWS="1" COLS="3"></textarea>
+      </p>
+    </form>
+    </td>
+    <td><img src="../Q1nibt2K/Qnibt35.gif" alt="Qnibt35.gif (2215 octets)" WIDTH="325" HEIGHT="245"> </td>
+  </tr>
+</table>
+</body>
+</html>

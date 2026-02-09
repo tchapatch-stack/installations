@@ -1,0 +1,152 @@
+<html>
+
+<head>
+<meta content="text/html; charset=windows-1252" http-equiv="Content-Type"></meta>
+</head>
+
+	<body>
+		<canvas id ="canvAC1" width ="520" height = "400">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<P>angle phi ( entre U et I) <input type="text" value=" 30" id="phi" size ="5"> [degrés] <i>(valeur positive <=> inductif; valeur négative <=> capacitif)</i>
+<script>
+
+var retour;
+var canvAC1 = document.getElementById('canvAC1');
+var contextAC1 = canvAC1.getContext('2d');
+
+window.requestAnimFrame = (function(){
+   return window.requestAnimationFrame || // La forme standardisée
+   window.webkitRequestAnimationFrame || // Pour Chrome et Safari
+   window.mozRequestAnimationFrame || //Pour Firefox 
+   window.oRequestAnimationFrame  || // Pour Opera 
+   window.msRequestAnimationFrame || // Pour Internet Explorer
+   function(callback){ // Dans le cas où le navigateur n'est pas un des précédents.
+     window.setTimeout(callback, 1000 / 60); 
+   };
+})();  
+
+var Ox = 150;
+var Oy = 200;
+var angle = 0;
+var phi;
+
+function animate(){
+contextAC1.clearRect(0, 0, canvAC1.width, canvAC1.height);
+contextAC1.beginPath();
+	retour=document.getElementById('phi').value;
+	if (retour > 90 || retour < -90)  {
+		retour = 0;
+		contextAC1.stroke();
+		contextAC1.fillStyle  = "rgba(200,200,0,1)";
+		contextAC1.font = "12pt Times, Arial";
+		contextAC1.textAlign = "center";
+		contextAC1.fillText("angle impossible, réinitialisé à 0",150,150);
+		
+	}
+	if (retour <= 90 && retour >= -90) { 
+	phi=retour*0.01745;
+	}
+	
+	
+		
+ 
+	contextAC1.lineWidth  = 1;
+	contextAC1.strokeStyle =  "black"; // axe
+	contextAC1.beginPath();
+contextAC1.moveTo( 310, 40);
+contextAC1.lineTo( 310, 360) ;
+contextAC1.moveTo( 310, 200);
+contextAC1.lineTo( 519, 200) ;
+contextAC1.stroke();
+contextAC1.fillStyle  = "rgba(256,0,0,1)";
+contextAC1.font = "14pt Times, Arial";
+contextAC1.textAlign = "right";
+contextAC1.fillText("Î",Ox-140 * Math.sin(angle-Math.PI/2),Oy - 140 * Math.sin(angle));
+contextAC1.fillText("I",300,120);
+contextAC1.fillStyle  = "rgba(0,0,256,1)";
+contextAC1.fillText("U",300,90);
+contextAC1.font = "12pt Times, Arial";
+contextAC1.fillText("Û",Ox-160 * Math.sin(angle+phi-Math.PI/2),Oy - 160 * Math.sin(angle+phi));
+contextAC1.fillStyle  = "rgba(0,0,0,1)";
+contextAC1.font = "12pt	 Times, Arial";
+contextAC1.fillText("T/2",425,214	);
+contextAC1.beginPath();
+contextAC1.strokeStyle ="rgba(256,0,0,1)"; // vecteur I
+contextAC1.moveTo(Ox,Oy);  
+contextAC1.lineTo(Ox-130 * Math.sin(angle-Math.PI/2),Oy - 130 * Math.sin(angle));
+contextAC1.lineTo((Ox-130 *Math.sin(angle-Math.PI/2	))+10*Math.cos(angle+8*Math.PI/9),(Oy - 130 * Math.sin(angle))-10*Math.sin(angle+8*Math.PI/9)); 
+contextAC1.lineTo(Ox-130 * Math.sin(angle-Math.PI/2),Oy - 130 * Math.sin(angle));
+contextAC1.lineTo((Ox-130 *Math.sin(angle-Math.PI/2	))+10*Math.cos(angle+10*Math.PI/9),(Oy - 130 * Math.sin(angle))-10*Math.sin(angle+10*Math.PI/9)); 
+contextAC1.stroke();
+contextAC1.beginPath();
+contextAC1.strokeStyle ="rgba(0,0,200,1)";  // vecteur U
+contextAC1.moveTo(Ox,Oy);  
+contextAC1.lineTo(Ox-150 * Math.sin(angle+phi-Math.PI/2),Oy - 150 * Math.sin(angle+phi));
+contextAC1.lineTo((Ox-150 *Math.sin(angle+phi-Math.PI/2	))+10*Math.cos(angle+phi+8*Math.PI/9),(Oy - 150 * Math.sin(angle+phi))-10*Math.sin(angle+phi+8*Math.PI/9)); 
+contextAC1.lineTo(Ox-150 * Math.sin(angle+phi-Math.PI/2),Oy - 150 * Math.sin(angle+phi));
+contextAC1.lineTo((Ox-150 *Math.sin(angle+phi-Math.PI/2	))+10*Math.cos(angle+phi+10*Math.PI/9),(Oy - 150 * Math.sin(angle+phi))-10*Math.sin(angle+phi+10*Math.PI/9)); 
+contextAC1.stroke();
+var i=0
+var AxeX=310;
+var AxeY=200 ;
+var pasX=AxeX;
+var pasY=AxeY;
+contextAC1.strokeStyle ="rgba(256,0,0,1)"; // sinusiode I
+contextAC1.beginPath();
+contextAC1.moveTo(pasX,pasY);
+for (i=0;i<6.28;i+=0.03) {
+	pasX +=1;
+	pasY = Oy-130* Math.sin(i);
+	contextAC1.lineTo(pasX,pasY);	
+} 
+contextAC1.stroke();
+contextAC1.beginPath();
+AxeX=310;
+AxeY=200 ;
+pasX=AxeX;
+pasY=AxeY;
+if (angle> Math.PI*2){
+	angle=angle-2*Math.PI;}
+contextAC1.arc(AxeX + angle/0.03	,Oy - 130 * Math.sin(angle),3,0,2*Math.PI,0); // valeur instantanée I
+contextAC1.stroke();
+contextAC1.font = "12pt Times, Arial";
+		contextAC1.textAlign = "left";
+		contextAC1.fillText("i",AxeX + angle/0.03 + 5	,Oy - 130 * Math.sin(angle) + 10);
+AxeX=310;
+AxeY=310 ;
+pasX=AxeX;
+pasY=AxeY;
+contextAC1.strokeStyle ="rgba(0,0,256,1)"; // sinusiode U
+contextAC1.beginPath();
+contextAC1.moveTo(pasX,pasY);
+for (i=0;i<6.28;i+=0.03) {
+	pasX +=1;
+	pasY = Oy-150* Math.sin(i+phi);
+	contextAC1.lineTo(pasX,pasY);	
+} 
+contextAC1.stroke();
+contextAC1.font = "12pt Times, Arial";
+		contextAC1.textAlign = "left";
+		contextAC1.fillText("u",AxeX + angle/0.03 + 5	,Oy - 150 * Math.sin(angle+phi) + 10);	
+contextAC1.beginPath();
+AxeX=310;
+AxeY=200 ;
+pasX=AxeX;
+pasY=AxeY;
+if (angle> Math.PI*2){
+	angle=angle-2*Math.PI;}
+contextAC1.arc(AxeX + angle/0.03	,Oy - 150 * Math.sin(angle+phi),3,0,2*Math.PI,0);
+contextAC1.stroke();
+angle = angle +0.03;
+
+ 
+   window.requestAnimFrame(function() {  animate()  });
+ };
+ animate(); 
+      </script>
+			
+			
+			
+	</body>
+</html>

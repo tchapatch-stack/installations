@@ -1,0 +1,315 @@
+<html>
+
+<head>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 12.0">
+<meta NAME="Keywords" CONTENT="vecteur,">
+<meta NAME="description"
+CONTENT="TOUT CE QUE VOUS VOULIEZ SAVOIR sur les vaiables tableau des applet JAVA SANS JAMAIS OSER LE DEMANDER">
+<meta NAME="auteur" CONTENT="dS_de_M/2002">
+<title>Vives les variables tableau en JAVA Applet</title>
+<link rel="stylesheet" Type="Text/css" href="../../Electr/Code11s.css">
+</head>
+
+<body>
+<h3>Variables tableau [ ]: pour les applet JAVA</h3>
+<div align="center"><center>
+
+<table width="759" border="1" height="1623">
+  <tr>
+    <td colspan="2" height="195" width="494"><span class="code">import java.awt.*;<br>
+    import java.applet.*;<br>
+    public class </span><span class="var">Vart</span><span class="code"> extends Applet {<br>
+    int </span><span class="var">Mavari</span><span class="code">[ ]= new int[</span><span
+    class="var">1</span><span class="code">];
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // </span>initialisation
+    d'un tableau d'entier � 1 seule valeur<span class="code"><br>
+    String </span><span class="var">Mavars</span><span class="code">[ ] = new String[1];</span>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // nitialisation d'un tableau &quot;cha�ne de
+    caract�res&quot;<span class="code"><br>
+    &nbsp; public void init() {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Mavari</span><span class="code">[</span><span
+    class="var">0</span><span class="code">]=</span><span class="var">2002</span><span
+    class="code">;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>la 1�re valeur du tableau contient &quot;2002&quot;<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Mavars</span><span class="code"> [</span><span
+    class="var">0</span><span class="code">]= Integer.toString(</span><span class="var">Mavari</span><span
+    class="code"> [</span><span class="var">0</span><span class="code">],</span><span
+    class="var">10</span><span class="code">); // </span>transformation en &quot;String&quot;<span
+    class="code"><br>
+    &nbsp; }<br>
+    &nbsp; public void paint(Graphics </span><span class="var">g</span><span class="code">) {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;</span><span class="var">g</span><span class="code">.drawString(</span><span
+    class="var">Mavars</span><span class="code"> [</span><span class="var">0</span><span
+    class="code">], </span><span class="var">20</span><span class="code">, </span><span
+    class="var">20</span><span class="code">);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // </span>affichage du
+    String<span class="code"><br>
+    &nbsp; }<br>
+    }&nbsp;&nbsp;&nbsp; </span></td>
+    <td width="253" height="195"><p align="center">
+    <applet CODE="Vart.class" WIDTH="100" HEIGHT="150">
+    </applet>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" height="285" width="494"><span class="code">import java.awt.*;<br>
+    import java.applet.*;<br>
+    <br>
+    public class </span><span class="var">Vart2</span><span class="code"> extends Applet {<br>
+    int </span><span class="var">Mavari</span><span class="code">[ ]= new int[</span><span
+    class="var">2</span><span class="code">];
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>d�clare un tableau � 2 valeurs &quot;int&quot;<span class="code"><br>
+    String </span><span class="var">Mavars</span><span class="code">[ ] = new String[</span><span
+    class="var">3</span><span class="code">];
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>d�clare un tableau � 3 valeurs &quot;String&quot;<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; public void init() {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Mavari</span><span
+    class="code">[</span><span class="var">0</span><span class="code">]=</span><span
+    class="var">2002</span><span class="code">;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Mavari</span><span
+    class="code">[</span><span class="var">1</span><span class="code">]=</span><span
+    class="var">3</span><span class="code">;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Mavars</span><span
+    class="code"> [</span><span class="var">0</span><span class="code">]= Integer.toString(</span><span
+    class="var">Mavari</span><span class="code"> [</span><span class="var">0</span><span
+    class="code">],</span><span class="var">10</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Mavars</span><span
+    class="code"> [</span><span class="var">1</span><span class="code">]= Integer.toString(</span><span
+    class="var">Mavari</span><span class="code"> [</span><span class="var">1</span><span
+    class="code">],</span><span class="var">10</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Mavars</span><span
+    class="code"> [</span><span class="var">2</span><span class="code">]= Integer.toString(</span><span
+    class="var">Mavari</span><span class="code"> [</span><span class="var">1</span><span
+    class="code">],</span><span class="var">2</span><span class="code">);// </span>transforme
+    3 en base 2 puis en chaine<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void paint(Graphics</span><span class="var"> g</span><span
+    class="code">)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span
+    class="code">.drawString(</span><span class="var">Mavars</span><span class="code"> [</span><span
+    class="var">0</span><span class="code">], </span><span class="var">20</span><span
+    class="code">, </span><span class="var">20</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span
+    class="code">.drawString(</span><span class="var">Mavars</span><span class="code"> [</span><span
+    class="var">1</span><span class="code">], </span><span class="var">20</span><span
+    class="code">, </span><span class="var">40</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span
+    class="code">.drawString(</span><span class="var">Mavars</span><span class="code"> [</span><span
+    class="var">2</span><span class="code">], </span><span class="var">20</span><span
+    class="code">, </span><span class="var">60</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }&nbsp;&nbsp;&nbsp; </span></td>
+    <td height="285" width="253"><p align="center">
+    <applet CODE="Vart2.class" WIDTH="100" HEIGHT="150">
+    </applet>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" height="285" width="494"><span class="code"><a name="al�at">import</a>
+    java.awt.*;<br>
+    import java.applet.*;<br>
+    <br>
+    public class </span><span class="var">Vart3</span><span class="code"> extends Applet
+    &nbsp;&nbsp;&nbsp; {<br>
+    int </span><span class="var">Mavari</span><span class="code">[] = new int [</span><span
+    class="var">1</span><span class="code">];<br>
+    double </span><span class="var">Mavard</span><span class="code">[]= new double [</span><span
+    class="var">1</span><span class="code">];<br>
+    String </span><span class="var">Mavars</span><span class="code">[] = new String [</span><span
+    class="var">2</span><span class="code">];<br>
+    &nbsp;&nbsp;&nbsp; public void init() {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Mavard</span><span
+    class="code">[</span><span class="var">0</span><span class="code">]=Math.random()*</span><span
+    class="var">10</span><span class="code">;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Mavari</span><span
+    class="code">[</span><span class="var">0</span><span class="code">]=(int)(<strong>Math.random()</strong>*</span><span
+    class="var">10</span><span class="code">);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // </span>valeur al�aloire<span
+    class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Mavars</span><span
+    class="code"> [</span><span class="var">0</span><span class="code">]= <strong>Double.toString</strong>(</span><span
+    class="var">Mavard</span><span class="code"> [</span><span class="var">0</span><span
+    class="code">]); // </span>transf. double -&gt; String<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Mavars</span><span
+    class="code"> [</span><span class="var">1</span><span class="code">]= Integer.toString(</span><span
+    class="var">Mavari</span><span class="code"> [</span><span class="var">0</span><span
+    class="code">],</span><span class="var">10</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void paint(Graphics g)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; g.drawString(</span><span class="var">Mavars</span><span
+    class="code"> [</span><span class="var">0</span><span class="code">], </span><span
+    class="var">20</span><span class="code">, </span><span class="var">20</span><span
+    class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; g.drawString(</span><span class="var">Mavars</span><span
+    class="code"> [</span><span class="var">1</span><span class="code">], </span><span
+    class="var">20</span><span class="code">, </span><span class="var">40</span><span
+    class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; g.drawString(&quot;nombre de case
+    :&quot;+Integer.toString(</span><span class="var">Mavars</span><span class="code">.<strong>length</strong>),
+    </span><span class="var">20</span><span class="code">, </span><span class="var">60</span><span
+    class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }&nbsp;&nbsp;&nbsp; </span></td>
+    <td height="285" width="253"><p align="center">
+    <applet CODE="Vart3.class" WIDTH="150" HEIGHT="150">
+    </applet>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" height="360" width="494"><span class="code"><a name="boucle">import</a>
+    java.awt.*;<br>
+    import java.applet.*;<br>
+    <br>
+    public class </span><span class="var">Vart4</span><span class="code"> extends Applet
+    &nbsp;&nbsp;&nbsp; {<br>
+    int </span><span class="var">I</span><span class="code">;<br>
+    int </span><strong><span class="var">Mesvari</span><span class="code">[ ][ ]= new int [</span><span
+    class="var">4</span><span class="code">][</span><span class="var">3</span><span
+    class="code">]</strong>;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // </span>cr�e
+    tableau � deux dimensions.<span class="code"><br>
+    &nbsp;&nbsp;&nbsp; public void init() {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>for (int </span><span class="var">L</span><span
+    class="code">=</span><span class="var">0</span><span class="code">; </span><span
+    class="var">L</span><span class="code">&lt;</span><span class="var">4</span><span
+    class="code">; </span><span class="var">L</span><span class="code">++) </strong>{
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    // </span>boucles<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; for (int </span><span
+    class="var">C</span><span class="code">=0; </span><span class="var">C</span><span
+    class="code">&lt;</span><span class="var">3</span><span class="code">; </span><span
+    class="var">C</span><span class="code">++) {
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // </span>imbriqu�es<span
+    class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </span><span class="var">Mesvari</span><span class="code"> [</span><span class="var">L</span><span
+    class="code">][</span><span class="var">C</span><span class="code">]= </span><span
+    class="var">I</span><span class="code">+</span><span class="var">1</span><span
+    class="code">;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </span><span class="var">I</span><span class="code">++;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void paint(Graphics g)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; String mes;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; for (int </span><span class="var">L</span><span
+    class="code">=</span><span class="var">0</span><span class="code">; </span><span
+    class="var">L</span><span class="code">&lt;=</span><span class="var">3</span><span
+    class="code">; </span><span class="var">L</span><span class="code">++) {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; for (int </span><span
+    class="var">C</span><span class="code">=</span><span class="var">0</span><span
+    class="code">; </span><span class="var">C</span><span class="code">&lt;=</span><span
+    class="var">2</span><span class="code">; </span><span class="var">C</span><span
+    class="code">++) {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    mes=&quot;</span><span class="var">L</span><span class="code">&quot;+Integer.toString(</span><span
+    class="var">L</span><span class="code">)+&quot;</span><span class="var">C</span><span
+    class="code">&quot;+Integer.toString(</span><span class="var">C</span><span class="code">)+&quot;=
+    &quot;;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    g.drawString(mes+Integer.toString(</span><span class="var">Mesvari</span><span
+    class="code"> [</span><span class="var">L</span><span class="code">][</span><span
+    class="var">C</span><span class="code">]),</span><span class="var">10</span><span
+    class="code">+</span><span class="var">C</span><span class="code">*</span><span
+    class="var">60</span><span class="code">,</span><span class="var">10</span><span
+    class="code">+</span><span class="var">L</span><span class="code">*</span><span
+    class="var">30</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }&nbsp;&nbsp;&nbsp; </span></td>
+    <td height="360" width="253"><p align="center">
+    <applet CODE="Vart4.class" WIDTH="200" HEIGHT="200">
+    </applet>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" height="150" width="494"><span class="code">import java.awt.*;<br>
+    import java.applet.*;<br>
+    <br>
+    public class </span><span class="var">Vart5</span><span class="code"> extends Applet
+    &nbsp;&nbsp;&nbsp;&nbsp; {<br>
+    String </span><span class="var">as</span><span class="code"> [ ]= {&quot;</span><span
+    class="var">blut</span><span class="code">&quot;, &quot;</span><span class="var">reblut</span><span
+    class="code">&quot;};<br>
+    &nbsp;&nbsp;&nbsp; public void paint(Graphics g)
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; g.drawString(</span><span class="var">as</span><span
+    class="code">[</span><span class="var">0</span><span class="code">], </span><span
+    class="var">20</span><span class="code">, </span><span class="var">20</span><span
+    class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; g.drawString(</span><span class="var">as</span><span
+    class="code"> [</span><span class="var">1</span><span class="code">], </span><span
+    class="var">20</span><span class="code">, </span><span class="var">40</span><span
+    class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }&nbsp;&nbsp;&nbsp; </span></td>
+    <td height="150" width="253"><p align="center">
+    <applet CODE="Vart5.class" WIDTH="100" HEIGHT="80">
+    </applet>
+    </td>
+  </tr>
+  <tr>
+    <td width="209"><a name="double">Dans</a> le document HTML:<p><span class="code"><br>
+    &lt;APPLET CODE=&quot;</span><span class="var">variablesds.class</span><span class="code">&quot;
+    WIDTH=&quot;</span><span class="var">100</span><span class="code">&quot; HEIGHT=&quot;</span><span
+    class="var">80</span><span class="code">&quot;&gt;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;param name=&quot;</span><span
+    class="var">blut</span><span class="code">&quot; value=&quot;</span><span class="var">21</span><span
+    class="code">&quot;&gt;<br>
+    &lt;/APPLET&gt;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></td>
+    <td width="279"><span class="code">import java.awt.*;<br>
+    import java.applet.*;<br>
+    <br>
+    public class </span><span class="var">variablesds</span><span class="code"> extends Applet
+    &nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp; double </span><span class="var">envoi</span><span class="code">=</span><span
+    class="var">15d</span><span class="code">;<br>
+    &nbsp;&nbsp;&nbsp; String </span><span class="var">RD</span><span class="code">;<br>
+    &nbsp;&nbsp;&nbsp; String </span><span class="var">param1</span><span class="code">;<br>
+    &nbsp;&nbsp;&nbsp; public void paint(Graphics </span><span class="var">g</span><span
+    class="code">)&nbsp;&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">param1</span><span
+    class="code"> = getParameter(&quot;</span><span class="var">blut</span><span class="code">&quot;);
+    &nbsp; // </span>en cha�ne<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">RD</span><span
+    class="code">= Double.toString(</span><span class="var">envoi</span><span class="code">);
+    &nbsp;&nbsp;&nbsp; // </span>en cha�ne<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span
+    class="code">.drawString(</span><span class="var">RD</span><span class="code">, 20, 20);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span
+    class="code">.drawString(</span><span class="var">param1</span><span class="code">,20,30);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">envoi</span><span
+    class="code">= Double.valueOf(</span><span class="var">param1</span><span class="code">).doubleValue();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">RD</span><span
+    class="code">= Double.toString(</span><span class="var">envoi</span><span class="code">);
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // </span>en cha�ne<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span
+    class="code">.drawString(</span><span class="var">RD</span><span class="code">,20,40);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }</span></td>
+    <td width="253"><p align="center">
+    <applet CODE="variablesds.class" WIDTH="100" HEIGHT="80">
+      <param name="blut" value="21">
+    </applet>
+    </td>
+  </tr>
+</table>
+</center></div><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%"><a href="I_JavaA131.htm"><img src="../../Divers/Fond/titre.gif"
+    alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="50%"><p align="right"><a href="../../I_index.htm"><img
+    src="../../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

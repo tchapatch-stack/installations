@@ -1,0 +1,842 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="../Electr/code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur le magnétisme</title>
+<meta NAME="description" CONTENT=" tout savoir sur le magnétisme   ">
+<meta NAME="Keywords" CONTENT="MAGNETISME, exitation magnétique,solénation, champ magnétique, induction magnétique, flux magnétique,
+ champ tournant">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="dS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20110831">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<meta NAME="revisit-after" CONTENT="days">
+<base target="principal">
+<script language="JavaScript">
+
+var Ac= 1; // Tole d'acier
+var B = 0; //induction
+var H = 0; //intensité
+var A =0;
+
+function rondi(){
+if (A<1)
+	A= 0.0001 * Math.ceil(10000*A);
+if (A<10 && A>=1)
+	A= 0.001 * Math.ceil(1000*A);
+if (A<100 && A>=10)
+	A= 0.01 * Math.ceil(100*A);
+if (A<1000 && A>=100)
+	A= 0.1 * Math.ceil(10*A);
+if (A>=1000)
+	A=Math.ceil(A);
+}
+
+function voirA1(form) {
+A=form.F1.value *1000/form.A1.value;
+rondi();
+form.B1.value = A;
+B=A;
+A = 10000000 *B /(Math.PI*4);
+rondi(A)
+form.H1.value= A;
+voirL1(form);
+}
+
+function voirA2(form) {
+B=form.F1.value *1000/ form.A2.value;
+A=B;
+rondi();
+form.B2.value=A;
+courbeH();
+rondi();
+form.H2.value= A;
+voirL2(form);
+}
+
+function voirA3(form) {
+B=form.F1.value *1000/ form.A3.value;
+A=B;
+rondi();
+form.B3.value=A;
+courbeH();
+rondi();
+form.H3.value= A;
+voirL3(form);
+}
+
+function voirA4(form) {
+B=form.F1.value *1000/ form.A4.value;
+A=B;
+rondi();
+form.B4.value=A;
+courbeH();
+rondi();
+form.H4.value= A;
+voirL4(form);
+}
+function voirA5(form) {
+B=form.F1.value *1000/ form.A5.value;
+A=B;
+rondi();
+form.B5.value=A;
+courbeH();
+rondi();
+form.H5.value= A;
+voirL5(form);
+}
+
+function voirA7(form) {
+B=form.F7.value *1000/ form.A7.value;
+A=B;
+rondi();
+form.B7.value=A;
+courbeH();
+rondi();
+form.H7.value= A;
+A *= form.L7.value /1000;
+rondi();
+form.N7.value=A;
+}
+
+function voirA8(form) {
+B=form.F7.value *1000/ form.A8.value;
+A=B;
+rondi();
+form.B8.value=A;
+courbeH();
+rondi();
+form.H8.value= A;
+A *= form.L7.value /1000;
+rondi();
+form.N8.value=A;
+}
+function voirA9(form) {
+B=form.F7.value *1000/ form.A9.value;
+A=B;
+rondi();
+form.B9.value=A;
+courbeH();
+rondi();
+form.H9.value= A;
+A *= form.L9.value /1000;
+rondi();
+form.N9.value=A;
+}
+
+function voirL1(form) {
+A=form.H1.value * form.L1.value /1000;
+rondi();
+form.N1.value=A;
+voirN6(form);
+form.L3.value =1* form.L1.value + 1*form.L2.value;
+voirL2(form);
+}
+
+function voirL2(form) {
+A=form.H2.value * form.L2.value /1000;
+rondi();
+form.N2.value=A;
+voirN6(form);
+form.L3.value=1*form.L1.value + 1*form.L2.value;
+voirL3 (form);
+}
+
+function voirL3(form) {
+form.L2.value=1*form.L3.value - 1*form.L1.value;
+A=form.H3.value * form.L3.value/1000;
+rondi();
+form.N3.value=A;
+A=form.H2.value * form.L2.value/1000;
+rondi();
+form.N2.value=A;
+A=form.H1.value * form.L1.value/1000;
+rondi();
+form.N1.value = A;
+form.L6.value = 1*form.L3.value + 1*form.L1.value + 1*form.L2.value;
+form.L9.value = 1*form.L3.value + 1*form.L1.value + 1*form.L2.value;
+voirN6(form);
+}
+
+function voirL4(form) {
+A=form.H4.value * form.L4.value /1000;
+rondi();
+form.N4.value=A;
+A=form.H5.value * form.L4.value /1000;
+rondi();
+form.N5.value=A;
+voirN6(form);
+form.L7.value = form.L4.value;
+}
+
+function voirL5(form) {
+A=form.H5.value * form.L4.value /1000;
+rondi();
+form.N5.value=A;
+voirN6(form);
+}
+
+
+
+function voirN6(form) {
+A=1*form.N1.value + 1*form.N2.value + 1*form.N3.value +1*form.N4.value + 1*form.N5.value;
+rondi();
+form.N6.value=A;
+A=1000* form.N6.value / form.L6.value;
+rondi();
+form.H6.value=A;
+B=A;                                            //B contient H6
+courbeB();
+rondi();
+form.B6.value=A;
+A= form.B6.value * form.A6.value/1000;
+rondi()
+form.F6.value=A;
+A += 1*form.F1.value;
+rondi();
+form.F7.value=A;
+voirA7(form);
+voirA8(form);
+voirA9(form);
+A=1*form.N6.value + 1*form.N7.value +1*form.N8.value + 1*form.N9.value;
+rondi();
+form.N10.value=A;
+}
+
+function courbeB() {
+	if (Ac ==1) {                        // tole
+		if (B <= 100)
+			A= 1/666 * B;
+		if (B > 100 && B <= 215)
+			A= 0.15 + 1/164 * (B-100);
+		if (B > 215 && B <= 464)
+			A= 0.85 + 1/1310 * (B-215);
+		if (B > 464 && B <= 1000)
+			A= 1.04 + 1/2436 * (B-464);
+		if (B > 1000 && B <= 2150)
+			A= 1.26 + 1/5750 * (B-1000);
+		if (B > 2150 && B <= 4640)
+			A= 1.46 + 1/13105 * (B-2150);
+		if (B > 4640 && B <= 10000)
+			A= 1.65 + 1/31529 * (B-4640);
+		if (B > 10000 && B <= 21500)
+			A= 1.82 + 1/88461 * (B-10000);
+		if (B > 21500 && B <= 46400)
+			A= 1.95 + 1/166000 * (B-21500);
+		if (B > 46400&& B <= 100000)
+			A= 2.1 + 1/233043 * (B-46400);
+		if (B > 100000)
+			A= 2.33 + 1/350000 * (B-100000);
+	}
+	if (Ac ==2) {                           // acier
+		if (B <= 100)
+			A= 1/285 * B;
+		if (B > 100 && B <= 215)
+			A= 0.35 + 1/360 * (B-100);
+		if (B > 215 && B <= 464)
+			A= 0.67 + 1/922 * (B-215);
+		if (B > 464 && B <= 1000)
+			A= 0.94 + 1/2061 * (B-464);
+		if (B > 1000 && B <= 2150)
+			A= 1.2 + 1/4792 * (B-1000);
+		if (B > 2150 && B <= 4640)
+			A= 1.44 + 1/13105 * (B-2150);
+		if (B > 4640 && B <= 10000)
+			A= 1.63 + 1/35733 * (B-4640);
+		if (B > 10000 && B <= 21500)
+			A= 1.78 + 1/95833 * (B-10000);
+		if (B > 21500 && B <= 46400)
+			A= 1.9 + 1/191538 * (B-21500);
+		if (B > 46400&& B <= 100000)
+			A= 2.03 + 1/357333 * (B-46400);
+		if (B > 100000)
+			A= 2.18 + 1/500000 * (B-100000);
+	}
+	if (Ac ==3) {                            // fonte
+		if (B <= 100)
+			A= 1/10000 * B;
+		if (B > 100 && B <= 215)
+			A= 0.01 + 1/7666 * (B-100);
+		if (B > 215 && B <= 464)
+			A= 0.025 + 1/3830 * (B-215);
+		if (B > 464 && B <= 1000)
+			A= 0.09 + 1/3350 * (B-464);
+		if (B > 1000 && B <= 2150)
+			A= 0.25 + 1/3593 * (B-1000);
+		if (B > 2150 && B <= 4640)
+			A= 0.57 + 1/12450 * (B-2150);
+		if (B > 4640 && B <= 10000)
+			A= 0.77 + 1/23304 * (B-4640);
+		if (B > 10000 && B <= 21500)
+			A= 1 + 1/76666 * (B-10000);
+		if (B > 21500 && B <= 46400)
+			A= 1.15 + 1/155625 * (B-21500);
+		if (B > 46400 && B <= 100000)
+			A= 1.31 + 1/595555 * (B-46400);
+		if (B > 100000)
+			A= 1.40 + 1/700000 * (B-100000);
+	}
+}
+
+function courbeH() {
+	if (Ac ==1) {                   // tole
+		if (B <= 0.15)
+			A= 666 * B;
+		if (B > 0.15 && B <= 0.85)
+			A= 100 + 164 * (B-0.15);
+		if (B > 0.85 && B <= 1.04)
+			A= 215 + 1310 * (B-0.85);
+		if (B > 1.04 && B <= 1.26)
+			A= 464 + 2436 * (B-1.04);
+		if (B > 1.26 && B <= 1.46)
+			A= 1000 + 5750 * (B-1.26);
+		if (B > 1.46 && B <= 1.65)
+			A= 2150 + 13105 * (B-1.46);
+		if (B > 1.65 && B <= 1.82)
+			A= 4640 + 31529 * (B-1.65);
+		if (B > 1.82 && B <= 1.95)
+			A= 10000 + 88461 * (B-1.82);
+		if (B > 1.95 && B <= 2.1)
+			A= 21500 + 166000 * (B-1.95);
+		if (B > 2.1 && B <= 2.33)
+			A= 46400 + 233043 * (B-2.1);
+		if (B > 2.33)
+			A= 100000 + 350000 * (B-2.33);
+	}
+	if (Ac ==2) {                       // acier
+		if (B <= 0.35)
+			A= 285 * B;
+		if (B > 0.35 && B <= 0.67)
+			A= 100 + 360 * (B-0.35);
+		if (B > 0.67 && B <= 0.94)
+			A= 215 + 922 * (B-0.67);
+		if (B > 0.94 && B <= 1.2)
+			A= 464 + 2061 * (B-0.94);
+		if (B > 1.2 && B <= 1.44)
+			A= 1000 + 4792 * (B-1.2);
+		if (B > 1.44 && B <= 1.63)
+			A= 2150 + 13105 * (B-1.44);
+		if (B > 1.63 && B <= 1.78)
+			A= 4640 + 35733 * (B-1.63);
+		if (B > 1.78 && B <= 1.9)
+			A= 10000 + 95833 * (B-1.78);
+		if (B > 1.9 && B <= 2.03)
+			A= 21500 + 191538 * (B-1.9);
+		if (B > 2.03 && B <= 2.18)
+			A= 46400 + 35733 * (B-2.03);
+		if (B > 2.18)
+			A= 100000 + 400000 * (B-2.18);
+	}
+	if (Ac ==3) {                            // fonte
+		if (B <= 0.01)
+			A= 285 * B;
+		if (B > 0.001 && B <= 0.025)
+			A= 100 + 10000 * (B-0.01);
+		if (B > 0.025 && B <= 0.09)
+			A= 215 + 7666 * (B-0.025);
+		if (B > 0.09 && B <= 0.25)
+			A= 464 + 3830 * (B-0.09);
+		if (B > 0.25 && B <= 0.57)
+			A= 1000 + 3350 * (B-0.25);
+		if (B > 0.57 && B <= 0.77)
+			A= 2150 + 3593 * (B-0.57);
+		if (B > 0.77 && B <= 1)
+			A= 4640 + 12450 * (B-0.77);
+		if (B > 1 && B <= 1.15)
+			A= 10000 + 76666 * (B-1);
+		if (B > 1.15 && B <= 1.31)
+			A= 46400 + 155625 * (B-1.15);
+		if (B > 1.31)
+			A= 100000 + 200000 * (B-1.31);
+	}
+}
+
+function voirF1(form) {
+voirA1(form);
+voirA2(form);
+voirA3(form);
+voirA4(form);
+voirA5(form);
+}
+
+function voirto(form)  {
+if (form.to[0].checked)
+	Ac=1;
+if (form.to[1].checked)
+	Ac=2;
+if (form.to[2].checked)
+	Ac=3;
+voirF1(form);
+}
+
+function voirCE(form)  {
+	if (form.CE[0].checked)
+		Ac=1;
+	if (form.CE[1].checked)
+		Ac=2;
+	if (form.CE[2].checked)
+		Ac=3;
+B=form.F11.value *1000/ form.A11.value;
+A=B;
+rondi();
+form.B11.value=A;
+courbeH();
+rondi();
+form.H11.value= A;
+A=form.H11.value * form.L11.value /1000;
+rondi();
+form.N11.value=A;
+voirBE(form);
+}
+
+function voirBE(form)  {
+	if (form.BE[0].checked)
+		Ac=1;
+	if (form.BE[1].checked)
+		Ac=2;
+	if (form.BE[2].checked)
+		Ac=3;
+B=form.F11.value *1000/ form.A12.value;
+A=B;
+rondi();
+form.B12.value=A;
+courbeH();
+rondi();
+form.H12.value= A;
+A=form.H12.value * form.L12.value /1000;
+rondi();
+form.N12.value=A;
+A=1*form.N12.value + 1*form.N11.value;
+rondi();
+form.N13.value=A;
+A=1000* form.N13.value / form.L13.value;
+rondi();
+form.H13.value=A;
+B=A;                                            //B contient H6
+courbeB();
+rondi();
+form.B13.value=A;
+A= form.B13.value * form.A13.value/1000;
+rondi()
+form.F13.value=A;
+A += 1*form.F11.value;
+rondi();
+form.F14.value=A;
+voirBF(form);
+}
+
+function voirBF(form)  {
+	if (form.BF[0].checked)
+		Ac=1;
+	if (form.BF[1].checked)
+		Ac=2;
+	if (form.BF[2].checked)
+		Ac=3;
+B=form.F14.value *1000/ form.A14.value;
+A=B;
+rondi();
+form.B14.value=A;
+courbeH();
+rondi();
+form.H14.value= A;
+A=form.H14.value * form.L14.value /1000;
+rondi();
+form.N14.value=A;
+form.N15.value = 1* form.N14.value+1*form.N13.value;
+}
+
+function voirL11(form)  {
+form.L14.value=form.L11.value;
+form.L13.value= 1* form.L11.value + 1* form.L12.value;
+voirCE(form);
+}
+function voirL12(form)  {
+form.L13.value= 1* form.L11.value + 1* form.L12.value;
+voirBE(form);
+}
+
+
+</script>
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body onload="alert('prenez 2 aspirines 5 minutes avant la lecture !')"
+onunload="alert('il fallait prendre les aspirines...')">
+
+<script language="JavaScript">
+{
+if ( navigator.appName=="Netscape")
+	document.write("<embed src='sens4.wav' hidden='true' border='0' width='20' height='20' autostart='true' loop='false'>")
+else
+	document.write("<bgsound src='sens4.wav' loop='1'>");
+ }
+ </script>
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">Résolution
+            Circuits <a name="TITRE">magnétiques</a> </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>Vous trouvez 2 problèmes différents sur un même thème
+            (recherche du potentiel magnétique - N.I -pour obtenir un flux connu : <ul>
+              <li>circuit <a href="#Exemple1" target="_parent">parallèle alimenté par le millieu</a> </li>
+              <li>circuit <a href="#Exemple2" target="_parent">parallèle avec un entrefer</a> </li>
+            </ul>
+            <p>&nbsp;</p>
+            <h4>notions de base :</h4>
+            <p>la solénation ( excitation magnétique ) N.I ou T se comporte comme la tension dans un
+            circuit électrique: <ul>
+              <li>en série&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; la somme des N.I dans une
+                maille = 0 </li>
+              <li>en parallèle&nbsp;&nbsp; tous les N.I sont de même valeurs </li>
+            </ul>
+            <p>le flux magnétique se comporte comme le courant électrique : <ul>
+              <li>en série&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; le flux est le même partout </li>
+              <li>en parallèle&nbsp; la somme des flux entrant = la somme des flux sortant </li>
+            </ul>
+            <p>&nbsp;</p>
+            <p><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">Circuits
+            magnétiques <a name="Exemple1">parallèle</a> ( alimenté par le milieu)</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>déterminer le nombre de spires pour avoir un flux de
+            0,0002 Wb dans la branche de droite</p>
+            <p>&nbsp;</p>
+            <div align="center"><center><table cellSpacing="0" cellPadding="0" width="100%" border="0">
+<tbody>
+              <tr>
+                <td width="50%"><img alt="Circuitmagn1.gif (4142 octets)" src="Circuitmagn1.gif" width="524" height="302"></td>
+                <td width="50%"><p align="center"><strong>Flux connu , excitation inconue</strong></p>
+                <p>Dans cet exemple les valeurs initiales sont : <ul>
+                  <li>hauteur (A-G, B-F, C-E) : 20 cm </li>
+                  <li>entraxes ( A-B ou B-E) : 40 cm </li>
+                  <li>section partout 5cm<sup>2</sup> sauf </li>
+                  <li>section C-E 4 cm<sup>2</sup> </li>
+                  <li>le flux dans B-C-E-F : 0,2 mWb </li>
+                  <li>la matière : tôle magnétique </li>
+                </ul>
+                <p>Modifier ces paramètres et analyser les modifications que cela apporte.</td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><form>
+              <div align="center"><center><p>exemple : avec un noyau en tôle magnétique ( voir les <a href="file://D:\web_epsic\Magnb\05_Circuitmagn.htm/permeabilite.htm#mur" target="_blank">courbes
+              </a>d'aimantation ).&nbsp; </p>
+              </center></div><table cellSpacing="0" cellPadding="0" width="100%" border="1">
+<tbody>
+                <tr>
+                  <th align="middle"><span class="corps">Tronçon</span></th>
+                  <th align="middle"><span class="corps">mat.</span></th>
+                  <th align="middle"><span class="corps">flux<br>
+                  [Wb]</span></th>
+                  <th align="middle"><span class="corps">section<br>
+                  [m<sup>2</sup>]</span></th>
+                  <th align="middle"><span class="corps">B<br>
+                  [T]</span></th>
+                  <th align="middle"><span class="corps">H<br>
+                  [A/m]</span></th>
+                  <th align="middle"><span class="corps">longueur<br>
+                  [m]</span></th>
+                  <th align="middle"><span class="corps">N.I<br>
+                  [A]</span></th>
+                </tr>
+                <tr>
+                  <td align="middle"><span class="corps">C - E</span></td>
+                  <td align="middle"><span class="corps"><input onclick="voirCE(this.form)" type="radio" CHECKED value="radi1" name="CE">Tô<br>
+                  <input onclick="voirCE(this.form)" type="radio" value="radi2" name="CE">Ac<br>
+                  <input onclick="voirCE(this.form)" type="radio" value="radi3" name="CE">Fo</span></td>
+                  <td align="middle" bgColor="#ffff00" rowSpan="2"><span class="corps"><input onblur="voirCE(this.form)" onfocus="this.select()" size="8" value="0.2" name="F11">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirCE(this.form)" onfocus="this.select()" size="8" value="400" name="A11">. 10<sup>-6</sup></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirCE(this.form)" size="10" value="0.5" name="B11"></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirCE(this.form)" size="10" value="157.4" name="H11"></span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirL11(this.form)" onfocus="this.select()" size="5" value="200" name="L11">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirL11(this.form)" size="10" value="31.48" name="N11"></span></td>
+                </tr>
+                <tr>
+                  <td align="middle"><span class="corps">B - C<br>
+                  +<br>
+                  F - E</span></td>
+                  <td align="middle" rowSpan="2"><span class="corps"><input onclick="voirBE(this.form)" type="radio" CHECKED value="radi1" name="BE">Tô<br>
+                  <input onclick="voirBE(this.form)" type="radio" value="radi2" name="BE">Ac<br>
+                  <input onclick="voirBE(this.form)" type="radio" value="radi3" name="BE">Fo</span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirBE(this.form)" onfocus="this.select()" size="8" value="500" name="A12">. 10<sup>-6</sup></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirBE(this.form)" size="10" value="0.4" name="B12"></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirBE(this.form)" size="10" value="141" name="H12"></span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirL12(this.form)" onfocus="this.select()" size="5" value="800" name="L12">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirL12(this.form)" size="10" value="112.8" name="N12"></span></td>
+                </tr>
+                <tr>
+                  <td align="middle"><span class="corps">B-A-G-F</span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirBE(this.form)" size="8" value="0.2101" name="F13">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirBE(this.form)" onfocus="this.select()" size="8" value="500" name="A13">. 10<sup>-6</sup></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirBE(this.form)" size="10" value="0.4202" name="B13"></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirBE(this.form)" size="10" value="144.3" name="H13"></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirL11(this.form)" onfocus="this.select()" size="5" value="1000" name="L13">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirL11(this.form)" size="10" value="144.3" name="N13"></span></td>
+                </tr>
+                <tr>
+                  <td align="middle"><span class="corps">B - F</span></td>
+                  <td align="middle"><span class="corps"><input onclick="voirBF(this.form)" type="radio" CHECKED value="radi1" name="BF">Tô<br>
+                  <input onclick="voirBF(this.form)" type="radio" value="radi2" name="BF">Ac<br>
+                  <input onclick="voirBF(this.form)" type="radio" value="radi3" name="BF">Fo</span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirBF(this.form)" size="8" value="0.4101" name="F14">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirBF(this.form)" onfocus="this.select()" size="8" value="500" name="A14">. 10<sup>-6</sup></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirBF(this.form)" size="10" value="0.8202" name="B14"></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirBF(this.form)" size="10" value="210" name="H14"></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirL11(this.form)" size="5" value="200" name="L14">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirL11(this.form)" size="10" value="42" name="N14"></span></td>
+                </tr>
+                <tr>
+                  <td align="middle" colSpan="7"><div align="right"><p><span class="corps"><strong>somme des
+                  NI :</strong></span></td>
+<td align="center">
+                  <td><span class="corps"><input onblur="voirBF(this.form)" size="10" value="186.3" name="N15"></span></td>
+                </tr>
+</tbody>
+              </table>
+            </form>
+            <p align="left">&nbsp;</p>
+            <h3>mode d'emploi :</h3>
+            <p>Le tableau se rempli de haut en bas. Vous ne pouvez modifier que les les cases jaunes.
+            Les cases blanches sont tirées de la courbe d'aimantation des matériaux ou de l'air pour
+            la première ligne. Les cases grises sont automatiquement calculées ou mises à jour
+            selon les choix antérieurs. Les valeurs indiquées ne sont arrondie au 4ème chiffre
+            significatif. Le tableau ne correspond à la courbe d'aimantation que pour des inductions
+            inférieures à 2,3 [T]( pour la fonte : 1,4 [T]).</p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <h3>remarques :</h3>
+            <p>Les 2 premières lignes se résolvent de gauche à droite. La somme de leur N.I indique
+            celle à appliquer pour le pilier central (loi des mailles) ainsi qu'à la partie de
+            droite (A-A-G-F). Pour ce dernier on calcul le flux de droite à gauche. <br>
+            La somme des flux (gauche et droite) = le flux dans la partie centrale (loi des noeuds). </p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <p>voir <a href="I_permeabilite.htm#Calcul" target="_blank">perméabilité relative (avec
+            calcul)</a></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--></p>
+    </div><p>&nbsp;</p>
+    <div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">Circuits
+            magnétiques <a name="Exemple2">parallèle</a> ( alimenté par le milieu)</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>Exemple2 : déterminer le nombre de spires pour avoir un
+            flux de 0,0004 Wb dans l'entrefer du circuit ci-dessous:</p>
+            <p>&nbsp;</p>
+            <div align="center"><center><table cellSpacing="0" cellPadding="0" width="100%" border="0">
+<tbody>
+              <tr>
+                <td width="50%"><img alt="Circuitmagn2.gif (4142 octets)" src="Circuitmagn2.gif" width="524" height="302"></td>
+                <td width="50%"><p align="center"><strong>Flux connu , excitation inconue</strong></p>
+                <p>Dans cet exemple les valeurs initiales sont : <ul>
+                  <li>hauteur (A-G, B-F, C-E) : 40 cm </li>
+                  <li>entraxes ( A-B ou B-E) : 40 cm </li>
+                  <li>l'entrefer : 2 mm </li>
+                  <li>la section est partout de 6 cm<sup>2</sup> </li>
+                  <li>le flux dans l'entrefr : 0,4 mWb </li>
+                  <li>la matière : tôle magnétique </li>
+                </ul>
+                <p>Modifier ces paramètres et analyser les modification que cela apporte.</td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p align="center">exemple : avec un noyau en tôle magnétique ( voir les <a href="file://D:\web_epsic\Magnb\05_Circuitmagn.htm/permeabilite.htm#mur" target="_blank">courbes
+            </a>d'aimantation ).&nbsp; </p>
+            <form>
+              <table cellSpacing="0" cellPadding="0" width="100%" border="0">
+<tbody>
+                <tr>
+                  <td width="25%"><span class="corps">choix de la matières :&nbsp; </span></td>
+                  <td width="25%"><span class="corps"><input onclick="voirto(this.form)" type="radio" CHECKED value="radi1" name="to">tôle magnétique</span></td>
+                  <td width="25%"><span class="corps"><input onclick="voirto(this.form)" type="radio" value="radi2" name="to">acier coulé</span></td>
+                  <td width="25%"><span class="corps"><input onclick="voirto(this.form)" type="radio" value="radi3" name="to">fonte</span></td>
+                </tr>
+</tbody>
+              </table>
+              <p>. </p>
+              <table cellSpacing="0" cellPadding="0" width="100%" border="1">
+<tbody>
+                <tr>
+                  <th align="middle"><span class="corps">Tronçon</span></th>
+                  <th align="middle"><span class="corps">sens</span></th>
+                  <th align="middle"><span class="corps">flux<br>
+                  [Wb]</span></th>
+                  <th align="middle"><span class="corps">section<br>
+                  [m<sup>2</sup>]</span></th>
+                  <th align="middle"><span class="corps">B<br>
+                  [T]</span></th>
+                  <th align="middle"><span class="corps">H<br>
+                  [A/m]</span></th>
+                  <th align="middle"><span class="corps">longueur<br>
+                  [m]</span></th>
+                  <th align="middle"><span class="corps">N.I<br>
+                  [A]</span></th>
+                </tr>
+                <tr>
+                  <td align="middle"><span class="corps">D' - D''</span></td>
+                  <td align="middle"><span class="corps">&gt;&gt;&gt;&gt;</span></td>
+                  <td align="middle" bgColor="#ffff00" rowSpan="5"><span class="corps"><input onblur="voirF1(this.form)" onfocus="this.select()" size="8" value="0.4" name="F1">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirA1(this.form)" onfocus="this.select()" size="8" value="600" name="A1">. 10<sup>-6</sup></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirF1(this.form)" size="10" value="0.667" name="B1"></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirA1(this.form)" size="10" value="530544" name="H1"></span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirL1(this.form)" onfocus="this.select()" size="5" value="2" name="L1">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirL1(this.form)" size="10" value="1062" name="N1"></span></td>
+                </tr>
+                <tr>
+                  <td align="middle"><span class="corps">C - D'</span></td>
+                  <td align="middle"><span class="corps">&gt;&gt;&gt;&gt;</span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirA2(this.form)" onfocus="this.select()" size="8" value="600" name="A2">. 10<sup>-6</sup></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirA2(this.form)" size="10" value="0.666" name="B2"></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirA2(this.form)" size="10" value="184.8" name="H2"></span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirL2(this.form)" onfocus="this.select()" size="5" value="198" name="L2">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirL2(this.form)" size="10" value="36.6" name="N2"></span></td>
+                </tr>
+                <tr>
+                  <td align="middle"><span class="corps">D'' - E</span></td>
+                  <td align="middle"><span class="corps">&gt;&gt;&gt;&gt;</span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirA3(this.form)" onfocus="this.select()" size="8" value="600" name="A3">. 10<sup>-6</sup></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirA3(this.form)" size="10" value="0.666" name="B3"></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirA3(this.form)" size="10" value="184.8" name="H3"></span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirL3(this.form)" onfocus="this.select()" size="5" value="200" name="L3">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirL3(this.form)" size="10" value="36.96" name="N3"></span></td>
+                </tr>
+                <tr>
+                  <td align="middle"><span class="corps">B - C</span></td>
+                  <td align="middle"><span class="corps">&gt;&gt;&gt;&gt;</span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirA4(this.form)" onfocus="this.select()" size="8" value="600" name="A4">. 10<sup>-6</sup></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirA4(this.form)" size="10" value="0.666" name="B4"></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirA4(this.form)" size="10" value="184.8" name="H4"></span></td>
+                  <td align="middle" bgColor="#ffff00" rowSpan="2"><span class="corps"><input onblur="voirL4(this.form)" onfocus="this.select()" size="5" value="400" name="L4">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirL4(this.form)" size="10" value="73.92" name="N4"></span></td>
+                </tr>
+                <tr>
+                  <td align="middle"><span class="corps">E - F</span></td>
+                  <td align="middle"><span class="corps">&gt;&gt;&gt;&gt;</span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirA5(this.form)" onfocus="this.select()" size="8" value="600" name="A5">. 10<sup>-6</sup></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirA5(this.form)" size="10" value="0.666" name="B5"></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirA5(this.form)" size="10" value="184.8" name="H5"></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirL5(this.form)" size="10" value="73.92" name="N5"></span></td>
+                </tr>
+                <tr>
+                  <td align="middle"><span class="corps">B - F</span></td>
+                  <td align="middle"><span class="corps"><strong>&lt;&lt;&lt;</strong></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirN6(this.form)" size="8" value="0.9246" name="F6">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirN6(this.form)" onfocus="this.select()" size="8" value="600" name="A6">. 10<sup>-6</sup></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirN6(this.form)" size="10" value="1.541" name="B6"></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirN6(this.form)" size="10" value="3210" name="H6"></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirN6(this.form)" onfocus="this.select()" size="5" value="400" name="L6">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirN6(this.form)" size="10" value="1284" name="N6"></span></td>
+                </tr>
+                <tr>
+                  <td align="middle"><span class="corps">A - B</span></td>
+                  <td align="middle"><span class="corps">&gt;&gt;&gt;&gt;</span></td>
+                  <td align="middle" bgColor="#c0c0c0" rowSpan="3"><span class="corps"><input onblur="voirF1(this.form)" onfocus="this.select()" size="8" value="1.325" name="F7">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirF1(this.form)" onfocus="this.select()" size="8" value="600" name="A7">. 10<sup>-6</sup></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirF1(this.form)" onfocus="this.select()" size="10" value="2.209" name="B7"></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirF1(this.form)" onfocus="this.select()" size="10" value="71647" name="H7"></span></td>
+                  <td align="middle" bgColor="#c0c0c0" rowSpan="2"><span class="corps"><input onblur="voirF1(this.form)" onfocus="this.select()" size="5" value="400" name="L7">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirF1(this.form)" onfocus="this.select()" size="10" value="28659" name="N7"></span></td>
+                </tr>
+                <tr>
+                  <td align="middle"><span class="corps">F - G</span></td>
+                  <td align="middle"><span class="corps">&gt;&gt;&gt;&gt;</span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirF1(this.form)" onfocus="this.select()" size="8" value="600" name="A8">. 10<sup>-6</sup></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirF1(this.form)" onfocus="this.select()" size="10" value="2.209" name="B8"></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirF1(this.form)" onfocus="this.select()" size="10" value="71647" name="H8"></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirF1(this.form)" onfocus="this.select()" size="10" value="28659" name="N8"></span></td>
+                </tr>
+                <tr>
+                  <td align="middle"><span class="corps">G - A</span></td>
+                  <td align="middle"><span class="corps">&gt;&gt;&gt;&gt;</span></td>
+                  <td align="middle" bgColor="#ffff00"><span class="corps"><input onblur="voirF1(this.form)" onfocus="this.select()" size="8" value="600" name="A9">. 10<sup>-6</sup></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirF1(this.form)" size="10" value="2.209" name="B9"></span></td>
+                  <td align="middle" bgColor="#ffffff"><span class="corps"><input onblur="voirF1(this.form)" onfocus="this.select()" size="10" value="71647" name="H9"></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirF1(this.form)" onfocus="this.select()" size="5" value="400" name="L9">. 10<sup>-3</sup></span></td>
+                  <td align="middle" bgColor="#c0c0c0"><span class="corps"><input onblur="voirF1(this.form)" onfocus="this.select()" size="10" value="28659" name="N9"></span></td>
+                </tr>
+                <tr>
+                  <td align="middle" colSpan="7"><div align="right"><p><span class="corps"><strong>somme des
+                  NI :</strong></span></td>
+<tdalign="center">
+                  <td><span class="corps"><input onblur="voirL1(this.form)" onfocus="this.select()" size="10" value="87261" name="N10"></span></td>
+                </tr>
+</tbody>
+              </table>
+            </form>
+            <h4>mode d'emploi :</h4>
+            <p>Le tableau se rempli de haut en bas. Vous ne pouvez modifier que les les cases jaunes.
+            Les cases blanches sont tirées de la courbe d'aimantation des matériaux ou de l'air pour
+            la première ligne. Les cases grises sont automatiquement calculées ou mises à jour
+            selon les choix antérieurs. Les valeurs indiquées ne sont arrondie au 4ème chiffre
+            significatif. Le tableau ne correspond à la courbe d'aimantation que pour des inductions
+            inférieures à 2,3 [T]( pour la fonte : 1,4 [T]).</p>
+            <h4>remarques :</h4>
+            <p>Les 5 premières lignes se résolvent de gauche à droite. La somme de leur N.I indique
+            celle à appliquer pour le pilier central (loi des mailles). Pour ce dernier on calcul le
+            flux de droite à gauche. La somme des flux = le flux dans la partie de gauche (loi des
+            noeuds). Les 3 &quot;bouts&quot; de gauche se calculent de gauche à droite. Le flux total
+            à fournir est la somme des flux dans la maille A-B-F-G-A ou A-B-C-D'-D''-E-F-G-A.</p>
+            <p>&nbsp;</p>
+            <p>voir <a href="I_permeabilite.htm#Calcul" target="_blank">perméabilité relative (avec
+            calcul)</a></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+         <td width="50%"><p class="auto-style1"><a href="../I_index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" width="96" height="108" alt="dsdem.gif (1088 octets)"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+</html>

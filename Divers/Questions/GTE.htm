@@ -1,0 +1,892 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur les moteurs électriques </title>
+<meta NAME="description" CONTENT=" tout savoir sur les schéma des moteurs électriques   ">
+<meta NAME="Keywords" CONTENT="moteur triphase asynchrone,universel, moteur à courant continu, explications et schemas, frein, frein">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20060627">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<meta NAME="revisit-after" CONTENT="days">
+<base target="principal">
+</head>
+<body>
+<IFRAME src="titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >
+.
+</IFRAME>
+<IFRAME src="../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >
+.
+</IFRAME>
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">Exemens CERPE - GTE</td>
+          </tr>
+          <tr>
+            <td class="tbl2"><p class="tbl2">exemples de questions</p>
+            <p class="tbl2">&nbsp;</p>
+            <p>2.2 GHT :<ul>
+              <li><a href="#éclairage">éclairage</a></li>
+              <li><a href="#électrothermiques">électrothermique</a></li>
+              <li><a href="#chauffage">chauffage</a></li>
+            </ul>
+            <p>2.3 GEA<ul>
+              <li><a href="#Moteur">moteurs</a></li>
+            </ul>
+            <p>2.4 GST<ul>
+              <li><a href="#supervision"><font FACE="Arial">supervision</font></a></li>
+              <li><a href="#automates"><font FACE="Arial">automates</font></a></li>
+              <li><a href="#bus"><font FACE="Arial">bus</font></a></li>
+              <li><a href="#signalisation">signalisation</a></li>
+            </ul>
+            <hr width="80%" color="#0000ff">
+            <p>Examens <strong>USIE :</strong></p>
+            <p>&nbsp;</p>
+            <p>prescription <ul>
+              <li><a href="cont_NIBT_oral.htm" target="_parent"><span class="corps">oral</span></a></li>
+              <li><a href="cont_NIBT_ecrit.htm" target="_parent"><span class="corps">écrit</span></a></li>
+            </ul>
+            <p>Contrôle<ul>
+              <li><a href="ControlH.htm" target="_parent"><span class="corps">local humide</span></a></li>
+              <li><span class="corps"><a href="ControlG.htm" target="_parent">Garage</a></span></li>
+            </ul>
+            <p>mesure<ul>
+              <li><a href="cont_mesure_oral.htm" target="_parent"><span class="corps">oral</span></a></li>
+              <li><a href="cont_mesure_ecrit.htm" target="_parent"><span class="corps">écrit</span></a></li>
+            </ul>
+            <hr width="80%" color="#0000ff">
+            <ul>
+              <li><p class="tbl2"><a href="cusin.htm" target="_self">Compte-rendu d'examens</a></p>
+              </li>
+            </ul>
+            <p class="tbl2">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">thèmes associés</td>
+          </tr>
+          <tr>
+            <td class="tbl2" width="10%">&nbsp;<ul>
+              <li><a href="Crrs.htm" target="_parent">révision des bases</a></li>
+            </ul>
+            <ul>
+              <li><a href="Corpus_jeux.htm" target="_parent">exercices</a></li>
+            </ul>
+            <p>&nbsp;<ul>
+              <li><a href="GTI.htm" target="_self">examens GTI</a></li>
+            </ul>
+            <hr width="80%" color="#0000ff">
+            <p align="center"><a href="http://homepage.sunrise.ch/mysunrise/denis.schneider/Pub/boutique.htm" target="_parent"><strong>support de cours pour conseillers en sécurité</strong></a></p>
+            <p><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">liens sur le web</td>
+          </tr>
+          <tr>
+            <td class="tbl2" width="10%">&nbsp;<ul>
+              <li><a href="http://www.electrosuisse.ch/" target="_blank">Electrosuisse</a> </li>
+              <li><a href="http://www.vsei.ch/" target="_blank">USIE</a> </li>
+              <li><a href="http://www.cerpe.ch" target="_blank">C.E.R.P.E</a></li>
+              <li><a href="http://www.acvie.ch/" target="_blank">ACVIE</a> </li>
+              <li><a href="http://www.acnie.ch/documents/lesstatuts.pdf#search='Association%20cantonale%20%C3%A9lectricien'" target="_blank">ACNIE</a> </li>
+              <li><a href="http://www.avie-vs.ch/" target="_blank">AVIE</a> </li>
+              <li><a href="http://www.mbg.ch/html/page.php?file=asso_aieg.html">AIEG</a> </li>
+              <li><a href="http://www.unionpatronale.ch/associations/construction/acfie/metiers.htm" target="_blank">ACFIE</a> </li>
+              <li><a href="http://www.kbve.ch/frameset_f.htm" target="_blank">AJIE</a> </li>
+            </ul>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </div><hr width="50%" color="#0000FF" size="1">
+    </div><!--webbot bot="HTMLMarkup" TAG="XBOT1" endspan-- StartSpan -->
+<IFRAME src="../../Divers/menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1700" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot BOT="HTMLMarkup" endspan -->
+<p>&nbsp;. </p>
+    <hr width="50%" color="#0000FF" size="1">
+    <p align="center"><a href="Corpus_jeux.htm" target="_parent"><img src="../Fond/titre.gif" width="40" height="40" alt="titre.gif (1044 octets)"></a></td>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h1 align="center" class="titre"><font face="Arial" size="5"><b>2.2 Technique du bâtiment (GHT) - </b></font><font FACE="Arial">Technique
+            d&#146;<a name="éclairage">éclairage</a></font></h1>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><b><font FACE="Arial">Taxinomie&nbsp;: Réponse exacte =
+            maximum de points</font><p><font FACE="Arial">Réponse fausse ou incomplète = 0 pt</font><font face="Arial" size="5"></p>
+            </font><p><font FACE="Arial">&nbsp;</p>
+            <p>Nombre de points obtenus&nbsp;: </b>&#133;&#133;&#133;&#133;.<b>/ 44 pts Note&nbsp;:
+            &nbsp;</b>&#133;&#133;&#133;&#133;&#133;&#133;&#133;</font></p>
+            <p>&nbsp;</p>
+            <table BORDER="1" CELLSPACING="1" CELLPADDING="4" WIDTH="636">
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="31"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="31"><font FACE="Arial">Dans quelle plage de longueur
+                d&#146;onde se situe le rayonnement visible&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="31"><font FACE="Arial">1 pt</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="60"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="60"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="60"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="26"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="26"><font FACE="Arial">Expliquer ce qu&#146;est le
+                flux lumineux d&#146;une lampe.</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="26"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="82"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="82"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="82"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="38"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="38"><font FACE="Arial">Quel rapport permet de
+                déterminer le facteur de réflexion utilisé en technique de l&#146;éclairage&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="38"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="76"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="76">&nbsp;<p>&nbsp;</td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="76"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="30"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="30"><font FACE="Arial">Définir ce qu&#146;est
+                l&#146;éclairement d&#146;une surface.</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="30"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="62"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="62"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="62"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="26"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="26"><font FACE="Arial">Comment fait-on pour
+                déterminer le rendement d&#146;un luminaire&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="26"><font FACE="Arial">1 pt</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="100"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="100"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="100"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="28"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="28"><font FACE="Arial">Quels sont les 3 niveaux
+                différents de température de couleur&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="28"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="72"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.1.2)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="72">&nbsp;<p>&nbsp;</td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="72"></td>
+              </tr>
+            </table>
+            <table BORDER="1" CELLSPACING="1" CELLPADDING="4" WIDTH="636">
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="16"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="16"><font FACE="Arial">Expliquer le processus du
+                cycle halogène d&#146;une lampe halogène.</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="16"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="70"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.1.2)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="70"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="70"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="39"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="39"><font FACE="Arial">Donner l&#146;efficacité
+                lumineuse et la durée de vie d&#146;une lampe à vapeur de mercure haute pression.</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="39"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="76"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.1.2)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="76"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="76"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="29"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="29"><font FACE="Arial">A quoi sert la self standard
+                dans une armature TL&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="29"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="76"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.1.2)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="76"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="76"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="26"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="26"><font FACE="Arial">Qu&#146;est-ce qu&#146;une
+                LED&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="26"><font FACE="Arial">1 pt</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="64"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.1.2)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="64"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="64"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="26"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="26"><font FACE="Arial">Cite 2 différents lieux pour
+                l&#146;utilisation de lampes à vapeur de sodium.</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="26"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="76"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.1.2)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="76"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="76"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="39"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="39"><font FACE="Arial">Donner 2 avantages et 2
+                inconvénients de la lampe à vapeur de sodium basse pression.</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="39"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="76"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.1.2)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="76"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="76">&nbsp;<p>&nbsp;</td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="37"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="37"><font FACE="Arial">Quels types de lampes peut-on
+                varier avec un variateur à coupure de phase ascendante&nbsp;? (3 réponses)</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="37"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="76"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.1.3)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="76">&nbsp;<p>&nbsp;</td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="76"></td>
+              </tr>
+            </table>
+            <table BORDER="1" CELLSPACING="1" CELLPADDING="4" WIDTH="636">
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="37"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="37"><font FACE="Arial">Par quel accessoire est
+                remplacé la self standard et le starter dans les armatures TL&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="37"><font FACE="Arial">1 pt</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="36"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.1.3)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="36">&nbsp;<p>&nbsp;</td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="36">&nbsp;<p>&nbsp;</td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="26"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="26"><font FACE="Arial">Quel est le but de la norme
+                SIA 380/4&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="26"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="76"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.1.4)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="76">&nbsp;<p>&nbsp;</td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="76"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="31"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="31"><font FACE="Arial">Quel est le but d&#146;un
+                éclairage de secours&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="31"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="76"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.1.5)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="76"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="76"></td>
+              </tr>
+            </table>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p>&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h1 align="center" class="titre"><font face="Arial" size="5"><b>2.2 Technique du bâtiment (GHT) - </b></font><font FACE="Arial">Appareils
+            <a name="électrothermiques">électrothermiques</a></font></h1>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <table BORDER="1" CELLSPACING="1" CELLPADDING="4" WIDTH="636">
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="21"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="21"><font FACE="Arial">Citer 2 sortes de plaques en
+                fonte&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="21"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="76"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.2.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="76"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="76"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="16"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="16"><font FACE="Arial">De quelle manière se fait la
+                régulation de la température d&#146;un four&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="16"><font FACE="Arial">1 pt</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="56"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.2.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="56"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="56"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Quelle est la fréquence et la
+                tension délivrée par le magnétron d&#146;un four à micro-ondes&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="76"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.2.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="76"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="76"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Citer les éléments
+                principaux d&#146;un frigo à compression&nbsp;et quel élément se trouve dans le
+                frigo&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.2.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+            </table>
+            <table BORDER="1" CELLSPACING="1" CELLPADDING="4" WIDTH="636">
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Combien de litres d&#146;eau
+                sont-ils nécessaires pour effectuer un programme complet de lavage d&#146;un
+                lave-vaisselle&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">1 pt</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.2.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Expliquer le principe du
+                lavage à l&#146;aide d&#146;un lave linge&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.2.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42">&nbsp;<p>&nbsp;</td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">De quelle façon est
+                constitué un corps de chauffe en stéatite d&#146;un chauffe-eau et citer un avantage et
+                un désavantage&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.2.2)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><b>&nbsp;<p>&nbsp;</p>
+                </b><p>&nbsp;</td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+            </table>
+            <p align="center">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p>&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h1 align="center" class="titre"><font face="Arial" size="5"><b>2.2 Technique du bâtiment (GHT) - </b></font><font FACE="Arial" SIZE="2">Système de <a name="chauffage">chauffage</a> électrique</font></h1>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><font SIZE="2">&nbsp;<table BORDER="1" CELLSPACING="1" CELLPADDING="4" WIDTH="636">
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><ol>
+                  <font FACE="Arial">
+                  <li></font>&nbsp;</li>
+                </ol>
+                </td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Quels sont en moyenne les
+                besoins calorifiques en W/m<sup>2</sup></font>&nbsp;<font FACE="Arial">pour des bâtiments
+                isolés et non-isolés ?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.3.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Quelle est différence entre
+                un chauffage à accumulation et un chauffage direct&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.2.3.2)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></font></td>
+              </tr>
+            </table>
+            <p align="center">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h1 align="center" class="titre"><b><font face="Arial" size="4">2.3 Entraînements électriques (GEA)</font><font face="Arial" size="5"> - </font></b><font FACE="Arial" SIZE="2"><a name="Moteur">Moteur</a> asynchrone
+            triphasé</font></h1>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><font SIZE="2"><font FACE="Arial"><b>Nombre de points
+            obtenus&nbsp;: </b>&#133;&#133;&#133;&#133;..<b>/ 18 pts Note&nbsp;: &nbsp;</b>&#133;&#133;&#133;&#133;&#133;&#133;&#133;</font><p>&nbsp;</p>
+            <table BORDER="1" CELLSPACING="1" CELLPADDING="4" WIDTH="636">
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="20"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="20"><font FACE="Arial">De quelle façon simple
+                peut-on créé un champ tournant&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="20"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="71"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.3.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="71"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="71"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="20"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="20"><font FACE="Arial">Un moteur peut-il démarrer
+                sur une phase&nbsp;? Si non, comment ?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="20"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="20"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.3.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="20"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="20"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="20"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="20"><font FACE="Arial">Quelle différence fait-on
+                entre &quot;&nbsp;moment du couple moteur&nbsp;&quot; et &quot;&nbsp;moment du couple
+                électromagnétique&nbsp;&quot;&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="20"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="20"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.3.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="20"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="20"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="20"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="20"><font FACE="Arial">Donner la définition du
+                glissement.</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="20"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.3.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Dans le cas de moteur à cage
+                d&#146;écureuil, quel est le rapport entre le courant de démarrage et le courant nominal
+                du moteur&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="52"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.3.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="52"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="52"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">On lit sur la plaquette
+                signalétique d&#146;un moteur P = 1,7 kW. De quelle puissance s&#146;agit-il&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="28"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.3.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="28"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="28"></td>
+              </tr>
+            </table>
+            <table BORDER="1" CELLSPACING="1" CELLPADDING="4" WIDTH="636">
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Quel avantage présente le
+                démarrage étoile-triangle sur le démarrage direct&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="59"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.3.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="59"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="59"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Quel système actuel remplace
+                avantageusement le démarrage étoile-triangle&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">1 pt</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="60"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.3.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="60"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="60"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Quel moteur utilise la
+                variation du nombre de paires de pôles pour le changement de fréquence de
+                rotation&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">1 pt</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="59"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.3.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="59"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="59"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Pourquoi en faisant varier la
+                fréquence d&#146;alimentation d&#146;un moteur, la fréquence de rotation varie&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.3.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></font></td>
+              </tr>
+            </table>
+            <p align="center">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p>&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h1 align="center" class="titre"><font face="Arial" size="5"><b>2.4 Techniques des systèmes (GST)- </b></font><font FACE="Arial">Technique
+            de <a name="supervision">supervision</a></font></h1>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><font FACE="Arial"><b>de points obtenus&nbsp;: </b>&#133;&#133;&#133;..&#133;<b>/
+            24 pts Note&nbsp;: &nbsp;</b>&#133;&#133;&#133;&#133;&#133;&#133;&#133;</font><p>&nbsp;</p>
+            <table BORDER="1" CELLSPACING="1" CELLPADDING="4" WIDTH="636">
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="19"></td>
+                <td WIDTH="82%" VALIGN="MIDDLE" HEIGHT="19"><font FACE="Arial">Citer 2 principes physiques
+                de mesure analogique de température.</font></td>
+                <td WIDTH="9%" VALIGN="MIDDLE" HEIGHT="19"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.4.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="19"></td>
+                <td WIDTH="82%" VALIGN="MIDDLE" HEIGHT="19"><font FACE="Arial">Citer 2 milieux (endroits)
+                où des contacts &quot;&nbsp;Reed&nbsp;&quot;&nbsp;sont utilisés&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="MIDDLE" HEIGHT="19"><font FACE="Arial">1pt</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="103"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.4.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="103"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="103"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="38"></td>
+                <td WIDTH="82%" VALIGN="MIDDLE" HEIGHT="38"><font FACE="Arial">Quelle est la différence
+                fondamentale entre une commande et une régulation ?</font></td>
+                <td WIDTH="9%" VALIGN="MIDDLE" HEIGHT="38"><font FACE="Arial">1 pt</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.4.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="MIDDLE" HEIGHT="42"><font FACE="Arial">Quel type de régulateur
+                correspond à la réponse indicielle suivante ?</font><p><img src="image1.GIF" width="442" height="205" alt="image1.gif (272294 octets)"></td>
+                <td WIDTH="9%" VALIGN="MIDDLE" HEIGHT="42"><font FACE="Arial">1 pt</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="15"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.4.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="15"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="15"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="17"></td>
+                <td WIDTH="82%" VALIGN="MIDDLE" HEIGHT="17"><b>&nbsp;</b><font FACE="Arial">Citer 2
+                exemples de régulation à action quasi-continue.</font></td>
+                <td WIDTH="9%" VALIGN="MIDDLE" HEIGHT="17"><font FACE="Arial">1 pt</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.4.1.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+            </table>
+            <table BORDER="1" CELLSPACING="1" CELLPADDING="4" WIDTH="636">
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Quel genre de circuit ne peut
+                pas être géré par un automate standard&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">1 pt</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+            </table>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h1 align="center" class="titre"><font face="Arial" size="5"><b>2.4 Techniques des systèmes (GST)- </b></font><font FACE="Arial">Connaissance
+            de base des <a name="automates">automates</a> programmables </font></h1>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><table BORDER="1" CELLSPACING="1" CELLPADDING="4" WIDTH="636">
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="23"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="23"><font FACE="Arial">Indiquer 2 valeurs usuelles de
+                tension de cartes de sorties&nbsp;TOR.</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="23"><font FACE="Arial">1 pt</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.4.2.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Nommer 3 avantages parlant en
+                faveur de l&#146;utilisation d&#146;un petit API pour gérer une cage d&#146;escalier et
+                les locaux communs d&#146;un immeuble. Justifier votre réponse.</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.4.2.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Citer 3 éléments principaux
+                qui composent un automate programmable&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.4.2.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42">&nbsp;<p>&nbsp;</td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Écrivez un exemple simple
+                (une ligne) de programmation en langage contact </font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+            </table>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p>.</p>
+    <p>&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h1 align="center" class="titre"><font face="Arial" size="5"><b>2.4 Techniques des systèmes (GST)- </b></font><font FACE="Arial">Connaissance
+            de base de <a name="bus">bus</a> d&#146;installation</font></h1>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <table BORDER="1" CELLSPACING="1" CELLPADDING="4" WIDTH="636">
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Une fois la mise en service
+                effectuée d'un participant au bus KNX/EIB, quelles sont les applications où l'adresse
+                physique s'avère encore utile ?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.4.3.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">A l&#146;aide d&#146;un
+                schéma, dessiner la plus petite unité à l&#146;intérieur de la topologie KNX/EIB ?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.4.3.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Quel est la fonction de la LED
+                rouge et du bouton de programmation du coupleur de bus KNX/EIB ?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.4.3.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+            </table>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p>.</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h1 align="center" class="titre"><font face="Arial" size="5"><b>2.4 Techniques des systèmes (GST)- </b></font><font FACE="Arial">Système
+            de <a name="signalisation">signalisation</a> et d&#146;appel</font></h1>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<table BORDER="1" CELLSPACING="1" CELLPADDING="4" WIDTH="636">
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Dans le cadre de la norme de
+                protection incendie, donner la définition d&#146;établissements hébergeant des
+                personnes?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.4.4.1)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">Quels sont les avantages
+                d&#146;une installation de distribution de signaux CATV en étoile&nbsp;?</font></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial">2 pts</font></td>
+              </tr>
+              <tr>
+                <td WIDTH="10%" VALIGN="TOP" HEIGHT="42"><font FACE="Arial" SIZE="1"><p ALIGN="JUSTIFY">(2.4.4.2)</font></td>
+                <td WIDTH="82%" VALIGN="TOP" HEIGHT="42"></td>
+                <td WIDTH="9%" VALIGN="TOP" HEIGHT="42"></td>
+              </tr>
+            </table>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><div align="center"><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><a href="Corpus_jeux.htm" target="_parent"><img src="../Fond/titre.gif" alt="titre.gif (1044 octets)" width="40" height="40"></a></td>
+      <td width="50%"><p align="right"><a href="../../index.htm" target="_parent"><img src="../Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" width="40" height="40"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+<script language="JavaScript">
+function netsc() {
+    var nav = navigator.appName.charAt(0);
+	 if (nav=="N")  {
+		alert("cette page n'est pas utilisable avec Netscape, ni Firefox");
+		window.open ("../index.htm","_top","scrollbars=yes, status=no,location=no,toolbar=no,directories=no, width=100%, height=100%");
+		}
+		if (nav=="F")  {
+		alert("cette page n'est pas utilisable avec Firefox");
+		window.open ("../index.htm","_top","scrollbars=yes, status=no,location=no,toolbar=no,directories=no, width=100%, height=100%");
+		}
+		if (nav=="M")  {
+		alert("cette page n'est pas utilisable avec Mozilla Firefox");
+		window.open ("../index.htm","_top","scrollbars=yes, status=no,location=no,toolbar=no,directories=no, width=100%, height=100%");
+		}
+	}
+
+ </SCRIPT>
+
+
+<head>
+<title>dico-technique</title>
+</head>
+<frameset rows="50,72,*">
+<frame name="titrepage" scrolling="no" noresize target="sommaire" src="../Divers/titre_index.htm" frameborder="0">
+  <frame name="tdm" scrolling="no" noresize target="sommaire2" src="../Divers/tdm.htm" frameborder="0">
+
+<frameset framespacing="0" border="0" frameborder="0" cols="255,*">
+  <frame src="prog_app/cherche.html" name="head" id="head" target="navigation" frameborder="no"
+  scrolling="no" marginwidth="0" marginheight="0" border="0" framespacing="0" noresize>
+  <frame src="prog_app/default.html" name="main" id="main" frameborder="no" scrolling="Auto"
+  marginwidth="0" marginheight="0" border="0" framespacing="0">
+  <noframes>
+  <body onload="netsc()">
+  <p>Il faut que votre navigateur accepte les frames... </p>
+  </body>
+  </noframes>
+</frameset>
+</frameset>
+
+<frameset>
+  <noframes>
+  </noframes>
+</frameset>
+</html>

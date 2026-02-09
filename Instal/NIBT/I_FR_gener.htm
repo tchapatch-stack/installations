@@ -1,0 +1,1865 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="../../Electr/code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur les normes électriques françaises </title>
+<meta NAME="description" CONTENT="norme électrique française ">
+<meta NAME="Keywords" CONTENT="norme électriques, dimensionnement, chute, tension">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="dS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20110928">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<meta NAME="revisit-after" CONTENT="days">
+<script language="JavaScript">
+
+function voirIK(form)
+{
+form.LM.value = form.U1.value * form.AL.value*form.UC.value/(1.75*form.In.value*2);// rho*2l/a +
+form.LM3.value = form.U13.value * form.AL3.value*form.UC3.value/(3.0275*form.In3.value);
+}
+function voirIK4(form) {
+angle= Math.acos(form.phi4.value); 
+form.UC43.value = 100*form.In4.value*form.LM4.value*((form.rho4.value * Math.cos(angle)/form.AL4.value) + (form.XL4.value*Math.sin(angle)/1000))/form.UL4.value;
+form.UC41.value = form.UC43.value * 2;
+}
+</script>
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre">Généralité</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>La norme NF C 15-100 entre en application le <font color="#ff0000"><strong>31 mai 2003</strong></font>.</p>
+            <p>&nbsp;</p>
+            <p>Tous les ouvrages dont la date de dépôts du permis de construire (ou d'une
+            déclaration préalable de construction ou d'un accusé réception de commande) est
+            postérieur à celle du 31.05.03 doivent être fait selon cette norme. Pour les ouvrages
+            antérieurs il n'y a pas l'obligation de se conformer à ces nouvelles dispositions, bien
+            que cela ne peut être que garant d'une meilleure sécurité.</p>
+            <p>&nbsp;</p>
+            <p>La norme traite les installations électriques situées entre </p>
+            <blockquote>
+              <ul>
+                <li>les bornes de sorties de l'AGCP&nbsp; en cas de branchement à puissance limitée ou</li>
+                <li>aux bornes aval de l'appareil de sectionnement à coupure lors d'un branchement à
+                  puissance surveillée</li>
+              </ul>
+            </blockquote>
+            <p>et </p>
+            <blockquote>
+              <ul>
+                <li>les bornes d'alimentation des appareils alimentés par des canalisations fixes ou </li>
+                <li>les socles des prises de courant </li>
+              </ul>
+            </blockquote>
+            <p><font color="#0000ff">Le texte ci-dessous n'est applicable que pour des installations
+            d'habitations </font>(neuves ou modifiées ou en extensions), mais pas pour des
+            installations communes de bâtiments collectifs ) même à usage d'habitation, ni aux
+            installations industrielles. </p>
+            <p><font color="#FF0000">Les maisons d'habitations individuelles contruitent directement
+            par leur propriétaire n'ont pas besoin de répondre aux normes complémentaires</font><a href="FR_2008.htm"><font color="#0000FF"> 2008</font><font color="#FF0000"> </a>sur les
+            locaux accessibles par des handicapés (par contre un constructeur dans le cas où il sait
+            que c'est déstiné à la location ou la revente doit les respecter)</font></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="Gaine">Gaine</a>
+            technique logement (GTL)</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><form name="C1">
+              <p>La GTL est obligatoire dans tous les appartements neufs (individuels ou collectifs
+              exepté pour les foyers de logements) et dans les cas de rénovation totale.</p>
+              <p>&nbsp;</p>
+              <p>Elle regroupe toutes les alimentations de puissance et de télécommunication. </p>
+              <p>&nbsp;</p>
+              <p>Les dimensions minimales de la zone réservée à la GTL&nbsp; doivent être de : <ul>
+                <li>pour un appartement de plus 35 m2 : largeur : 60 cm, profondeur 20 cm&nbsp; et hauteur
+                  du sol au plafond </li>
+                <li>pour un appartement plus petit : largeur : 45 cm, profondeur 15 cm&nbsp; et hauteur du
+                  sol au plafond </li>
+              </ul>
+              <table width="100%" border="1">
+<tbody>
+                <tr>
+                  <th class="tbl1">emplacement</th>
+                  <th class="tbl1">composition</th>
+                  <th rowSpan="4"><div align="center"><center><p><img alt="GTL.jpg (8634 octets)" src="GTL.jpg" WIDTH="121" HEIGHT="283"></th>
+                </tr>
+                <tr align="center">
+                  <td><ul>
+                    <li>soit dans l'appartement (si possible près de l'entrée) </li>
+                    <li>soit dans un garage </li>
+                    <li>soit dans un local annexe. </li>
+                  </ul>
+                  </td>
+                  <td><ul>
+                    <li>panneau de contrôle </li>
+                    <li>tableau de répartition principal </li>
+                    <li>2 socles de prise 16A 2P+T (protégés par un circuit dédié pour l'alimentation des
+                      appareils de communication) </li>
+                    <li>autres applications (TV, satellites, etc..) </li>
+                    <li>équipements de domotique (si existant) </li>
+                    <li>alarmes (si existant) </li>
+                  </ul>
+                  </td>
+                </tr>
+                <tr align="center">
+                  <th class="tbl1">constitution</th>
+                  <th class="tbl1">montage </th>
+                </tr>
+                <tr align="center">
+                  <td><ul>
+                    <li>bois </li>
+                    <li>PVC </li>
+                    <li>maçonnerie </li>
+                    <li>coffrets </li>
+                    <li>goulottes </li>
+                    <li>autres ensembles préfabriqué autorisé dans l'habitat </li>
+                  </ul>
+                  </td>
+                  <td><ul>
+                    <li>soit encastrée </li>
+                    <li>soit semi-encastrée </li>
+                    <li>soit en saillie (photo de droite) dans ce cas montage d'un coffret avec goulottes
+                      accessible d'une section minimale de 150 cm<sup>2</sup> et d'une profondeur de 6 cm. </li>
+                  </ul>
+                  </td>
+                </tr>
+</tbody>
+              </table>
+              <div align="center"><center><h5>exemple de montage de la GTL :<br>
+              <img alt="wpe1.jpg (13053 octets)" src="F771A.jpg" WIDTH="604" HEIGHT="131"></h5>
+              </center></div><div align="center"><center><p>&nbsp;</p>
+              </center></div><div align="center"><center><p>&nbsp;</p>
+              </center></div><div align="center"><center><h5>Exemple de constitution avec montage en
+              saillie:</h5>
+              </center></div><font face="Times New Roman,Bold" size="2"><div align="center"><center><table cellSpacing="1" border="0" width="683">
+<tbody>
+                <tr>
+                  <td width="598"><div align="center"><center><p><img alt="wpe2.jpg (11681 octets)" src="F771B.jpg" align="left" WIDTH="578" HEIGHT="121"></td>
+                  <td align="center" width="77">a : armoire <p>c : coffret</p>
+                  <p>g: goulotte</td>
+                </tr>
+</tbody>
+              </table>
+              </center></div><div align="center"><center><h5>exemple de matérialisation de la GTL </h5>
+              </center></div><div align="center"><center><table cellSpacing="1" border="1" width="95%">
+<tbody>
+                <tr>
+                  <td><div align="left"><p><img alt="wpe60.jpg (4296 octets)" src="F711C1.jpg" align="left" WIDTH="115" HEIGHT="293">
+                  A : démontable ou fixes si hauteur max. 30 cm et permet l'accès à la partie B centrale.</p>
+                  </div><div align="left"><p>partie centrale B : permet l'accès aux appareils</td>
+                  <td><div align="left"><p><img alt="wpe61.jpg (3754 octets)" src="F711C2.jpg" align="left" WIDTH="113" HEIGHT="294">Huisserie
+                  en A permettant l'accès à la partie basse B.</p>
+                  </div><div align="left"><p>Partie B : porte de hauteur ou panneau amovible et de
+                  décoration identique à l'environnement</td>
+                  <td><div align="left"><p><img alt="wpe62.jpg (4035 octets)" src="F711C3.jpg" align="left" WIDTH="109" HEIGHT="286">les
+                  2 parties A permettent l'accès à la partie centrale B.</p>
+                  </div><div align="left"><p>partie centrale B démontable&nbsp; pour accéder au
+                  dispositifs apparents .</td>
+                </tr>
+</tbody>
+              </table>
+              </center></div><div align="center"><center><p>&nbsp;</p>
+              </center></div><div align="center"><center><p>Exemples de réalisation encastrée :</p>
+              </center></div><div align="center"><center><table cellSpacing="1" width="90%" border="1">
+<tbody>
+                <tr>
+                  <td vAlign="center"><div align="center"><center><p><img alt="wpe63.jpg (19278 octets)" src="F711D.jpg" WIDTH="247" HEIGHT="703"></p>
+                  </center></div><ul>
+                    <li>Panneau de contrôle à gauche </li>
+                    <li>Branchement par le haut </li>
+                  </ul>
+                  </td>
+                  <td><div align="center"><center><p><img alt="wpe64.jpg (19431 octets)" src="F711E.jpg" WIDTH="237" HEIGHT="699"></p>
+                  </center></div><ul>
+                    <li>Panneau de contrôle à gauche </li>
+                    <li>Branchement par le bas </li>
+                  </ul>
+                  </td>
+                  <td><font face="Times New Roman,Bold" size="2">(*) 330 pour une distribution triphasée</font>
+                  <p>&nbsp;</p>
+                  <font face="Times New Roman,Italic" size="1"><p>PC : panneau de contrôle</p>
+                  <p>TR : tableau de répartition</p>
+                  <p>TC : tableau de communication</font></td>
+                </tr>
+                <tr>
+                  <td vAlign="center"><div align="center"><center><p><img alt="wpe65.jpg (19007 octets)" src="F711F.jpg" WIDTH="254" HEIGHT="737"></p>
+                  </center></div><ul>
+                    <li><font face="Times New Roman,Bold" size="2">Panneau de contrôle à droite</font> </li>
+                    <li><font face="Times New Roman,Bold" size="2">Branchement par le haut</font> </li>
+                  </ul>
+                  </td>
+                  <td><div align="center"><center><p><img alt="wpe66.jpg (20777 octets)" src="F711Gjpg.jpg" WIDTH="263" HEIGHT="741"></p>
+                  </center></div><ul>
+                    <li><font face="Times New Roman,Bold" size="2">Panneau de contrôle à droite</font> </li>
+                    <li><font face="Times New Roman,Bold" size="2">Branchement par le bas</font> </li>
+                  </ul>
+                  </td>
+                  <td><font face="Times New Roman,Bold" size="2">(*) 330 pour une distribution triphasée</font><font face="Times New Roman,Italic" size="1"> <p>PC : panneau de contrôle</p>
+                  <p>TR : tableau de répartition</p>
+                  <p>TC : tableau de communication</font> </p>
+                  <p><font face="Times New Roman,Italic" size="1">d : 8cm paroi non isolante</font></td>
+                </tr>
+                <tr>
+                  <td><font face="Times New Roman,Bold" size="2"><div align="center"><center><h5><img alt="wpe67.jpg (17750 octets)" src="F711H.jpg" WIDTH="216" HEIGHT="771"></font> </h5>
+                  </center></div><p>&nbsp; <ul>
+                    <li><font face="Times New Roman,Bold" size="2">Petit logement</font> </li>
+                    <li><font face="Times New Roman,Bold" size="2">Branchement par le haut</font> </li>
+                  </ul>
+                  </td>
+                  <td><div align="center"><center><p><img alt="wpe68.jpg (18158 octets)" src="F711I.jpg" WIDTH="202" HEIGHT="764"></p>
+                  </center></div><p>&nbsp; <ul>
+                    <li><font face="Times New Roman,Bold" size="2">Petit logement</font> </li>
+                    <li><font face="Times New Roman,Bold" size="2">Branchement par le bas</font> </li>
+                  </ul>
+                  </td>
+                  <td><font face="Times New Roman,Italic" size="1">&nbsp; <p></font>(*) 330 pour une
+                  distribution triphasée<font face="Times New Roman,Italic" size="1"></p>
+                  <p>PC : panneau de contrôle</p>
+                  <p>TR : tableau de répartition</p>
+                  <p>TC : tableau de communication</font></td>
+                </tr>
+</tbody>
+              </table>
+              </center></div><div align="center"><center><p>Les images qui précèdent ont été mises
+              à votre disposition avec l'aimable autorisation de <a href="http://www.ute-fr.com">l'UTE</a>
+              que je remercie.</p>
+              </center></div><div align="center"><center><p></font>&nbsp;</p>
+              </center></div>
+            </form>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="Tableau">Tableau</a>
+            de distribution :</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>Le tableau de distribution est un ensemble d'appareillage
+            constitué principalement de coupe-surintensité divisionnaire. Les buts principaux &nbsp;
+            de la subdivision est de limiter les conséquences d'un défaut à une partie de
+            l'installation, de facilité le travail de vérification, essais et entretien.</p>
+            <p>&nbsp;</p>
+            <p><strong>choix du tableau :</strong></p>
+            <div align="right"><table width="90%" border="0">
+<tbody>
+              <tr>
+                <td align="center">&nbsp;<p>Prévoir 20 % de réserve <ul>
+                  <li>jusqu'à un besoin de 11 modules choisir au minimum une rangée de 13 modules </li>
+                  <li>jusqu'à un besoin de 21 modules choisir au minimum 2 rangées soit 26 modules </li>
+                  <li>jusqu'à un besoin de 32 modules choisir au minimum 3 rangées soit&nbsp; 39 modules </li>
+                </ul>
+                <p>Le tableau (commande, contrôle protection ou répartition) doit avoir ses organes de
+                man&#156;uvres des appareils à une hauteur comprise <strong>entre 1m et 1,8 m</strong>
+                au-dessus du sol fini. Si l'emploi est prévu pour des personnes âgées ou handicapées
+                la hauteur maximale est ramenée à 1,3 m.</p>
+                <p>&nbsp;</td>
+                <td align="center"><img alt="modules.GIF (2575 octets)" src="modules.GIF" WIDTH="136" HEIGHT="141"></td>
+                <td align="center">&nbsp; <ul>
+                  <li>DDR en amont de 30 mA </li>
+                </ul>
+                <ul>
+                  <li>schéma de distribution </li>
+                </ul>
+                <ul>
+                  <li>repérage visible des circuits </li>
+                </ul>
+                </td>
+              </tr>
+</tbody>
+            </table>
+            </div><p>A l'origine de chaque circuit il doit y avoir un dispositif de sectionnement de
+            tous les conducteurs actifs (neutre compris). L'appareillage portant la marque <strong>NF</strong>
+            ou <strong>NF USE</strong> assure la fonction de sectionnement.</p>
+            <p>Il faut également faire soit un schéma, un tableau un diagramme comportant : <ul>
+              <li>nature te type des dispositif de protection et de commande </li>
+              <li>courant de réglage et sensibilité des dispositifs de protection et de commande </li>
+              <li>puissance prévue </li>
+              <li>nature des canalisation des circuits extérieurs </li>
+              <li>nombre et section des conducteurs </li>
+              <li>l'application du circuit (lumière, prise, cuisinière, etc..) </li>
+              <li>local alimenté ( chambre sud, hall d'entrée, etc..) </li>
+            </ul>
+            <p><a href="../Instal2.htm#Td" target="_self">voir un exemple de tableau</a></p>
+            <p>Lors de la pose d'un disjoncteur de branchement de type différentiel, ce dernier doit
+            être de type S (sélectif) est sa sensibilité (I<sub><font face="Symbol">D</font>n</sub>)
+            de 500 mA (voir NF C14-100) afin de garantir la sélectivité différentielle avec les
+            différentiels placés en aval.</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><font color="#0000a0"><a name="canalisations">canalisations</a> :</font></h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<div align="center"><center><table width="90%" border="1">
+<tbody>
+              <tr>
+                <th width="33%" class="tbl1"><span class="corps">généralité</span></th>
+                <th width="33%" class="tbl1"><span class="corps">montage encastré</span></th>
+                <th width="34%" class="tbl1"><span class="corps">montage&nbsp; apparent</span></th>
+              </tr>
+              <tr>
+                <td width="33%" rowSpan="2" id="tjau1"><span class="corps">En cas de voisinage avec
+                d'autres installations non électrique&nbsp; les conduites électriques sont à protéger
+                des&nbsp; dangers dus à l a présence des autres canalisation : </span><p><span class="corps">exemples : </span><ul>
+                  <li>éloignement suffisant en cas de chaleur </li>
+                  <li>ne pas être parallèle et en-dessous d'une conduite avec risque de condensation </li>
+                </ul>
+                <p>&nbsp;</td>
+                <td width="33%" id="tjau2"><span class="corps">Le tracés des canalisations encastrée
+                (murs, planchers ou plafonds) peut suivre le chemin le plus court.</span></td>
+                <td width="34%" id="tjau1"><span class="corps">Le tracé des canalisations doit être
+                vertical ou horizontal ou parallèle aux arêtes des parois ( exception faite pour le
+                contournant de petits obstacles)</span></td>
+              </tr>
+              <tr>
+                <td width="33%" id="tjau2">&nbsp;</td>
+                <td width="34%" id="tjau1"><span class="corps">les conduits de couleur rouge-orange sont
+                interdit (seulement 11 cm pour le raccord entre la partie encastrée et la partie
+                apparente</span></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>&nbsp;</p>
+            <p>Des conducteurs appartenant à des circuits différents peuvent emprunter un même
+            conduit ou le même compartiment dans une goulotte, si : <ul>
+              <li>ils soient isolés à la même tension nominale </li>
+              <li>soient issus du même appareil général de commande ou de protection </li>
+              <li>chaque circuit soit protégé séparément contre les surintensités </li>
+              <li>si canalisation métallique, sections proches ou identiques. <small><em>(Norme
+                NFC.15.100 - chapitre 521-6-2)</em></small> </li>
+              <li>Les câbles de télécommunication posés sur des supports communs avec des câbles à
+                basse tension, doivent être distant de 5 cm au minimum avec si possible une séparation
+                matériel </li>
+            </ul>
+            <table width="100%" border="1">
+<tbody>
+              <tr>
+                <th width="100%" rowSpan="3" class="tbl1"><span class="corps">diamètre extérieur en [mm]</span></th>
+                <th width="100%" colSpan="3" class="tbl1"><span class="corps">rayon de courbure minimaux
+                [mm]</span></th>
+                <th width="100%" colSpan="2" rowSpan="2" class="tbl1"><span class="corps">valeur du tiers
+                de la section des conduits </span></th>
+                <th width="100%" rowSpan="3" class="tbl1"><span class="corps">Section des conducteurs</span></th>
+                <th width="100%" colSpan="2" rowSpan="2" class="tbl1"><span class="corps">section du fil</span></th>
+              </tr>
+              <tr>
+                <th width="100%" colSpan="2" class="tbl1"><span class="corps">Cintrables</span></th>
+                <th width="100%" class="tbl1"><span class="corps">Rigides&nbsp; déclarés cintrables</span></th>
+              </tr>
+              <tr>
+                <th width="100%" class="tbl1"><span class="corps"><a href="../../Apelm/Mater/Tube.htm#ICTA" target="_self">ICTA</a>, <a href="../../Apelm/Mater/Tube.htm#ICA" target="_self">ICA</a></span></th>
+                <th width="100%" class="tbl1"><span class="corps">ICTL</span></th>
+                <th width="100%" class="tbl1"><span class="corps"><a href="../../Apelm/Mater/Tube.htm#IRL" target="_self">IRL</a></span></th>
+                <th width="100%" class="tbl1"><span class="corps">ICTL, <a href="../../Apelm/Mater/Tube.htm#ICTA" target="_self">ICTA</a>, <a href="../../Apelm/Mater/Tube.htm#ICA" target="_self">ICA</a></span></th>
+                <th width="100%" class="tbl1"><span class="corps">IRL</span></th>
+                <th width="100%" class="tbl1"><span class="corps">H07 V - U ou R</span></th>
+                <th width="100%" class="tbl1"><span class="corps">H07 V - K</span></th>
+              </tr>
+              <tr>
+                <th id="tjau1" align="center" width="25%"><span class="corps">16</span></th>
+                <td id="tjau1" align="center" width="25%"><span class="corps">48</span></td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">96</span></td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">48</span></td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">30</span></td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">44</span></td>
+                <th id="tjau1" align="center" width="25%"><span class="corps">1,5</span></th>
+                <td id="tjau1" align="center" width="25%"><span class="corps">8,55</span></td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">9,6</span></td>
+              </tr>
+              <tr>
+                <th id="tjau2" align="center" width="25%"><span class="corps">20</span></th>
+                <td id="tjau2" align="center" width="25%"><span class="corps">60</span></td>
+                <td id="tjau2" align="center" width="25%"><span class="corps">120</span></td>
+                <td id="tjau2" align="center" width="25%"><span class="corps">60</span></td>
+                <td id="tjau2" align="center" width="25%"><span class="corps">52</span></td>
+                <td id="tjau2" align="center" width="25%"><span class="corps">75</span></td>
+                <th id="tjau2" align="center" width="25%"><span class="corps">2,5</span></th>
+                <td id="tjau2" align="center" width="25%"><span class="corps">11,9</span></td>
+                <td id="tjau2" align="center" width="25%"><span class="corps">13,85</span></td>
+              </tr>
+              <tr>
+                <th id="tjau1" align="center" width="25%"><span class="corps">25</span></th>
+                <td id="tjau1" align="center" width="25%"><span class="corps">75</span></td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">150</span></td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">75</span></td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">88</span></td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">120</span></td>
+                <th id="tjau1" align="center" width="25%"><span class="corps">4</span></th>
+                <td id="tjau1" align="center" width="25%"><span class="corps">15,2</span></td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">18,1</span></td>
+              </tr>
+              <tr>
+                <th id="tjau2" align="center" width="25%"><span class="corps">32</span></th>
+                <td id="tjau2" align="center" width="25%"><span class="corps">96</span></td>
+                <td id="tjau2" align="center" width="25%"><span class="corps">192</span></td>
+                <td id="tjau2" align="center" width="25%">&nbsp;</td>
+                <td id="tjau2" align="center" width="25%"><span class="corps">155</span></td>
+                <td id="tjau2" align="center" width="25%"><span class="corps">202</span></td>
+                <th id="tjau2" align="center" width="25%"><span class="corps">6</span></th>
+                <td id="tjau2" align="center" width="25%"><span class="corps">22,9</span></td>
+                <td id="tjau2" align="center" width="25%"><span class="corps">31,2</span></td>
+              </tr>
+              <tr>
+                <th id="tjau1" align="center" width="25%"><span class="corps">40</span></th>
+                <td id="tjau1" align="center" width="25%"><span class="corps">160</span></td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">300</span></td>
+                <td id="tjau1" align="center" width="25%">&nbsp;</td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">255</span></td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">328</span></td>
+                <th id="tjau1" align="center" width="25%"><span class="corps">10</span></th>
+                <td id="tjau1" align="center" width="25%"><span class="corps">36,3</span></td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">45,4</span></td>
+              </tr>
+              <tr>
+                <th id="tjau2" align="center" width="25%"><span class="corps">50</span></th>
+                <td id="tjau2" align="center" width="25%"><span class="corps">200</span></td>
+                <td id="tjau2" align="center" width="25%"><span class="corps">480</span></td>
+                <td id="tjau2" align="center" width="25%">&nbsp;</td>
+                <td id="tjau2" align="center" width="25%"><span class="corps">410</span></td>
+                <td id="tjau2" align="center" width="25%"><span class="corps">514</span></td>
+                <th id="tjau2" align="center" width="25%"><span class="corps">16</span></th>
+                <td id="tjau2" align="center" width="25%"><span class="corps">50,3</span></td>
+                <td id="tjau2" align="center" width="25%"><span class="corps">60,8</span></td>
+              </tr>
+              <tr>
+                <th id="tjau1" align="center" width="25%"><span class="corps">63</span></th>
+                <td id="tjau1" align="center" width="25%"><span class="corps">252</span></td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">600</span></td>
+                <td id="tjau1" align="center" width="25%">&nbsp;</td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">724</span></td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">860</span></td>
+                <th id="tjau1" align="center" width="25%"><span class="corps">25</span></th>
+                <td id="tjau1" align="center" width="25%"><span class="corps">75,4</span></td>
+                <td id="tjau1" align="center" width="25%"><span class="corps">95</span></td>
+              </tr>
+</tbody>
+            </table>
+            <p>Le choix du conduit doit être fait de tel manière qu'après la pose on puisse tirer
+            &nbsp;&nbsp; ou retirer les conducteurs sans effort. On admet cette règle satisfaite si
+            les conducteurs n'occupent pas plus du <strong>tiers</strong> de la section intérieure du
+            conduit. </p>
+            <p>&nbsp;</p>
+            <p>Dans les vides de construction&nbsp; il faut impérativement que les conducteurs soient
+            tirés dans un conduit.</p>
+            <p><a href="../Instal2.htm#planfr" target="_self">voir exemple de distribution </a></p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <h4><a name="Dimensionnement">Dimensionnement</a> des conduits:</h4>
+            <div align="center"><center><table width="95%" border="1">
+<tbody>
+              <tr>
+                <th rowSpan="2" class="tbl1" align="center"><span class="corps">Diamètre du conduit en mm</span></th>
+                <th rowSpan="2" class="tbl1" align="center">&nbsp;</th>
+                <th colSpan="10" class="tbl1" align="center"><p align="center"><span class="corps">Nombre
+                maximum de conducteurs isolés (sections en mm<sup>2</sup>) dans <a href="../../Apelm/Mater/Tube.htm#ICTA" target="_self">ICTA</a> ou ICTL</span></th>
+              </tr>
+              <tr>
+                <th align="center" class="tbl1"><span class="corps">1</span></th>
+                <th align="center" class="tbl1"><span class="corps">1,5</span></th>
+                <th align="center" class="tbl1"><span class="corps">2,5</span></th>
+                <th align="center" class="tbl1"><span class="corps">4</span></th>
+                <th align="center" class="tbl1"><span class="corps">6</span></th>
+                <th align="center" class="tbl1"><span class="corps">10</span></th>
+                <th align="center" class="tbl1"><span class="corps">16</span></th>
+                <th align="center" class="tbl1"><span class="corps">25</span></th>
+                <th align="center" class="tbl1"><span class="corps">35</span></th>
+                <th align="center" class="tbl1"><span class="corps">50</span></th>
+              </tr>
+              <tr>
+                <td id="tjau2" align="center"><span class="corps">16</span></td>
+                <td id="tjau2" align="center">&nbsp;</td>
+                <td id="tjau2" align="center"><span class="corps">4</span></td>
+                <td id="tjau2" align="center"><span class="corps">3</span></td>
+                <td id="tjau2" align="center"><span class="corps">-</span></td>
+                <td id="tjau2" align="center"><span class="corps">-</span></td>
+                <td id="tjau2" align="center"><span class="corps">-</span></td>
+                <td id="tjau2" align="center"><span class="corps">--</span></td>
+                <td id="tjau2" align="center"><span class="corps">-</span></td>
+                <td id="tjau2" align="center"><span class="corps">-</span></td>
+                <td id="tjau2" align="center"><span class="corps">-</span></td>
+                <td id="tjau2" align="center"><span class="corps">-</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="center"><span class="corps">20</span></td>
+                <td id="tjau1" align="center">&nbsp;</td>
+                <td id="tjau1" align="center"><span class="corps">7</span></td>
+                <td id="tjau1" align="center"><span class="corps">6</span></td>
+                <td id="tjau1" align="center"><span class="corps">4</span></td>
+                <td id="tjau1" align="center"><span class="corps">3</span></td>
+                <td id="tjau1" align="center"><span class="corps">1</span></td>
+                <td id="tjau1" align="center"><span class="corps">1</span></td>
+                <td id="tjau1" align="center"><span class="corps">-</span></td>
+                <td id="tjau1" align="center"><span class="corps">-</span></td>
+                <td id="tjau1" align="center"><span class="corps">-</span></td>
+                <td id="tjau1" align="center"><span class="corps">-</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="center"><span class="corps">25</span></td>
+                <td id="tjau2" align="center"><span class="corps">3*1,5 + 3*2,5</span></td>
+                <td id="tjau2" align="center"><span class="corps">14</span></td>
+                <td id="tjau2" align="center"><span class="corps">12</span></td>
+                <td id="tjau2" align="center"><span class="corps">7</span></td>
+                <td id="tjau2" align="center"><span class="corps">4</span></td>
+                <td id="tjau2" align="center"><span class="corps">3</span></td>
+                <td id="tjau2" align="center"><span class="corps">2</span></td>
+                <td id="tjau2" align="center"><span class="corps">1</span></td>
+                <td id="tjau2" align="center"><span class="corps">1</span></td>
+                <td id="tjau2" align="center"><span class="corps">1</span></td>
+                <td id="tjau2" align="center"><span class="corps">-</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="center"><span class="corps">32</span></td>
+                <td id="tjau1" align="center">&nbsp;</td>
+                <td id="tjau2" align="center" colSpan="3" rowSpan="4"><span class="corps">50 % de réserve</span></td>
+                <td id="tjau1" align="center"><span class="corps">7</span></td>
+                <td id="tjau1" align="center"><span class="corps">5</span></td>
+                <td id="tjau1" align="center"><span class="corps">3</span></td>
+                <td id="tjau1" align="center"><span class="corps">3</span></td>
+                <td id="tjau1" align="center"><span class="corps">1</span></td>
+                <td id="tjau1" align="center"><span class="corps">1</span></td>
+                <td id="tjau1" align="center"><span class="corps">1</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="center"><span class="corps">40</span></td>
+                <td id="tjau2" align="center">&nbsp;</td>
+                <td id="tjau2" align="center">&nbsp;</td>
+                <td id="tjau2" align="center"><span class="corps">7</span></td>
+                <td id="tjau2" align="center"><span class="corps">5</span></td>
+                <td id="tjau2" align="center"><span class="corps">5</span></td>
+                <td id="tjau2" align="center"><span class="corps">3</span></td>
+                <td id="tjau2" align="center"><span class="corps">2</span></td>
+                <td id="tjau2" align="center"><span class="corps">2</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="center"><span class="corps">50</span></td>
+                <td id="tjau1" align="center">&nbsp;</td>
+                <td id="tjau1" align="center">&nbsp;</td>
+                <td id="tjau1" align="center">&nbsp;</td>
+                <td id="tjau1" align="center"><span class="corps">7</span></td>
+                <td id="tjau1" align="center"><span class="corps">7</span></td>
+                <td id="tjau1" align="center"><span class="corps">5</span></td>
+                <td id="tjau1" align="center"><span class="corps">5</span></td>
+                <td id="tjau1" align="center"><span class="corps">3</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="center"><span class="corps">63</span></td>
+                <td id="tjau2" align="center">&nbsp;</td>
+                <td id="tjau2" align="center">&nbsp;</td>
+                <td id="tjau2" align="center">&nbsp;</td>
+                <td id="tjau2" align="center">&nbsp;</td>
+                <td id="tjau2" align="center">&nbsp;</td>
+                <td id="tjau2" align="center"><span class="corps">7</span></td>
+                <td id="tjau2" align="center"><span class="corps">6</span></td>
+                <td id="tjau2" align="center"><span class="corps">5</span></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>La distribution télévision et télécommunication doit être prévue
+            avec une liaison entre chaque socle et la GTL. La section des cheminements doit être de 3
+            cm<sup>2</sup> au minimum ou choisir des conduits de 20 mm de diamètre intérieur ou
+            passer dans des goulottes exclusivement réservée ( on peut mélanger avec des
+            installations à courant fort seulement s'il existe une séparation systématique&nbsp; )</p>
+            <p>&nbsp;</p>
+            <p>Pour de grandes longueurs, il a lieu d'augmenter la section du conduits. <a href="FR_771.htm#chute" target="_self">(voir calcul des longueurs max.)</a></p>
+            <p>&nbsp;</p>
+            <p><strong>terminaison des canalisations:</strong> </p>
+            <p>&nbsp;<ul>
+              <li>Les canalisations noyées doivent arriver dans des boîtes de connexion. </li>
+              <li>les canalisations fixe en saillie peut arriver directement sur les bornes de l'appareil
+                ou sur un dispositif de connecteurs spécifiques ( les connexions des conducteurs ne
+                doivent pas être soumises au des tractions ou torsion; donc il faut brider le câble ou
+                utiliser un disposition de serrage -presse-étoupe) </li>
+              <li>Pour les appareils de chauffage fixe, il n'est pas autorisé d'utiliser un dispositif
+                connecteur ou prise de courant (seul le raccordement direct est autorisé). </li>
+            </ul>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%" height="724">
+          <tr>
+            <td width="100%" class="tbl1" valign="top" height="18"><h2 class="titre"><a name="fils">fils</a>
+            / câbles pour la distribution BT:</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2" height="682"><p class="corps">fils T H07 </p>
+            <p>&nbsp;</p>
+            <p>câble PVC rigide (ou souple) pour les installations fixes et uniquement souple pour
+            les installations mobiles</p>
+            <p>couleur : <ul>
+              <li>fil bleu : conducteur neutre ( dans un câble multiconducteur le bleu peut être
+                utilisé comme conducteur polaire si le circuit est sans neutre) </li>
+              <li>fil jaune-vert : conducteur de protection et/ou de terre </li>
+            </ul>
+            <p>L'emploi de conducteur nu est interdit.</p>
+            <p><br>
+            Les conducteurs isolés (fils) ne peuvent être employer que dans des conduits ou des
+            goulottes avec couvercles démontables qu'avec un outil. et <a href="FR_IP.htm" target="_self">IP x4</a> ou IPxxD.</p>
+            <p><br>
+            Les câbles&nbsp; peuvent être fixer au mur, tiré dans un conduit ou passer dans une
+            goulotte.</p>
+            <p>&nbsp;</p>
+            <p>Dans un câble multiconducteur,&nbsp; on peut utiliser les conducteurs pour des
+            circuits différents s'ils sont isolés pour la tension la plus élevée</p>
+            <p>&nbsp;</p>
+            <p>conducteur de protection :</p>
+            <div align="center"><center><table width="90%" border="1">
+<tbody>
+              <tr>
+                <th class="tbl1" align="left">Habitat</th>
+                <th class="tbl1" align="left"><span class="corps">industrie et tertiaire</span></th>
+              </tr>
+              <tr>
+                <td id="tjau1" align="left"><span class="corps">Tous les circuits doivent comporter un
+                conducteur de protection.<br>
+                donc on peut mettre des circuits prises et lumières ensemble : </span><ul>
+                  <li>pour circuit 3 fils de1,5 (dont jaune/vert)<strong> et </strong></li>
+                  <li>circuit 3 fils de 2,5 (dont jaune/vert) dans la même gaine. </li>
+                </ul>
+                <p><em><br>
+                TOUS les circuits doivent comporter un conducteur de protection.<br>
+                ces conducteurs de protection doivent être reliés :<br>
+                - d'une part à la borne principale de <b style="BACKGROUND-COLOR: #ffffcc">terre</b> de
+                l'installation<br>
+                - d'autre part aux contacts de <b style="BACKGROUND-COLOR: #ffffcc">terre</b> des PC ou
+                aux bornes de <b style="BACKGROUND-COLOR: #ffffcc">terre</b> des appareils de classe I.<br>
+                </em></td>
+                <td id="tjau2" align="left"><span class="corps">possibilité d'avoir un conducteur de
+                protection commun à plusieurs circuits.</span></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p><a href="Fr_canal.htm" target="_self">choisir câble ou fil </a></p>
+            <p><a href="FR_771.htm">dimensionnement</a> des fils en fonction du disjoncteur qui
+            précède (selon tableau 771)<br>
+            <a href="#Dimensionnement" target="_self">dimensionnement</a> des conduites en fonction du
+            nombre de fils </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="genres">genres</a>
+            de circuits</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<div align="center"><center><table border="1" width="90%">
+<tbody>
+              <tr>
+                <th class="tbl1"><p class="corps"><font color="#000000">installation de :</font></th>
+                <th class="tbl1"><p class="corps"><font color="#000000">possible</font></th>
+                <th class="tbl1"><p class="corps"><font color="#000000">sécurité&nbsp; / fils&nbsp; (
+                disjoncteur = déclic)</font></th>
+              </tr>
+              <tr>
+                <td id="tjau2" align="middle" colSpan="3">&nbsp;<p><strong>Tous les circuits sont protégés par
+                un&nbsp; DDR</strong> - <a href="../../Apelm/Mater/Fi.htm" target="_self">différentiel
+                résiduel <strong>30 mA</strong></a> </p>
+                <p>type AC : tous les circuits</p>
+                <p>type A : cuisinière, plaques de cuisson et lave-linge</td>
+              </tr>
+              <tr>
+                <td id="tjau1"><p class="corps">éclairage </td>
+                <td id="tjau1"><p class="corps">minimum 2 circuits pour une surface supérieure à 35 m<sup>2</sup>&nbsp;
+                </p>
+                <p class="corps">8 points au maximum par circuits</td>
+                <td id="tjau1"><p class="corps"><a href="../../Apelm/Mater/Disjoncteur.htm#Disjoc" target="_self">disjoncteur</a> 16 A ou fusible de 10 A (les lampes peuvent être sur même
+                disjoncteur que 8 autres lampes au maximum ) </p>
+                <p>fil d'installation : 1,5 mm<sup>2</sup> </p>
+                <p>dispositif connexion <a href="#DCL" target="_self">DCL</a> obligatoire (sauf bain,
+                buanderie et extérieur )</p>
+                <p>Chaque prise commandée compte pour 1 point d'éclairage ( elle doit être alimentée
+                par une circuit d'éclairage et ne pas avoir une intensité nominale supérieure à 16 A).</p>
+                <p>maximum 2 interrupteur par pièce sinon il faut utiliser un télérupteur, relais pas
+                à pas, contacteur, etc...</p>
+                <p>&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau2"><p class="corps">prises monophasées <br>
+                230 V 16 A <br>
+                (non spécialisées)</td>
+                <td id="tjau2"><p class="corps">circuits de 5 ou 8 socles au maximum</td>
+                <td id="tjau2"><p class="corps">disjoncteur de 16 A si seulement 5 socles (fil de 1,5 mm<sup>2</sup>
+                )<br>
+                disjoncteur 20 A pour 8 socles maximum ou fusible 16 A (fils 2,5 mm<sup>2</sup> ) </p>
+                <p><a href="FR_bain.htm">salle&nbsp; de bain</a>: <ul>
+                  <li>interdit en volume 0, 1 et2 </li>
+                  <li>interdit dans le sol </li>
+                  <li>prise rasoir autorisée en volume 2 avec transformateur de séparation </li>
+                </ul>
+                </td>
+              </tr>
+              <tr>
+                <td id="tjau1" rowSpan="6"><span class="corps">circuits spécialisés</span></td>
+                <td id="tjau1"><span class="corps">chauffage</span></td>
+                <td id="tjau1"><p class="corps">sectionnement du fil pilote </p>
+                <p><a href="FR_bain.htm">salle &nbsp; de bain</a>:1 circuit spécialisé : <ul>
+                  <li>en volume 3 </li>
+                  <li>en volume 2 si de classe 2 </li>
+                  <li>interdit sur tablier, niches de baignoire ou douche, etc.. </li>
+                </ul>
+                </td>
+              </tr>
+              <tr>
+                <td id="tjau1"><span class="corps">lave-linge</span></td>
+                <td id="tjau1"><p class="corps">1 circuit spécialisé :</td>
+              </tr>
+              <tr>
+                <td id="tjau1"><span class="corps">sèche-linge ou autre </span>application</td>
+                <td id="tjau1"><p class="corps">1 circuit spécialisé par application (cuisinière,
+                plaque, congélateur, chauffe-serviettes, etc...)</td>
+              </tr>
+              <tr>
+                <td id="tjau1"><span class="corps">chauffe-eau</span></td>
+                <td id="tjau1"><p class="corps">1 circuit spécialisé </p>
+                <p><a href="FR_bain.htm">salle &nbsp; de bain</a>:<br>
+                chauffe-eau à accumulation :&nbsp; disjoncteur 20 A&nbsp; ou fusible 16 A (fils 2,5 mm<sup>2</sup>
+                ) <ul>
+                  <li>en volume 3 </li>
+                </ul>
+                <blockquote>
+                  <p>si impossible <ul>
+                    <li>en volume 2 - montage vertical </li>
+                    <li>en volume 1 - montage horizontal </li>
+                  </ul>
+                </blockquote>
+                <p>chauffe -eau instantané : <ul>
+                  <li>volume 3 ou </li>
+                  <li>volume 1 ou 2 avec DDR - <a href="../../Apelm/Mater/Fi.htm" target="_self">différentiel
+                    résiduel <strong>30 mA</strong></a> </li>
+                </ul>
+                </td>
+              </tr>
+              <tr>
+                <td id="tjau1"><ul>
+                  <li><span class="corps">chaudière (inclus pompe,régulation, etc..) </span></li>
+                  <li><span class="corps">pompe à chaleur </span></li>
+                  <li><span class="corps">climatisation </span></li>
+                  <li><span class="corps">chauffage </span></li>
+                  <li><span class="corps">sèche-serviette </span></li>
+                  <li><span class="corps">alarmes </span></li>
+                  <li><span class="corps">VMC </span></li>
+                  <li><span class="corps">extérieurs </span></li>
+                </ul>
+                </td>
+                <td id="tjau1"><strong>1 circuit spécialisé </strong><p>VMC :doit comporter un
+                dispositif d'arrêt qui qui être mis dans le tableau ou être assurer par le disjoncteur
+                dédié à ce circuit.</p>
+                <p>Extérieur : Circuit spécialisé pour une ou plusieurs applications non attenante au
+                bâtiment (par exemple : portail électrique, éclairage,etc..)</td>
+              </tr>
+              <tr>
+                <td id="tjau1"><span class="corps">congélateur</span></td>
+                <td id="tjau1"><p class="corps">1 circuit spécialisé avec DDR spécifique (si
+                emplacement prévu) à immunité renforcée (type HI) ou transformateur de séparation.</td>
+              </tr>
+              <tr>
+                <td id="tjau2"><span class="corps">prise télévision</span></td>
+                <td id="tjau2"><span class="corps">1 à 3 socles au minimum</span></td>
+                <td id="tjau2">Selon la surface : <ul>
+                  <li>1 prise au minimum&nbsp; si A &lt; 35 m<sup>2</sup> ; </li>
+                  <li>2 prises si A &lt; 100 m<sup>2</sup> et minimum </li>
+                  <li>3 prises si plus grand<br>
+                    A proximité d'une prise 230 V 16A et d'une prise de télécommunication </li>
+                </ul>
+                <p>salle de bain ou douche : interdit en volume 0, 1 et 2</td>
+              </tr>
+              <tr>
+                <td id="tjau1" rowSpan="2"><span class="corps">prise télécommunication</span></td>
+                <td id="tjau1"><span class="corps">1 socle RJ 45 ou</span></td>
+                <td id="tjau1" rowSpan="2"><span class="corps">au moins 1 socle par pièce principale et
+                cuisine </span><p><span class="corps">salle de bain : interdit en volume 0, 1 et 2</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1"><span class="corps">1 socle en T (admis)</span></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>&nbsp;</p>
+            <p>pour les circuits lumières en <strong>TBTS</strong>&nbsp; voir <a href="#TBTS" target="_self">ici</a>.</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre">Équipement <a name="minimum">minimum</a>
+            par pièce</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<div align="center"><center><table width="95%" border="1">
+<tbody>
+              <tr>
+                <td width="25%" class="tbl1">&nbsp;</td>
+                <th width="25%" class="tbl1"><span class="corps">éclairage</span></th>
+                <th align="middle" width="50%" colSpan="2" class="tbl1"><p align="center"><span class="corps">prises 16 A</span></th>
+              </tr>
+              <tr>
+                <th width="25%"><span class="corps">hall, petit local d'une surface &lt; 4 m<sup>2</sup></span></th>
+                <td width="25%"><span class="corps">1 point au plafond ou en applique</span></td>
+                <td width="25%"><p align="center"><span class="corps"><img alt="CF.GIF (1253 octets)" src="CF.GIF" WIDTH="62" HEIGHT="52"></span></td>
+                <td width="25%"><span class="corps">1 prise</span></td>
+              </tr>
+              <tr>
+                <th width="25%"><span class="corps">WC</span></th>
+                <td width="25%"><span class="corps">1 point au plafond ou en applique</span></td>
+                <td align="middle" width="25%"><span class="corps">-</span></td>
+                <td width="25%"><span class="corps">-</span></td>
+              </tr>
+              <tr>
+                <th width="25%"><span class="corps">cuisine</span></th>
+                <td width="25%"><span class="corps">1 point au plafond ou en applique</span></td>
+                <td align="middle" width="25%"><span class="corps"><img alt="CFTT.GIF (1754 octets)" src="CFTT.GIF" WIDTH="109" HEIGHT="60"></span></td>
+                <td width="25%"><span class="corps">6 socles ( dont 4 sur plan de travail) </span><p><span class="corps">1 socle par appareil ( four, lave-vaisselle, etc.)</span></p>
+                <p><span class="corps">1 socle ou boîte de connexion pour la cuisinière) </span></p>
+                <p><span class="corps">(pour une cuisine de moins de 4 m<sup>2</sup> , on peut ne prévoir
+                que 3 socles)</span></td>
+              </tr>
+              <tr>
+                <th width="25%"><span class="corps">séjour</span></th>
+                <td width="25%"><span class="corps">1 point au plafond</span></td>
+                <td align="middle" width="25%"><span class="corps"><img alt="CFTTTV.GIF (4145 octets)" src="CFTTTV.GIF" WIDTH="147" HEIGHT="59"></span></td>
+                <td width="25%"><span class="corps">1 socle par tranche de 4 m<sup>2</sup> mais au minimum
+                5 socles <em>(exemple salon de 28 m<sup>2</sup> =&gt; 7 socles)</em></span></td>
+              </tr>
+              <tr>
+                <th width="25%"><span class="corps">chambre</span></th>
+                <td width="25%"><span class="corps">1 point au plafond</span></td>
+                <td width="25%"><p align="center"><span class="corps"><img alt="CFTT.GIF (1754 octets)" src="CFTT.GIF" WIDTH="109" HEIGHT="60"></span></td>
+                <td width="25%"><span class="corps">3 socles</span></td>
+              </tr>
+              <tr>
+                <th width="25%"><span class="corps">extérieur ou locaux annexes non attenants</span></th>
+                <td width="25%"><span class="corps">1 point par entrée</span></td>
+                <td width="25%"><p align="center"><span class="corps">-</span></td>
+                <td width="25%"><span class="corps">- </span></td>
+              </tr>
+              <tr>
+                <th width="25%"><span class="corps">prise de communication</span></th>
+                <td width="25%">&nbsp;</td>
+                <td width="25%"><p align="center"><span class="corps"><img alt="CFTT.GIF (1754 octets)" src="CFTT.GIF" WIDTH="109" HEIGHT="60"></span></td>
+                <td width="25%"><span class="corps">à proximité de chaque prise de communication
+                (téléphone, TV, etc..)</span></td>
+              </tr>
+              <tr>
+                <th width="25%"><span class="corps">GTL</span></th>
+                <td width="25%">&nbsp;</td>
+                <td width="25%"><p align="center"><span class="corps"><img alt="CF.GIF (1253 octets)" src="CF.GIF" WIDTH="62" HEIGHT="52"></span></td>
+                <td width="25%"><span class="corps">2 socles de prises pour les appareils de communication
+                installer dans la GTL&nbsp; (circuits dédié)</span></td>
+              </tr>
+              <tr>
+                <td width="100%" colSpan="4"><p align="center">Lave-linge&nbsp; ou / et sèche-linge : 1
+                socle par appareil.</p>
+                <p align="center">&nbsp;</td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><div align="center"><center><table width="95%" border="1">
+<tbody>
+              <tr>
+                <th class="tbl1"><p class="corps"><font color="#000000"><strong>pour les prises de
+                télécommunication </strong>:&nbsp; </font></th>
+                <th class="tbl1"><p class="corps"><font color="#000000"><strong>pour les prises de
+                télévision : </strong></font></th>
+              </tr>
+              <tr>
+                <td><p class="corps">dans un petit logement il faut au minimum 2 socles (cuisine + pièce
+                principale).</td>
+                <td><p class="corps">Selon la surface : <ul>
+                  <li>1 prise au minimum&nbsp; si A &lt; 35 m<sup>2</sup> ; </li>
+                  <li>2 prises si A &lt; 100 m<sup>2</sup> et minimum </li>
+                  <li>3 prises si plus grand </li>
+                </ul>
+                </td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="appareillage"><strong>appareillage</strong></a>
+            et matériel:&nbsp;</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<h3><a name="appareillage"><strong>appareillage</strong></a>
+            et matériel:&nbsp; ( boîte d'encastrement, DCL, prises, interrupteur)</h3>
+            <p>Le matériel doit satisfaire à la norme européenne ou document d'harmonisation ou à
+            une norme française. Le matériel utilisé doit porter la marque &quot;NF&quot; - lettres
+            branches dans un ovale noir</p>
+            <p>&nbsp;</p>
+            <p>Le matériel doit est choisi en fonction des conditions&nbsp; d'installation,
+            d'exploitation, et des <a href="../Instal.htm#influence" target="_self">influences
+            externes</a> (<a href="../Zbinflfra.htm" target="_self">exemples selon emplacements</a>))et
+            des mesure de protection.&nbsp; S'il ne correspond aux exigences requise, il peut être
+            utilisé s'il est pourvu des protections complémentaires appropriées.</p>
+            <p>&nbsp;</p>
+            <p>le matériel ne doit pas en service normal perturber le fonctionnement des autres
+            matériels (ni au réseau d'alimentation). </p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p>&nbsp;</p>
+            <h3><a name="Eclairage"><strong>Éclairage</strong></a></h3>
+            <p><font color="#000000">Un point d'éclairage doit être prévu dans chaque local
+            (alimenté par un circuit d'éclairage!)</font></p>
+            <div align="center"><center><table width="90%" border="1">
+<tbody>
+              <tr>
+                <th width="50%" class="tbl1"><span class="corps"><font color="#000000">pour les chambres,
+                séjours, salon et cuisine :</font></span></th>
+                <th width="50%" class="tbl1"><span class="corps">pour les toilettes, salle de
+                bain,hall,&nbsp; circulations et autres locaux</span></th>
+                <th width="50%" class="tbl1"><span class="corps">à l'extérieur du logement</span></th>
+              </tr>
+              <tr>
+                <td id="tjau1" width="50%"><ul>
+                  <li><font color="#000000">le point d'éclairage doit être au plafond</font> </li>
+                  <li><font color="#000000">l'éclairage du local peut également avoir en plus des appliques
+                    ou des <a href="#commandées" target="_self">prises commandées</a>. </font></li>
+                  <li><font color="#000000">Le point au plafond doit exister même s'il n'est pas utilisé</font>
+                  </li>
+                </ul>
+                <p><font color="#000000">En cas <strong>d'impossibilité</strong> technique ( ou de
+                rénovation) à poser le point d'éclairage au plafond, il peut être remplacé par &nbsp;
+                2 prises commandées ou par&nbsp; 2 appliques</font></td>
+                <td id="tjau1" width="50%"><ul>
+                  <li>le point d'éclairage peut être soit au plafond, soit en applique </li>
+                </ul>
+                <p>Ne sont pas concernés par cette disposition : <ul>
+                  <li>les placards et les locaux&nbsp; dans lesquels il n'est pas prévu d'y pénétrer. </li>
+                  <li>les locaux annexes (p.e. garage) non attenants </li>
+                </ul>
+                </td>
+                <td id="tjau1" width="50%"><p class="corps">au minimum un point d'éclairage à chaque
+                entrée (ce point peut être alimenté par un circuit d'éclairage intérieur).</td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>Le nombre de point d'éclairage est limité à<font color="#0000ff"> 8
+            par circuits</font>. <font color="#000000">La section minimum des fils qui alimentent
+            ces&nbsp; prises est de</font><font color="#0000ff"> 1,5 mm<sup>2</sup> </font><font color="#000000">et la protection doit être de </font><font color="#0000ff">16 A</font><font color="#000000"> maximum par disjoncteur ou 10A par fusible. <em>En cas de spots ou de
+            bandeaux lumineux, on compte un point d'éclairage chaque 300 VA installé dans la même
+            pièce.</em> </font></p>
+            <p><font color="#000000">Un logement de plus de 35 m<sup>2 </sup>doit comporter </font><font color="#0000ff">au minimum 2 circuits d'éclairage</font><font color="#000000">.</font></p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <h3><strong>La boîte de connections est </strong></h3>
+            <ul>
+              <li><strong>obligatoire</strong> si la canalisation est encastrée </li>
+              <li><strong>pas obligatoire</strong> si la canalisation est apparente <strong>ET</strong>
+                &nbsp; que le matériel est doté de bornes de raccordement réseau<ul>
+                  <li>pas non plus pour les installations provisoire de chantier</li>
+                </ul>
+              </li>
+            </ul>
+            <div align="right"><table border="0" width="95%">
+<tbody>
+              <tr>
+                <td><img alt="DCL.GIF (5134 octets)" src="DCL.GIF" align="left" WIDTH="106" HEIGHT="146"></td>
+                <td><blockquote>
+                  <p>Dispositif Connections Luminaire (<a name="DCL">DCL</a>)</p>
+                  <p>Tout DCL doit garantir la fixation d'un luminaire d'au minimum 25 kg. <ul>
+                    <li><strong>obligatoire</strong> à chaque boîte de connections <strong>sauf</strong> : <ul type="square">
+                        <li>extérieur </li>
+                        <li>volume 0, 1 et 2 des salles de bains </li>
+                        <li>buanderie (ou locaux d'influences externe supérieur à <a href="image/T33233.htm">AD2</a>;
+                        voir <a href="../Zbinflfra.htm" target="_self">exemples</a> ) </li>
+                      </ul>
+                    </li>
+                    <li>obligatoire pour des luminaires d'une intensité ne dépassant pas 6 A </li>
+                  </ul>
+                  <ul type="circle">
+                    <li>dérogation du consuel pour les plafonds en bois (ex: poutre, plancher supérieur en
+                      bois épais, ...): pas de DCL !<br>
+                    </li>
+                  </ul>
+                </blockquote>
+                </td>
+              </tr>
+</tbody>
+            </table>
+            </div><hr width="80%" color="#0000FF">
+            <h3>particularité pour l'éclairage en <a name="TBTS">TBTS</a> :</h3>
+            <p><font color="#000000">Pour l'éclairage seule la TBTS (avec transformateur de
+            séparation) est autorisée en installation fixe. L'alimentation du transformateur est
+            raccordée sur un circuit d'éclairage (disjoncteur 16A ou fusible 10A). </font></p>
+            <table width="95%" border="1">
+<tbody>
+              <tr>
+                <td width="82%"><p class="corps" align="left"><font color="#000000">Le
+                transformateur&nbsp; doit résister aux courts-circuits (dispositif interne)&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; symbole : </font></td>
+                <td width="18%"><p align="center"><img alt="TransfoCC.gif (1125 octets)" src="TransfoCC.gif" WIDTH="70" HEIGHT="70"></td>
+              </tr>
+              <tr>
+                <td width="82%"><p class="corps">Pour les transformateurs alimentant des conducteurs nu ,
+                leur puissance ne doit pas dépasser 200 W en TBTS. On utilise alors des transformateurs
+                de jouets portant ce symbole : </p>
+                <p class="corps"><em>note : dans ce cas il faut toujours isoler les fils conducteurs des
+                parois</em></td>
+                <td width="18%"><p align="center"><img alt="jouet.gif (1049 octets)" src="../schema/jouet.gif" WIDTH="70" HEIGHT="70"></td>
+              </tr>
+</tbody>
+            </table>
+            <p>&nbsp;</p>
+            <p><strong><font color="#000000">emplacement du transformateur ou du convertisseur :</font></strong></p>
+            <div align="center"><center><table width="80%" border="1">
+<tbody>
+              <tr>
+                <th width="33%" class="tbl1"><span class="corps">accessibilité</span></th>
+                <th width="33%" class="tbl1"><span class="corps">faux - plafond démontable</span></th>
+                <th width="34%" class="tbl1"><span class="corps">faux&nbsp; - plafond non démontable</span></th>
+              </tr>
+              <tr>
+                <td id="tjau1" width="33%"><ul>
+                  <li>soit par un trappe </li>
+                  <li>soit par le déplacement du luminaire </li>
+                </ul>
+                </td>
+                <td id="tjau1" width="33%"><ul>
+                  <li>ils doivent être fixés sur des parties fixes. </li>
+                  <li>Ils ne peuvent pas être introduit par l'orifice du luminaire </li>
+                </ul>
+                </td>
+                <td id="tjau1" width="34%"><p class="corps">Ils peuvent être introduit par l'orifice du
+                luminaire</td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>&nbsp;</p>
+            <p><strong>protection du secondaire contre les court-circuits&nbsp; après un
+            transformateur ou un convertisseur:</strong></p>
+            <div align="center"><center><table width="80%" border="1">
+<tbody>
+              <tr>
+                <th width="33%" class="tbl1"><span class="corps">intégré à l'appareil</span></th>
+                <th width="33%" class="tbl1"><span class="corps">transformateur non intégré</span></th>
+                <th width="34%" class="tbl1"><span class="corps">convertisseur non intégré</span></th>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="33%"><span class="corps">pas de particularité </span></td>
+                <td id="tjau1" align="middle" width="33%"><ul>
+                  <li><p align="left"><span class="corps">pour une ligne jusqu'à 2 m la protection est
+                    assurée par le dispositif incorporé (rien à prévoir)</span></p>
+                  </li>
+                  <li><p align="left"><span class="corps">Si la longueur est de plus de 2m il faut mettre une
+                    protection non incorporée.</span></p>
+                  </li>
+                </ul>
+                </td>
+                <td id="tjau1" align="middle" width="34%"><span class="corps">La longueur du circuit ne
+                doit pas dépasser &nbsp; 2m (la protection est assuré par le dispositif interne)</span></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p><font color="#000000">Les conducteurs du secondaire ne doivent pas être
+            en contact avec ceux du primaire ou d'un autre circuit s'il ne sont pas isoler pour cette
+            tension. </font></p>
+            <p><font color="#000000">La chute de tension maximum admissible&nbsp; pour l'éclairage
+            est de 5%.</font></p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <p><strong><font color="#000000">Section des conducteurs du circuit secondaire d'une
+            longueur ne dépassant pas 2m :</font></strong></p>
+            <table width="759" border="1">
+<tbody>
+              <tr>
+                <th class="tbl1" width="149"><span class="corps">TBTS U &gt; 12 V</span></th>
+                <th class="tbl1" width="237"><span class="corps">transformateur &lt; ou = 12 V</span></th>
+                <th class="tbl1" width="355"><span class="corps">convertisseur &lt; ou = 12V</span></th>
+              </tr>
+              <tr>
+                <td id="tjau2" width="149"><span class="corps"><font color="#000000">Leur section sera au
+                minimum de 1,5 [mm<sup>2</sup>]. </font></span></td>
+                <td id="tjau2" width="237"><span class="corps">pour &nbsp;:</span><p align="center"><span class="corps">S &lt; 100 [VA]&nbsp;&nbsp; =&gt;&nbsp;&nbsp;&nbsp; 1,5&nbsp; [<font color="#000000">mm<sup>2</sup></font>] </span></p>
+                <p align="center">&nbsp;</p>
+                <p align="center"><span class="corps">100 &lt; S &lt; 200 [VA]&nbsp;&nbsp;
+                =&gt;&nbsp;2,5&nbsp;[<font color="#000000">mm<sup>2</sup></font>]</span></p>
+                <p align="center">&nbsp;</p>
+                <p align="center"><span class="corps">200 &lt;&nbsp; S &lt; 300 [VA]&nbsp;&nbsp; =&gt;
+                4&nbsp;[<font color="#000000">mm<sup>2</sup></font>]</span></td>
+                <td id="tjau2" width="355"><span class="corps">pour &nbsp;&nbsp;:&nbsp;&nbsp;</span><p><span class="corps">&nbsp; S &lt; 105 [VA]&nbsp;&nbsp; =&gt;&nbsp;&nbsp;&nbsp; 1,5&nbsp; [<font color="#000000">mm<sup>2</sup></font>] &nbsp; max. 2 [m]</span></p>
+                <p>&nbsp;</p>
+                <p><span class="corps">105 &lt; S &lt; 150 [VA] =&gt;&nbsp;1,5 [<font color="#000000">mm<sup>2</sup></font>]
+                max. 1,5 [m]</span></p>
+                <p>&nbsp;</p>
+                <p><span class="corps">105 &lt;&nbsp; S &lt; 150 [VA]&nbsp;&nbsp; =&gt; 2,5&nbsp; [<font color="#000000">mm<sup>2</sup></font>] max. 2 [m]</span></p>
+                <p>&nbsp;</p>
+                <p><span class="corps"><em>une puissance supérieure à 150 VA n'est pas admise.</em></span></p>
+                <p>&nbsp;</td>
+              </tr>
+</tbody>
+            </table>
+            <p><font color="#000000">Les conducteurs nus des luminaires doivent avoir une section d'au
+            moins 4 mm<sup>2</sup></font></p>
+            <p>Le raccordement du luminaire doit se faire à des bornes fixes mais pas directement aux
+            bornes des douilles de lampe. Les fils du câblage du lumière doivent supporter une
+            température de 170 °C (le bornier seulement 125 °C). Les fils placés entre le
+            transformateur et le luminaire doit également supporté 170 °C ou être entourer d'une
+            gaine qui elle supporte cette température.</p>
+            <p>&nbsp;</p>
+            <p><strong>Les luminaires en TBTS</strong></p>
+            <div align="center"><center><table width="80%" border="1">
+<tbody>
+              <tr>
+                <th width="37%" class="tbl1"><span class="corps">couvert par isolation</span></th>
+                <th width="7%" class="tbl1"><span class="corps">symbole</span></th>
+                <th width="56%" class="tbl1"><span class="corps">surface d'appui :</span></th>
+              </tr>
+              <tr>
+                <td id="tjau1" width="37%" rowSpan="2"><span class="corps">ce type de luminaire ne doit
+                pas être recouvert par l'isolation</span></td>
+                <td id="tjau1" align="middle" width="7%"><span class="corps">-</span></td>
+                <td id="tjau1" width="56%"><span class="corps"><font color="#ff0080"><strong>interdit</strong></font>
+                sur des matériaux facilement inflammables&nbsp; M4 (par exemple :bois massif non
+                résineux &lt; 14mm; bois massif résineux ou autre dérivé du bois &lt; 18mm) </span><p><span class="corps"><font color="#008080"><strong>autorisé</strong></font> sur métal, verre,
+                béton, brique, plâtre, amiante-ciment, silicocalcaire, céramique ...</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="7%"><span class="corps"><img alt="lum_F.gif (906 octets)" src="../Schema/lum_F.gif" WIDTH="30" HEIGHT="30"></span></td>
+                <td id="tjau1" width="56%" rowSpan="2"><span class="corps">Ces luminaire peuvent être
+                posé sur des matériaux normalement inflammables (type M1, M2 ou M3)&nbsp;&nbsp; (par
+                exemple :bois massif non résineux &gt; 14mm; bois massif résineux ou autre dérivé du
+                bois &gt; 18mm)</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="37%"><span class="corps">ce type de luminaire peut être recouvert
+                par l'isolation</span></td>
+                <td id="tjau1" align="middle" width="7%"><span class="corps"><img alt="lum_F2.gif (919 octets)" src="../Schema/lum_F2.gif" WIDTH="30" HEIGHT="30"></span></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>note toujours respecter la distance indiquée par le fabriquant entre le
+            luminaire et la surface éclairée.</p>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p>&nbsp;</p>
+            <h3><a name="prises">prises</a> de courant :</h3>
+            <h4><strong>c</strong>hoix du type de prise :</h4>
+            <table width="95%" border="0">
+<tbody>
+              <tr>
+                <td><p align="center"><img alt="Fr_prise.jpeg (4512 octets)" src="Fr_prise.jpg" WIDTH="200" HEIGHT="200"></p>
+                <p align="center">prise IP 20 </td>
+                <td><p align="left">En cas d'emploi de prises de tension ou de courant différent, il faut
+                utiliser des prises différentes qui ne permettent pas le croisement des fiches. (voir par
+                exemple <a href="../Prises%20CEI.htm" target="_self">prises CEI</a>)</p>
+                <p align="left">Les prises à partir du 1<sup>er</sup> juin&nbsp; 2004 doivent toutes
+                être d'un type à obturation&nbsp; (système intégré de prévention contre
+                l'introduction d'objet &quot;sécurité enfant&quot;) excepté les prises industrielles et
+                les prises rasoir munies d'un transformateur de séparation.</p>
+                <p align="left">les prises doivent être choisies en fonction du local <a href="../Instal.htm#influence" target="_self">influences externes</a> (exemples : <a href="../Zbinflfra.htm" target="_self">emplacements</a>)</p>
+                <p align="left">Les socles de prise posée dans le sol doivent être <a href="FR_IP.htm" target="_self">IP 24 </a>et IK08 (interdit dans les&nbsp; salles d'eau)</td>
+                <td><img alt="Fr_prise IP44.jpeg (7120 octets)" src="Fr_prise_IP44.jpg" WIDTH="200" HEIGHT="200"> <p align="center">prise
+                IP 44 IK07</td>
+              </tr>
+</tbody>
+            </table>
+            <blockquote>
+              <p>&nbsp;</p>
+            </blockquote>
+            <h4><strong>Protection électrique des prises de courant:</strong></h4>
+            <p>L'intensité du courant qui traverse une prise ne doit pas dépasser son intensité
+            nominale. les prises doivent être munie d'un contact de terre auquel est raccordé le
+            conducteur de protection jaune - vert.</p>
+            <div align="center"><center><table width="80%" border="1">
+<tbody>
+              <tr>
+                <th rowSpan="2" class="tbl1"><span class="corps">nombre maximum de prises</span></th>
+                <th rowSpan="2" class="tbl1"><span class="corps">Section minimale des conducteurs Cu + PVC</span></th>
+                <th colSpan="2" class="tbl1"><span class="corps">courant nominal du coupe-surintensité</span></th>
+              </tr>
+              <tr>
+                <th class="tbl1"><span class="corps">disjoncteur</span></th>
+                <th class="tbl1"><span class="corps">fusible</span></th>
+              </tr>
+              <tr>
+                <td align="center" bgColor="#ffff00"><span class="corps">5</span></td>
+                <td align="center" bgColor="#ffff00"><span class="corps">fil de 1,5 mm<sup>2</sup> </span></td>
+                <td align="center" bgColor="#ffff00"><span class="corps">16 A</span></td>
+                <td align="center" bgColor="#ffff00"><span class="corps">interdit</span></td>
+              </tr>
+              <tr>
+                <td align="center" bgColor="#ffff00"><span class="corps">8</span></td>
+                <td align="center" bgColor="#ffff00"><span class="corps">fil de 2,5 mm<sup>2</sup> </span></td>
+                <td align="center" bgColor="#ffff00"><span class="corps">20 A</span></td>
+                <td align="center" bgColor="#ffff00"><span class="corps">16 A</span></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>décompte de nombre de socles de prises de courant montée dans le même
+            boîtier : </p>
+            <blockquote>
+              <ul>
+                <li>un ensemble de 1 ou 2 socles compte pour 1 socle </li>
+                <li>un ensemble de 3 ou 4 socles compte pour 2 socles </li>
+                <li>un ensemble de plus de 4 socles compte pour 3 socles </li>
+              </ul>
+            </blockquote>
+            <p>Ce tableau ne s'applique pas pour les <a href="#commandées" target="_self">prises
+            commandées</a>.</p>
+            <p><em>note : chaque prise <strong>commandée</strong> compte pour 1 point d'éclairage (
+            elle doit être alimentée par une circuit d'éclairage et ne pas avoir une intensité
+            nominale supérieure à 16 A).</em></p>
+            <p>&nbsp;</p>
+            <h4>Disposition des prises :</h4>
+            <blockquote>
+              <p>Seule la fixation par vis est autorisée à partir du 1<sup>er</sup> juin 2004
+              (système à griffes plus autorisé)</p>
+              <p>La hauteur minimum des socles pour les prises d'une intensité inférieure à 20
+              ampères est de 5 cm à l'axe depuis le sol fini</p>
+              <p><br>
+              La hauteur minimum des socles pour les prises d'une intensité à partir de&nbsp; 20
+              ampères est de 12 cm à l'axe depuis le sol fini</p>
+              <p><br>
+              <em>note : ces hauteurs concernent tous les mode de pose et toutes les influences externes
+              <a href="image/T33233.htm" target="_self">AD</a>.</em><br>
+              </p>
+              <p>Pour les prises installée dans le sol elle doivent avoir un indice de protection<a href="FR_IP.htm" target="_self"> IP 24 </a>et IK 08 (interdit dans les salles d'eau).</p>
+              <p>&nbsp;</p>
+              <p>Il n'est pas permis d'installer des socles des prises au-dessus des bacs d'évier ou
+              des plaques de cuisson, sauf la prise pour la hotte mais dans ce cas à une hauteur
+              minimale de 1,8 m</p>
+              <p>&nbsp;</p>
+              <p>Les socles des prises 16A&nbsp; doivent être équipée d'un dispositif d'obturation<br>
+              </p>
+              <p>Pour les socles de prises d'une intensité supérieur à 16A&nbsp; il faut <ul>
+                <li>soit un dispositif à obturation (obligatoire pour tous les socles dès le 1er juin
+                  2004) </li>
+                <li>soit à une hauteur minimale à l'axe de 1,4 m du sol fini </li>
+                <li>soit muni d'un volet de protection </li>
+              </ul>
+            </blockquote>
+            <p><strong>pour les cuisines <a href="FR_cuisine.htm" target="_self">voir détails</a></strong></p>
+            <p>&nbsp;</p>
+            <p><strong>pour les <a href="FR_bain.htm" target="_self">salle &nbsp; de bain</a>: </strong></p>
+            <blockquote>
+              <ul type="circle">
+                <li>interdit en volume 0, 1 et2 </li>
+                <li>interdit dans le sol </li>
+              </ul>
+              <ul>
+                <li>prise rasoir autorisée en volume 2 avec transformateur de séparation (entre 20 VA et
+                  50VA) ce socle peut avoir un indice de protection IP20 </li>
+              </ul>
+              <ul type="circle">
+                <li>autorisé en volume 3 si : <ul type="circle">
+                    <li>soit alimentée individuellement par un transformateur de séparation</li>
+                    <li>soit alimentée en TBTS</li>
+                    <li>soit protéger par un DDR 30 mA (ce qui est aujourd'hui obligatoire pour tous les
+                      circuits )</li>
+                  </ul>
+                </li>
+              </ul>
+            </blockquote>
+            <p><strong>nombre minimum<a href="#minimum" target="_self"> par pièces</a></strong></p>
+            <p>&nbsp;</p>
+            <h4><strong>prises <a name="commandées">commandées</a> :</strong></h4>
+            <p><font color="#000000">Les socles de prises commandées doivent être d'un type à
+            courant nominale de 16 A. </font></p>
+            <p>&nbsp;</p>
+            <p><font color="#000000">Ces socles sont considérés comme des point d'éclairage fixes
+            et donc alimenter par des circuits d'éclairage. La section minimum des fils qui
+            alimentent ces&nbsp; prises est de 1,5 mm<sup>2</sup> et la protection doit être de 16 A
+            maximum par disjoncteur ou 10A par fusible. Chaque socle compte pour un point
+            d'éclairage.</font></p>
+            <p>&nbsp;</p>
+            <p><font color="#000000">Il est conseillé de différencier les prises &quot;commandées
+            &quot; des prises &quot;normales&quot; par un petit repère (symboles, marquage, etc..)</font></p>
+            <p>&nbsp;</p>
+            <p><font color="#000000">La commande des prises ne peut se faire directement par un
+            interrupteur seulement pour un maximum de 2 prises dans la même pièces.. dans le cas où
+            plus de 2 prises devraient être commandées simultanément, il y a lieu alors d'installer
+            un contacteur ou télérupteur, ou un autre organe de commande similaire.</font></p>
+            <p>&nbsp;</p>
+            <p><strong>Prises à courant faible</strong></p>
+            <div align="center"><center><table width="95%" border="1">
+<tbody>
+              <tr>
+                <th class="tbl1"><p class="corps">télévision</th>
+                <th class="tbl1"><p class="corps">téléphone</th>
+              </tr>
+              <tr>
+                <td id="tjau1"><p class="corps">les prises seront placées à coté des prises 16 A 230 V
+                et une au salon à coté de celle de téléphone. </p>
+                <p>Selon la surface A du logement: <ul>
+                  <li>1 prise au minimum&nbsp; si A &lt; 35 m<sup>2</sup> ; </li>
+                  <li>2 prises si A &lt; 100 m<sup>2</sup> </li>
+                  <li>3 prises si&nbsp; A &gt; 100 m<sup>2</sup> </li>
+                </ul>
+                <p>&nbsp;</td>
+                <td id="tjau1"><p class="corps">prises type RJ45&nbsp; à poser de préférence ( fixation
+                à griffe interdit) alimentée par des câbles à 4 paires </p>
+                <p>pour les prises de télécommunication : 1 prise par pièce principale soit <ul>
+                  <li>1 prise à la cuisine, </li>
+                  <li>1 prise au séjour, </li>
+                  <li>1 prise dans chaque chambre. </li>
+                </ul>
+                <ul>
+                  <li>dans un petit logement il faut au minimum 2 socles (cuisine + pièce principale). </li>
+                </ul>
+                </td>
+              </tr>
+              <tr>
+                <td id="tjau1" colSpan="2"><p align="center"><strong>interdit</strong> <br>
+                en volume 0, 1 et 2 des salles de bains ou de douches&nbsp; </p>
+                <p align="left">La distribution télévision et télécommunication doit être prévue
+                avec une liaison entre chaque socle et la GTL. <br>
+                La fixation par griffes n'est pas admise.<br>
+                La hauteur de l'axe des socles doit être au moins à 5 cm du sol fini. <br>
+                La section des cheminements doit être </p>
+                <blockquote>
+                  <ul>
+                    <li><p align="left">de 3 cm<sup>2</sup> au minimum ou </p>
+                    </li>
+                    <li><p align="left">choisir des conduits de 20 mm de diamètre intérieur ou </p>
+                    </li>
+                    <li><p align="left">passer dans des goulottes exclusivement réservée ( on peut mélanger
+                      avec des installations à courant fort seulement s'il existe une séparation
+                      systématique.</p>
+                    </li>
+                  </ul>
+                </blockquote>
+                <p align="left">En cas de prises mixtes (TV + BT + ..) il faut séparer les socles par une
+                cloison. On doit pouvoir intervenir sur un des socle sans démonter l'autre.</td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <h3><strong>I<a name="Interrupteur">nterrupteur</a> et dispositif de commande :</strong></h3>
+            <p>L'intensité nominale d'un interrupteur ne doit pas être inférieur à la somme des
+            intensités des récepteurs raccordés en aval. </p>
+            <p>&nbsp;</p>
+            <p>Un maximum de 2 interrupteur est admis par pièce. Si plus de 2 socles
+            &quot;interrupteur&quot; il faut utiliser un télérupteur ou contacteur ou autres...</p>
+            <p>&nbsp;</p>
+            <p>La hauteur du dispositif de commande est généralement compris entre 80 et 130 cm
+            depuis le sol</p>
+            <p>&nbsp;</p>
+            <p><strong>Disposition des organes de commande dans des couloirs ou halls :</strong></p>
+            <div align="center"><center><table width="90%" border="1">
+<tbody>
+              <tr>
+                <th class="tbl1"><p class="corps">emplacement à moins de 1 mètre de la chaque porte</th>
+                <th class="tbl1"><p class="corps">entre 1 et 2 m de chaque accès :</th>
+                <th class="tbl1"><p class="corps">à plus de 2 m de chaque accès </th>
+              </tr>
+              <tr>
+                <td id="tjau2" align="middle"><p class="corps">pas besoin de voyant lumineux</td>
+                <td id="tjau2" align="middle"><p class="corps">avec voyant lumineux</td>
+                <td id="tjau2" align="middle"><p class="corps">détecteur de présence</td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p><em>note : le dispositif de commande unipolaire ne doit jamais couper
+            les conducteur neutre ou de protection ! (exception pour les télérupteurs dont le retour
+            de poussoirs se fait par le neutre - schéma à 3 fils)</em></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="Equipotentiel">Équipotentiel</a>
+            et terre</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><div align="center"><center><table width="90%" border="1">
+<tbody>
+              <tr>
+                <th width="50%" class="tbl1">Habitat</th>
+                <th width="50%" class="tbl1">industries, immeubles collectifs, chaufferie </th>
+              </tr>
+              <tr>
+                <td width="50%"><p class="corps">Liaisons équipotentielles locales supplémentaires
+                (LELS) </p>
+                <p>Dans une salle de bain ou douche toutes les parties conductrices du bâtiments y
+                compris les conduites d'eau ou gaz, etc.., sont à relier au conducteur d'équipotentiel
+                jaune et vert <ul>
+                  <li>2,5 mm<sup>2</sup> si posé sous tube </li>
+                  <li>4 mm<sup>2</sup> si monté apparent (non protégé) </li>
+                </ul>
+                <p>Ce fil peut être nu ou isolé ( jaune-vert) raccorder soit à une prise, soit au
+                tableau (soit au 2).</p>
+                <p><em>note : Lorsque un radiateur de chauffage central est relié par des canalisations
+                isolantes, il n'y a pas lieu de relier le radiateur et le distributeur à la liaison
+                équipotentielle.<br>
+                De la même manière, il n'y a pas lieu de relier à la liaison équipotentielle les
+                robinets reliés à des canalisations isolantes</em>; cela reste une bonne chose que le
+                faire...(ndlr)<br>
+                </td>
+                <td width="50%"><p class="corps">Relier à l'équipotentiel principale (LEP) <ul>
+                  <li>conducteur principal de protection (à l'aval de l'introduction) </li>
+                  <li>conducteur ou borne principale de terre </li>
+                  <li>canalisations métalliques (eau, gaz, etc..) à l'intérieur du bâtiment </li>
+                  <li>tous les éléments métalliques de la construction </li>
+                </ul>
+                </td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>Le conducteur de terre (fil jaune - vert) relie la borne du répartiteur
+            de terre du tableau à la prise de terre (ou électrode de terre). Cette liaison est à
+            faire dans tous les cas.</p>
+            <p>A la fin des travaux il faut vérifier que la résistance entre le conducteur de
+            protection et les conducteurs polaires (phases)&nbsp; vaut au minimum 250 kohms (tension de mesure 500 V.</p>
+            <p>&nbsp;</p>
+            <h3><a name="Prise">Prise</a> de terre :</h3>
+            <p>Pour la prise de terre utilisé de la cablette d'une section de 25 mm<sup>2</sup>
+            &nbsp;&nbsp; qui forme un anneau fermé dans le béton de la dalle de fondation (radier).</p>
+            <p>&nbsp;</p>
+            <p>Si ce n'est pas possible dérouler 25 m de cablette de 25 mm<sup>2</sup>
+            &nbsp;&nbsp;&nbsp; dans une fouille.</p>
+            <p>&nbsp;</p>
+            <p>Si ce n'est <strong>absolument pas possible</strong> planter des piquets à relier au
+            conducteur de terre. </p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="DDR">DDR</a> (
+            dispositifs différentiels résiduels)</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p class="corps">Tous les circuits doivent être protégé
+            par un&nbsp; DDR 30 mA placé en amont des circuits. Le nombre et le courant nominal est
+            donné&nbsp; dans ce tableau:</p>
+            <div align="center"><center><table width="90%" border="1">
+<tbody>
+              <tr>
+                <th class="tbl1"><p class="corps"><font color="#000000">Surface habitable :<br>
+                monophasé&nbsp; P &lt; 18 kVA</font></th>
+                <td id="tjau1"><p class="corps"><strong>Tous les circuits sont à protéger avec un DDR 30
+                mA placé en amont.</strong> </td>
+              </tr>
+              <tr>
+                <th class="tbl1"><p class="corps"><font color="#000000">surface&nbsp; &lt; 35.1 m<sup>2</sup></font></th>
+                <td id="tjau2"><p class="corps">&nbsp;&nbsp;&nbsp; 1* 25 [A] type AC et 1* 40 [A] type A</td>
+              </tr>
+              <tr>
+                <th class="tbl1"><p class="corps"><font color="#000000">&nbsp;&nbsp; 35 m<sup>2 </sup>&lt;
+                surface&nbsp; &lt; 100.1 m<sup>2</sup></font></th>
+                <td id="tjau2"><p class="corps">&nbsp;&nbsp;&nbsp; 2* 40 [A] type AC et 1* 40 [A] type A</td>
+              </tr>
+              <tr>
+                <th class="tbl1"><p class="corps"><font color="#000000">surface&nbsp; &gt; 100 m<sup>2</sup></font></th>
+                <td id="tjau2"><p class="corps">&nbsp;&nbsp; 3 * 40 [A] type AC et 1* 40 [A] type A</td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>En cas d'alimentation de circuits <strong>extérieurs</strong> pour des
+            applications extérieures non fixées au bâtiment, le DDR doit être spécifique.</p>
+            <p>&nbsp;</p>
+            <p><em>En cas de d'une puissance électrique de chauffage &gt; 8kW, le DDR sera de type 63
+            [A] AC</em></p>
+            <p>&nbsp;</p>
+            <p><em>Le <strong>type A </strong>est à utiliser pour la cuisinière, plaque de cuisson
+            et / le lave-linge (et tout autre appareil à risque de composante continue). On le
+            reconnaît à son symbole noté dessus : </em></p>
+            <p>&nbsp;</p>
+            <p><em>Le <strong>type HI</strong> est à utilisé pour des circuits comportant un
+            congélateur ou des appareils informatique.</em></p>
+            <table width="100%" border="0">
+<tbody>
+              <tr>
+                <td align="center"><p class="corps">symbole du type AC&nbsp;&nbsp; <img alt="diff_AC.gif (1433 octets)" src="diff_AC.gif" WIDTH="104" HEIGHT="40"></td>
+                <td align="center"><p class="corps">symbole du type A :&nbsp;&nbsp; <img alt="diff_A.gif (1503 octets)" src="diff_A.gif" WIDTH="101" HEIGHT="47"></td>
+              </tr>
+</tbody>
+            </table>
+            <p>recommandation :&nbsp; <ul>
+              <li>protéger les circuits de lumière et de prises d'une même pièce par des DDR
+                différents. </li>
+              <li>Placer tous les circuit de chauffage et le fil pilote en aval du même DDR. </li>
+            </ul>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="chauffage">chauffage
+            :</a></h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p class="corps">Pour les appareils de chauffage fixe, il
+            n'est <strong>pas autorisé</strong> d'utiliser un dispositif connecteur ou prise de
+            courant (seul le raccordement direct est autorisé). </p>
+            <p>Il faut prévoir le sectionnement du fi pilote&nbsp; </p>
+            <p>Si le sectionnement est indépendant il faut mettre une indication &quot;Attention fil
+            pilote à sectionner&quot; <ul>
+              <li>sur le tableau de répartition </li>
+              <li>dans la boîte de connexion du chauffage.</li>
+            </ul>
+            <p align="center">&nbsp;<img height="436" alt="chauffage1.GIF (25162 octets)" src="chauffage1.GIF" width="581"></p>
+            <p>Dans le cas de pose d'un chauffage par planché rayonnant&nbsp; il faut : </p>
+            <p>&nbsp;<ul>
+              <li>un dossier technique avec l'indication <ul>
+                  <li>type et nombre d'éléments posés </li>
+                  <li>l'emplacement, la disposition et les longueurs par zone des éléments </li>
+                  <li>la valeur de la puissance par unité de surface&nbsp; (W/m<sup>2</sup>) </li>
+                  <li>l'emplacement des boîtes de raccordements </li>
+                  <li>le types de conducteur, (écran, etc..) </li>
+                  <li>la tension nominale, la résistance nominale </li>
+                  <li>l'intensité nominale des disjoncteurs ou&nbsp; des fusibles et des DDR </li>
+                </ul>
+                <p>&nbsp;</p>
+              </li>
+              <li>Si&nbsp; les fils chauffants sont équipé d'armures ou d'une gaine métallique mis à
+                terre, la valeur du courant défaut du DDR sera au plus 500 mA </li>
+            </ul>
+            <p>&nbsp;<ul>
+              <li>Si les fils chauffants ne sont pas équipé d'armures ou d'une gaine métallique mis à
+                terre, la valeur du courant défaut du DDR sera au plus 30 mA. pour une puissance maximum
+                de 7,5 kW en monophasé 230 V et 13 kW en 400 V </li>
+            </ul>
+            <p>&nbsp;<ul>
+              <li>L'armures ou la gaine métallique d'un fil chauffant doit toujours être reliée au
+                conducteur de protection au <strong>2 extrémités</strong> </li>
+            </ul>
+            <p>&nbsp;<ul>
+              <li>Lors de la pose dans un local d'influence externe supérieure à <a href="image/T33233.htm" target="_self"><em>AD1</em></a> ne peuvent être mis sous un
+                grillage métallique que si ce dernier est mis à la terre </li>
+            </ul>
+            <p>&nbsp;<ul>
+              <li>En cas de pose de conducteur nu ou que légèrement chauffé, posé dans un planché, la
+                source doit TBTS et la tension maximum entre les conducteurs ou la terre soit de 25 V AC
+                ou 60 V DC. </li>
+            </ul>
+            <p>&nbsp;<ul>
+              <li>Le coupe-surintensités doit être un disjoncteur ( en cas de plancher à accumulation
+                à câbles autorégulants, les intensités sont à majoré de 30 % </li>
+            </ul>
+            <p><strong>Dimentionnnement des fils d'alimentation et des coupe-surintensité en fonction
+            des </strong>puissances</p>
+            <table width="100%" border="1">
+<tbody>
+              <tr>
+                <th align="center" width="10%" rowSpan="2" class="tbl1"><p class="corps"><font color="#400040">section des fils Cu isolé au PVC en [mm<sup>2</sup>]</font></th>
+                <th align="center" width="30%" colSpan="3" class="tbl1"><p class="corps"><font color="#400040">planché à accumulation</font></th>
+                <th align="center" width="30%" colSpan="3" class="tbl1"><p class="corps"><font color="#400040">chauffage avec émetteur muraux<br>
+                protégé par disjoncteur</font></th>
+                <th align="center" width="30%" colSpan="3" class="tbl1"><p class="corps"><font color="#400040">chauffage avec émetteur muraux<br>
+                protégé par fusible</font></th>
+              </tr>
+              <tr>
+                <th align="center" width="10%" class="tbl1"><p class="corps"><font color="#400040">disjoncteur
+                : I<sub>n</sub>[A]</font></th>
+                <th align="center" width="10%" class="tbl1"><p class="corps"><font color="#400040">U<sub>n</sub>
+                : 230 V</font></th>
+                <th align="center" width="10%" class="tbl1"><p class="corps"><font color="#400040">U<sub>n</sub>
+                400 V</font></th>
+                <th align="center" width="10%" class="tbl1"><p class="corps"><font color="#400040">disjoncteur
+                : I<sub>n</sub>[A]</font></th>
+                <th align="center" width="10%" class="tbl1"><p class="corps"><font color="#400040">U<sub>n</sub>
+                : 230 V</font></th>
+                <th align="center" width="10%" class="tbl1"><p class="corps"><font color="#400040">U<sub>n</sub>
+                400 V</font></th>
+                <th align="center" width="10%" class="tbl1"><p class="corps"><font color="#400040">fusible
+                : I<sub>n</sub>[A]</font></th>
+                <th align="center" width="10%" class="tbl1"><p class="corps"><font color="#400040">U<sub>n</sub>
+                : 230 V</font></th>
+                <th align="center" width="10%" class="tbl1"><p class="corps"><font color="#400040">U<sub>n</sub>
+                400 V</font></th>
+              </tr>
+              <tr>
+                <th align="center" width="10%" class="tbl1"><p class="corps"><font color="#400040">1,5</font></th>
+                <td align="center" width="10%" bgColor="#00ffff"><p class="corps">16</td>
+                <td align="center" width="10%" bgColor="#00ffff"><p class="corps">1 700</td>
+                <td align="center" width="10%" bgColor="#00ffff"><p class="corps">3 000</td>
+                <td id="tjau1" align="center"><p class="corps">10</td>
+                <td id="tjau1" align="center"><p class="corps">2 250</td>
+                <td id="tjau1" align="center"><p class="corps">4 000</td>
+                <td id="tjau2" align="center" width="10%"><p class="corps">10</td>
+                <td id="tjau2" align="center" width="10%"><p class="corps">2 250</td>
+                <td id="tjau2" align="center" width="10%"><p class="corps">4 000</td>
+              </tr>
+              <tr>
+                <th align="center" width="10%" class="tbl1"><p class="corps"><font color="#400040">2,5</font></th>
+                <td align="center" width="10%" bgColor="#00ffff"><p class="corps">25</td>
+                <td align="center" width="10%" bgColor="#00ffff"><p class="corps">3 400</td>
+                <td align="center" width="10%" bgColor="#00ffff"><p class="corps">6 000</td>
+                <td id="tjau1" align="center"><p class="corps">20</td>
+                <td id="tjau1" align="center"><p class="corps">4 500</td>
+                <td id="tjau1" align="center"><p class="corps">8 000</td>
+                <td id="tjau2" align="center" width="10%"><p class="corps">16</td>
+                <td id="tjau2" align="center" width="10%"><p class="corps">3 500</td>
+                <td id="tjau2" align="center" width="10%"><p class="corps">6 400</td>
+              </tr>
+              <tr>
+                <th align="center" width="10%" class="tbl1"><p class="corps"><font color="#400040">4</font></th>
+                <td align="center" width="10%" bgColor="#00ffff"><p class="corps">32</td>
+                <td align="center" width="10%" bgColor="#00ffff"><p class="corps">4 200</td>
+                <td align="center" width="10%" bgColor="#00ffff"><p class="corps">7 300</td>
+                <td id="tjau1" align="center"><p class="corps">25</td>
+                <td id="tjau1" align="center"><p class="corps">5 750</td>
+                <td id="tjau1" align="center"><p class="corps">-</td>
+                <td id="tjau2" align="center" width="10%"><p class="corps">20</td>
+                <td id="tjau2" align="center" width="10%"><p class="corps">4 500</td>
+                <td id="tjau2" align="center" width="10%"><p class="corps">8 000</td>
+              </tr>
+              <tr>
+                <th align="center" width="10%" class="tbl1"><p class="corps"><font color="#400040">6</font></th>
+                <td align="center" width="10%" bgColor="#00ffff"><p class="corps">40</td>
+                <td align="center" width="10%" bgColor="#00ffff"><p class="corps">5 400</td>
+                <td align="center" width="10%" bgColor="#00ffff"><p class="corps">9 300</td>
+                <td id="tjau1" align="center"><p class="corps">32</td>
+                <td id="tjau1" align="center"><p class="corps">7 250</td>
+                <td id="tjau1" align="center"><p class="corps">-</td>
+                <td id="tjau2" align="center" width="10%"><p class="corps">25</td>
+                <td id="tjau2" align="center" width="10%"><p class="corps">7 250</td>
+                <td id="tjau2" align="center" width="10%"><p class="corps">-</td>
+              </tr>
+              <tr>
+                <th align="center" width="10%" class="tbl1"><p class="corps"><font color="#400040">10</font></th>
+                <td align="center" width="10%" bgColor="#00ffff"><p class="corps">50</td>
+                <td align="center" width="10%" bgColor="#00ffff"><p class="corps">7 500</td>
+                <td align="center" width="10%" bgColor="#00ffff"><p class="corps">13 000</td>
+                <td id="tjau1" align="center"><p class="corps">-</td>
+                <td id="tjau1" align="center"><p class="corps">-</td>
+                <td id="tjau1" align="center"><p class="corps">-</td>
+                <td id="tjau2" align="center" width="10%"><p class="corps">-</td>
+                <td id="tjau2" align="center" width="10%"><p class="corps">&nbsp;</td>
+                <td id="tjau2" align="center" width="10%"><p class="corps">&nbsp;</td>
+              </tr>
+</tbody>
+            </table>
+            <p><em>pour plus de renseignements consulter la NF C15-100 art . 753 et 771.314</em></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="foudre">Foudre</a>
+            et parafoudres</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<table border="0" width="100%">
+<tbody>
+              <tr>
+                <td><p class="corps">Ci-contre en rouge: densités de foudroiement (niveau kéraunique
+                NK)&nbsp; supérieur aux <a href="../Instal.htm#influence" target="_self">influences</a>
+                externes <a href="image/T5122.htm#AQ" target="_self">AQ2 </a>(plus de 25 jours / année) </p>
+                <h4>Installation de parafoudre :</h4>
+                <p>pour une alimentation BT <ul>
+                  <li>bâtiment&nbsp; équipé d'un paratonnerre : <font color="#ff0000">toujours obligatoire</font>
+                  </li>
+                  <li>ligne partiellement ou entièrement aérienne&nbsp; avec des&nbsp; lignes constituées
+                    de conducteurs isolé avec un écran métallique relié à la terre ou avec un conducteur
+                    relié à la terre <ul>
+                      <li>non obligatoire si <a href="image/T5122.htm#AQ" target="_self">AQ1</a> (NK &lt; 25 - en
+                        jaune sur la carte) </li>
+                      <li><font color="#ff0000">obligatoire</font> si <a href="image/T5122.htm#AG" target="_self">AG2</a>
+                        ( NK &gt;25 - en rouge sur la carte)<em> Exception par analyse du risque selon guide UTE-C
+                        15-443</em> </li>
+                    </ul>
+                  </li>
+                  <li>ligne entièrement souterraine : jamais obligatoire </li>
+                </ul>
+                <p>&nbsp;</p>
+                <p><em>selon tableau 771 D</em></p>
+                <blockquote>
+                  <p>Recommandation : </p>
+                  <p>protéger les lignes de communication avec un parafoudre si celui-ci est exigé en BT.</p>
+                </blockquote>
+                <p>&nbsp;</td>
+                <td><img alt="Foudre.gif (21296 octets)" src="Foudre.gif" WIDTH="337" HEIGHT="375"></td>
+              </tr>
+</tbody>
+            </table>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="glossaire">glossaire</a></h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><h3><a name="glossaire">glossaire</a> : et <a href="Nibt2k_2.htm" target="_self">autres définitions</a></h3>
+            <div align="center"><center><table width="100%" border="0">
+<tbody>
+              <tr>
+                <td width="38"><p class="corps">AC </p>
+                <p class="corps">AGCP</p>
+                <p class="corps">BT</p>
+                <p class="corps">DC</p>
+                <p class="corps">DCL</p>
+                <p class="corps">DDR</p>
+                <p class="corps">DPN</p>
+                <p class="corps">GTL</p>
+                <p class="corps">HI</p>
+                <p class="corps">&nbsp;</p>
+                <p class="corps">LELS</p>
+                <p class="corps">LEP</p>
+                <p class="corps">PRE</p>
+                <p class="corps">TBT</p>
+                <p class="corps">TBTS</p>
+                <p class="corps">&nbsp;</td>
+                <td width="685"><p class="corps">Courant ou tension alternative (par exemple le réseau 50
+                Hz) </p>
+                <p class="corps">appareil général de commande et de protection</p>
+                <p class="corps">Basse tension (entre 50 V AC ou 120 V DC et 1000 V AC - L-L -&nbsp; ou
+                600A AC - L-PE- ou 1200V DC)</p>
+                <p class="corps">Courant ou tension continue (par exemple pile)</p>
+                <p class="corps">Dispositif Connections Luminaire</p>
+                <p class="corps">Dispositif différentiel résiduel</p>
+                <p class="corps">Disjoncteur phase neutre (pouvoir de coupure 4500 A le DX est à 6000A
+                alors que le déclic n'a que 3000A)</p>
+                <p class="corps">Gaine Technique Logement</p>
+                <p class="corps">Haute Immunité&nbsp; ou à immunité renforcée (type de DDR qui diminue
+                les risques de déclenchements en cas d'équipements perturbateurs</p>
+                <p class="corps">Liaisons Équipotentielles Locales Supplémentaires</p>
+                <p class="corps">Liaison Equipoptentielle Principale </p>
+                <p class="corps">Plancher rayonnant électrique</p>
+                <p class="corps">Très Basse Tension</p>
+                <p class="corps">Très Basse Tension de Sécurité (transformateur de séparation en plus)</p>
+                <p class="corps">&nbsp;</td>
+              </tr>
+</tbody>
+            </table>
+            </center></div></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    </div><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">Questions
+            / Réponses</span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><!--webbot bot="HTMLMarkup" StartSpan -->
+<IFRAME src="http://electricite.aceboard.fr/226794-5794-0-.htm" name="zone1" frameborder="0" scrolling="no" width="100%" height="1000"><!--webbot BOT="HTMLMarkup" endspan --> cette page n'est pas optimisée pour votre navigateur <!--webbot bot="HTMLMarkup" StartSpan --></IFRAME><!--webbot BOT="HTMLMarkup" endspan --> </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp; </p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><p class="auto-style1"><a href="../../I_index.htm" target="_parent"><img src="../../Divers/Fond/dsdem.gif" alt="home" WIDTH="96" HEIGHT="108"></a></td>
+      </tr>
+    </table>
+    </center></div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

@@ -1,0 +1,82 @@
+<html>
+
+<head>
+<title>Question 28</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "boof..."+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute == 5)
+	{window.open ("../Q1NFC15100/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la réponse est juste :
+	if (form1.reponse.value=="AG2" || form1.reponse.value=="AG 2" )
+	{
+window.open("Qnibt29.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la réponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "ouvres une fois ton classeur !";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "partie 5";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + " code AG";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "tableau  512.2.7";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h1>Conditions d'environnement</h1>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+      Quel est le code des influences externes correspondant la rÈsistance aux chocs IK07
+      ? <br>
+      <input TYPE="text" NAME="reponse" SIZE="16" onfocus="this.value=''"></p>
+      <p><input TYPE="button" VALUE="ce doit Ítre juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voil‡ ce que j'en pense : </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de fautes ‡ cette question : <textarea NAME="nfautes" ROWS="1" COLS="3"></textarea>
+      </p>
+    </form>
+    </td>
+    <td><img src="../Q2nibt2k/Qnibt28.gif" WIDTH="240" HEIGHT="197"> </td>
+  </tr>
+</table>
+</body>
+</html>

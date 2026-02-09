@@ -1,0 +1,396 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="../Electr/code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur les automates programmables </title>
+<meta NAME="description" CONTENT=" tout savoir sur les automates programmables">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="dS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20110831">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<base target="principal">
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body>
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center">Programmer avec
+            PRS - 21 pour sestep 290</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><blockquote>
+              <blockquote>
+                <p>&nbsp;</p>
+                <p>&nbsp;<font face="Times"></p>
+                <h3 align="justify">Accès au programme</h3>
+                <p>&nbsp;<b></p>
+                <p align="justify"></b>&nbsp;</p>
+                <p align="justify">Pour lancer l&#146;exécution de ce programme, il est préférable de
+                commencer par le fichier START . </font><font face="Times" size="2">Attention sous Windows
+                95, le superviseur a peut-être créer un raccourci dans le menu Démarrer qu&#146;il a
+                peut-être nommé PRS-21.</font><font face="Times"> Une fois la fenêtre ouverte il y a 4
+                possibilités:</p>
+                <p align="justify">continuer ( choix par défaut) : <b>presser la touche <i>ENTER</i></b></p>
+                <p align="justify">2 choix d&#146;impression</p>
+                <p align="justify">quitter ce logiciel presser la touche <i>ESC</i></p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">Une fois parvenu dans votre logiciel, votre écran affiche cette ligne
+                &quot;menu&quot;:</font><font face="Times" size="2"></p>
+                <p align="justify"></font>&nbsp;<font face="Times"><b></p>
+                <p align="justify">W</b>orkstation <b>S</b>90 <b>P</b>rogram</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">Pour créer un nouveau programme, choisissez le menu &quot;<i>program</i>&quot;
+                et la commande &quot;<i>New</i>&quot;; donnez un nom à votre nouveau programme et cliquez
+                sur <i>F10</i> pour valider votre choix. La ligne de menu se modifie en ajoutant quelques
+                options: </font><font face="Times" size="2"></p>
+                <p align="justify"></font>&nbsp;<font face="Times"><b></p>
+                <p align="justify">W</b>orkstation <b>S</b>90 <b>P</b>rogram <b>P</b>ath <b>E</b>lement <b>v</b>iew</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">avec comme commandes correspondantes:</font></p>
+                <table cellSpacing="1" cellPadding="3" width="457" border="1">
+<tbody>
+                  <tr>
+                    <td vAlign="top" width="19%"><font face="Times"><b><p align="justify">H</b>elp</p>
+                    <b><p align="justify">C</b>omputer setup</p>
+                    <b><p align="justify">P</b>rinter setup</p>
+                    <b><p align="justify">R</b>eturn to DOS</font></td>
+                    <td vAlign="top" width="14%">&nbsp;</td>
+                    <td vAlign="top" width="19%"><font face="Times"><b><p align="justify">N</b>ew</p>
+                    <b><p align="justify">O</b>pen</p>
+                    <b><p align="justify">C</b>lose</p>
+                    <b><p align="justify">S</b>ave</p>
+                    <p align="justify">save <b>A</b>s</p>
+                    <b><p align="justify">D</b>ownload</p>
+                    <b><p align="justify">M</b>onitor</p>
+                    <b><p align="justify">F</b>orce</p>
+                    <b><p align="justify">P</b>rint</p>
+                    <b><p align="justify">H</b>ex 8 dump</font></td>
+                    <td vAlign="top" width="16%"><font face="Times"><b><p align="justify">I</b>nsert (ins)</p>
+                    <b><p align="justify">D</b>elete (del)</p>
+                    <b><p align="justify">E</b>dit (enter)</p>
+                    <b><p align="justify">F</b>ind</p>
+                    <b><p align="justify">M</b>ark (end)</p>
+                    <b><p align="justify">C</b>omment Zoom</font></td>
+                    <td vAlign="top" width="22%"><font face="Times"><b><p align="justify">F</b>ind</p>
+                    <b><p align="justify">N</b>ext</p>
+                    <b><p align="justify">P</b>rev</p>
+                    <b><p align="justify">R</b>eplace</font></td>
+                    <td vAlign="top" width="11%"><font face="Times"><b><p align="justify">Z</b>oom</font></td>
+                  </tr>
+</tbody>
+                </table>
+                <p>&nbsp;<font face="Times"></p>
+                <p align="justify">Dans ce menu, nous remarquons que chaque commande a une lettre en
+                majuscule. Cette lettre indique la touche à presser pour utiliser le raccourci clavier de
+                la commande désirée.</p>
+                <p align="justify">L&#146;utilisateur n&#146;a pas accès au menu S90 avec la souris ou
+                les touches de direction. Il faut donc taper directement la lettre S pour ouvrir une
+                nouvelle fenêtre de communication.</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">&nbsp;</p>
+                <h3 align="justify">Description de quelques <a name="commandes">commandes</a></h3>
+                <p align="justify">&nbsp;</p>
+                <p>&nbsp;<b></p>
+                </b><p align="justify">&nbsp;</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">R</b>eturn to DOS permet de quitter le logiciel</p>
+                <p align="justify">&nbsp;</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">N</b>ew crée un nouveau programme</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">O</b>pen ouvre un programme existant</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">C</b>lose quitte le programme en cours</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">S</b>ave enregistre en mémoire le programme</p>
+                <p align="justify">save <b>A</b>s enregistre le programme en cours en modifiant son nom</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">D</b>ownoad charge le programme dans l'AP</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">M</b>onitor permet de visualiser les valeurs ou états du programme en
+                cours d'exécution</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">F</b>orce permet de bloquer des entrées ou des sorties</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">P</b>rint change les paramètres des données à imprimer (sans
+                commander l'impression).</p>
+                <p align="justify">&nbsp;</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">I</b>nsert insère une ligne programme</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">D</b>elete efface une ligne programme</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">E</b>dit crée un ligne programme</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">Menu <b>E</b>dition:</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">Pour Editer une ligne programme, il faut choisir &quot;Edit&quot; dans
+                le menu &quot;Path&quot;. La barre des menu se modifie comme ceci:</font><font face="Times" size="2"></p>
+                <p align="justify"></font>&nbsp;<font face="Times"><b></p>
+                <p align="justify">W</b>IRES <b>C</b>ONTACT <b>F</b>ONCTION <b>D</b>ATA <b>H</b>ORIZONTAL <b>V</b>ERTICAL</p>
+                <p align="justify">&nbsp;</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">H</b>orizontal normal <b>O</b>pen <b>A</b>rith&amp;Shift <b>I</b>n <b>I</b>nsert
+                row <b>I</b>nsert colum</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">V</b>ertical normal <b>C</b>losed <b>C</b>ounters <b>O</b>ut <b>D</b>elete
+                row <b>D</b>elete colum</font><font face="Times" size="2"></p>
+                <p align="justify">&nbsp;</p>
+                <hr width="8%" SIZE="1">
+                <p>&nbsp;<font face="Times"><b></p>
+                <p>p</b>ath <b>P</b>ositive trans <b>D</b>ata Conv. <b>C</b>lear row <b>C</b>lear colum </p>
+                <p></font>&nbsp;<font face="Times" size="2"></p>
+                <p align="justify"></font><font face="Times"><b>N</b>egative trans <b>E</b>valuate</p>
+                <p align="justify">o<b>U</b>tput <b>J</b>ump/Control</font><font face="Times" size="2"></p>
+                <p align="justify">&nbsp;</p>
+                <hr align="left" width="17%" SIZE="1">
+                <p>&nbsp;<font face="Times"><b></p>
+                <p>T</b>imer </p>
+                <p>&nbsp;</p>
+                <p align="justify"><b>X</b>fer</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">&nbsp;</p>
+                <h4 align="justify">Description de quelques <a name="fonctions">fonctions</a></h4>
+                <p align="justify">&nbsp;</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">W</b>IRES ajoute une liaison</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">normal <b>O</b>pen contact ouvert --| |--</p>
+                <p align="justify">normal <b>C</b>losed contact fermé --| / |--</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">P</b>ositiv trans ajoute un élément qui génère une impulsion
+                lorsque son entrée devient active</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">N</b>egativ trans ajoute un élément qui génère une impulsion
+                lorsque son entrée devient inactive</p>
+                <p align="justify">o<b>U</b>put sortie --( )--</p>
+                <p align="justify"></font>&nbsp;<font face="Times" size="2"></p>
+                <p align="justify"></font><font face="Times"><b>C</b>onters compteur CNT </p>
+                <p align="justify">clk Q </p>
+                <p align="justify">rs </p>
+                <p align="justify">PV CV </p>
+                <p align="justify"></font>&nbsp;<font face="Times" size="2"></p>
+                <p align="justify"></font><font face="Times"><b>T</b>imer temporisation </p>
+                <p align="justify">TMR </p>
+                <p align="justify">EN Q </p>
+                <p align="justify">rs </p>
+                <p align="justify">PT ET </p>
+                <p align="justify">&nbsp;</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">D</b>ATA <b>I</b>n (PV ou PT ) pour entrer les valeurs de comptage ou
+                de temporisation</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">D</b>ATA <b>O</b>ut (Cv ou CT) pour entrer les &quot;noms&quot; des
+                compteurs ou des temporisations</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">row pour insérer / effacer une rangée</p>
+                <p align="justify">colum pour insérer / effacer une colonne</p>
+                <p align="justify">&nbsp;</p>
+                <h3 align="justify"><a name="Programmation">Programmation</a>:</h3>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">Vous pouvez maintenant choisir un contact ou une fonction et construire
+                votre pas de programme. Attention il faut laisser à gauche des fonctions de la place pour
+                y placer les contacts de commande. Lorsqu&#146;une ligne contient une fonction, il est
+                préférable de placer d&#146;abord la fonction à sa place, puis de placer les éléments
+                du ladder diagramme. Un pas de programme peut contenir plusieurs entrées, toutefois il
+                est préférable (obligatoire avec PRS-21) qu&#146;il n&#146;y ai qu&#146;une sortie de
+                raccordée.</p>
+                <p align="justify">&nbsp;</p>
+                <p>&nbsp;<b></p>
+                <p align="justify">Avant de passer à une nouvelle ligne de programme, vous devez
+                absolument presser sur la touche F10 pour le l'ordinateur contrôle cette ligne </b>( en
+                cas d'oubli, vous risquez de devoir entièrement retaper votre programme).</p>
+                <p align="justify">&nbsp;</p>
+                <p>&nbsp;<i></p>
+                <p align="justify">Pour: il faut choisir: dans le menu ou presser</i></p>
+                <p align="justify">sauver <b>S</b>ave Program P - S</p>
+                <p align="justify">changer de nom Save <b>A</b>s Program P - A</p>
+                <p align="justify">charger dans le SS <b>D</b>ownload Program P - D</p>
+                <p align="justify">lancer l'exécution start - en tapant &quot;S&quot; S - S - R</p>
+                <p align="justify">stopper l'exécu. stop - en tapant &quot;S&quot; S - S - S</p>
+                <p align="justify">visualiser les états <b>M</b>onitor Program P - M</p>
+                <p align="justify">décaler un cpteur <b>I</b>nsert colum Vertical V - I</p>
+                <p align="justify">liaison verticale <b>V</b>ertical Wires W - V</p>
+                <p align="justify">forcer une sortie <b>F</b>orce Programm P - F</p>
+                <p align="justify">quitter <b>R</b>eturn to DOS Workstation W - R</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">Description de la mémoire de données</p>
+                <p align="justify">&nbsp;</p>
+                <p>&nbsp;<i></p>
+                <p align="justify">Eléments Nombre Numéro de référence Etat après une coupure</i></p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">Entrées 128 X001 - X128 &quot;0&quot; (peuvent faire partie d'une zone
+                rémanente)</p>
+                <p align="justify">Sorties 128 Y001 - Y128 &quot;0&quot; (peuvent faire partie d'une zone
+                rémanente)</p>
+                <p align="justify">Marqueurs 232 C001 - C232 &quot;0&quot; (peuvent faire partie d'une
+                zone rémanente)</p>
+                <p align="justify">Marqueurs </p>
+                <p align="justify">spéciaux 24 C233 - C256 partie de la zone rémanente</p>
+                <p align="justify">Compteurs ou</p>
+                <p align="justify">temporisateur 64 V001 - V064 &quot;0&quot;</p>
+                <p align="justify">registre d'entrée 16 WX01 - WX16 &quot;0&quot;</p>
+                <p align="justify">registre de sortie 16 WY01 - WY16 &quot;0&quot;</p>
+                <p align="justify">registres 63 V066 - V128 &quot;0&quot;</p>
+                <p align="justify">regi. spéciaux 16 V129 - V124 dépend de la fonction avec laquelle ils
+                sont utilisé</p>
+                <p align="justify">contacts pas à pas 8 S101 - S116 </p>
+                <p align="justify">à S801 - S816 dépend du contenu des registres V001 - V008</p>
+                <p align="justify">cpteur rapide 1 V065 &quot;0&quot;</p>
+                <p align="justify">&nbsp;</p>
+                <p align="justify">&nbsp;</font></p>
+              </blockquote>
+            </blockquote>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p class="titre" align="center"><a name="Description">Description</a> des éléments</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>&nbsp;<font face="Times"></p>
+            <h3 align="justify">Les entrées:</h3>
+            <p align="justify">Une entrée est un élément physique, constitué par une borne, qui
+            permet d'amener une information de l'extérieur au CPU. Chaque entrée peut être
+            employée plusieurs fois dans le programme</p>
+            <p align="justify">&nbsp;</p>
+            <h3 align="justify">Les sorties:</h3>
+            <p align="justify">Une sortie est un élément physique, constitué par une borne, qui
+            permet d'amener une information du CPU à l'extérieur. Chaque sortie ne devrait être
+            employée qu'une seule fois dans le déroulement du programme.</p>
+            <p align="justify">Pour chaque pas de programme, on peut avoir plusieurs entrées, mais
+            qu'une seule sortie (ou marqueur).</p>
+            <p align="justify">&nbsp;</p>
+            <h3 align="justify">Les marqueurs:</h3>
+            <p align="justify">Les marqueurs sont des emplacements mémoires réservés pour des
+            étapes intermédiaires sans sortie. Par exemple, au lieu de programmer cette équation:</p>
+            <p align="justify">Y1 = (X1 . X2 . X3) + (X1 . </font><font face="Physique">X2</font><font face="Times"> . </font><font face="Physique">X3</font><font face="Times">) + (</font><font face="Physique">X1</font><font face="Times"> . </font><font face="Physique">X2</font><font face="Times"> . X3) + (</font><font face="Physique">X1</font><font face="Times"> . X2 . </font><font face="Physique">X3</font><font face="Times">)</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Il est plus simple de la programmer ainsi:</p>
+            <p align="justify">(X1 . X2 . X3) = C1,</p>
+            <p align="justify">(X1 . </font><font face="Physique">X2</font><font face="Times"> . </font><font face="Physique">X3</font><font face="Times">) = C2,</p>
+            <p align="justify">(</font><font face="Physique">X1</font><font face="Times"> . </font><font face="Physique">X2</font><font face="Times"> . X3) = C3,</p>
+            <p align="justify">(</font><font face="Physique">X1</font><font face="Times">. X2 . </font><font face="Physique">X3</font><font face="Times">) = C4,</p>
+            <p align="justify">C1 + C2 + C3 + C4 = Y1</p>
+            <p align="justify">&nbsp;</p>
+            <h3 align="justify">Les marqueurs spéciaux:</h3>
+            <p align="justify">Ce sont des emplacements mémoires qui modifient automatiquement leur
+            contenu.</p>
+            <p align="justify">C241 Bit de non retenue NC - not Carry (par exemple lors d'une
+            addition)</p>
+            <p align="justify">C242 Bit de retenue C - Carry (par exemple lors d'une addition)</p>
+            <p align="justify">C243 Bit test de nullité Z - Zéro (par exemple lors d'une division)</p>
+            <p align="justify">C244 Bit de détection d'erreur ERR</p>
+            <p align="justify">C245 Ever off. ce marqueur est toujours à 0</p>
+            <p align="justify">C246 Base de temps avec cadence de 0,1 s. </p>
+            <p align="justify"></font>&nbsp;<font face="Times" size="2"></p>
+            <h3 align="justify"></font><font face="Times">Les compteurs: </h3>
+            <p align="justify">CNT</p>
+            <p align="justify">entrée des impulsions : clk Q sortie</p>
+            <p align="justify">remise à zéro du cpteur: rs </p>
+            <p align="justify">(data in) valeur de consigne PV CV </font><font face="Times" size="3">(data
+            out) nom du cpteur - V001</p>
+            <p align="justify"></font>&nbsp;<font face="Times"></p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Le compteur sert à sommer dans le registre Vnnn un nombre de flan
+            positif sur l'entrée CLK. Dès que ce nombre égale la valeur de consigne PV, la sortie Q
+            est mise à &quot;1&quot;. Pour remettre à &quot;0&quot; le contenu de Vnnn, il faut
+            donner une impulsion &quot;1&quot; sur RS (Reset)</p>
+            <p align="justify"></font>&nbsp;<font face="Times" size="2"></p>
+            <h4 align="justify"></font><font face="Times">Timer: </h4>
+            <p align="justify">TMR </p>
+            <p align="justify">entrée du signal EN Q sortie</p>
+            <p align="justify">remise à zéro de la tempo: rs </p>
+            <p align="justify">(data in) valeur de consigne PT ET (data out) nom de la tempo</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">La temporisation met sa sortie Q à &quot;1&quot; lorsque l'entrée EN
+            a été à &quot;1&quot; pendant un temps déterminé en PT (en dixième de seconde). Si
+            l'entrée EN revient à &quot;0&quot;, le comptage du temps s'arrête sans pour autan
+            revenir à zéro (pour cela il faut mettre &quot;1&quot; sur le RS).</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Attention les noms des registres (compteurs, temporisations) sont les
+            mêmes. Il faut prendre garde à ne jamais donner deux fois le même nom (par exemple
+            V003) pour des fonctions différentes.</p>
+            <p align="justify">&nbsp;</p>
+            <h4 align="justify">Les contacts pas à pas:</h4>
+            <p align="justify">Ils se caractérisent par un registre (V001 à V008) et des contacts
+            désignés par la lettre &quot;S&quot;.</p>
+            <p align="justify">Ils se note Snxx.</p>
+            <p align="justify">Le &quot;n&quot; correspond au numéro du registre (par exemple S3xx
+            pour le registre V003)</p>
+            <p align="justify">Les &quot;xx&quot; indique lequel des contacts est actif en fonction
+            par exemple du nombre d'impulsions comptées du compteur . Une fonction qui agit à la
+            troisième impulsion sur une compteur V005 se note S503.</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">Il existe beaucoup d'autres fonctions - addition, soustraction,
+            multiplication, saut, etc. etc&#133;- que nous ne traitons pas dans le cadre de ce cours.</p>
+            <p align="justify">&nbsp;</p>
+            <p align="justify">&nbsp;</font></p>
+            <dir>
+              <ul>
+                <blockquote>
+                  <blockquote>
+                    <p>&nbsp;</p>
+                  </blockquote>
+                </blockquote>
+              </ul>
+            </dir>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+          <td width="50%"><p class="auto-style1"><a href="../I_index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" width="96" height="108" alt="dsdem.gif (1088 octets)"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+<script language="JavaScript"> <!--
+function click()
+{
+if (event.button==2)
+{
+alert('dS_de_M vous remercie pour votre visite');
+}
+}
+document.onmousedown=click
+//-->
+</script>
+
+</html>

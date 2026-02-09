@@ -1,0 +1,174 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=ProgId content=Word.Document>
+<link rel=File-List href="img/filelist.xml">
+<link rel=Edit-Time-Data href="img/editdata.mso">
+<link rel=themeData href="img/themedata.thmx">
+<link rel=colorSchemeMapping href="img/colorschememapping.xml">
+
+
+<style type="text/css">
+.auto-style2 {
+	border-collapse: collapse;
+	border: 2px solid #000080;
+}
+.auto-style3 {
+	color: #0066CC;
+}
+.auto-style4 {
+	color: #FF3333;
+}
+.auto-style5 {
+	color: #800080;
+}
+.auto-style7 {
+	color: #008000;
+}
+.auto-style8 {
+	color: #FF00FF;
+}
+.auto-style15 {
+	text-align: center;
+}
+
+			.code dt
+			{
+				color:#B9BDB6;
+			}
+
+			.blue
+			{
+				color:#4FA1CF;
+			}
+		
+			.code dd
+			{
+				color:#B9BDB6;
+			}
+			
+			.auto-style16 {
+	color: #800000;
+}
+			
+			.auto-style17 {
+	font-size: x-small;
+}
+			
+			</style>
+
+
+</head>
+
+<body lang=FR-CH style='tab-interval:35.45pt' bgcolor='#F9F9F9'>
+
+		<span style='mso-spacerun:yes'>
+
+<table class="auto-style2" style="width: 80%" align="center">
+	<tr>
+		<td style="width: 60%; height: 40%;"><span style='mso-spacerun:yes'>
+
+
+		<span class="auto-style3">&lt;canvas</span> <span class="auto-style4">id</span> =<span class="auto-style5">&quot;canv56&quot;</span>
+		<span class="auto-style4">width</span> =<span class="auto-style5">&quot;300&quot;</span>
+		<span class="auto-style4">height</span> =<span class="auto-style5"> 
+		&quot;400&quot;</span><span class="auto-style3">&gt;</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+votre navigateur n'accepte pas Canvas  <br>
+		<span class="auto-style3">&lt;/canvas&gt;</span><br>
+		<span class="auto-style3">&lt;script&gt;<br>
+
+		<strong>&nbsp;</strong></span><strong>var</strong> canv56 =<span class="auto-style3">
+		<span class="auto-style7">document.getElementById(</span><span class="auto-style8">'canv56'</span>);<br></span>
+		<strong>&nbsp;var</strong> context56 =<span class="auto-style3"> <span class="auto-style7">canv56.getContext(</span><span class="auto-style8">'2d'</span><span class="auto-style7">);</span></span><dt>
+		<dt>var dernierX = canv57.width * Math.random();
+		</dt>
+		<dt>var dernierY = canv57.height * Math.random();
+		</dt>
+		<dt>var hue = 0;&nbsp; <span class="auto-style16">&nbsp;// couleur</span></dt>
+		<dt>function animate() { </dt>
+		<dd>context57.save();<br></dd>
+		<dd>context57.lineCap = &quot;round&quot;; </dd>
+		<dd>context57.beginPath(); </dd>
+		<dd>context57.lineWidth = 5 + Math.random() *
+		10;<br></dd>
+		<dd>context57.moveTo(dernierX, dernierY); </dd>
+		<dd>dernierX = canv57.width * Math.random(); 
+
+		<span style='mso-spacerun:yes'>
+
+		<span class="auto-style16">// prochain point</span></span></dd>
+		<dd>dernierY = canv57.height * Math.random(); </dd>
+		<dd class="auto-style17"><em>context57.bezierCurveTo(canv57.width * Math.random(),&nbsp; canv57.height * Math.random(), 
+		</em> </dd>
+		<dd><em><span class="auto-style17">canv57.width * Math.random(), canv57.height * Math.random(),&nbsp; dernierX, dernierY);</span></em><br> </dd>
+		<dd>hue = hue + 10 * Math.random();&nbsp;
+
+		<span style='mso-spacerun:yes'>
+
+		<span class="auto-style16">// modification de la couleur</span></span></dd>
+		<dd>context57.strokeStyle = &quot;hsl(&quot;+ hue +&quot;,50%,50%)&quot;;
+		</dd>
+		<dd>context57.shadowColor = &quot;white&quot;; </dd>
+		<dd>context57.shadowBlur = 10; </dd>
+		<dd>context57.stroke();<br></dd>
+		<dd>context57.restore(); </dd>
+		<dt>}<br></dt>
+		<dt>function assombrir() { </dt>
+		<dd>context57.fillStyle = &quot;rgba(0,0,0,0.1)&quot;; </dd>
+		<dd>context57.fillRect(0, 0, 
+		canv57.width, canv57.height); </dd>
+		<dt>} </dt>
+		<dt>setInterval(animate, 100); </dt>
+		<dt>setInterval(assombrir, 40); </dt>
+		<dt>
+		</dt>
+		<dt><span class="auto-style7">&nbsp; </span><span class="auto-style3">&lt;/script&gt;</span></span></td>
+		<td class="auto-style15" >
+
+		<span style='mso-spacerun:yes'>
+		<br>&nbsp;
+		<canvas id ="canv57" width ="300" height = "400">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<script>
+var canv57 = document.getElementById('canv57');
+var context57 = canv57.getContext('2d');
+  
+var dernierX = canv57.width * Math.random();
+var dernierY = canv57.height * Math.random();
+var hue = 0;
+function animate() {
+  context57.save();
+  context57.lineCap = "round";
+  context57.beginPath();
+  context57.lineWidth = 5 + Math.random() * 10;
+  context57.moveTo(dernierX, dernierY);
+  dernierX = canv57.width * Math.random();
+  dernierY = canv57.height * Math.random();
+  context57.bezierCurveTo(canv57.width * Math.random(), canv57.height * Math.random(), canv57.width * Math.random(), canv57.height * Math.random(), dernierX, dernierY);
+  hue = hue + 10 * Math.random();
+  context57.strokeStyle = "hsl("+ hue +",50%,50%)";
+  context57.shadowColor = "white";
+  context57.shadowBlur = 10;
+  context57.stroke();
+  context57.restore();
+ }
+function assombrir() {
+  context57.fillStyle = "rgba(0,0,0,0.1)";
+  context57.fillRect(0, 0, canv57.width, canv57.height);
+} 
+setInterval(animate, 100);
+setInterval(assombrir, 40);  
+     </script>
+</td>
+	</tr>
+</table>
+
+
+</span>
+
+</body>
+
+</html>

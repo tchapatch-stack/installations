@@ -1,0 +1,84 @@
+<html>
+
+<head>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"voir partie 5 !!"+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = form1.nfautes.value;
+	if (nombre_faute >= 5)
+	{window.open ("../Q2NFC15100/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la réponse est juste :
+	if (parseInt(form1.reponse.value)==25 )
+	{
+	window.open ("Qnibt39.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la réponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "tu dervais le savoir !!";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "voir art. 54x"+"\n";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "art.. 544"+"\n";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + " art. 544.1";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+
+<title>Question 38</title>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h2>dimensionnement des conducteurs</h2>
+
+<table>
+  <tr>
+    <td><img src="../Q1nibt2K/equipo.jpg" width="459" height="344" alt="equipo.jpg (24442 octets)"> </td>
+    <td><form NAME="form1">
+      <p><br>
+      Quelle est la section maximum impossable en mm<sup>2</sup>  <br>
+      des conducteurs principaux d'ÈquipotentialitÈ en cuivre <input TYPE="text" NAME="reponse" SIZE="10"
+      value="facile non ?" onfocus="this.value=''">mm<sup>2</sup></p>
+      <p><input TYPE="button" VALUE="ce doit Ítre juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voil‡ ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute ‡ cette question : <textarea NAME="nfautes" ROWS="1" COLS="10"></textarea>
+      </p>
+    </form>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

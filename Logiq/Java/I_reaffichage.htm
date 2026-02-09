@@ -1,0 +1,85 @@
+<html>
+
+<head>
+<title>Test Java</title>
+<link rel="stylesheet" Type="Text/css" href="../../Electr/Code11s.css">
+</head>
+
+<body>
+
+<p>exemple d'applet Java pour raffra�chir l'image ( solution ancien jdk)</p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td><span class="code">import java.applet.*;<br>
+    import java.awt.*;<br>
+    <br>
+    public class </span><span class="var">reaf</span><span class="code"> extends Applet
+    implements Runnable {<br>
+    &nbsp;&nbsp; int </span><span class="var">I </span><span class="code">; //</span> compteur
+    boucle<span class="code"><br>
+    &nbsp;&nbsp; int</span><span class="var"> X</span><span class="code"> ; // </span>position
+    X<span class="code"><br>
+    &nbsp;&nbsp; int</span><span class="var"> Y</span><span class="code"> = </span><span class="var">50</span><span class="code"> ; // </span>position Y<span class="code"><br>
+    &nbsp;&nbsp; int </span><span class="var">sens</span><span class="code">=</span><span class="var">1 </span><span class="code">; // </span>sens<span class="code">
+    &nbsp;&nbsp;&nbsp; <br>
+    &nbsp;&nbsp; Thread </span><span class="var">t </span><span class="code">;</span><p><span class="code">&nbsp;&nbsp; public void start()&nbsp;&nbsp; {&nbsp; // </span>Mise en place
+    d'un thread<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if (</span><span class="var">t </span><span class="code">== null) {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">t </span><span class="code"> = new Thread(this);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">t </span><span class="code">.start();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp; }</span></p>
+    <p><span class="code">&nbsp;&nbsp; public void stop() {&nbsp;&nbsp;&nbsp; // </span>Suppression
+    du thread<span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if (</span><span class="var">t </span><span class="code"> != null) {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">t </span><span class="code">.stop();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">t </span><span class="code"> = null;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp; } </span></p>
+    <p><span class="code">&nbsp;&nbsp; public void paint(Graphics </span><span class="var">g</span><span class="code">) {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g</span><span class="code">.drawString (</span><span class="var">&quot;bouge pas !&quot;,X,Y</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }</span></p>
+    <p><span class="code">&nbsp;&nbsp; public void run() {&nbsp;&nbsp; // </span>Affichage
+    permanent <span class="code"><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; while (true)&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; for (</span><span class="var">I=0 ;I&lt;=300 ;I++</span><span class="code">)&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if
+    (</span><span class="var">X ==100</span><span class="code">)<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">sens</span><span class="code"> = </span><span class="var">-1</span><span class="code"> ;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if
+    (</span><span class="var">X == 0</span><span class="code">)<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var"> sens = 1</span><span class="code"> ;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">X=X+1*sens </span><span class="code">;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; repaint();<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; try
+    &nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Thread.sleep(</span><span class="var">50</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; catch
+    (InterruptedException ie)&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; }&nbsp;&nbsp;&nbsp; }<br>
+    }<br>
+    }<br>
+    </span><br>
+    <br>
+    </td>
+    <td width="23%">
+    <applet code="reaf.class" width="150" height="320" align="right">
+installes donc JAVA !    </applet>
+    </td>
+  </tr>
+</table>
+</center></div><div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%"><a href="I_JavaA131.htm"><img src="../../Divers/Fond/titre.gif" alt="titre.gif (1044 octets)" WIDTH="96" HEIGHT="108"></a></td>
+    <td width="50%"><p align="right"><a href="../../I_index.htm"><img src="../../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

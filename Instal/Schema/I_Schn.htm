@@ -1,0 +1,951 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="../../Electr/code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur les interrupteurs à cames électriques </title>
+<meta NAME="description" CONTENT=" tout savoir sur les commandes lumière  ">
+<meta NAME="Keywords" CONTENT="interrupteur, schéma communtateur, va-et-vient, commun, navette">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="dS_de_mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20151105">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<meta NAME="revisit-after" CONTENT="days">
+<base target="principal">
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body>
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h1 align="center" class="titre">particularité
+            de <a name="montage">montage</a> </h1>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p align="left"><em>Les valeurs indiquées peuvent changer
+            selon les pays ou les régions, demandez un complément d'information auprès de votre
+            distributeur.</em></p>
+            <p align="left">&nbsp;</p>
+            <p align="left"><em>voir les normes d'installation <a href="../NIBT/thema/I_Inter.htm" target="_parent">CH-NIBT</a>&nbsp;&nbsp; ou <a href="../NIBT/I_Normes_index.htm" target="_parent">NF C15-100</a></em></p>
+            <table cellSpacing="1" width="100%" border="0">
+<tbody>
+              <tr>
+                <td width="50%">&nbsp; <h3><strong>commande par un seul interrupteur :</strong></h3>
+                <blockquote>
+                  <p>par exemple : la lampe d'une chambre<ul>
+                    <li><img alt="Fr.gif (945 octets)" src="../../Divers/Fond/Fr.gif" width="40" height="29"> : <ul>
+                        <li>maximum 8 lampes par circuit</li>
+                        <li>disjoncteur max 16 A ou fusible 10A&nbsp; </li>
+                        <li>fils 1,5mm<sup>2</sup>)</li>
+                      </ul>
+                      <p>&nbsp;</p>
+                    </li>
+                    <li><img alt="Ch.gif (908 octets)" src="../../Divers/Fond/Ch.gif" width="40" height="29"> :
+                      &nbsp;<ul>
+                        <li>fils 1,5 mm<sup>2</sup> au minimum</li>
+                        <li>si avec des prises T12, T13 ou T15 : disjoncteur max 13 A ou fusible 10A&nbsp; ( dans
+                        l'habitat)</li>
+                      </ul>
+                    </li>
+                  </ul>
+                </blockquote>
+                </td>
+              </tr>
+</tbody>
+            </table>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><a name="interrupteur">interrupteur</a> ( commande depuis 1 endroit)</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><table cellSpacing="1" width="100%" border="0">
+              <tr>
+                <td width="50%"><h3><strong>commande par un seul interrupteur :</strong></h3>
+                <p>&nbsp;</p>
+                <p><font color="#804040"><strong>phase</strong> : conducteur généralement brun raccordé
+                au coupe-surintensité ( fusible ou disjoncteur)</font></p>
+                <p>&nbsp;</p>
+                <p><strong>retour de lampe</strong> : conducteur de liaison entre l'interrupteur et la
+                lampe</p>
+                <p>&nbsp;</p>
+                <p><font color="#0000FF"><strong>neutre</strong> : conducteur bleu conducteur de la lampe
+                au neutre du réseau</font></p>
+                <p>&nbsp;</p>
+                <p><font color="#008000"><strong>protection</strong> ( PE) :&nbsp; conducteur non
+                représenté sur cette animation, relié à la masse conductrice du luminaire et au
+                conducteur de terre</font></p>
+                <p>&nbsp;</p>
+                <p>si l'interrupteur est ouvert la tension entre phase et retour est de 230 V et celle
+                entre le retour et le neutre est nulle.</p>
+                <p>&nbsp;</p>
+                <p>si l'interrupteur est fermé la tension entre phase et retour est de 0 V et celle entre
+                le retour et le neutre est de 230 V.	<i> note : ici le courant est représenté en continu</i></td>
+                <td width="50%">
+ 		<canvas id ="canvSch0" width ="520" height = "400" onclick="voirsouris0(event);">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+
+<script>
+
+var retour;
+var canvSch0 = document.getElementById('canvSch0');
+var contextSch0 = canvSch0.getContext('2d');
+
+window.requestAnimFrame = (function(){
+   return window.requestAnimationFrame || // La forme standardisée
+   window.webkitRequestAnimationFrame || // Pour Chrome et Safari
+   window.mozRequestAnimationFrame || //Pour Firefox 
+   window.oRequestAnimationFrame  || // Pour Opera 
+   window.msRequestAnimationFrame || // Pour Internet Explorer
+   function(callback){ // Dans le cas où le navigateur n'est pas un des précédents.
+     window.setTimeout(callback, 1000 / 60); 
+   };
+})();  
+
+var Ox = 150;
+var Oy = 200;
+var inter = -1;
+var sourisX0;
+var sourisY0;
+var pas=0;
+var Ui="230 [V]";
+var Ul="0 [V]";
+
+function voirsouris0(event) {
+	var XY1rect = canvSch0.getBoundingClientRect(); //**
+	sourisX0 = Math.round(event.clientX- XY1rect.left);
+	sourisY0 = Math.round(event.clientY - XY1rect.top);
+	inter *= -1;
+	if (inter==-1) {
+		Ui="230 [V]";
+		Ul="0 [V]";
+	}
+	if (inter==1) {
+		Ui="0 [V]";
+		Ul="230 [V]";
+	}
+}
+function animateTest(){
+contextSch0.clearRect(0, 0, canvSch0.width, canvSch0.height);
+contextSch0.beginPath();
+contextSch0.strokeStyle =  "rgba(10,10,255,1)"; // neutre
+contextSch0.arc(100	,175,25,0,2*Math.PI,0); // source U
+contextSch0.stroke();
+contextSch0.beginPath();
+contextSch0.moveTo( 100, 151);
+contextSch0.lineTo( 100, 199) ;
+contextSch0.moveTo( 150, 151);
+contextSch0.lineTo( 150, 199) ;
+contextSch0.moveTo( 155, 189);
+contextSch0.lineTo( 150, 199) ;
+contextSch0.lineTo( 145, 189) ;
+contextSch0.stroke();
+contextSch0.beginPath();
+contextSch0.fillStyle  = "rgba(10,10,255,1)";
+		contextSch0.font = "12pt Times, Arial";
+		contextSch0.textAlign = "left";
+		contextSch0.fillText("230 [V]",160,175);
+contextSch0.stroke();
+contextSch0.beginPath();
+contextSch0.lineWidth  = 2;
+contextSch0.strokeStyle =  "black"; // circuit
+contextSch0.beginPath();
+contextSch0.moveTo( 450, 100);
+contextSch0.lineTo( 450, 50) ;
+contextSch0.lineTo( 100, 50);
+contextSch0.lineTo( 100, 150) ;
+contextSch0.stroke();
+contextSch0.beginPath();
+contextSch0.strokeStyle =  "rgba(0,0,255,1)"; // neutre
+contextSch0.moveTo( 100, 200);
+contextSch0.lineTo( 100, 300) ;
+contextSch0.lineTo( 450, 300) ;
+contextSch0.lineTo( 450, 250) ;
+contextSch0.stroke();
+contextSch0.beginPath();
+contextSch0.strokeStyle =  "rgba(250,0,100,1)"; // 
+contextSch0.moveTo( 450, 150) ;//entre inter et lampe
+contextSch0.lineTo( 450, 200) ;
+contextSch0.stroke();
+if (inter== -1) {
+	contextSch0.beginPath();
+	contextSch0.strokeStyle ="rgba(200,20,200,1)"; //inter
+	contextSch0.lineWidth  = 3;
+	contextSch0.moveTo( 430, 100);
+	contextSch0.lineTo( 450, 150) ;
+	contextSch0.stroke();
+contextSch0.beginPath();
+	contextSch0.lineWidth  = 1;
+	contextSch0.moveTo( 410, 125);
+	contextSch0.lineTo( 440, 125) ;
+	contextSch0.moveTo( 410, 110);
+	contextSch0.lineTo( 410, 140) ;
+	contextSch0.stroke();
+	}
+if (inter== 1) {
+	contextSch0.beginPath();
+	contextSch0.strokeStyle ="rgba(200,20,200,1)"; //inter
+	contextSch0.lineWidth  = 3;
+	contextSch0.moveTo( 450, 100);
+	contextSch0.lineTo( 450, 150) ;
+	contextSch0.stroke();
+contextSch0.beginPath();
+	contextSch0.lineWidth  = 1;
+	contextSch0.moveTo( 420, 125);
+	contextSch0.lineTo( 450, 125) ;
+	contextSch0.moveTo( 420, 110);
+	contextSch0.lineTo( 420, 140) ;
+	contextSch0.stroke();
+}
+contextSch0.beginPath();   // flèche tension inter
+contextSch0.strokeStyle ="rgba(10,10,255,1)";
+contextSch0.moveTo( 390, 102);
+contextSch0.lineTo( 390, 152) ;
+contextSch0.moveTo( 395, 148);
+contextSch0.lineTo( 390, 152) ;
+contextSch0.lineTo( 385, 148) ;
+contextSch0.stroke();
+contextSch0.beginPath();
+contextSch0.fillStyle  = "rgba(10,10,255,1)";
+		contextSch0.font = "12pt Times, Arial";
+		contextSch0.textAlign = "right";
+		contextSch0.fillText(Ui,382,125);
+contextSch0.stroke();
+
+contextSch0.beginPath();  // lampe 
+if(inter==-1)        {
+	contextSch0.strokeStyle ="rgba(90,90,90,1)"; 
+	}
+if(inter==1)        {
+	contextSch0.strokeStyle ="rgba(250,250,0,1)"; 
+	}
+contextSch0.arc(450,225,25,0,2*Math.PI,0); //lampe
+contextSch0.moveTo( 430, 242);
+contextSch0.lineTo( 470, 208) ;
+contextSch0.moveTo( 430, 208);
+contextSch0.lineTo( 470, 242) ;
+contextSch0.stroke();
+contextSch0.beginPath();   // flèche tension lampe
+contextSch0.strokeStyle ="rgba(10,10,255,1)";
+contextSch0.moveTo( 390, 202);
+contextSch0.lineTo( 390, 252) ;
+contextSch0.moveTo( 395, 248);
+contextSch0.lineTo( 390, 252) ;
+contextSch0.lineTo( 385, 248) ;
+contextSch0.stroke();
+contextSch0.beginPath();
+contextSch0.fillStyle  = "rgba(10,10,255,1)";
+		contextSch0.font = "12pt Times, Arial";
+		contextSch0.textAlign = "right";
+		contextSch0.fillText(Ul,382,225);
+contextSch0.stroke();
+contextSch0.beginPath();
+if(inter==-1)        {
+	contextSch0.strokeStyle ="rgba(250,0,0,0)"; 
+	}
+if(inter==1)        {
+	contextSch0.strokeStyle ="rgba(250,0,0,1)"; 
+	}
+if (pas <350) {
+contextSch0.arc(100 + pas,50,8,0,2*Math.PI,0);
+}
+if (pas >349 && pas<600) {
+contextSch0.arc(450,-300+pas,8,0,2*Math.PI,0);
+}
+if (pas > 599 && pas <950) {
+contextSch0.arc(1050-pas,300,8,0,2*Math.PI,0);
+}
+if (pas > 949 && pas <1200) {
+contextSch0.arc(100,1250-pas,8,0,2*Math.PI,0);
+}
+if (pas>=1200) {
+ pas=1;
+}
+
+
+contextSch0.stroke();
+pas = pas + 2;
+
+ 
+ window.requestAnimFrame(function() {  animateTest()  });
+ };
+ animateTest(); 
+      </script>
+                </td>
+              </tr>
+</tbody>
+            </table>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><a name="commutateur">commutateur</a> (va-et-vient, Sch3)</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <div align="center"><center><table cellPadding="2" width="100%" border="1">
+<tbody>
+              <tr>
+                <td width="100%" colSpan="2"><p align="center">Dans ce cas les interrupteurs sont des
+                commutateurs (3 fils)</p>
+                <p align="center">exemples : une lampe dans un hall&nbsp; </td>
+              </tr>
+              <tr>
+                <td width="50%"><img alt="Sch3.gif (4208 octets)" src="Sch3.gif" width="378" height="267"><p>Les
+                communs sont aussi appellé : <strong>navettes</strong></p>
+                <p>&nbsp;</p>
+                <p><em>note : en cas de disfonctionnement de l'animation cliques une fois<strong> ICI </strong>puis
+                presse en même temps sur les touches <strong>Ctrl</strong> et <strong>F5</strong>.</em></td>
+                <td width="50%">
+                cliquez sur les commutateurs ....<P>
+			 		<canvas id ="canvSch3" width ="520" height = "500" onclick="voirsouris(event)">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+
+<script>
+
+var retour;
+var canvSch3 = document.getElementById('canvSch3');
+var contextSch3 = canvSch3.getContext('2d');
+
+window.requestAnimFrame = (function(){
+   return window.requestAnimationFrame || // La forme standardisée
+   window.webkitRequestAnimationFrame || // Pour Chrome et Safari
+   window.mozRequestAnimationFrame || //Pour Firefox 
+   window.oRequestAnimationFrame  || // Pour Opera 
+   window.msRequestAnimationFrame || // Pour Internet Explorer
+   function(callback){ // Dans le cas où le navigateur n'est pas un des précédents.
+     window.setTimeout(callback, 1000 / 60); 
+   };
+})();  
+
+var Ox = 150;
+var Oy = 200;
+var inter1 = -1;
+var inter2 = 1;
+var sourisX;
+var sourisY;
+var pas=0;
+var Ui="230 [V]";
+var Ul="0 [V]";
+
+function voirsouris(event) {
+	var XYrect = canvSch3.getBoundingClientRect(); //**
+	sourisX = Math.round(event.clientX- XYrect.left);
+	sourisY = Math.round(event.clientY - XYrect.top);
+	if (sourisX > 410 && sourisX < 490 && sourisY < 150 && sourisY > 100)
+	{inter1 *= -1;}
+	if (sourisX > 410 && sourisX < 490 && sourisY < 250 && sourisY > 200)
+	{inter2 *= -1;}
+	if (inter1==inter2) {
+		Ul="230 [V]";
+	}
+	if (inter1 != inter2) {
+		Ul="O [V]";
+	}
+}
+function animate(){
+contextSch3.clearRect(0, 0, canvSch3.width, canvSch3.height);
+contextSch3.beginPath();
+contextSch3.strokeStyle =  "rgba(10,10,255,1)"; // neutre
+contextSch3.arc(100	,175,25,0,2*Math.PI,0); // source U
+contextSch3.stroke();
+contextSch3.beginPath();
+contextSch3.moveTo( 100, 151);
+contextSch3.lineTo( 100, 199) ; //trait de la source
+contextSch3.moveTo( 150, 151);
+contextSch3.lineTo( 150, 199) ;
+contextSch3.moveTo( 155, 189);
+contextSch3.lineTo( 150, 199) ;
+contextSch3.lineTo( 145, 189) ;
+contextSch3.stroke();
+contextSch3.beginPath();
+contextSch3.fillStyle  = "rgba(10,10,255,1)";
+		contextSch3.font = "12pt Times, Arial";
+		contextSch3.textAlign = "left";
+		contextSch3.fillText("230 [V]",160,175);
+contextSch3.stroke();
+contextSch3.beginPath();
+contextSch3.lineWidth  = 2;
+contextSch3.strokeStyle =  "black"; // circuit
+contextSch3.beginPath();
+contextSch3.moveTo( 450, 100);
+contextSch3.lineTo( 450, 50) ;
+contextSch3.lineTo( 100, 50);
+contextSch3.lineTo( 100, 150) ;
+contextSch3.stroke();
+contextSch3.beginPath();
+contextSch3.strokeStyle =  "rgba(0,0,255,1)"; // neutre
+contextSch3.moveTo( 100, 200);
+contextSch3.lineTo( 100, 400) ;
+contextSch3.lineTo( 450, 400) ;
+contextSch3.lineTo( 450, 350) ;
+contextSch3.stroke();
+
+contextSch3.beginPath();
+contextSch3.strokeStyle =  "rgba(250,0,100,1)"; // 
+contextSch3.moveTo( 430, 150) ;//entre inter et inter
+contextSch3.lineTo( 430, 200) ;
+contextSch3.moveTo( 470, 150) ;//entre inter et inter
+contextSch3.lineTo( 470, 200) ;
+contextSch3.stroke();
+contextSch3.beginPath();
+contextSch3.strokeStyle =  "rgba(250,200,100,1)"; // 
+contextSch3.moveTo( 450, 250) ;//entre inter et lampe
+contextSch3.lineTo( 450, 300) ;
+contextSch3.stroke();
+if (inter1== -1) {
+	contextSch3.beginPath();
+	contextSch3.strokeStyle ="rgba(200,20,200,1)"; //inter
+	contextSch3.lineWidth  = 3;
+	contextSch3.moveTo( 435, 150); //contact
+	contextSch3.lineTo( 450, 100) ;
+	contextSch3.moveTo( 430, 150);// retour de l'inter
+	contextSch3.lineTo( 437, 150) ;
+	contextSch3.stroke();
+contextSch3.beginPath();
+	contextSch3.lineWidth  = 1;
+	contextSch3.moveTo( 410, 125);
+	contextSch3.lineTo( 440, 125) ;
+	contextSch3.moveTo( 410, 110);
+	contextSch3.lineTo( 410, 140) ;
+	contextSch3.stroke();
+	}
+if (inter1== 1) {
+	contextSch3.beginPath();
+	contextSch3.strokeStyle ="rgba(200,20,200,1)"; //inter 1
+	contextSch3.lineWidth  = 3;
+	contextSch3.moveTo( 450, 100);
+	contextSch3.lineTo( 470, 150) ;
+	contextSch3.moveTo( 430, 150);// retour de l'inter
+	contextSch3.lineTo( 437, 150) ;
+	contextSch3.stroke();	
+contextSch3.beginPath();
+	contextSch3.lineWidth  = 1;
+	contextSch3.moveTo( 430, 125);
+	contextSch3.lineTo( 460, 125) ;
+	contextSch3.moveTo( 430, 110);
+	contextSch3.lineTo( 430, 140) ;
+	contextSch3.stroke();
+}
+if (inter2== -1) {
+	contextSch3.beginPath();
+	contextSch3.strokeStyle ="rgba(200,20,200,1)"; //inter 2
+	contextSch3.lineWidth  = 3;
+	contextSch3.moveTo( 430, 200); //contact
+	contextSch3.lineTo( 450, 250) ;
+	contextSch3.moveTo( 470, 200);// retour de l'inter
+	contextSch3.lineTo( 463, 200) ;
+	contextSch3.stroke();
+contextSch3.beginPath();
+	contextSch3.lineWidth  = 1;
+	contextSch3.moveTo( 410, 225);
+	contextSch3.lineTo( 440, 225) ;
+	contextSch3.moveTo( 410, 210);
+	contextSch3.lineTo( 410, 240) ;
+	contextSch3.stroke();
+	}
+if (inter2== 1) {
+	contextSch3.beginPath();
+	contextSch3.strokeStyle ="rgba(200,20,200,1)"; //inter 2
+	contextSch3.lineWidth  = 3;
+	contextSch3.moveTo( 450, 250);
+	contextSch3.lineTo( 465, 200) ;
+	contextSch3.moveTo( 470, 200);// retour de l'inter
+	contextSch3.lineTo( 463, 200) ;
+	contextSch3.stroke();	
+contextSch3.beginPath();
+	contextSch3.lineWidth  = 1;
+	contextSch3.moveTo( 430, 225);
+	contextSch3.lineTo( 460, 225) ;
+	contextSch3.moveTo( 430, 210);
+	contextSch3.lineTo( 430, 240) ;
+	contextSch3.stroke();
+}
+
+contextSch3.beginPath();  // lampe 
+if(inter1!=inter2)        {
+	contextSch3.strokeStyle ="rgba(90,90,90,1)"; 
+	}
+if(inter1==inter2)        {
+	contextSch3.strokeStyle ="rgba(250,250,0,1)"; 
+	}
+contextSch3.arc(450,325,25,0,2*Math.PI,0); //lampe
+contextSch3.moveTo( 430, 342);
+contextSch3.lineTo( 470, 308) ;
+contextSch3.moveTo( 430, 308);
+contextSch3.lineTo( 470, 342) ;
+contextSch3.stroke();
+contextSch3.beginPath();   // flèche tension lampe
+contextSch3.strokeStyle ="rgba(10,10,255,1)";
+contextSch3.moveTo( 390, 302);
+contextSch3.lineTo( 390, 352) ;
+contextSch3.moveTo( 395, 348);
+contextSch3.lineTo( 390, 352) ;
+contextSch3.lineTo( 385, 348) ;
+contextSch3.stroke();
+contextSch3.beginPath();
+contextSch3.fillStyle  = "rgba(10,10,255,1)";
+		contextSch3.font = "12pt Times, Arial";
+		contextSch3.textAlign = "right";
+		contextSch3.fillText(Ul,382,325);
+contextSch3.stroke();
+contextSch3.beginPath();
+if(inter1== inter2)        {
+	contextSch3.strokeStyle ="rgba(250,0,0,1)"; 
+	}
+if(inter1!=inter2)        {
+	contextSch3.strokeStyle ="rgba(250,0,0,0)"; 
+	}
+if (pas <350) { // horizontal
+contextSch3.arc(100 + pas,50,8,0,2*Math.PI,0);
+}
+if (pas >349 && pas<400) { //vertical phase
+contextSch3.arc(450,-300+pas,8,0,2*Math.PI,0);}
+
+if (pas > 399 && pas<450 && inter1==-1) { //vertical inter1
+	contextSch3.arc(450+(400-pas)/2,-300+pas,8,0,2*Math.PI,0);
+	}
+	if (pas >449 && pas<500 && inter1==-1) { //vertical commun 1
+		contextSch3.arc(430,-300+pas,8,0,2*Math.PI,0);
+	}
+if (pas > 399 && pas<450 && inter1==1) { //vertical inter1
+	contextSch3.arc(450+(pas-400)/2,-300+pas,8,0,2*Math.PI,0);}
+if (pas >449 && pas<500 && inter1==1) { //vertical commun 1
+		contextSch3.arc(470,-300+pas,8,0,2*Math.PI,0);
+	}
+if (pas >499 && pas<550 && inter2==-1) { //vertical inter 2
+contextSch3.arc(430 +(pas-500)/2 ,-300+pas,8,0,2*Math.PI,0);
+}
+if (pas >499 && pas<550 && inter2==1) { //vertical inter 2
+contextSch3.arc(470 + (500-pas)/2,-300+pas,8,0,2*Math.PI,0);}
+
+if (pas >549 && pas<700) { //vertical 
+contextSch3.arc(450,-300+pas,8,0,2*Math.PI,0);}
+
+if (pas > 699 && pas <1050) {
+contextSch3.arc(1150-pas,400,8,0,2*Math.PI,0);
+}
+if (pas > 1049 && pas <1400) { // remontée
+contextSch3.arc(100,1450-pas,8,0,2*Math.PI,0);
+}
+if (pas>=1400) {
+ pas=1;
+}
+
+
+contextSch3.stroke();
+pas = pas + 2
+;
+
+ 
+ window.requestAnimFrame(function() {  animate()  });
+ };
+ animate(); 
+      </script>
+                </td>
+              </tr>
+</tbody>
+            </table>
+            </center></div></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    </div><div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><a name="permutateur">permutateur</a> ( Sch6)</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <h3><a name="Sch6">commande</a> par plus de 2 interrupteurs :</h3>
+            <div align="center"><center><table cellPadding="2" width="100%" border="1">
+<tbody>
+              <tr>
+                <td width="50%">Dans ce cas le premier et le dernier de la chaîne des interrupteurs sont
+                des commutateurs&nbsp; et tous ceux du centre sont des permutateurs (4 fils).<p>exemple :
+                une lampe dans une cage d'escaliers</td>
+                <td width="50%"><img alt="Sch6.gif (4664 octets)" src="Sch6.gif" width="378" height="267"></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p align="center">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    </div><div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">télérupteur (
+            <a name="relais">relais</a> pas à pas)</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <div align="center"><div align="center"><center><h3><strong><a name="Pap">commande</a> par poussoir (et
+                relais pas à pas):</strong> </h3>
+                <p>Ce type de montage permet de raccorder autant de poussoir que l'on veut en parallèle.
+                Le nombre de fil par poussoir est de 2 (contre 4 sur dans le schéma ci-dessus).</p>
+                <p>&nbsp;</p>
+                <p><em>note : le relais pas à pas commute son contact à chaque impulsion de courant à
+                travers sa bobine.</em></p>
+                <p><em>Il existe des relais pas à pas (télérupteur) qui ont une ou deux entrées
+                supplémentaires qui permettent de forcer la position du contact (en fermé ou ouvert)</em><P>
+				<img alt="Pasapas.gif (4498 octets)" src="Pasapas.gif" width="378" height="267"><p><strong>retour de lampe</strong> : conducteur de liaison entre le relais
+                &nbsp; et la lampe</p>
+                <p>&nbsp;</p>
+                <p><strong>retour de poussoir</strong> : conducteur de liaison entre les poussoirs et le
+                relais
+                
+				
+				
+              <p></p><P>
+				<i>cliquez sur le poussoir....</i></p><P>
+                		<canvas id ="canvPap" width ="520" height = "500"  onclick="voirclic(event)">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+
+<script>
+
+var retour;
+var canvPap = document.getElementById('canvPap');
+var contextPap = canvPap.getContext('2d');
+
+window.requestAnimFrame = (function(){
+   return window.requestAnimationFrame || // La forme standardisée
+   window.webkitRequestAnimationFrame || // Pour Chrome et Safari
+   window.mozRequestAnimationFrame || //Pour Firefox 
+   window.oRequestAnimationFrame  || // Pour Opera 
+   window.msRequestAnimationFrame || // Pour Internet Explorer
+   function(callback){ // Dans le cas où le navigateur n'est pas un des précédents.
+     window.setTimeout(callback, 1000 / 60); 
+   };
+})();  
+
+var Ox = 150;
+var Oy = 200;
+var pousspap = -1;
+var posX;
+var posY;
+var paspap=0;
+var bobinepap =-1;
+var Ul1="relais au repos";
+var clic =0;
+var av=0;
+var av2=0;
+
+function voirclic(event)   {
+	var XYclic = canvPap.getBoundingClientRect();
+	posX = Math.round(event.clientX- XYclic.left);
+	posY = Math.round(event.clientY - XYclic.top);
+	if (posX > 230 && posX < 280 && posY < 150 && posY > 100){
+	clic=1;
+	pousspap=1;
+	paspap=0;
+	av=0;
+	av2=0;
+	}
+if (bobinepap == 1 && pousspap ==1)
+		{bobinepap=0;}
+	if (bobinepap == -1 && pousspap ==1)
+		{bobinepap=1;}
+	if (bobinepap==0){
+		bobinepap=-1;}
+	if (bobinepap==1) {
+		Ul1="le relais reste tiré";
+	}
+	else {
+		Ul1="relais au repos";
+	}
+}
+
+	
+function animatePap(){
+contextPap.clearRect(0, 0, canvPap.width, canvPap.height);
+if (paspap> 400) {pousspap=-1;}
+contextPap.beginPath();
+contextPap.strokeStyle =  "rgba(10,10,255,1)"; // bleu
+contextPap.arc(100	,175,25,0,2*Math.PI,0); // source U
+contextPap.moveTo( 100, 151);
+contextPap.lineTo( 100, 199) ; //trait de la source
+contextPap.stroke();
+
+contextPap.beginPath();
+contextPap.lineWidth  = 2;
+contextPap.strokeStyle =  "black"; // circuit
+contextPap.beginPath();
+contextPap.moveTo( 450, 100);
+contextPap.lineTo( 450, 50) ;
+contextPap.lineTo( 100, 50);
+contextPap.lineTo( 100, 150) ;
+contextPap.moveTo( 275, 100);
+contextPap.lineTo( 275, 50) ;
+contextPap.stroke();
+contextPap.beginPath();
+contextPap.strokeStyle =  "rgba(0,0,255,1)"; // neutre
+contextPap.moveTo( 100, 200);
+contextPap.lineTo( 100, 300) ;
+contextPap.lineTo( 450, 300) ;
+contextPap.lineTo( 450, 250) ;
+contextPap.moveTo( 275, 300);
+contextPap.lineTo( 275, 250) ;
+contextPap.stroke();
+
+contextPap.beginPath();
+contextPap.strokeStyle =  "rgba(250,0,100,1)"; // 
+contextPap.moveTo( 450, 150) ;//entre contact et lampe
+contextPap.lineTo( 450, 200) ;
+contextPap.moveTo( 275, 150) ;//entre inter et bobinepap
+contextPap.lineTo( 275, 210) ;
+contextPap.stroke();
+
+if (bobinepap == -1) {
+	contextPap.beginPath();
+	contextPap.strokeStyle ="rgba(200,20,200,1)"; //contact
+	contextPap.lineWidth  = 3;
+	contextPap.moveTo( 450, 150); //contact
+	contextPap.lineTo( 430, 100) ;
+	contextPap.stroke();
+	}
+if (bobinepap == 1) {
+	contextPap.beginPath();
+	contextPap.strokeStyle ="rgba(200,20,200,1)"; //contact 1
+	contextPap.lineWidth  = 3;
+	contextPap.moveTo( 450, 100);
+	contextPap.lineTo( 450, 150) ;
+	contextPap.stroke();	
+}
+if (pousspap == -1) {
+	contextPap.beginPath();
+	contextPap.strokeStyle ="rgba(200,20,200,1)"; //inter 2
+	contextPap.lineWidth  = 3;
+	contextPap.moveTo( 255, 100); //contact
+	contextPap.lineTo( 275, 150) ;
+	contextPap.stroke();
+contextPap.beginPath();
+	contextPap.lineWidth  = 1;
+	contextPap.moveTo( 240, 140);
+	contextPap.lineTo( 235, 140) ;
+	contextPap.lineTo( 235, 110) ;
+	contextPap.lineTo( 240, 110) ;
+	contextPap.moveTo( 265, 125);
+	contextPap.lineTo( 235, 125) ;
+	contextPap.stroke();
+	}
+if (pousspap == 1) {
+	contextPap.beginPath();
+	contextPap.strokeStyle ="rgba(200,20,200,1)"; //inter 2
+	contextPap.lineWidth  = 3;
+	contextPap.moveTo( 275, 100); //contact
+	contextPap.lineTo( 275, 150) ;
+	contextPap.stroke();	
+contextPap.beginPath();
+	contextPap.lineWidth  = 1;
+	contextPap.moveTo( 250, 140);
+	contextPap.lineTo( 245, 140) ;
+	contextPap.lineTo( 245, 110) ;
+	contextPap.lineTo( 250, 110) ;
+	contextPap.moveTo( 245, 125);
+	contextPap.lineTo( 275, 125) ;
+	contextPap.stroke();
+}
+
+contextPap.beginPath();  // lampe 
+if(bobinepap==-1)        {
+	contextPap.strokeStyle ="rgba(90,90,90,1)"; 
+	}
+else       {
+	contextPap.strokeStyle ="rgba(250,250,0,1)"; 
+	}
+contextPap.arc(450,225,25,0,2*Math.PI,0); //lampe
+contextPap.moveTo( 470, 242);
+contextPap.lineTo( 430, 208) ;
+contextPap.moveTo( 470, 208);
+contextPap.lineTo( 430, 242) ;
+contextPap.rect(225,210,100,40);  // bobinepap
+contextPap.stroke();
+
+contextPap.beginPath();
+contextPap.fillStyle  = "rgba(10,10,255,1)";
+		contextPap.font = "12pt Times, Arial";
+		contextPap.textAlign = "center";
+		contextPap.fillText(Ul1,275,325);
+contextPap.stroke();
+contextPap.beginPath();
+if(bobinepap==1){
+		contextPap.strokeStyle ="rgba(250,0,0,1)"; 
+	}
+	else {
+		contextPap.strokeStyle ="rgba(250,0,0,0)"; 
+	}
+if (paspap <176) { // horizontal
+	contextPap.arc(100 + paspap,50,8,0,2*Math.PI,0);
+	contextPap.stroke();
+	contextPap.beginPath();
+	contextPap.arc(275 + paspap,50,8,0,2*Math.PI,0);
+}
+if (paspap >175 && paspap <400) { //vertical phase
+	contextPap.arc(275,-90+paspap,8,0,2*Math.PI,0);
+	contextPap.stroke();
+	contextPap.beginPath();
+	contextPap.arc(450,-90+paspap,8,0,2*Math.PI,0);
+}
+
+if (paspap > 399 && paspap <750) { // retour horizontal
+	contextPap.arc(400+450-paspap,300,8,0,2*Math.PI,0);
+}
+if (paspap > 751 && paspap <975) { // remontée
+contextPap.arc(100,1020-paspap,8,0,2*Math.PI,0);
+}
+
+if (paspap> 974 && paspap <1326) { // horizontal
+	contextPap.arc(100 + paspap -975,50,8,0,2*Math.PI,0);
+}
+if (paspap >1325 && paspap <1550) { //vertical phase
+	contextPap.arc(450,-1275+paspap,8,0,2*Math.PI,0);
+}
+contextPap.stroke();
+if (paspap>=1550) {
+ paspap=399;
+}
+if (pousspap==1 && bobinepap ==-1) {
+
+contextPap.beginPath();
+contextPap.strokeStyle ="rgba(250,0,0,1)";
+contextPap.arc(275,50+paspap,8,0,2*Math.PI,0);
+contextPap.stroke();
+if (paspap==250){
+		paspap =401;
+}
+}
+
+contextPap.beginPath();
+contextPap.fillStyle  = "rgba(0,0,0,1)";
+		contextPap.font = "14pt Times, Arial";
+		contextPap.textAlign = "center";
+		contextPap.fillText("S",220,130);
+		contextPap.fillText("K",255,200);
+		contextPap.fillText("K",405,120);
+		contextPap.fillText("H",405,220);
+contextPap.stroke();
+contextPap.beginPath();
+	contextPap.strokeStyle ="rgba(0,0,0,1)"; //symbôle pas à pas
+	contextPap.lineWidth  = 1;
+	contextPap.moveTo( 245, 240); 
+	contextPap.lineTo( 245, 230) ;
+	contextPap.lineTo( 305, 230); 
+	contextPap.lineTo( 305, 220) ;
+contextPap.stroke();
+contextPap.beginPath();
+contextPap.fillStyle  = "rgba(0,0,0,1)";
+		contextPap.font = "12pt Times, Arial";
+		contextPap.textAlign = "center";
+		contextPap.fillText("S",50,380);
+		contextPap.fillText("K",50,420);
+		contextPap.beginPath();
+	contextPap.strokeStyle ="rgba(0,0,0,1)"; //ligne chrnonogramme
+	contextPap.lineWidth  = 2;
+	contextPap.moveTo( 80, 380); //ligne S
+	contextPap.lineTo( 480, 380) ;
+	contextPap.moveTo( 80, 420); //ligne S
+	contextPap.lineTo( 480, 420) ;
+	contextPap.stroke();
+	contextPap.beginPath();
+	contextPap.fillStyle = "rgba(90,90,90,1)";  // rectangle du chronogramme
+    contextPap.fillRect(150,360,50,20);
+	contextPap.fillRect(300,360,50,20);
+	contextPap.fillRect(150,400,150,20);
+	contextPap.stroke();
+	contextPap.beginPath();
+	contextPap.strokeStyle ="rgba(0,0,0,1)"; // flèche du chronogramme
+	var x =100;
+	
+	if (pousspap==1 && bobinepap ==1 ){x=150+av2;}
+	if (pousspap==-1 && bobinepap ==1 ){
+	x=150+av2;
+	av=0;
+	if (x+150	+av2 >568){x=288}}
+	if (pousspap==1 && bobinepap !=1 ){x=300+av;av2=0}
+	contextPap.moveTo(x, 320); //ligne S
+	contextPap.lineTo(x, 345);
+	contextPap.moveTo(x-5, 340); //ligne S
+	contextPap.lineTo(x, 345);
+	contextPap.lineTo(x+5, 340);
+	contextPap.stroke();
+	av =av+0.3;
+	av2=av2+0.2;
+
+paspap = paspap + 2;
+
+ 
+ window.requestAnimFrame(function() {  animatePap()  });
+ };
+ animatePap(); 
+      </script>
+			
+               
+         
+            </div></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+          <td width="50%"><p class="auto-style1"><a href="../../I_index.htm" target="_parent"><img src="../../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" width="96" height="108"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

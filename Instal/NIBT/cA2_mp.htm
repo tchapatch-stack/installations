@@ -1,0 +1,265 @@
+<html>
+
+<head><script language="JavaScript">
+
+var In;
+var Imax;
+var If;
+
+function calculIn(form)
+{
+In = form.T1.value;
+voirA3f (In)
+form.T2.value=Amin;// section
+form.T3.value=Imax;// Imax
+form.T4.value=If;//Ifusible
+voirA2f (In)
+form.T22.value=Amin2;// section
+form.T23.value=Imax2;// Imax
+form.T24.value=If2;//Ifusible
+}
+function voirA3f (In)
+{
+if (In <=13 )
+	{
+	Amin =1.5;
+	Imax=13;
+	If=13;
+	}
+if (In >13 && In<= 17.5)
+	{
+	Amin =2.5;
+	Imax=17.5;
+	If=16;
+	}
+if (In >17.5 && In <= 23 )
+	{
+	Amin =4;
+	Imax=23;
+	If=20;
+	}
+if (In >23 && In<= 29 )
+	{
+	Amin =6;
+	Imax=29;
+	If=25;
+	}
+if (In >29 && In<= 39 )
+	{
+	Amin =10;
+	Imax=39;
+	If=32;
+	}
+if (In >39&& In<= 52 )
+	{
+	Amin =16;
+	Imax=52;
+	If=50;
+	}
+if (In >52 && In<= 68 )
+	{
+	Amin =25;
+	Imax=68;
+	If=63;
+	}
+if (In>68 && In<= 83)
+	{
+	Amin =35;
+	Imax=83;
+	If=80;
+	}
+if (In>83 && In<=99 )
+	{
+	Amin =50;
+	Imax=99;
+	If=100;
+	}
+if (In>99 && In<= 125)
+	{
+	Amin =70;
+	Imax=125;
+	If=125;
+	}
+if (In>125 && In<= 150)
+	{
+	Amin =95;
+	Imax=150;
+	If=160;
+	}
+if (In>150 && In<=172 )
+	{
+	Amin =120;
+	Imax=172;
+	If="160";
+	}
+if (In>172 && In<= 196)
+	{
+	Amin =150;
+	Imax=196;
+	If=200;
+	}
+if (In>196 && In<= 223)
+	{
+	Amin =185;
+	Imax=223;
+	If="???";
+	}
+if (In>223 && In<=261 )
+	{
+	Amin =240;
+	Imax=261;
+	If="250";
+	}
+if (In>261 && In<= 298)
+	{
+	Amin =300;
+	Imax=298;
+	If=315;
+	}
+if (In>298 )
+	{
+	Amin="In/2";
+	Imax="-";
+	If="revoir";
+	}
+return Amin;
+return Imax;
+return If;
+}
+function voirA2f (In)
+{
+if (In <=14 )
+	{
+	Amin2=1.5;
+	Imax2=14;
+	If2=13;
+	}
+if (In >14 && In<= 18.5)
+	{
+	Amin2=2.5;
+	Imax2=18.5;
+	If2=16;
+	}
+if (In >18.5 && In <= 25 )
+	{
+	Amin2=4;
+	Imax2=25;
+	If2=25;
+	}
+if (In >25 && In<= 32 )
+	{
+	Amin2=6;
+	Imax2=32;
+	If2=32;
+	}
+if (In >32 && In<= 43 )
+	{
+	Amin2=10;
+	Imax2=43;
+	If2=40;
+	}
+if (In >43 && In<= 57 )
+	{
+	Amin2=16;
+	Imax2=57;
+	If2=50;
+	}
+if (In >57 && In<= 75 )
+	{
+	Amin2=25;
+	Imax2=75;
+	If2=63;
+	}
+if (In>75 && In<= 92)
+	{
+	Amin2=35;
+	Imax2=92;
+	If2=80;
+	}
+if (In>92 && In<=110 )
+	{
+	Amin2=50;
+	Imax2=110;
+	If2=100;
+	}
+if (In>110 && In<= 139)
+	{
+	Amin2=70;
+	Imax2=139;
+	If2=125;
+	}
+if (In>139 && In<= 167)
+	{
+	Amin2=95;
+	Imax2=167;
+	If2=160;
+	}
+if (In>167 && In<=192 )
+	{
+	Amin2=120;
+	Imax2=192;
+	If2="???";
+	}
+if (In>192 && In<= 219)
+	{
+	Amin2=150;
+	Imax2=219;
+	If2=200;
+	}
+if (In>219 && In<= 248)
+	{
+	Amin2=185;
+	Imax2=248;
+	If2=250;
+	}
+if (In>248 && In<=291 )
+	{
+	Amin2=240;
+	Imax2=291;
+	If2="??";
+	}
+if (In>291 && In<= 334)
+	{
+	Amin2=300;
+	Imax2=334;
+	If2=315;
+	}
+if (In>334 )
+	{
+	Amin2="In/2";
+	Imax2="-";
+	If2="revoir";
+	}
+return Amin2;
+return Imax2;
+return If2;
+}
+
+</script>
+
+<title>calcul de In d'une ligne</title>
+<base target="principal">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body>
+
+<form name="C1">
+  <p>réf <strong>A2,&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong>I
+  =<input type="text" name="T1" value="12" size="5" onfocus="this.select()" onchange="calculIn(this.form)"> [A],
+  &nbsp;si <strong>triphasé</strong> :&nbsp; section de la ligne <input type="text"
+  name="T2" value="1.5" size="3"> [mm<span class="exp">2</span>]&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I<span class="ind">adm. max</span><input type="text"
+  name="T3" value="13" size="3"> [A] &nbsp;&nbsp;&nbsp;fusible :<input type="text" name="T4"
+  value="13" size="5"> [A] (coupe en 1,45*<em>I</em><span class="ind">n</span>)<br>
+  isolation<strong> PVC</strong>&nbsp;âme <strong>Cu</strong>,<span class="sym">Q</span> =<strong>30</strong>°C&nbsp;&nbsp;&nbsp;
+  si <strong>mono</strong> : &nbsp;&nbsp; section de la ligne <input type="text" name="T22"
+  value="1.5" size="3"> [mm<span class="exp">2</span>]&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I<span class="ind">adm. max</span><input type="text"
+  name="T23" value="14" size="3"> [A] &nbsp;&nbsp;&nbsp;fusible <input type="text"
+  name="T24" value="13" size="5"> [A] (si surcharge possible)</p>
+</form>
+
+<p>&nbsp;</p>
+</body>
+</html>

@@ -1,0 +1,564 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur le triphasé</title>
+<meta NAME="description" CONTENT=" tout savoir sur le triphasé   ">
+<meta NAME="Keywords" CONTENT="MAGNETISME, triphasé, étoile, triangle, puissance, energie,
+ champ tournant">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 12.0">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20060709">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+</head>
+
+<body><IFRAME src="titre_electro.htm"," name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../Divers/tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">&nbsp;électronique</td>
+          </tr>
+          <tr>
+            <td class="tbl2"><p align="left">condensateurs :</p>
+            <ul>
+              <li><p align="left"><a href="#continue" target="_parent">en DC</a> - transitoire</p>
+              </li>
+              <li><p align="left"><a href="#permanent" target="_parent">AC</a> - permanent</p>
+              </li>
+              <li><p align="left"><a href="#Couplage" target="_parent">couplages</a></p>
+              </li>
+            </ul>
+            <p align="left">&nbsp;</p>
+            <ul>
+              <li><p align="left">le <a href="#Farad" target="_parent">farad</a></p>
+              </li>
+              <li><p align="left">la <a href="#capacité" target="_parent">capacité</a></p>
+              </li>
+            </ul>
+            <p align="left">&nbsp;</p>
+            <ul>
+              <li><p align="left"><a href="#Utilisations" target="_parent">utilisations</a></p>
+              </li>
+            </ul>
+            <p align="left">&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p align="left">avec les moteurs :</p>
+            <ul>
+              <li><p align="left">création d'un 3<sup>ème</sup> pôle pour l'<a href="../Apelm/Moteu/Moteu.htm#MONOP" target="_parent">alimentation monophasée de moteur
+                triphasé</a> </p>
+              </li>
+              <li><p align="left">création d'un 2<sup>ème</sup> pôle dans le <a href="../Apelm/Moteu/Motmon.htm#MONOP" target="_parent">moteur monophasé</a> </p>
+              </li>
+              <li><p align="left">augmentation du couple au démarrage de<a href="../Apelm/Moteu/Motmon.htm#MONOP" target="_parent"> moteur monophasé </a></p>
+              </li>
+            </ul>
+            <hr width="80%" color="#0000FF">
+            <p align="left">Redresseurs :</p>
+            <p align="left">&nbsp;</p>
+            <ul>
+              <li><p align="left"><a href="Redre.htm#mono1" target="_parent">mono-alternance</a> -1 diode</p>
+              </li>
+              <li><p align="left">à <a href="Redre.htm#mono2" target="_parent">2 alternances</a> - 2 diodes ( point
+                milieu)</p>
+              </li>
+              <li><p align="left">à <a href="Redre.htm#mono4" target="_parent">2 alternances</a> - 4 diodes ( pont
+                Graetz)</p>
+              </li>
+              <li><p align="left"><a href="Redre.htm#tri3" target="_parent">triphasé</a>&nbsp; 3 diodes</p>
+              </li>
+            </ul>
+            <p align="left">&nbsp;</p>
+            <hr width="80%" color="#000080">
+            <p align="left">lissage :</p>
+            <ul>
+              <li><p align="left">1<a href="Lissage.htm#lissageC" target="_parent"> condensateur</a></p>
+              </li>
+              <li><p align="left">1<a href="Lissage.htm#lissageL" target="_parent"> inductance</a></p>
+              </li>
+              <li><p align="left">lissage<a href="Lissage.htm#lissa2" target="_parent"> fin</a> ( 2 condensateurs + 1
+                inductance)</p>
+              </li>
+            </ul>
+            <p align="left">&nbsp;</p>
+            <p align="center"><a href="../Divers/Loga/Condoplus.htm" target="_parent"><img alt="math.gif (1052 octets)" src="../Divers/Fond/math.gif" width="40" height="40"></a></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">thèmes associés</td>
+          </tr>
+          <tr>
+            <td class="tbl2" width="10%"><p class="corps"><a href="Uift.htm" target="_parent">représentation
+            vectorielle et temporelle</a> de <em>U</em> et <em>I</em> en monophasés</p>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <ul>
+              <li><a href="corpus_electro.htm#bases" target="_parent">bases</a> </li>
+              <li><a href="corpus_electro.htm#composants" target="_parent">composants</a> </li>
+              <li><a href="corpus_electro.htm#théorie" target="_parent">théorie</a> </li>
+              <li><a href="corpus_electro.htm#résolution" target="_parent">résolution</a> </li>
+            </ul>
+            <p>&nbsp;</p>
+            <p><a href="#siggeny" target="_parent">électronique</a> (pages de Y. S. - également sur
+            le <a href="../cours/boutique.htm" target="_parent">CD</a>)</p>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p>&nbsp;<ul>
+              <li><a href="../Divers/Questions/Crrs.htm" target="_parent">Exercices</a> &nbsp;</li>
+            </ul>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">liens sur le web</td>
+          </tr>
+          <tr>
+            <td class="tbl2" onmouseover="this.className = 'tbl2';" onmouseout="this.className = 'tbl2';" width="10%">&nbsp;<a href="http://subaru2.univ-lemans.fr/enseignements/physique/02/electri/menuelec.html" target="_blank"><ul>
+              <li>physique électrique</a> <a href="http://subaru2.univ-lemans.fr/enseignements/physique/02/electri/menuelec.html" target="_blank"></li>
+            </ul>
+            </a><p>&nbsp;<ul>
+              <li>l'<a onmouseover="window.status = 'vous quitterez les supers rubriques de dS_de_M'" href="http://etronics.free.fr/dossiers/index.htm" target="_blank">électronique vu par un
+                autre</a>(numérique / analogique) </li>
+            </ul>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </div><hr width="50%" color="#0000FF" size="1">
+    </div><!--webbot bot="HTMLMarkup" TAG="XBOT1" endspan-- StartSpan -->
+<IFRAME src="../Divers/menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1800" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot BOT="HTMLMarkup" endspan -->
+<p>&nbsp;. </p>
+    <hr width="50%" color="#0000FF" size="1">
+    <p align="center"><a target="_parent" href="Corpus_electro.htm"><img src="titre.gif" width="40" height="40" alt="titre.gif (1044 octets)"></a></td>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre">Le condensateur :</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left">&nbsp;</p>
+            <p>&nbsp;</p>
+            <p>Le condensateur est l'un des élément des plus intéressant utilisé en électricité.
+            Composé des deux plaques conductrices ( Al, Ag, Cu, Au) séparées par un isolant (
+            diélectrique : papier, mica, polyester,etc..), il est capable d'accumuler des charges
+            électriques. Il présente donc une sur l'une de ses plaques un défaut d'électrons
+            (pôle positif) et sur l'autre un excès d'électrons ( pôle négatif).</p>
+            <p>&nbsp;</p>
+            <p>La <a href="Condo.htm#Capa" target="_parent">capacité</a> d'un condensateur se note <b>C</b>
+            et son unité est le <a href="Condo.htm#Fara" target="_parent">farad</a> <b>F</b>.</p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <h3><strong>Marquage des condensateurs plastiques :</strong></h3>
+            <p>Comme les résistances, certains condensateurs sont marqués avec un code de couleurs
+            (les couleurs correspondent aux mêmes coéficients).</p>
+            <div align="center"><center><table height="284" width="90%" border="1" bordercolorlight="#800080" bordercolordark="#800080" bordercolor="#0000FF">
+<tbody>
+              <tr>
+                <td width="21%" bgColor="#c0c0c0" colSpan="2" height="19"><p align="center"><span class="corps">1 : 1er et 2ème chiffres </span></td>
+                <td width="27%" bgColor="#c0c0c0" colSpan="2" height="19"><p align="center"><span class="corps">2 : multiplicateur</span></td>
+                <td align="center" width="13%" bgColor="#c0c0c0" height="19"><span class="corps">3
+                tolérance</span></td>
+                <td width="10%" bgColor="#c0c0c0" height="19" align="center"><span class="corps">4 tension</span></td>
+                <td width="29%" height="278" rowSpan="11"><img height="175" alt="Condom.gif (1829 octets)" src="Condom.gif" width="219"></td>
+              </tr>
+              <tr>
+                <td align="center" width="8%" bgColor="#c0c0c0" height="20"><span class="corps">0</span></td>
+                <td align="middle" width="13%" bgColor="#000000" height="20"><span class="corps"><font color="#ffffff">noir</font></span></td>
+                <td align="center" width="15%" bgColor="#c0c0c0" height="20"><span class="corps">* 10<sup>0</sup></span></td>
+                <td width="12%" bgColor="#000000" height="20"><span class="corps"></span></td>
+                <td align="center" width="12%" bgColor="#c0c0c0" height="20"><span class="corps"></span></td>
+                <td width="11%" bgColor="#c0c0c0" height="20" align="center"><span class="corps"></span></td>
+              </tr>
+              <tr>
+                <td align="center" width="8%" bgColor="#c0c0c0" height="20"><span class="corps">1</span></td>
+                <td align="middle" width="13%" bgColor="#800000" height="20"><span class="corps">brun</span></td>
+                <td align="center" width="15%" bgColor="#c0c0c0" height="20"><span class="corps">* 10<sup>1</sup></span></td>
+                <td width="12%" bgColor="#800000" height="20"><span class="corps"></span></td>
+                <td align="center" width="12%" bgColor="#c0c0c0" height="20"><span class="corps"></span></td>
+                <td width="11%" bgColor="#c0c0c0" height="20" align="center"><span class="corps">100 V</span></td>
+              </tr>
+              <tr>
+                <td align="center" width="8%" bgColor="#c0c0c0" height="20"><span class="corps">2</span></td>
+                <td align="middle" width="13%" bgColor="#ff0000" height="20"><span class="corps">rouge</span></td>
+                <td align="center" width="15%" bgColor="#c0c0c0" height="20"><span class="corps">* 10<sup>2</sup></span></td>
+                <td width="12%" bgColor="#ff0000" height="20"><span class="corps"></span></td>
+                <td align="center" width="12%" bgColor="#c0c0c0" height="20"><span class="corps"></span></td>
+                <td width="11%" bgColor="#c0c0c0" height="20" align="center"><span class="corps">250 V</span></td>
+              </tr>
+              <tr>
+                <td align="center" width="8%" bgColor="#c0c0c0" height="20"><span class="corps">3</span></td>
+                <td align="middle" width="13%" bgColor="#ff8040" height="20"><span class="corps">orange</span></td>
+                <td align="center" width="15%" bgColor="#c0c0c0" height="20"><span class="corps">* 10<sup>3</sup></span></td>
+                <td width="12%" bgColor="#ff8040" height="20"><span class="corps"></span></td>
+                <td align="center" width="12%" bgColor="#c0c0c0" height="20"><span class="corps"></span></td>
+                <td width="11%" bgColor="#c0c0c0" height="20" align="center"><span class="corps"></span></td>
+              </tr>
+              <tr>
+                <td align="center" width="8%" bgColor="#c0c0c0" height="20"><span class="corps">4</span></td>
+                <td align="middle" width="13%" bgColor="#ffff00" height="20"><span class="corps">jaune</span></td>
+                <td align="center" width="15%" bgColor="#c0c0c0" height="20"><span class="corps">* 10<sup>4</sup></span></td>
+                <td width="12%" bgColor="#ffff00" height="20"><span class="corps"></span></td>
+                <td align="center" width="12%" bgColor="#c0c0c0" height="20"><span class="corps"></span></td>
+                <td width="11%" bgColor="#c0c0c0" height="20" align="center"><span class="corps">630 V</span></td>
+              </tr>
+              <tr>
+                <td align="center" width="8%" bgColor="#c0c0c0" height="16"><span class="corps">5</span></td>
+                <td align="middle" width="13%" bgColor="#00ff00" height="16"><span class="corps">vert</span></td>
+                <td align="center" width="15%" bgColor="#c0c0c0" height="16"><span class="corps">* 10<sup>5</sup></span></td>
+                <td width="12%" bgColor="#00ff00" height="16"><span class="corps"></span></td>
+                <td align="center" width="12%" bgColor="#c0c0c0" height="16"><span class="corps">5%</span></td>
+                <td width="11%" bgColor="#c0c0c0" height="20" align="center"><span class="corps"></span></td>
+              </tr>
+              <tr>
+                <td align="center" width="8%" bgColor="#c0c0c0" height="20"><span class="corps">6</span></td>
+                <td align="middle" width="13%" bgColor="#0000ff" height="20"><span class="corps"><font color="#ffffff">bleu</font></span></td>
+                <td align="center" width="15%" bgColor="#c0c0c0" height="20"><span class="corps">* 10<sup>6</sup></span></td>
+                <td width="12%" bgColor="#0000ff" height="20"><span class="corps"></span></td>
+                <td align="center" width="12%" bgColor="#c0c0c0" height="20"><span class="corps"></span></td>
+                <td width="11%" bgColor="#c0c0c0" height="20" align="center"><span class="corps"></span></td>
+              </tr>
+              <tr>
+                <td align="center" width="8%" bgColor="#c0c0c0" height="23"><span class="corps">7</span></td>
+                <td align="middle" width="13%" bgColor="#800080" height="23"><span class="corps">violet</span></td>
+                <td align="center" width="15%" bgColor="#c0c0c0" height="23"><span class="corps">* 10<sup>7</sup></span></td>
+                <td width="12%" bgColor="#800080" height="23"><span class="corps"></span></td>
+                <td align="center" width="12%" bgColor="#c0c0c0" height="23"><span class="corps"></span></td>
+                <td width="11%" bgColor="#c0c0c0" height="23" align="center"><span class="corps"></span></td>
+              </tr>
+              <tr>
+                <td align="center" width="8%" bgColor="#c0c0c0" height="20"><span class="corps">8</span></td>
+                <td align="middle" width="13%" bgColor="#c0c0c0" height="20"><span class="corps">gris</span></td>
+                <td align="center" width="15%" bgColor="#c0c0c0" height="20"><span class="corps">* 10<sup>8</sup></span></td>
+                <td width="12%" bgColor="#c0c0c0" height="20"><span class="corps"></span></td>
+                <td align="center" width="12%" bgColor="#c0c0c0" height="20"><span class="corps"></span></td>
+                <td width="11%" bgColor="#c0c0c0" height="20" align="center"><span class="corps"></span></td>
+              </tr>
+              <tr>
+                <td align="center" width="8%" bgColor="#c0c0c0" height="20"><span class="corps">9</span></td>
+                <td align="middle" width="13%" bgColor="#ffffff" height="20"><span class="corps">blanc</span></td>
+                <td align="center" width="15%" bgColor="#c0c0c0" height="20"><span class="corps">* 10<sup>9</sup></span></td>
+                <td width="12%" bgColor="#ffffff" height="20"><span class="corps"></span></td>
+                <td align="center" width="12%" bgColor="#c0c0c0" height="20"><span class="corps">10 %</span></td>
+                <td width="11%" bgColor="#c0c0c0" height="20" align="center"><span class="corps"></span></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>exemple :&nbsp; valeur du condensateur de l'image<strong> <span style="BACKGROUND-COLOR: rgb(255,255,255)"><font color="#804040">1</font><font color="#808080">8</font> </strong>. 10<strong><sup><font color="#ff8040">3</font></sup> </strong>±
+            <strong><font color="#00ff00">5</font></strong>% = 18 000 pF&nbsp; ± 5% <strong><font color="#ffff00">630</font></strong> V</span></p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">Régime
+            transitoire du condensateur alimenté en tension <a name="continue">continue</a>:</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left">&nbsp;</p>
+            <h3><b>Charge du condensateur :</b> </h3>
+            <table cellPadding="1" width="100%" border="0">
+<tbody>
+              <tr>
+                <td><p class="corps">La charge d'un condensateur ne peut pas être instantanée. Sa durée
+                peut être calculée. Elle est de <b>5 </b><strong><big><font face="Symbol">t</font></big></strong><i><em>
+                (tau)</em>.</i> <strong><big><font face="Symbol">t</font></big></strong> est appelé
+                constante de temps. </p>
+                <p id="form" align="center"><big><font color="#800040"><strong><big><font face="Symbol">t</font></big></strong><b>&nbsp;
+                = R .C [s]</b></font></big></p>
+                <p>&nbsp;</p>
+                <p>Pour la décharge, la courbe de la tension sera identique à celle du courant de charge
+                et pour la décharge du courant la courbe est la même que celle de la charge en courant
+                mais en négatif.</p>
+                <p>La forme de ces courbes sont de type exponentielle</p>
+                <p id="form" align="center"><font color="#0000af"><b>décharge :u = U * e <sup>-t/</sup></b></font><font face="Symbol" color="#0000ff"><strong><big>t</big></strong></font></p>
+                <p align="center"><font color="#FF0000"><b>charge : i = I * e <sup>-t/</sup></b><strong><big><font face="Symbol">t</font></big></strong></font></td>
+                <td><img height="287" alt="U et I = f(t) charge du condensateur" src="Condo1.gif" width="429" align="bottom"> </td>
+              </tr>
+</tbody>
+            </table>
+            <p>&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <div align="center"><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><a name="Couplage">Couplage</a> des condensateurs :</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<div align="center"><center><table cellPadding="1" width="90%" border="1" height="215">
+<tbody>
+              <tr>
+                <td class="tbl1" height="19"><p align="center"><b>en monophasé:</b> </td>
+                <td class="tbl1" height="19"><p align="center"><b>en triphasé</b> </td>
+              </tr>
+              <tr>
+                <td class="corps" height="184">Lors d'utilisation de plusieurs condensateurs on peut
+                simplifier les circuits en différenciant deux mode de raccordements : <p>en série :</p>
+                <p id="form"><font color="#800040"><strong>Q = Q<sub>1</sub>= Q<sub>2</sub> = Q<sub>3 </sub>=
+                ..= Q<sub>n</sub></strong></font></p>
+                <p id="form"><font color="#800040"><strong>C = 1/(1/C<sub>1</sub> + 1/C<sub>2</sub> + ...+
+                1/C<sub>n</sub></strong>)</font></p>
+                <p>en parallèle :</p>
+                <p id="form"><font color="#800040"><strong>Q = Q<sub>1</sub>= Q<sub>2</sub> = Q<sub>3 </sub>=
+                ..= Q<sub>n</sub></strong></font></p>
+                <p id="form"><font color="#800040"><strong>C = C<sub>1</sub>+ C<sub>2</sub> + C<sub>3 </sub>+
+                ..+ Q<sub>n</sub> </strong></font></p>
+                <p id="form">&nbsp;</td>
+                <td class="corps" height="184">Le couplage triphasé est principalement utilisé pour
+                faire de la compensation (amélioration du facteur de puissance). <p>Théoriquement, on
+                peut faire :</p>
+                <p>soit un couplage <b>étoile</b></p>
+                <p>soit un couplage <b>triangle</b>.</p>
+                <p>Toutefois pour une puissance réactive équivalente, la capacité en triangle peut
+                être trois fois plus petite qu'en étoile. Dons on choisi plutôt le coulage triangle. </td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>&nbsp;</p>
+            <p align="left"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">Régime <a name="permanent">permanent</a> du condensateur</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <h3>Régime permanent du condensateur: <a name="Réactance">Réactance</a> de capacité</h3>
+            <table cellPadding="1" width="100%" border="0">
+<tbody>
+              <tr>
+                <td><img height="245" alt=" Xc= f(F) reactance en foction de la fr&#142;quence" src="Condo2.gif" width="332" align="bottom"> </td>
+                <td><p class="corps">La valeur ohmique du condensateur varie en fonction de la fréquence.
+                Cette valeur s'appelle la réactance de capacité <b>Xc</b>. </p>
+                <p class="corps">&nbsp;</p>
+                <p id="form" align="center"><font color="#800040"><big><b>Xc = 1 / ( 2*<span class="sym">p</span>
+                * f * C)</b></big></font></p>
+                <p>Ce qui<b> nous amène à deux conclusions: </b></p>
+                <p>&nbsp; <ol>
+                  <li>à <b>f = 0</b> (tension continue) Xc = infini =&gt; I = 0 [A] (uniquement un
+                    transitoire de charge) </li>
+                </ol>
+                <p>&nbsp;<ol>
+                  <li>à<span class="evid"> <b>f = infini</b> Xc = 0 ohm </span><p><em><font size="2">note :
+                    sur le graphique ci-contre: C est en µF.</font></em></p>
+                  </li>
+                </ol>
+                <p>&nbsp; </td>
+              </tr>
+</tbody>
+            </table>
+            <p align="left">&nbsp;</p>
+            <p align="center"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">&nbsp;</p>
+            <h3><a name="Utilisations">Utilisations</a> du condensateur :</h3>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left">&nbsp;</p>
+            <div align="center"><p align="left">Les utilisations des condensateurs sont multiples. En
+            voici quelques exemples:</p>
+            <p align="left">&nbsp; </p>
+            <ul>
+              <li><p align="left"><a href="Redre.htm#lissageC" target="_parent">Lissage</a> de courant redressé ( en parallèle sur la charge) </p>
+              </li>
+              <li><p align="left">filtre <a href="Filtres.htm" target="_parent">passe - bande</a> ( montage L-C série) </p>
+              </li>
+              <li><p align="left">filtre <a href="Filtres.htm#BB" target="_parent">bloque - bande </a>( montage L - C parallèle) </p>
+              </li>
+              <li><p align="left">filtre <a href="Filtres.htm#Phaut" target="_parent">passe -
+                haut</a> ou <a href="Filtres.htm#Phaut" target="_parent">passe - bas </a></p>
+              </li>
+              <li><p align="left">blocage de courant continu ( amplificateur opérationnel, téléphonie -
+                couplage série) </p>
+              </li>
+              <li><p align="left">shunt pour haute fréquence ( téléphonie - en parallèle<i> à une
+                inductance</i>) </p>
+              </li>
+              <li><p align="left">compensation ( mise en phase de U et I ) </p>
+              </li>
+              <li><p align="left">déparasitage ( en parallèle) </p>
+              </li>
+              <li><p align="left">relais retardé </p>
+              </li>
+              <li><p align="left">création d'un 3<sup>ème</sup> pôle pour l'<a href="../Apelm/Moteu/Moteu.htm#MONOP" target="_parent">alimentation monophasée de moteur triphasé</a> </p>
+              </li>
+              <li><p align="left">création d'un 2<sup>ème</sup> pôle dans le <a href="../Apelm/Moteu/Motmon.htm#MONOP" target="_parent">moteur monophasé</a> </p>
+              </li>
+              <li><p align="left">augmentation du couple au démarrage de<a href="../Apelm/Moteu/Motmon.htm#MONOP" target="_parent"> moteur monophasé </a></p>
+                <p align="left">etc..., etc..., etc...</p>
+              </li>
+            </ul>
+            <p align="left">&nbsp;</p>
+            </div></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><a name="Fara"></a>Le
+            <a name="Farad">Farad</a> :</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left">&nbsp;</p>
+            <p>Le Farad est l'unité de la capacité.</p>
+            <p>&nbsp;</p>
+            <p>C = 1[F] si la tension aux bornes du condensateur vaut 1 [V] et qu'il est chargé d'un
+            coulomb (Q=1[C])</p>
+            <p id="form" align="center"><font color="#800040"><big><b>C = Q / U</b></big></font></p>
+            <p id="form" align="center">&nbsp;</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">La <a name="capacité">capacité</a> :</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <p>La capacité <b>C</b> est la quantité d'électricité <b>Q </b>(en coulomb [C] ; <i>1C
+            = 1 ampère-seconde As</i>) que le condensateur peut accumuler sous une tension donnée.</p>
+            <p id="form" align="center"><font color="#800040"><big><b>C &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            =&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Q &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            /&nbsp;&nbsp;&nbsp;&nbsp; U</b></big></font></p>
+            <p align="center">&nbsp;</p>
+            <form name="TEST1">
+              <div align="center"><center><p><input value="43.47" name="T1" size="20"> µF = <input onchange="form.T1.value=form.T2.value/form.T3.value*1000000" size="10" value="0.01" name="T2"> C /&nbsp; <input onchange="form.T1.value=form.T2.value/form.T3.value*1000000" size="10" value="230" name="T3">V</p>
+              </center></div>
+            </form>
+            <h3 align="center">Modifiez les valeurs de Q et de U !!</h3>
+            <p>&nbsp;</p>
+            <p>L'unité de la capacité est le farad <span class="evid"><b>F</b> </span>. La pratique
+            montre que le farad est une valeur beaucoup trop grande. On utilisera donc
+            préférentiellement le microfarad 10<sup>-6</sup>F =1 µF</p>
+            <p>&nbsp;</p>
+            <p>Pour un condensateur, la capacité dépend de sa construction :</p>
+            <p id="form" align="center"><b>C = A *<span class="sym"> e</span><sub>r</sub> *<span class="sym"> e</span><sub>0</sub> /d</b></p>
+            <blockquote>
+              <p>avec</p>
+              <p>C : capacité en F</p>
+              <p>A surface d'une des plaques en m<sup>2</sup></p>
+              <p><b><span class="sym">e</span></b><sub>r</sub> : permittivité relative [-]</p>
+              <p><b><span class="sym">e</span></b><sub>0</sub> : permittivité du vide (8,859 10<sup>-12</sup>
+              [F/m]) ou constante d'influence</p>
+            </blockquote>
+            <p><em>note : </em><big><b><span class="sym">e</span></b></big><em> est en réalité
+            Epsilon</em></p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <h3><b>Valeurs de permittivité relative :</b></h3>
+            <blockquote>
+              <blockquote>
+                <ul>
+                  <li>Air : 1;</li>
+                  <li>Papier paraffiné 2;</li>
+                  <li>Verre 4 à 6;</li>
+                  <li>Mica 4 à 8.</li>
+                </ul>
+                <p>&nbsp;</p>
+              </blockquote>
+            </blockquote>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><a href="Corpus_electro.htm" target="_parent"><img src="../Divers/Fond/titre.gif" width="40" height="40" alt="titre.gif (1044 octets)"></a></td>
+         <td width="50%"><p align="right"><a href="../index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" width="40" height="40" alt="dsdem.gif (1088 octets)"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+</html>

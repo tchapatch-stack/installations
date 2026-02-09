@@ -1,0 +1,495 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="../../Electr/code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur les moteurs électriques </title>
+<meta NAME="description" CONTENT=" tout savoir sur les moteurs électriques   ">
+<meta NAME="keywords" CONTENT="moteur universel, moteur dc, moteur a courant continu, moteur bipolaire, brushless">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="DS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20110821">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<meta NAME="revisit-after" CONTENT="days">
+<base target="principal">
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body><table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre"><a name="titre">moteurs</a> à courant continu</span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><span class="corps">Le moteur à courant continu à
+            excitation indépendante est réversible en dynamo. Pour les autres types, il faut un
+            inducteur qui a suffisamment de magnétisme rémanent pour engendrer une tension induite
+            lors de la mise en rotation du rotor.</span><h3><span class="corps">foncti<a name="fonctionnement"></a>onnnement :</span></h3>
+            <span class="corps"><p ALIGN="CENTER">
+            <applet CODE="Elektromotor.class" WIDTH="530" HEIGHT="300">
+            </applet>
+            </p>
+            <p>Ci-dessus le fonctionnement d'un moteur électrique réduit à sa plus simple
+            expression. A l'intérieur de l'armature d'un aimant en U, est placée un circuit en
+            boucle parcouru par un courant l'axe de rotation autour duquel la boucle peut être mis en
+            rotation a été omis.</p>
+            <p>&nbsp;</p>
+            <p>Les flèches rouges indiquent le sens de l'intensité du courant (du plus vers le
+            moins). Vous pouvez reconnaître les lignes du champ magnétique, représentées en bleu
+            et dirigées du pole Nord (en rouge) vers le pole sud (en vert). Les flèches noires
+            représentent la force de Laplace qui est exercée sur un circuit parcouru par un courant
+            et placé dans un champ magnétique.</p>
+            <p>&nbsp;</p>
+            <p>La force de Laplace est orthogonale à la direction de l'intensité du courant et à
+            celle du champ magnétique.<br>
+            L'orientation de cette force résulte de l'application de la règle très connue des trois
+            doigts (pour la main droite!):</p>
+            <p>&nbsp;</p>
+            <div align="center"><center><table ALIGN="CENTER" CELLPADDING="5" bgcolor="#0000FF" bordercolor="#0000FF" border="1" bordercolorlight="#0000FF" bordercolordark="#0000FF">
+              <tr>
+                </span><td align="center" class="tbl1"><span class="corps">Pouce:</span></td>
+                <td align="center" class="tbl1"><span class="corps">Sens du courant</span></td>
+                <span class="corps">
+              </tr>
+              <tr>
+                </span><td align="center" id="tjau2"><span class="corps">Index:</span></td>
+                <td align="center" id="tjau2"><span class="corps">Champ magnétique</span></td>
+                <span class="corps">
+              </tr>
+              <tr>
+                </span><td align="center" id="tjau1"><span class="corps">Majeur:</span></td>
+                <td align="center" id="tjau1"><span class="corps">Force de Laplace </span></td>
+                <span class="corps">
+              </tr>
+            </table>
+            </center></div><p>merci à :</p>
+            <p>&nbsp;&nbsp;&nbsp; © Walter Fendt, 29 Novembre 1997<br>
+            &nbsp;&nbsp;&nbsp; © Traduction: Yves Weiss, 19 Juin 1998</span></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p>&nbsp;</p>
+    <div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">rôle des
+            pôles <a name="auxi">auxiliaires</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><span class="corps">Avant de parler de pôles auxiliaires,
+            il peut être important de rappeler ce que sont les pôles principaux.Ce sont les
+            enroulements de l'inducteur.</span><p><img src="Polaux.GIF" alt="flux dans un moteur DC" Align="Right" WIDTH="200" HEIGHT="200"> </p>
+            <p>Il faut se rendre compte que l'induit est traversé sous un pôle de l'inducteur par un
+            courant de même sens&nbsp; et de sens contraire pour chaque pôles. Il en résulte un
+            effet de bobine engendrant son propre flux magnétique (en bleu) dont le sens est
+            perpendiculaire à celui de l'inducteur ( en rouge). </p>
+            <p>&nbsp;</p>
+            <p>La résistante (somme vectorielle ou géométrique- en vert) de ces deux flux est donc
+            légèrement désaxée par rapport au flux inducteur. ceci est important, car il faut que
+            la commutation (emplacement des charbon) ai lieu dans cette axe magnétique.</p>
+            <p>&nbsp;</p>
+            <p>Bien sûr on pourrait calculer&nbsp; tout cela et décaler physiquement la position des
+            charbons. Mais selon l'intensité du courant électrique (qui varie en fonction de la
+            puissance demandée) le flux infuit varie et donc la résultante et aussi son axe et donc
+            la position idéale des charbon</p>
+            <p>&nbsp;</p>
+            <p>Pour palier à ce phénomène, on construit des pôles auxiliaires ( on n'y arrive)
+            &nbsp;en série avec l'induit et dont le flux est opposé à celui engendré par l'induit.
+            Une variation de courant induit provoque une même variation dans les pôles auxiliaires.
+            La résultante ne bouge ( pratiquement) pas.</p>
+            <p>&nbsp;</p>
+            <p>Ces pôles auxiliaires se place soit dans l'axe du champ de l'induit, soit sous les
+            pôles de l'inducteur .</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">moteur DC
+            à excitation <a name="inde">indépendante</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><table border="1" cellpadding="4" cellspacing="4" width="100%">
+              <tr>
+                <td width="50%"><span class="corps">Aspirateur de voiture:</span><p>1: interrupteur
+                principale</p>
+                <p>2: pôle inducteur ( aimant permanent)</p>
+                <p>3: induit (3 bobines sur le rotor)</p>
+                <p>4: collecteur (ici seulement 3 plaques)</p>
+                <p>5: charbon (alimentation du rotor)</p>
+                <p>note : sur cette photo le support des charbons a été découplé du reste du moteur.</td>
+                <td width="50%"><img src="Motdc.GIF" width="544" height="408" alt="Moteur DC à aimants permanents (205844 octets)"><p>&nbsp;</td>
+              </tr>
+            </table>
+            <div align="center"><center><table border="0" cellspacing="5" width="100%">
+              <tr>
+                <td width="50%"><p align="center"><img src="Motdc1.GIF" alt="Motdc1.GIF" WIDTH="300" HEIGHT="400"></td>
+                <td width="50%"><span class="corps">Dans ce moteur le flux inducteur (stator) est
+                indépendant du courant absorbé par le&nbsp; rotor. Le rotor est alimenté par les 3
+                plaques du collecteur et présente toujours les mêmes pôles d'induit face aux pôles des
+                inducteurs.La force exercée sur les conducteurs du rotor ne change jamais de sens en un
+                point donné; par contre nous avons un couple de force qui permet aux rotor de se mettre
+                en rotation. </span><p>&nbsp;</p>
+                <p align="left">Si l'on fait tourner manuellement le rotor, nous obtenons une tension
+                induite continue aux balais (charbons). Ce moteur est donc réversible en dynamo.</p>
+                <p align="left">&nbsp;</p>
+                <p align="left">Pour changer le sens de rotation de ce moteur, il faut changer le sens du
+                courant de l'induit ou modifier la polarité des aimants permanents.</td>
+              </tr>
+            </table>
+            </center></div><hr width="80%" color="#0000FF">
+            <p>caractéristiques: </p>
+            <blockquote>
+              <blockquote>
+                <blockquote>
+                  <ul>
+                    <li>si <em>n</em> diminue, Iinduit augmente</li>
+                    <li>si I augmente , le couple augmente (peu)</li>
+                    <li>moteur de faible puissance</li>
+                  </ul>
+                </blockquote>
+              </blockquote>
+            </blockquote>
+            <p align="left">note : Ce moteur ne peut pas être employé en 
+			<a href="#unive">moteur universel</a> ( avec une alimentation électrique
+            alternative).<br clear="all">
+            </p>
+            <p align="center">&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p align="left">Les formules principales sont :</p>
+            <div align="center"><center><table border="1" cellpadding="4" cellspacing="4" width="100%">
+              <tr>
+                <td width="50%"><p align="left">force contre-électromotrice : E' = N . <em>n </em>. <span class="sym">F</span></p>
+                <p align="left">courant dans l'induit : <em>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                I</em> = (<em>U-E</em>') / <em>R</em><sub>i</sub></p>
+                <p align="left"><em>I</em> démarrage : <em>I = U / (R</em><sub>i</sub> + <em>R</em><span class="ind">add </span>)*ou <em>I</em><span class="ind">dém</span> =<em> U / R</em>i</p>
+                <p align="left" id="form"><em>n</em> = ( <em>U - R . I </em>)&nbsp; /&nbsp; (N . <span class="sym">F</span>) = <em>E</em>' / (N * <span class="sym">F</span>)</td>
+                <td width="50%"><span class="corps"><em>E'</em> en [V] (aussi appelé FCEM)</span><p>N
+                nombre de spire&nbsp; [-]</p>
+                <p><em>n</em>&nbsp; vitesse de rotation en [s<sup>-1</sup> ] (tr/s)</p>
+                <p><em>I</em> en [A]</p>
+                <p><em>U</em> tension d'alimentation en [V]</p>
+                <p><em>R</em><sub>i</sub> résistance de l'induit en [¨<span class="sym">W</span>]</p>
+                <p><span class="sym">F</span> flux magnétique phi en webers [Wb]</td>
+              </tr>
+            </table>
+            </center></div><p align="left">* Si l'induit ne tourne pas, il se comporte comme une
+            résistance pur ( pas de E') les valeurs de courant de démarrage sont environs 12 fois la
+            valeur nominale. Pour limiter ce courant à une valeur acceptable, on place généralement
+            un rhéostat (Radd) en série avec l'induit. La vitesse pourra être réglée avec un
+            rhéostat de champ en série avec l'inducteur ( dans le moteur shunt) ; au démarrage sa
+            position doit être telle que le courant comme l'excitation soient&nbsp; maximum.</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">moteur DC
+            à excitation <a name="serie">série</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><table border="1" cellpadding="4" cellspacing="4" width="100%">
+              <tr>
+                <td width="50%"><span class="corps">moteur DC d'un mixer :</span><p>1: graduateur de
+                vitesse</p>
+                <p>2: inducteur ( 4 enroulements)</p>
+                <p>3: induit bobiné</p>
+                <p>4: collecteur</p>
+                <p>5 charbons</td>
+                <td width="50%"><img src="Mixterdc.GIF" width="497" height="373" alt="Mixterdc.GIF (202150 octets)"></td>
+              </tr>
+            </table>
+            <p align="center">&nbsp;</p>
+            <div align="center"><center><table border="0" cellspacing="5" width="100%">
+              <tr>
+                <td width="50%"><p align="center"><img src="Motdc2.GIF" alt="Moteur série" Align="Left" WIDTH="300" HEIGHT="400"></td>
+                <td width="50%">Dans cet exemple, le moteur est alimenté en alternatif. Pourtant le
+                moteur est un moteur à courant continu. On appèle ce 
+				<a href="#unive">moteur
+                universel</a>. Ce type de moteur est aussi utilisé pour des aspirateur, perceuse à main,
+                mais aussi dans les moteurs de traction ( bien que la tendance dans ce domaine est
+                d'utiliser des moteurs asynchrones avec un asservissement).<p>&nbsp;</p>
+                <p>La caractéristique de ce moteur est que si la charge utile ( puissance demandée )
+                augmente, la vitesse de rotation diminue, ce qui entraîne une diminution de la force
+                contre-électromotrice E' et une augmentation du courant induit et inducteur et donc en
+                finalité une augmentation du flux magnétique inducteur ( donc du couple - on 'remplace'
+                de la vitesse par de la puissance).</td>
+              </tr>
+            </table>
+            </center></div><hr width="80%" color="#0000FF">
+            <p>caractéristiques: <ul>
+              <li>si <em>n</em> diminue,<em> I</em><span class="ind">induit</span> augmente</li>
+              <li>si<em> I</em> augmente , le couple augmente ( beaucoup)</li>
+              <li>la vitesse maximal peut atteindre <span class="evid">30 000 [min<sup>-1</sup>] (tr/min)</span></li>
+              <li>grand couple au démarrage</li>
+            </ul>
+            <p>Pour changer le sens de rotation de ce moteur, il faut changer le sens du courant soit
+            l'induit soit l'inducteur.</p>
+            <p>remarques : alimenté en tension continue, le rotor est parcouru par un courant
+            alternatif dont la fréquence égale la vitesse de rotation ( en tr/s).</p>
+            <p>&nbsp;</p>
+            <p align="center">&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p align="center">&nbsp;</p>
+            <p align="left">Les formules principales sont :</p>
+            <div align="center"><center><table border="1" cellpadding="4" cellspacing="4" width="100%">
+              <tr>
+                <td width="68%"><p align="left">force contre-électromotrice : <em>E</em>' = N . <em>n </em>.
+                <span class="sym">F</span>&nbsp;
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [V]</p>
+                <p align="left">courant dans l'induit : <em>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                I</em> = (<em>U-E</em>') / (<em>R</em><sub>i</sub> + <em>R</em><sub>I</sub>)&nbsp;&nbsp;&nbsp;
+                [A]</p>
+                <p align="left">I démarrage :<em> I</em> = <em>U / (R</em><sub>i</sub> + <em>R</em><sub>I</sub>+
+                <em>R</em><span class="ind">add</span> )* ou <em>I</em><span class="ind"> dém</span> = <em>U</em>
+                / (<em>R</em><sub>i</sub> + <em>R</em><sub>I</sub> )</p>
+                <p align="left" id="form"><em>n</em> = (U - R . I)&nbsp; / ( N . <span class="sym">F</span>
+                ) = <em>E'</em> / (N . <span class="sym">F</span>)</td>
+                <td width="32%"><span class="corps"><em>E</em>' en [V] (aussi appelé FCEM)</span><p>N
+                nombre de spire&nbsp; [-]</p>
+                <p><em>n</em>&nbsp; vitesse de rotation en [s<sup>-1</sup>] (tr/s)</p>
+                <p><em>I</em> en [A]</p>
+                <p><em>U</em> tension d'alimentation en [V]</p>
+                <p><em>R</em><sub>i</sub> résistance de l'induit en [<span class="sym">W</span>]</p>
+                <p><em>R</em><sub>I</sub> résistance de l'inducteur en [<span class="sym">W</span>]</p>
+                <p><span class="sym">F</span> flux magnétique en webers [Wb]</td>
+              </tr>
+            </table>
+            </center></div><p align="left">* Si l'induit ne tourne pas, il se comporte comme une
+            résistance pur ( pas de E') les valeurs de courant de démarrage sont environs 12 fois la
+            valeur nominale. Pour limiter ce courant à une valeur acceptable, on place généralement
+            un rhéostat (Radd) en série avec l'induit.</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">moteur DC
+            à excitation <a name="shunt">shunt</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><div align="center"><center><table border="0" cellspacing="5" width="100%">
+              <tr>
+                <td width="50%"><img src="Motdc3.GIF" alt="Moteur shunt" Align="Left" WIDTH="300" HEIGHT="400"></td>
+                <td width="50%">&nbsp;<p>Comme le moteur série, il&nbsp; peut être alimenté en alternatif. Si
+                la polarité de la source électrique change, les pôles magnétiques des inducteurs
+                changent ainsi que le sens du courant dans l'induit. La force résultante ne change pas de
+                sens, donc le sens de rotation non plus.</p>
+                <p>&nbsp;</p>
+                <p>Dans ce moteur, pour une tension d'alimentation constante, le courant d'excitation (
+                dans l'inducteur) ne varie (presque) pas. donc si la charge augmente, le vitesse du rotor
+                ne diminue que de très peu. </p>
+                <p>&nbsp;</p>
+                <p>On peut légèrement régler la vitesse à l'aide d'un rhéostat de champ en série
+                avec l'inducteur. </td>
+              </tr>
+            </table>
+            </center></div><hr width="80%" color="#0000FF">
+            <p>caractéristiques: <ul>
+              <li>si <em>n</em> diminue, Iinduit augmente</li>
+              <li>si I augmente , le couple augmente ( un peu )</li>
+            </ul>
+            <hr width="80%" color="#0000FF">
+            <p align="left">Les formules principales sont :</p>
+            <div align="center"><center><table border="1" cellpadding="4" cellspacing="4" width="100%">
+              <tr>
+                <td width="68%"><p align="left">force contre-électromotrice :<em>&nbsp;&nbsp; E</em>' = N
+                . <em>n </em>. <span class="sym">F</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; [V]</p>
+                <p align="left">courant dans l'induit :<em>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I</em> <sub>i</sub>
+                = <em>(U-E') / (R</em><sub>i</sub>) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [A]</p>
+                <p align="left">courant dans l'inducteur : <em>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I</em><sub>I</sub>
+                = <em>U / R</em><sub>I &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </sub><span class="sym">[A]</span></p>
+                <p align="left">courant moteur :<em> I</em><sub>i </sub>+ <em>I</em> <sub>I
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </sub><span class="sym">[A]</span></p>
+                <p align="left">Ii démarrage :<em> I</em><sub>i</sub> = <em>U / (R</em><sub>i</sub> + <em>R</em><span class="ind">add </span>)ou<em> I</em><span class="ind">dém</span> = <em>U / (R</em><sub>i</sub>
+                )</p>
+                <p align="left" id="form"><em>n</em> = (<em>U - R . I </em>) / (N .<span class="sym"> F</span>)
+                = <em>E</em>' / (N * <span class="sym">F</span>)</td>
+                <td width="32%"><span class="corps"><em>E</em>' en [V] (aussi appelé FCEM)</span><p>N
+                nombre de spires&nbsp; </p>
+                <p><em>n</em>&nbsp; vitesse de rotation en s<sup>-1</sup> (tr/s)</p>
+                <p><em>I</em><sub>i</sub> (dans l'induit) <em>I</em><sub>I</sub> ( dans l'inducteur) en
+                [A]</p>
+                <p><em>U</em> tension d'alimentation en [V]</p>
+                <p><em>R</em><sub>i</sub> résistance de l'induit en <span class="sym">[W]</span></p>
+                <p><em>R</em><sub>I</sub> résistance de l'inducteur en <span class="sym">[W]</span></p>
+                <p><span class="sym">F</span> flux magnétique en webers [Wb]</td>
+              </tr>
+            </table>
+            </center></div></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  6ème sujet les moteur tri alimenté en mono//-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">moteur DC
+            à excitation <a name="comp">compound</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><div align="center"><center><table border="0" cellspacing="5" width="100%">
+              <tr>
+                <td width="50%"><img src="Motdc44.GIF" alt="Moteur compound" Align="Left" WIDTH="300" HEIGHT="400"></td>
+                <td width="50%">&nbsp;<p align="left">Ce moteur est utilisé dans des machines dont les charges
+                sont irrégulières.</p>
+                <p align="left">&nbsp;</p>
+                <p align="left">Ce moteur pourrait être appelé série-shunt. En effet sa
+                caractéristique est d'avoir deux inducteurs. </p>
+                <p align="left">&nbsp;</p>
+                <blockquote>
+                  <ul>
+                    <li>l'un est en série avec l'induit, </li>
+                    <li>l'autre en parallèle avec le groupe induit + inducteur 1. </li>
+                  </ul>
+                </blockquote>
+                <p align="left">Une augmentation de la charge, implique une diminue de la vitesse donc une
+                augmentation du courant d'induit. ce courant traverse également un des inducteurs et
+                augmente ainsi le flux magnétique (donc le couple ).</p>
+                <p align="left">&nbsp;</p>
+                <p align="left">La vitesse de ce type de moteur est relativement constante quelque soit la
+                charge, Il a un bon couple au démarrage</td>
+              </tr>
+            </table>
+            </center></div><p align="left"><br clear="all">
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  3ème colonne du tableau principal //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">moteur <a name="unive">universel</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><span class="corps">Les moteurs DC (à excitation
+            dépendante) peuvent être moteur est alimenté en alternatif. On appèle ce moteur &quot;
+            universel&quot; (alternatif ou continu). Ce type de moteur est aussi utilisé pour des
+            aspirateur, perceuse à main, rasoir, moulins à café,etc., mais aussi dans les moteurs
+            de traction ( bien que la tendance dans ce domaine est d'utiliser des moteurs asynchrones
+            triphasé avec un asservissement).</span><p>Dans ce moteur les inducteurs sont aussi
+            alimentés par le réseau. Si la polarité de la source électrique change, les pôles
+            magnétiques des inducteurs changent ainsi que le sens du courant dans l'induit. La force
+            résultante ne change pas de sens, donc le sens de rotation non plus.</p>
+            <p>&nbsp;</p>
+            <p>Toutefois lorsqu branche un moteur DC sur un réseau de même tension U , on constate
+            que le courant absorbé, le couple du moteur et son rendement sont bien plus faible qu'en
+            continu. Il faut également faire attention aux étincelles sur le collecteur qui produit
+            un échauffement. </p>
+            <p>&nbsp;</p>
+            <p>Pour améliorer le fonctionnement du ce type de moteur avec une alimentation
+            alternative, il faut : </p>
+            <p>&nbsp;</p>
+            <blockquote>
+              <ul>
+                <li>feuilleter le stator ( diminue les pertes par hystérésis et courant de Foucault),</li>
+                <li>Il faut&nbsp; diminuer le&nbsp; nombre de spire au stator ( diminue son inductance car
+                  celle-ci est plus grande en alternatif ) et augmenter celui du rotor&nbsp; pour compenser
+                  la perte&nbsp; du couple (du&nbsp; à la diminution du flux de l'inducteur).</li>
+                <li>ne pas l'utiliser pour des puissances supérieures à 1 kW ( mauvaise qualité de moteur
+                  à cause de sa mauvaise commutation).</li>
+              </ul>
+            </blockquote>
+            <p>&nbsp;</p>
+            <p>Si la fréquence diminue, le pertes fer&nbsp; et la chute de tension réactive (<em> U</em><sub>l</sub>
+            =<em> X</em><sub>l</sub> .<em> I </em>) diminuent. Donc pour une tension donnée, la
+            tension induite E' augmente. Le fonctionnement de ce moteur est donc meilleur si la
+            fréquence diminue ( à f=0, il est très bon !!).</p>
+            <p>&nbsp;</p>
+            <p>Attention comme le moteur série continu, le moteur universel s'emballe à vide et se
+            vitesse varie fortement selon sa charge.</p>
+            <p align="center">&nbsp;&nbsp;&nbsp; </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <div align="center"><!-- ******  7ème sujet : les moteurs ioniques //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center"><span class="titre">moteur <a name="brushless">brushless</a></span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><span class="corps">Ce type de moteur à courant continu, a
+            l'avantage de ne pas avoir de balais, donc pas d'usure de contact.</span><p>Ci-dessous,
+            deux modèles différents sont représenté</p>
+            <p><img src="Brushless.gif" width="764" height="288" alt="moteur Brushless.gif"></p>
+            <p>Le rotor est constitué d'un aimant permanent ( par exemple : Alnico ou SmCo - samarium
+            + cobalt) alors que le stator est constitué d'enroulement cuivre.</p>
+            <p>Le moteur brushless est utilisé pour de grandes vitesse ou si l'emplacement du moteur
+            est difficile d'accès.</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp; </p>
+    <p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><p class="auto-style1"><a href="../../I_index.htm" target="_parent"><img src="../../Divers/Fond/dsdem.gif" WIDTH="96" HEIGHT="108" alt="dsdem.gif (1088 octets)"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

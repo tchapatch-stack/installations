@@ -1,0 +1,142 @@
+<html>
+
+<head>
+<title>Test Java</title>
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body><IFRAME src="../titre_logique.htm"," name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../Divers/tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<p><span class="htm">code et tags pour fichier HTML, </span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<span class="code">&nbsp; code instruction Java&nbsp; </span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<span class="var">variables, noms pouvant être modifiés</span></p>
+<div align="center"><center>
+
+<table border="1" width="101%">
+  <tr>
+    <td width="20%"><a name="en">en</a> .html :<p><span class="htm">&lt;applet
+    code=&quot;test.class&quot; width=&quot;200&quot; height=&quot;100&quot;&gt;<br>
+    installes donc JAVA !<br>
+    &lt;/applet&gt;</span></td>
+    <td width="53%">import java.applet.Applet;<br>
+    import java.awt.Graphics;<br>
+    <span class="code">public class </span>test<span class="code"> extends Applet {<br>
+    &nbsp;&nbsp;&nbsp; public void paint (Graphics</span><span class="var"> g</span><span class="code">)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">drawString(</span><span class="var">&quot;hello&quot;,50,50</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }</span></td>
+    <td width="28%">
+    <applet code="test.class" width="200" height="100">
+installes donc JAVA !    </applet>
+    </td>
+  </tr>
+  <tr>
+    <td width="20%"><a name="police">police</a></td>
+    <td width="53%">import java.applet.Applet;<br>
+    import java.awt.<span class="evid"><strong>*</strong></span>;<span class="code"><br>
+    public class </span>police<span class="code"> extends Applet {</span><p class="var"><span class="code">public void paint (Graphics</span><span class="var"> g</span><span class="code">)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp; Font</span><span class="var"> blut</span><span class="code"> = new
+    Font(</span><span class="var">&quot;Arial&quot;</span><span class="code">,Font.</span><span class="var">ITALIC,14</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">setFont</span><span class="var">(blut</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">drawString(</span><span class="var">&quot;pP pif w W, en Arial&quot;,50,10</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">setFont(new Font(</span><span class="var">&quot;Dialog&quot;,</span><span class="code">Font</span><span class="var">.ITALIC,14</span><span class="code">));<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">drawString(</span><span class="var">&quot;pP pif w W, en Dialog&quot;,50,30</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">setFont(new Font(</span><span class="var">&quot;Courier&quot;,</span><span class="code">Font</span><span class="var">.ITALIC,14</span><span class="code">));<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">drawString(</span><span class="var">&quot;pP pif w W, en Courier&quot;,50,50</span><span class="code">);</span><br>
+    &nbsp;&nbsp;&nbsp; <span class="code">Font</span> blut2<span class="code"> = new Font(</span>&quot;Symbol&quot;,<span class="code">Font</span><span class="var">.ITALIC,14</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">.setFont</span>(blut2<span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">drawString(</span>&quot;pP
+    pif w W, en symbol&quot;,50,70<span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">setFont(new Font(</span>&quot;TimesRoman&quot;,<span class="code">Font</span><span class="var">.ITALIC,14</span><span class="code">));<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">drawString(</span>&quot;pP
+    pif w W, en TimesRoman&quot;,50,90<span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }</span></td>
+    <td width="28%">
+    <applet code="police.class" width="200" height="100">
+installes donc JAVA !    </applet>
+    </td>
+  </tr>
+  <tr>
+    <td width="20%"><a name="couleur">couleur</a></td>
+    <td width="53%">import java.applet.Applet;<br>
+    import java.awt.*;<span class="code"><br>
+    public class </span>couleur<span class="code"> extends Applet {<br>
+    &nbsp;&nbsp;&nbsp; public void paint (Graphics</span><span class="var"> g</span><span class="code">)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">setColor(Color</span>.blue<span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">drawString</span><span class="var">(&quot;hello, en bleu&quot;,100,50</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }</span></td>
+    <td width="28%">
+    <applet code="couleur.class" width="200" height="100">
+installes donc JAVA !    </applet>
+    </td>
+  </tr>
+  <tr>
+    <td width="20%"><a name="paramètre">paramètre</a> (dans le .htm)<p><span class="htm">&lt;/applet&gt;&lt;br&gt;<br>
+    voici un paramètre :<br>
+    &lt;applet code=&quot;couleur2.class&quot; width=&quot;200&quot;
+    height=&quot;100&quot;&gt;<br>
+    &lt;</span><span class="evid"><strong>param name=export1 value=&quot;blut et reblut&quot;</strong>&gt;</span><span class="htm"><br>
+    installes donc JAVA !<br>
+    &lt;/applet&gt;</span></td>
+    <td width="53%">import java.applet.Applet;<br>
+    import java.awt.*;<span class="code"><br>
+    public class </span>couleur2<span class="code"> extends Applet {<br>
+    &nbsp;&nbsp;&nbsp; String </span><span class="var">Import</span><span class="code">;&nbsp;&nbsp;&nbsp;
+    <br>
+    <br>
+    &nbsp;&nbsp;&nbsp; public void init () {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">Import</span><span class="code"> = getParameter(&quot;</span><font face="Abadi MT Condensed Light"><span class="var">export1</span></font><span class="code">&quot;);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    &nbsp;&nbsp;&nbsp; public void paint (Graphics </span><span class="var">g</span><span class="code">)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="var"> g.</span><span class="code">setColor(Color.</span>red<span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">drawString(</span><span class="var">Import,30,50</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }</span></td>
+    <td width="28%">
+    <applet code="couleur2.class" width="200" height="100">
+      <param name="export1" value="blut et reblut">installes donc JAVA !
+    </applet>
+    </td>
+  </tr>
+  <tr>
+    <td width="20%" height="100"><a name="traits">traits</a></td>
+    <td width="53%" height="100">import java.applet.Applet;<br>
+    import java.awt.*;<span class="code"><br>
+    public class </span>traits<span class="code"> extends Applet {<br>
+    <br>
+    &nbsp;&nbsp;&nbsp; int </span><span class="var">cote = 20</span><span class="code">;<br>
+    &nbsp;&nbsp;&nbsp; int </span><span class="var">coin = 10</span><span class="code">;<br>
+    <br>
+    &nbsp;&nbsp;&nbsp; public void paint (Graphics </span><span class="var">g</span><span class="code">)&nbsp;&nbsp;&nbsp; {<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">setColor(Color.</span>blue<span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">drawLine(</span><span class="var">coin,coin,coin,coin+cote</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">setColor(Color.</span>red<span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">drawLine(</span><span class="var">coin,coin,coin+cote,coin</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp;</span><span class="var"> g.</span><span class="code">setColor(Color.</span>black<span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">drawLine(</span><span class="var">coin+cote,coin,coin+cote,coin+cote</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">setColor(Color.</span>white<span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; </span><span class="var">g.</span><span class="code">drawLine(</span><span class="var">coin,coin+cote,coin+cote,coin+cote</span><span class="code">);<br>
+    &nbsp;&nbsp;&nbsp; }<br>
+    }</span></td>
+    <td width="28%" height="100">
+    <applet code="traits.class" width="200" height="100">
+installes donc JAVA !    </applet>
+    </td>
+  </tr>
+</table>
+</center></div>
+
+<p>&nbsp;</p>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="50%"><a href="JavaA131.htm"><img src="../../Divers/Fond/titre.gif" alt="titre.gif (1044 octets)" WIDTH="40" HEIGHT="40"></a></td>
+    <td width="50%"><p align="right"><a href="../../index.htm"><img src="../../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" WIDTH="40" HEIGHT="40"></a></td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

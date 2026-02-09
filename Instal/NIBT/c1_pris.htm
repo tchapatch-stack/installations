@@ -1,0 +1,62 @@
+<html>
+
+<head>
+
+<script language="JavaScript">
+
+var fact;
+function calculIn(form)
+{
+if (form.T21.value=="mono")
+	fact=1;
+else
+	{
+	form.T21.value="tri";
+	fact=1.73;
+	}
+
+form.T4.value = voir(form.T1.value/(fact*form.T2.value*form.T3.value));
+}
+
+function voir (In)
+{
+if (In <=10 )
+	In=10;
+if (In >10 && In<= 13 )
+	In=13;
+if (In >13 && In<= 16 )
+	In=16;
+if (In >16 && In<= 20 )
+	In=20;
+if (In >20 && In<= 25 )
+	In=25;
+if (In >25 && In<= 32 )
+	In=32;
+if (In >32 && In<= 40 )
+	In=40;
+if (In>40 && In<= 63)
+	In=63;
+if (In>63 && In<= 80 )
+	In=80;
+if (In>80 && In<= 100)
+	In=100;
+return In;
+}
+</script>
+
+<title>calcul de In d'une prise</title>
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+<base target="principal">
+</head>
+
+<body>
+
+<form name="C1">
+  <p>intensité normalisée&nbsp; sachant que : P =<input type="text" name="T1" value="1000" size="5" onfocus="this.select()" onchange="calculIn(this.form)"> [W], &nbsp;&nbsp; U = n* <input type="text" name="T2" value="230" size="3" onfocus="this.select()" onchange="calculIn(this.form)"> [V] <input type="text" name="T21" value="mono" size="4" onfocus="this.select()" onchange="calculIn(this.form)">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cos.
+  <span class="sym">F</span> <input type="text" name="T3" value="0.7" size="3" onfocus="this.select()" onchange="calculIn(this.form)"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<em>&nbsp;&nbsp;
+  I</em><span class="ind">n&nbsp; prise</span> :<input type="text" name="T4" value="10" size="5"> [A]</p>
+</form>
+
+<p>&nbsp;</p>
+</body>
+</html>

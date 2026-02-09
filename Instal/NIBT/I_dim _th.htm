@@ -1,0 +1,273 @@
+<html>
+
+<head><script language="JavaScript">
+
+var In;
+var Imax;
+var If;
+
+function calculIn(form)
+{
+In = form.T1.value;
+voirA3f (In)
+form.T2.value=Amin;// section 
+form.T3.value=Imax;// Imax
+form.T4.value=If;//Ifusible
+voirA2f (In)
+form.T22.value=Amin2;// section 
+form.T23.value=Imax2;// Imax
+form.T24.value=If2;//Ifusible
+}
+function voirA3f (In)
+{
+if (In <=13.5 )
+	{
+	Amin =1.5;
+	Imax=13.5;
+	If=13;
+	}
+if (In >13.5 && In<= 18 )
+	{
+	Amin =2.5;
+	Imax=18;
+	If=16;
+	}
+if (In >18 && In <= 24 )
+	{
+	Amin =4;
+	Imax=24;
+	If=25;
+	}		
+if (In >24 && In<= 31 )
+	{
+	Amin =6;
+	Imax=31;
+	If=32;
+	}
+if (In >31 && In<= 42 )
+	{
+	Amin =10;
+	Imax=42;
+	If=40;
+	}
+if (In >42 && In<= 56 )
+	{
+	Amin =16;
+	Imax=56;
+	If=50;
+	}
+if (In >56 && In<= 73 )
+	{
+	Amin =25;
+	Imax=73;
+	If=63;
+	}
+if (In>73 && In<= 89)
+	{
+	Amin =35;
+	Imax=89;
+	If=80;
+	}
+if (In>89 && In<=108 )
+	{
+	Amin =50;
+	Imax=108;
+	If=100;
+	}
+if (In>108 && In<= 136)
+	{
+	Amin =70;
+	Imax=136;
+	If=125;
+	}
+if (In>136 && In<= 164)
+	{
+	Amin =95;
+	Imax=164;
+	If=160;
+	}
+if (In>164 && In<=188 )
+	{
+	Amin =120;
+	Imax=188;
+	If="???";
+	}
+if (In>188 && In<= 216)
+	{
+	Amin =150;
+	Imax=188;
+	If=200;
+	}
+if (In>216 && In<= 245)
+	{
+	Amin =185;
+	Imax=216;
+	If=250;
+	}
+if (In>245 && In<=286 )
+	{
+	Amin =240;
+	Imax=286;
+	If="??";
+	}
+if (In>286 && In<= 328)
+	{
+	Amin =300;
+	Imax=328;
+	If=315;
+	}
+if (In>328 )
+	{
+	Amin="In/2";
+	Imax="-";
+	If="revoir";
+	}
+return Amin;
+return Imax;
+return If;
+}
+function voirA2f (In)
+{
+if (In <=14.5 )
+	{
+	Amin2=1.5;
+	Imax2=14.5;
+	If2=13;
+	}
+if (In >14.5 && In<= 19.5 )
+	{
+	Amin2=2.5;
+	Imax2=19.5;
+	If2=16;
+	}
+if (In >19.5 && In <= 26 )
+	{
+	Amin2=4;
+	Imax2=26;
+	If2=25;
+	}		
+if (In >26 && In<= 34 )
+	{
+	Amin2=6;
+	Imax2=34;
+	If2=32;
+	}
+if (In >34 && In<= 46 )
+	{
+	Amin2=10;
+	Imax2=46;
+	If2=40;
+	}
+if (In >46 && In<= 61 )
+	{
+	Amin2=16;
+	Imax2=61;
+	If2=50;
+	}
+if (In >61 && In<= 80 )
+	{
+	Amin2=25;
+	Imax2=80;
+	If2=63;
+	}
+if (In>80 && In<= 99)
+	{
+	Amin2=35;
+	Imax2=99;
+	If2=80;
+	}
+if (In>99 && In<=119 )
+	{
+	Amin2=50;
+	Imax2=119;
+	If2=100;
+	}
+if (In>119 && In<= 151)
+	{
+	Amin2=70;
+	Imax2=151;
+	If2=125;
+	}
+if (In>151 && In<= 182)
+	{
+	Amin2=95;
+	Imax2=182;
+	If2=160;
+	}
+if (In>182 && In<=210 )
+	{
+	Amin2=120;
+	Imax2=210;
+	If2="???";
+	}
+if (In>210 && In<= 240)
+	{
+	Amin2=150;
+	Imax2=240;
+	If2=200;
+	}
+if (In>240 && In<= 273)
+	{
+	Amin2=185;
+	Imax2=273;
+	If2=250;
+	}
+if (In>273 && In<=320 )
+	{
+	Amin2=240;
+	Imax2=320;
+	If2="??";
+	}
+if (In>320 && In<= 367)
+	{
+	Amin2=300;
+	Imax2=367;
+	If2=315;
+	}
+if (In>328 )
+	{
+	Amin2="In/2";
+	Imax2="-";
+	If2="revoir";
+	}
+return Amin2;
+return Imax2;
+return If2;
+}
+
+</script>
+
+<title>calcul de In d'une ligne</title>
+<base target="principal">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<h3>d�marche :</h3>
+
+<p>1 <a href="class/a_mp.htm" target="V2">mode de pose</a><br>
+2 m�thode de r�f�rence<br>
+3 <a href="facteur_T.htm" target="V2">temp�rature ambiante</a><br>
+4 groupement + simultan�it�<br>
+5 <a href="C_Iadm.htm" target="V2">d�terminer I<sub>admissible</sub></a><br>
+6 risque de surcharge ?</p>
+
+<h4>v�rification :</h4>
+
+<p>1 <a href="clmax.htm" target="V2">chute de tension &lt; 4%</a><br>
+2<a href="fusion_t.htm" target="V2"> temps &lt; 5s ou 0,4s</a><br>
+3 <a href="cDim_IK2.htm" target="V2">temps &lt; destruction ( Ik)</a></p>
+
+<p class="auto-style1"><a href="../../I_index.htm"
+target="_parent"><img src="../../Divers/Fond/dsdem.gif" alt="home"
+WIDTH="96" HEIGHT="108"></a></p>
+
+<p>&nbsp;</p>
+</body>
+</html>

@@ -1,0 +1,474 @@
+<html>
+
+<head>
+<title>vive JAVA</title>
+<meta NAME="GENERATOR" CONTENT="dS_de_Mo">
+<meta NAME="description"
+CONTENT="TOUT CE QUE VOUS VOULIEZ SAVOIR SUR JAVA APPLET - SCRIPT SANS JAMAIS OSER LE DEMANDER">
+
+<meta NAME="Keywords" CONTENT="SEMICONDUCTEUR, DIODE">
+
+<meta NAME="auteur" CONTENT="dS_de_Mo">
+<meta NAME="KeYwords"
+CONTENT=" JAva avec exemples,JAVAScript,Java APPLET cours Java pour t&#142;l&#142;maticien">
+<link rel="stylesheet" Type="Text/css" href="../Electr/Code11s.css">
+<style type="text/css">
+.auto-style1 {
+	font-weight: bold;
+	text-align: center;
+}
+</style>
+</head>
+
+<body><p ALIGN="CENTER">&nbsp;</p>
+<b></b>
+
+<p>Il y a trois fa�ons de programmer en JAVA :</p>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td width="40"><ul>
+      <li><a HREF="JavaS.htm">Java Script</a> </li>
+    </ul>
+    </td>
+    <td>Ensemble d'op�rations simples sur les nombres et les cha�nes de caract�res.<p>On
+    programme les scripts directement dans la page HTML </td>
+  </tr>
+  <tr>
+    <td><ul>
+      <li><a href="Java/JavaA131.htm">Applet ( Java 1.3.1)</a> </li>
+      <li><a HREF="JavaA114.htm">Applet(Java 1.1.4)</a> </li>
+      <li><a HREF="JavaA.htm">Applet (Java 1.0.2)</a> </li>
+    </ul>
+    </td>
+    <td>Ensemble d'op�rations simples sur les nombres et les cha�nes de caract�res avec en
+    plus des fonctions graphiques.<p>Les Applets se programmes � part mais sont appel�s par
+    la page HTML </td>
+  </tr>
+  <tr>
+    <td><ul>
+      <p>&nbsp;</p>
+      <li><a HREF="JavaP.htm">Application : (Java 1.0.2)</a> </li>
+      <li><a HREF="JavaP114.htm">Application :( Java 1.1.4)</a> </li>
+    </ul>
+    </td>
+    <td>Programme qui fonctionne de mani�re autonome. </td>
+  </tr>
+</table>
+
+<p>&nbsp;</p>
+
+<h4><b>Dans ce documents vous pouvez consulter ce qui permet la programmation en Java soit
+:</b></h4>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13"
+HEIGHT="13"><a HREF="#VARG">les variables</a> et conversions de type</p>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13"
+HEIGHT="13"><a HREF="#OPEG">les op�rateurs</a> arithm�tiques, logiques et
+d'incr�mentation</p>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13"
+HEIGHT="13"><a HREF="#INSG">les instructions</a> if, for, while, continue, break</p>
+
+<p><img ALIGN="LEFT" SRC="../Divers/Fond/boutjauA.GIF" BORDER="0" ALT="O" WIDTH="13"
+HEIGHT="13"><a HREF="#OBJG">les objets</a></p>
+<b></b>
+
+<h3 ALIGN="CENTER"><b><i><font COLOR="#000000"><a NAME="VARG"></a></font></i></b>Les
+variables :</h3>
+
+<p ALIGN="CENTER">Les variables seront d�clar�es diff�remment si elle sont employ�es
+dans une Applet ou un script. (voir les d�tails dans le document <a HREF="I_JavaA.htm#VARA">Applet</a>
+ou <a HREF="I_JavaS.htm#VARS">SCRIPT</a> ). Ici nous d�finirons tous les types de
+variables.</p>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td>nombres </td>
+    <td>type </td>
+    <td>cod� </td>
+    <td>plage </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td ROWSPAN="2">entiers * </td>
+    <td><b><font COLOR="#AF0000">byte</font></b> </td>
+    <td>8 bits </td>
+    <td>de -128 � 127 </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><b><font COLOR="#AF0000">short</font></b> </td>
+    <td>16 bits </td>
+    <td>de -32768 � 32767 </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>entiers </td>
+    <td><b><font COLOR="#AF0000">int</font></b> </td>
+    <td>32 bits </td>
+    <td>de -2<sup>31</sup> � 2<sup>31</sup>-1 </td>
+    <td><font COLOR="#00AF00"><b>int</b> nombre_hexa = 0x6AF2</font> </td>
+  </tr>
+  <tr>
+    <td>entiers * </td>
+    <td><b><font COLOR="#AF0000">long</font></b> </td>
+    <td>64 bits </td>
+    <td>de -2<sup>63</sup> � 2<sup>63</sup>-1 </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>r�els </td>
+    <td><b><font COLOR="#AF0000">float</font></b> </td>
+    <td>simple pr�cision (32 bits) </td>
+    <td>de -1,40239846 . 10<sup>-45</sup> � 3,4......10<sup>38</sup> </td>
+    <td><font COLOR="#00AF00"><b>float</b> f = 234,67<b>f</b>;</font> </td>
+  </tr>
+  <tr>
+    <td>entiers </td>
+    <td><b><font COLOR="#AF0000">double</font></b> </td>
+    <td>double pr�cision (64 bits) </td>
+    <td>de -4,9... . 10<sup>-324</sup><p>� 1,7......10<sup>308</sup> </td>
+    <td><font COLOR="#00AF00"><b>double</b> var=135.678<b>d</b>;</font> </td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+    <td><b><font COLOR="#AF0000">bool�ens</font></b> </td>
+    <td>1 bit </td>
+    <td>true = 0, false &gt;0 </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>caract�re </td>
+    <td><b><font COLOR="#AF0000">char</font></b> </td>
+    <td>16 bits Unicode </td>
+    <td>un seul caract�re </td>
+    <td><font COLOR="#00AF00"><b>char</b> var1='i';</font> </td>
+  </tr>
+  <tr>
+    <td>cha�ne de caract�res </td>
+    <td>objet <b><font COLOR="#AF0000">String</font></b> </td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td><font COLOR="#00AF00"><b>String</b> var2=&quot;oui&quot;;</font> </td>
+  </tr>
+  <tr>
+    <td>tableau </td>
+    <td>type <font COLOR="#AF0000">[]</font> nom_va </td>
+    <td>1 dimension </td>
+    <td>caract. ou nombre </td>
+    <td><font COLOR="#00AF00"><b>int []</b> variable3;</font> </td>
+  </tr>
+</table>
+
+<p ALIGN="RIGHT"><font SIZE="2" COLOR="#000000">* ne convient pas pour JavaScript</font></p>
+<b></b>
+
+<p><b><font SIZE="4" COLOR="#000000"><a name="conversion">conversion</a> de type :</font></b>
+</p>
+
+<p><b><font COLOR="#AF0000">eval () //</font><font COLOR="#000000"> </b>conversion
+num�rique d'une cha�ne - </font><font COLOR="#00AF00">resultat = </font><font
+color="#FF0000"><b>eval</b> </font><font COLOR="#00AF00">(&quot;125.7&quot;)</font></p>
+
+<p><b><font COLOR="#AF0000">(int) (</font></b><font color="#80FF00">var_double</font><b><font
+COLOR="#AF0000">) //</font><font COLOR="#000000"> </b>conversion d'un double en un entier
+- </font><font COLOR="#00AF00">resultat = </font><font color="#FF0000"><b>(int)</b> </font><font
+COLOR="#00AF00">(&quot;125.7&quot;)</font></p>
+
+<p><b><font COLOR="#AF0000">patseInt () //</font><font COLOR="#000000"> </b>conversion en
+un entier d'une cha�ne en utilisant une base - </font><font COLOR="#00AF00">resultat_2 = </font><font
+color="#FF0000"><b>parseInt</b></font><font COLOR="#00AF00"> (&quot;125&quot;,8)</font></p>
+
+<p><b><font COLOR="#AF0000">parseFloat () //</font><font COLOR="#000000"> </b>conversion
+en un r�el d'une cha�ne - </font><font COLOR="#00AF00">resultat_3 = </font><font
+color="#FF0000"><b>parseFlot</b></font><font COLOR="#00AF00"> (&quot;125.7&quot;)</font></p>
+
+<p>exemple de convertion d'une cha�ne en un objet double : <br>
+<font COLOR="#AF0000">double <font COLOR="#AF0000">=</font></font><font color="#FF0000"> <font>Double.valueOf(</font></font><font
+color="#00FF00">variable_cha�ne</font><font color="#FF0000">).doubleValue()</font>;</p>
+
+<p>exemples de convertion d'une cha�ne en un objet entier : <br>
+<font COLOR="#AF0000">entier <font COLOR="#AF0000">=</font></font><font color="#FF0000"> <font>Interger.parseInt(</font></font><font
+color="#00FF00">variabl_cha�ne</font><font color="#FF0000">)</font>;<br>
+g.drawString <font color="#FF0000">(</font><font color="#00FF00">variabl_cha�ne</font><font
+color="#FF0000">, </font><font color="#00FF00">var_int</font><font color="#FF0000">, (int)</font><font
+color="#00FF40">(var_double)</font><font color="#FF0000">)</font>;</p>
+
+<p>exemple de convertion d'un double en une cha�ne : <br>
+<font COLOR="#AF0000">nouvellechaine <font COLOR="#AF0000">=</font></font><font
+color="#FF0000"> <font>Double.toString(</font></font><font color="#00FF00">variable_double</font><font
+color="#FF0000">)</font>;</p>
+<b><div align="center"><center>
+
+</center></div></b>
+
+<h3 ALIGN="CENTER"><b><i><a NAME="OPEG"></a></i></b>Les op�rateurs :</h3>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td VALIGN="top" COLSPAN="3"><p ALIGN="CENTER"><b>op�rateurs arithm�tiques</b> </td>
+    <td COLSPAN="2"><p ALIGN="CENTER"><b>op�rateurs logiques</b> </td>
+    <td COLSPAN="2"><p ALIGN="CENTER"><b>op�rateurs d'incr�mentation</b> </td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">a=a+b </td>
+    <td><p ALIGN="CENTER">+= </td>
+    <td><p ALIGN="CENTER">a+=b </td>
+    <td><p ALIGN="CENTER">| </td>
+    <td><p ALIGN="CENTER">non </td>
+    <td ROWSPAN="2"><p ALIGN="CENTER">a++ </td>
+    <td ROWSPAN="2"><p ALIGN="CENTER">postincr�mentation</p>
+    <p ALIGN="CENTER">R = a* ++E </td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">a=a-b </td>
+    <td><p ALIGN="CENTER">-= </td>
+    <td><p ALIGN="CENTER">a-=b </td>
+    <td><p ALIGN="CENTER">&lt; </td>
+    <td><p ALIGN="CENTER">plus petit que... </td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+    <td><p ALIGN="CENTER">*= </td>
+    <td>&nbsp;</td>
+    <td><p ALIGN="CENTER">&gt; </td>
+    <td><p ALIGN="CENTER">plus grand que </td>
+    <td ROWSPAN="2"><p ALIGN="CENTER">++a </td>
+    <td ROWSPAN="2"><p ALIGN="CENTER">pr�incr�mentation</p>
+    <p ALIGN="CENTER">R = a* E-- </td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">a=a/b </td>
+    <td><p ALIGN="CENTER">/= </td>
+    <td><p ALIGN="CENTER">a/=b </td>
+    <td><p ALIGN="CENTER">&gt;= </td>
+    <td><p ALIGN="CENTER">plus grd ou �gal </td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">reste de la division </td>
+    <td><p ALIGN="CENTER">%= </td>
+    <td><p ALIGN="CENTER">a%=b </td>
+    <td><p ALIGN="CENTER">&lt;= </td>
+    <td><p ALIGN="CENTER">plus ptt ou �gal </td>
+    <td><p ALIGN="CENTER">a-- </td>
+    <td><p ALIGN="CENTER">post d�cr�ment. </td>
+  </tr>
+  <tr>
+    <td ROWSPAN="4"><p ALIGN="CENTER">affectation conditionnelle </td>
+    <td ROWSPAN="4"><p ALIGN="CENTER">?= </td>
+    <td ROWSPAN="4"><p ALIGN="CENTER">a=(c&lt;d)?e:f </p>
+    <p ALIGN="CENTER">a= e si c&lt;d </p>
+    <p ALIGN="CENTER">sinon a=f </td>
+    <td><p ALIGN="CENTER">!= </td>
+    <td><p ALIGN="CENTER">diff�rent </td>
+    <td><p ALIGN="CENTER">--a </td>
+    <td><p ALIGN="CENTER">pr�d�cr�ment. </td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">== </td>
+    <td><p ALIGN="CENTER">identique </td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">&amp;&amp; </td>
+    <td><p ALIGN="CENTER">ET </td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><p ALIGN="CENTER">|| </td>
+    <td><p ALIGN="CENTER">OU </td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+</table>
+<b><div align="center"><center>
+
+</center></div><i>
+
+<p><a NAME="INSG"></a></p>
+</i></b>
+
+<h3 ALIGN="CENTER">Les instructions :</h3>
+
+<table BORDER="3" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td><p ALIGN="CENTER">instruction IF </td>
+    <td><p ALIGN="CENTER">instruction for </td>
+    <td><p ALIGN="CENTER">instruction while </td>
+  </tr>
+  <tr>
+    <td><font color="#FF0000">if (</font><font color="#008000">condition<b>==</b>remplie</font><font
+    color="#FF0000">) </font><blockquote>
+      <p><font color="#FF0000">{</font></p>
+      <p><font color="#008000">instruction_1 ;</font></p>
+      <p><font color="#008000">instruction_2</font><font color="#FF0000"> ; </font></p>
+      <p><font color="#FF0000">}</font></p>
+    </blockquote>
+    <p><font color="#FF0000">else // </font><font color="#000000">sinon (facultatif)</font><font
+    color="#FF0000"> </font></p>
+    <blockquote>
+      <p><font color="#FF0000">{</font></p>
+      <p><font color="#008000">instruction_3 ;</font></p>
+      <p><font color="#008000">instruction_4 ; </font></p>
+      <p><font color="#FF0000">}</font></p>
+    </blockquote>
+    </td>
+    <td><font color="#FF0000">for (</font><font color="#008000">x=2;x&lt;=7;x++</font><font
+    color="#FF0000"> ) </font><blockquote>
+      <p><font color="#FF0000">{</font></p>
+      <p><font color="#008000">instruction_1 ;</font></p>
+      <p><font color="#FF0000">}</font></p>
+    </blockquote>
+    <p><font color="#FF0000">for (</font><font color="#008000">var in objet</font><font
+    color="#FF0000">)</font></p>
+    <p><font color="#000000">/* acc�de s�quenciellement � toutes les propri�t�s d'un
+    objet*/</font></p>
+    <blockquote>
+      <p><font color="#FF0000">{</font></p>
+      <p><font color="#008000">instruction_1 ;</font></p>
+      <p><font color="#FF0000">}</font></p>
+    </blockquote>
+    <p><font color="#FF0000">//for (;;) </font><font color="#000000">=&gt; boucle infinie </font></td>
+    <td><font color="#FF0000">while (</font><font color="#008000">test == false</font> <font
+    color="#FF0000">)</font><blockquote>
+      <p><font color="#FF0000">{</font></p>
+      <p><font color="#008000">instruction_1</font><font color="#FF0000"> ;</font></p>
+      <p><font color="#FF0000">}</font></p>
+    </blockquote>
+    <p>// <font color="#FF0000">while</font> (1) =&gt; boucle infine</p>
+    <p><font color="#FF0000">continue</font> // interdit l'ex�cution </p>
+    <p><font color="#FF0000">break</font> // sort de la boucle</p>
+    <p><font color="#FF0000">for (</font><font color="#008000">I=0;I&lt;10;I++</font> <font
+    color="#FF0000">)</font></p>
+    <blockquote>
+      <p><font color="#FF0000">{</font></p>
+      <p><font color="#FF0000">if (</font> <font color="#008000">I= =2</font>) // saute l'inst.
+      si I=2 </p>
+      <blockquote>
+        <p><font color="#FF0000">continue;</font></p>
+      </blockquote>
+      <p><font color="#FF0000">if </font><font color="#008000">(I=5</font>)// sort de la boucle </p>
+      <blockquote>
+        <p><font color="#FF0000">break;</font></p>
+      </blockquote>
+      <p><font color="#008000">fonction_1();</font></p>
+      <p><font color="#FF0000">}</font></p>
+    </blockquote>
+    </td>
+  </tr>
+</table>
+
+<blockquote>
+  <p><b>l'instruction <font color="#FF0000">return</font> </b>permet de renvoyer une valeur
+  depuis une fonction</p>
+  <p>....</p>
+  <p><font color="#FF0000"><b>function</b></font><font color="#008000"> circonference
+  (rayon)</font> // fonction appell�e </p>
+  <p><font color="#FF0000">{</font></p>
+  <blockquote>
+    <p><font color="#008000">rayon *= 6,28 ;</font></p>
+    <p><font color="#FF0000"><b>return</b></font><font color="#008000"> rayon//</font> <i>rayon
+    contient la valeur de la circonf�rence</i></p>
+  </blockquote>
+  <p><font color="#FF0000">}</font></p>
+  <p>....// dans une autre fonction</p>
+  <p><font color="#008000">X = 17,5;</font></p>
+  <p><font color="#008000">circonference</font> (X); // appel<font color="#000000"> la
+  fonction circonf�rence et passe la valeur de X comme rayon</font></p>
+  <p>&nbsp;</p>
+  <b></b>
+</blockquote>
+
+<h3 ALIGN="CENTER">Les objets :</h3>
+
+<p>Java est un langage orient� objet ( instructions � points) qui comprend une
+importante biblioth�que de &quot;classes&quot; (sous-programmes) qui permet d'avoir
+relativement peu d'instruction � conna�tre.</p>
+
+<p>Chaque objet poss�de une ou plusieurs propri�t� (ou m�thode). Pour cr�er un objet,
+il faut utiliser l'op�rateur<b> <font color="#FF0000">New</font>.</b></p>
+
+<p>&nbsp;</p>
+
+<p><b>par exemple:</b> Une liste de personnes comprend autan d'objets &quot;personne&quot;
+qu'il y a d'employ�s:</p>
+
+<blockquote>
+  <table BORDER="1" CELLPADDING="1" WIDTH="100%">
+    <tr>
+      <td><b><font color="#FF0000">function</font> </b><font color="#008000">personne (nom,
+      prenom,AVS,salaire)</font><blockquote>
+        <p><font color="#FF0000"><b>{</b></font></p>
+        <p><font color="#FF0000"><b>this.</b></font><font color="#008000">nom=nom </p>
+        <p></font><font color="#FF0000"><b>this.</b></font><font color="#008000">prenom=nom </font></p>
+        <p><font color="#FF0000"><b>this.</b></font><font color="#008000">AVS=AVS </font></p>
+        <p><font color="#FF0000"><b>this</b>.</font><font color="#008000">salaire=salaire </font></p>
+        <p><font color="#FF0000"><b>}</b></font></p>
+      </blockquote>
+      </td>
+      <td><font color="#000000"><i>Cette fonction affecte 4 propri�t�s � un type d'objet
+      &quot;personne&quot;</i> </font></td>
+    </tr>
+  </table>
+  <table BORDER="1" CELLPADDING="1" WIDTH="100%">
+    <tr>
+      <td><font color="#008000">secr�taire = </font><font color="#FF0000"><b>new</b></font> <font
+      color="#008000">personne (&quot;Anne&quot;,&quot;Pahud&quot;,153465,4230) </font></td>
+      <td><font color="#000000"><i>ceci cr�e un objet secr�taire du type personne et affecte
+      automatiquement les valeurs des propri�t�s.</i> </font></td>
+    </tr>
+  </table>
+  <p><font color="#008000">secr�taire</font><font color="#FF0000">.nom.value</font>//<i> <font
+  color="#000000">renvoie la valeur &quot;anne&quot;.</font></i></p>
+  <p><b><font color="#000000">exemles 2 : -l'objet </font>math</b></p>
+  <p><font color="#008000">var</font><font color="#FF0000"><b> = Math.sin(</b></font> <font
+  color="#008000">x</font><b><font color="#FF0000">) //</font> </b><i>la variable var
+  contient la valeur du sinus de l'angle x</i></p>
+  <p><font color="#008000">reponse</font><font color="#FF0000"><b> =Math.cos(</b></font><font
+  color="#008000">x</font><b><font color="#FF0000">) //</font> </b><i>la variable reponse
+  contient la valeur du cosinus de l'angle x</i></p>
+  <p><font color="#008000">tang</font><font color="#FF0000"><b>=Math.tan(</b></font><font
+  color="#008000">x</font><font color="#FF0000"><b>) // </b></font><font color="#000000"><i>la
+  variable tang contient la valeur de la tang. de l'angle x</i></font></p>
+  <p>Toutefois, un tr�s gand nombre d'objets existent d�j� , qui sont directement
+  disponibles. Voici par exemple la description partielle de l'objet Document </p>
+  <p>&nbsp;</p>
+  <p>L'<b>objet <a name="document">document</a></b> donne ou affecte certaine valeur au
+  document <b>: </b></p>
+  <p><font color="#FF0000">document.title</font> = &quot;<font color="#008000">coucouc</font>&quot;</p>
+  <p><font color="#FF0000">document.fgColor</font> = <font color="#008000">#000000</font></p>
+  <p><font color="#FF0000">document.bgColor</font> =<font color="#008000"> #00ff00&nbsp; // </font>pour
+  une Applet&nbsp; :&nbsp; setBackground(Color.white)</p>
+  <p><font color="#FF0000">document.write (&quot;</font><font color="#008000">cette
+  instruction est valable en JavaScript ou en Java Application</font><font color="#FF0000">&quot;)</font></p>
+  <p><font color="#FF0000">document.</font><font color="#008000">Donn�es</font><font
+  color="#FF0000">.Action.value</font> <i>un formulaire &quot;Donn�es&quot; a �t� cr��
+  , on conna�t la valeur du contr�le Action</i></p>
+  <p><font color="#FF0000">document.forms[</font><font face="c" color="#008000">1</font><font
+  color="#FF0000">].Action.value //</font> <font color="#000000"><i>=la valeur de la
+  propri�t� du 2�me formulaire du contr�le Action</i></font></p>
+  <p>exemples:</p>
+  <p><font color="#FF0000">document.write (document.title) //</font><font color="#000000"><i>
+  affiche le titre du document</i></font> </p>
+  <p><font color="#FF0000">document.write(Math.tan(</font>x <font color="#FF0000">)) //</font><font
+  color="#000000"><i> affiche la tangeante de l'angle X</i></font></p>
+  <p>&nbsp;</p>
+  <p><b>Pour d'autres objets, il faut consulter directement leurs constructions et leur
+  m�thodes dans le type de langage Java que vous utilisez.</b></p>
+</blockquote>
+<div align="center"><center>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="100%" class="auto-style1"><a href="../I_index.htm">
+	<img src="Java/dsdem.gif"
+    alt="dsdem.gif (1088 octets)" WIDTH="96" HEIGHT="108"></a></td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

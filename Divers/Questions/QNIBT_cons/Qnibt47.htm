@@ -1,0 +1,87 @@
+<html>
+
+<head>
+<title>Question 47</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"voir chapitre 5 !!"+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = form1.nfautes.value;
+	if (nombre_faute >= 5)
+	{window.open ("../Q2nibt2K/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if (form1.reponse.value=="2,5" || form1.reponse.value=="2.5")
+	{
+	window.open ("Qnibt48.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "facteur de correction";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "voir E+C 5.2.3.1.1.12.1"+"\n";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "voir E+C 5.2.3.1.1.15.2.2"+"\n";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "voir 5.2.3.1.1.12.1"+"\n"+"+ 5.2.3.1.1.15.2.2";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body TEXT="black" LINK="white" VLINK="white" ALINK="white" BGCOLOR="white">
+<IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h2>Dimensionnement des canalisations</h2>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+    Quelle section minimale doit avoir une canalisation triphasée (fil T)<br>
+	qui sert à l'alimentation direct et unique d'un récépteur qui <br>
+	absorbe un courant nominale de 24,8[A]  <br>
+	(sans surcharge possible, méthode de réf  B, température ambiante +10 °C) ?<br>
+    <input TYPE="text" NAME="reponse" SIZE="10" value="combien ?" onfocus="this.value=''">[mm<sup>2</sup>]</p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute à cette question : <textarea NAME="nfautes" ROWS="1" COLS="10"></textarea>
+      </p>
+    </form>
+    </td>
+    <td><img SRC="../q1nibt2k/Qnibt47.gif" WIDTH="178" HEIGHT="212"> </td>
+  </tr>
+</table>
+
+</body>
+</html>

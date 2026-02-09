@@ -1,0 +1,81 @@
+<html>
+
+<head>
+<title>Question 41</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "boof..."+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute == 5)
+	{window.open ("../Q1nibt2K/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if (form1.reponse.value=="TN-C" || form1.reponse.value=="TN - C" || form1.reponse.value=="tn-c" || form1.reponse.value=="TN-c" )
+	{window.open ("Qnibt42.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "nein, es ist nicht das";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "non.";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "non, niet";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "non, niet, no.";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h1>Question IT, TT ou TN- nn ?</h1>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+      Quel est le système de protection de cette installation ?<br>
+      <input TYPE="text" NAME="reponse" SIZE="16" onfocus="this.value=''"></p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> <font
+      COLOR="white"><a HREF="Qnibt1.htm">R</a>etour à la première question</font> </p>
+      <p>Et voilà ce que j'en pense :<font COLOR="white"> <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p></font><font color="#000000">nombre de faute à cette question </font><font
+      COLOR="white">: <textarea NAME="nfautes" ROWS="1" COLS="3"></textarea> </font></p>
+    </form>
+    </td>
+    <td><img src="Qnibt41.jpg" width="192" height="170" alt="Qnibt41.jpg (6952 octets)"> </td>
+  </tr>
+</table>
+</body>
+</html>

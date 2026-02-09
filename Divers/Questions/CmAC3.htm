@@ -1,0 +1,637 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> Des exercices et problèmes électriques en folies </title>
+<meta NAME="description" CONTENT=" savoir calculer les ciruits électriques   ">
+<meta NAME="Keywords" CONTENT="exercices, électrique, problème, couplage triangle, étoile, mixtes, séries parallèles, moteur triphase asynchrone,universel, moteur à courant continu, dynamo, magnétisme">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="dS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20141007">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<meta NAME="revisit-after" CONTENT="days">
+<base target="principal">
+</head>
+<body>
+<IFRAME src="titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >
+.
+</IFRAME>
+<IFRAME src="../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >
+.
+</IFRAME>
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">exercices</td>
+          </tr>
+          <tr>
+            <td class="tbl2">&nbsp;<p align="left"><a href="Rrs1.htm" target="_parent">1 R<sub>ligne</sub> +
+            1 R<sub>appareil</sub></a></p>
+            <p align="left">variation de<a href="Crho.htm" target="_parent"> R en fonction de la
+            température</a></p>
+            <p align="left"><a href="crrs.htm#2RS" target="_parent">2 résistances</a> </p>
+            <p align="center"><a href="crrs.htm#RLs" target="_parent"><img alt="RLSBT.GIF (71 octets)" src="RLSBT.GIF" WIDTH="33" HEIGHT="14"></a></p>
+            <p align="center"><a href="crrs.htm#RCs"><img alt="RCSBT.GIF (78 octets)" src="RCSBT.GIF" WIDTH="35" HEIGHT="16"></a></p>
+            <p><a href="crrs.htm#2RP" target="_parent"><span class="corps">2 résistances</span></a> </p>
+            <p align="center">&nbsp;<a href="#RLp1" target="_parent"><img alt="RLPBT.GIF (109 octets)" src="RLPBT.GIF" WIDTH="33" HEIGHT="28"></a> (1)</p>
+            <p align="center"><a href="#RLp2" target="_parent"><img alt="RLPBT.GIF (109 octets)" src="RLPBT.GIF" WIDTH="33" HEIGHT="28"></a> (2)</p>
+            <p align="center"><a href="#RLCp" target="_parent"><img alt="RLCPBT.GIF (123 octets)" src="RLCPBT.GIF" WIDTH="33" HEIGHT="28"></a> (3)</p>
+            <p align="center"><a href="Cmixte.htm#R//R_R" target="_parent"><img alt="R(R_R).gif (996 octets)" src="RR_R.gif" WIDTH="73" HEIGHT="43"></a></p>
+            <p align="center"><a href="Cmixte.htm#R_R//R" target="_parent"><img alt="R_RR.gif (989 octets)" src="R_RR.gif" WIDTH="73" HEIGHT="43"></a></p>
+            <p>triphasé étoile <ul>
+              <li><a href="Cetoile.htm#equilibre" target="_parent">équilibré</a> </li>
+              <li><a href="Cetoile.htm#In" target="_parent">courant dans le neutre</a> </li>
+            </ul>
+            <p>triphasé triangle <ul>
+              <li><a href="Ctriangle.htm#equilibre" target="_parent">équilibré</a> </li>
+              <li><a href="Ctriangle.htm#desequi" target="_parent">déséquilibré</a> </li>
+            </ul>
+            <p><span class="corps">bobine : </span><ul>
+              <li><span class="corps"><a href="Cmagn.htm#sans" target="_parent">sans noyau</a> </span></li>
+              <li><span class="corps"><a href="Cmagn.htm#avec" target="_parent">avec noyau</a> </span></li>
+            </ul>
+            <p><span class="corps">transformateur <a href="crrs.htm#Trfm" target="_parent">monophasé</a></span></p>
+            <p><br>
+            <span class="corps">moteur <a href="CmAC3.htm" target="_parent">triphasé</a> asynchrone</span></p>
+            <p>&nbsp;</p>
+			<p><span class="corps">sources <a href="Cpile.htm" target="_parent">piles / accu</a></span></p>
+
+            <p><span class="corps">dynamo <a href="Cdyna.htm" target="_parent">shunt</a></span></p>
+            <p><span class="corps">moteur DC <a href="Cmdc.htm#Mdcs" target="_parent">série</a></span></p>
+            <p><span class="corps">moteur DC <a href="Cmdc.htm#Mdcp" target="_parent">parrallèle</a></span></p>
+            <p>puissance <a href="Cpuis.htm" target="_parent">monophasé</a>e</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">thèmes associés</td>
+          </tr>
+          <tr>
+            <td class="tbl2" width="10%">&nbsp;<ul>
+              <li><a href="revifra.htm" target="_parent">questionnaire</a></li>
+            </ul>
+            <hr width="80%" color="#0000FF">
+            <p><a href="../../cours/CFC.htm" target="_parent">anciens examens CFC </a></p>
+            <hr width="80%" color="#0000FF">
+            <ul>
+              <li><p align="left"><a href="Jeux/calc1.htm" target="_parent"><span class="corps">mathématique</span></a></p>
+              </li>
+              <li><p align="left"><span class="corps"><a href="Jeux/Jeu1.htm" target="_parent">électro </a>1</span></p>
+              </li>
+              <li><p align="left"><span class="corps"><a href="Jeux/Jeu21.htm" target="_parent">électro</a>
+                2</span></p>
+              </li>
+              <li><p align="left"><span class="corps"><a href="Jeux/Aprotec/jeu.htm" target="_parent">sauvez-les
+                vite</a>!</span></p>
+              </li>
+              <li><p align="left"><a href="../../Logiq/Java/demineur.html" target="_blank"><span class="corps">démineur</span></a><br>
+                <br>
+                </p>
+              </li>
+            </ul>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">liens sur le web</td>
+          </tr>
+          <tr>
+            <td class="tbl2" width="10%"><p class="corps"><a href="http://exercices.cpnv-automation.ch/biblio.htm" target="_blank">encore des exercices</a></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </div><hr width="50%" color="#0000FF" size="1">
+    </div><!--webbot bot="HTMLMarkup" TAG="XBOT1" endspan-- StartSpan -->
+<IFRAME src="../../Divers/menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1700" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot BOT="HTMLMarkup" endspan -->
+<p>&nbsp;. </p>
+    <hr width="50%" color="#0000FF" size="1">
+    <p align="center"><a href="Corpus_jeux.htm" target="_parent"><img src="../Fond/titre.gif" alt="titre.gif (1044 octets)" WIDTH="40" HEIGHT="40"></a></td>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h1 align="center" class="titre"><a name="Mdcs"><strong>série
+            1</strong></a> : moteur triphasé</h1>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left"><small>cliquez sur &quot;suivant&quot; pour
+            voir les réponses</small></p>
+		
+		
+			  <p align="center">
+<button onClick="cptr=cptr-1; retour();">retour</button>    <button onClick="cptr = cptr+1; retour();">suivant</button>
+</p>
+             <canvas width = "1010"; height = "230"; id = "clac" >
+			Autorise Canvas
+		</canvas>
+
+	<script>
+	var cvs1 = document.getElementById("clac");
+	var z1 = cvs1.getContext("2d");
+	var Ox=10; // origine x de la zone à traçer
+	var Oy=20; // origine y de la zone à traçer
+	var cptr=1;
+	var nc1=11;  // nombre de carré horizontaux
+	var laca=90; // dimention des carrés en pixel
+	retour();
+	
+	
+	
+	function dessinetableau() {
+		z1.clearRect(0,0,940,230); // efface
+		z1.fillStyle = "#00FFFF";                 // fond
+		z1.fillRect(Ox,Oy+laca,nc1*laca,laca);
+		z1.fillStyle = "#0099FF";
+		z1.fillRect(Ox,Oy,nc1*laca,laca);
+		z1.strokeStyle = "#0000FF";
+		z1.lineWidth   = "2";
+		for (var i=0; i<nc1; i++) {
+			z1.strokeRect(Ox+i*laca,Oy+laca,laca,laca);
+			z1.strokeRect(Ox+i*laca,Oy,laca,laca);
+		}
+	}	
+			//
+function retour() {	
+	if (cptr<1) {cptr=44;} // mettre la valeur égale au double du nombre de question
+	if (cptr>44) {cptr=1;}
+	Gr =["Pu","Upl","I","Cos phi","rendement","Q","S","n","Pp","Uréseau","couplage"];
+	U =["[W]","[U]","[A]","[-]","[-]","[var]","[%]","[1/min]","[-]","[V]"," - "];
+	D1 =["4053 ","230/400 "," 10 "," 0.65  ","? ","?  "," ? "," 1460 ","  ? ","400 V 50 Hz","? "];
+	R1 =["4053 ","230/400 "," 10 "," 0.65  "," 0.9 "," 5265 "," 2 "," 1460 "," 2 ","400 V 50 Hz","étoile"];
+	D2 =["? ","230/400 "," 42 ","?"," 0.6 "," 23907","?","?  "," 1 ","?"," étoile"];
+	R2 =["9951 ","230/400 "," 42 "," 0.57  "," 0.6 "," 23907"," 5 "," 2850 "," 1 ","400 V 50 Hz"," étoile"];
+	D3 =["? ","?"," 12 "," 0.86  "," 0.75"," 4242 "," 4 ","?  "," 4 ","400 V 50 Hz","triangle"];
+	R3 =["5362 ","400/690 "," 12 "," 0.86  "," 0.75"," 4242 "," 4 "," 720  "," 4 ","400 V 50 Hz","triangle"];
+	D4 =["4302 ","?"," 25 "," 0.72  "," 0.6 ","?  ","?"," 1455 ","?","?  50 Hz","triangle"];
+	R4 =["4302 ","230/400 "," 25 "," 0.72  "," 0.6 "," 6911 "," 3 "," 1455 "," 2 ","230 V 50 Hz","triangle"];
+	D5 =["1820 ","?"," 8,7"," 0.75  ","? ","?  ","?"," 2850 ","?","230 V 50 Hz","étoile"];
+	R5 =["1820 ","130/230 "," 8,7"," 0.75  "," 0.7 "," 2292 "," 5 "," 2850 "," 1 ","230 V 50 Hz","étoile "];
+	D6 =["? ","230/400 ","?"," 0.8?"," 0.65"," 4157 "," 5 "," 1140 "," 3 ","?","etoile"];
+	R6 =["3603 ","230/400 "," 10 "," 0.8?"," 0.65"," 4157 "," 5 "," 1140 "," 3 ","400 V 60 Hz","étoile"];
+	D7 =["1940 ","400/690 "," 5  ","?"," 0.7 ","?  "," 5 ","?  "," 3 ","?  50 Hz","triangle"];
+	R7 =["1940 ","400/690 "," 5  "," 0.8?"," 0.7 "," 2078 "," 5 "," 950  "," 3 ","400 V 50 Hz","triangle"];
+	D8 =["1940 ","230/400 "," 8.7","?"," 0.7 ","?  "," 5 ","?  "," 3 ","?  60 Hz","triangle"];
+	R8 =["1940 ","230/400 "," 8.7"," 0.8?"," 0.7 "," 2079 "," 5 "," 2850 "," 3 ","230 V 60 Hz","triangle"];
+	D9 =["? ","400/690 ","?"," 0.63  "," 0.7 ","?  ","?"," 1455 ","?","690 V 50 Hz",""];
+	R9 =["8959 ","400/690 "," 17 "," 0.63  "," 0.7 "," 15778"," 3 "," 1455 "," 2 ","690 V 50 Hz","étoile"];
+	D10 =["9023 ","230/400 "," 22 ","?"," 0.8 ","?  "," 3 ","?  "," 5 ","400 V 50 Hz","?"];
+	R10 =["9023 ","230/400 "," 22 "," 0.74  "," 0.8 "," 10252"," 3 "," 582  "," 5 ","400 V 50 Hz","étoile"];
+	D11 =["487.6","?","?","?"," 0.6 "," 876.2","?"," 2850 "," 3 ","230 V ?Hz","triangle"];
+	R11 =["487.6","230/400 "," 3  "," 0.68  "," 0.6 "," 876.2"," 4 "," 960  "," 3 ","230 V 50 Hz","triange"];
+	D12 =["4053 ","230/400 "," 10 "," 0.65  ","? ","?  ","?"," 1460 ","?","400 V 50 Hz","? "];
+	R12 =["4053 ","230/400 "," 10 "," 0.65  "," 0.9 "," 5265 "," 2 "," 1460 "," 2 ","400 V 50 Hz","étoile"];
+	D13 =["? ","230/400 "," 42 ","?"," 0.6 "," 23907","?","?  "," 1 ","?"," étoile"];
+	R13 =["9951 ","230/400 "," 42 "," 0.57  "," 0.6 "," 23907"," 5 "," 2850 "," 1 ","400 V 50 Hz"," étoile"];
+	D14 =["? ","?"," 12 "," 0.86  "," 0.75"," 4242 "," 4 ","?  "," 4 ","400 V 50 Hz","triangle"];
+	R14 =["5362 ","400/690 "," 12 "," 0.86  "," 0.75"," 4242 "," 4 "," 720  "," 4 ","400 V 50 Hz","triangle"];
+	D15 =["4302 ","?"," 25 "," 0.72  "," 0.6 ","?  ","?"," 1455 ","?","?  50 Hz","triangle"];
+	R15 =["4302 ","230/400 "," 25 "," 0.72  "," 0.6 "," 6911 "," 3 "," 1455 "," 2 ","230 V 50 Hz","triangle"];
+	D16 =["1820 ","?"," 8,7"," 0.75  ","? ","?  ","?"," 2850 ","?","230 V 50 Hz","étoile"];
+	R16 =["1820 ","130/230 "," 8,7"," 0.75  "," 0.7 "," 2292 "," 5 "," 2850 "," 1 ","230 V 50 Hz","étoile "];
+	D17 =["? ","230/400 ","?"," 0.8?"," 0.65"," 4157 "," 5 "," 1140 "," 3 ","?","etoile"];
+	R17 =["3603 ","230/400 "," 10 "," 0.8?"," 0.65"," 4157 "," 5 "," 1140 "," 3 ","400 V 60 Hz","étoile"];
+	D18 =["1940 ","400/690 "," 5  ","?"," 0.7 ","?  "," 5 ","?  "," 3 ","?  50 Hz","triangle"];
+	R18 =["1940 ","400/690 "," 5  "," 0.8?"," 0.7 "," 2078 "," 5 "," 950  "," 3 ","400 V 50 Hz","triangle"];
+	D19 =["1940 ","230/400 "," 8.7","?"," 0.7 ","?  "," 5 ","?  "," 3 ","?  60 Hz","triangle"];
+	R19 =["1940 ","230/400 "," 8.7"," 0.8?"," 0.7 "," 2079 "," 5 "," 2850 "," 3 ","230 V 60 Hz","triangle"];
+	D20 =["? ","400/690 ","?"," 0.63  "," 0.7 ","?  ","?"," 1455 ","?","690 V 50 Hz","?"];
+	R20 =["8959 ","400/690 "," 17 "," 0.63  "," 0.7 "," 15778"," 3 "," 1455 "," 2 ","690 V 50 Hz","étoile"];
+	D21 =["9023 ","230/400 "," 22 ","?"," 0.8 ","?  "," 3 ","?  "," 5 ","400 V 50 Hz","?"];
+	R21 =["9023 ","230/400 "," 22 "," 0.74  "," 0.8 "," 10252"," 3 "," 582  "," 5 ","400 V 50 Hz","étoile"];
+	D22 =["487.6","?","?","?"," 0.6 "," 876.2","?"," 2850 "," 3 ","230 V?  ","triangle"];
+	R22 =["487.6","230/400 "," 3  "," 0.68  "," 0.6 "," 876.2"," 4 "," 960  "," 3 ","230 V 50 Hz","triange"];
+	/*D23 =[""];
+	R23 =[""];
+	D24 =[""];
+	R24 =[""];
+	D25 =[""];
+	R25 =[""];
+	D26 =[""];
+	R26 =[""];
+	D27 =[""];
+	R27 =[""];
+	D28 =[""];
+	R28 =[""];
+	D29 =[""];
+	R29 =[""];
+	D30 =[""];
+	R30 =[""];
+	D31 =[""];
+	R31 =[""];
+	D32 =[""];
+	R32 =[""];
+	D33 =[""];
+	R33 =[""];
+	D34 =[""];
+	R34 =[""];
+	D35 =[""];
+	R36 =[""];
+	D37 =[""];
+	R37=[""];
+	D38 =[""];
+	R38 =[""];
+	D39 =[""];
+	R39 =[""];
+	D40 =[""];
+	R40 =[""];*/
+	
+	z1.clearRect(0, 0, cvs1.width, cvs1.height);
+	dessinetableau();
+	var L=0;
+	for (var j=1; j<2*nc1; j=j+2) {
+		z1.textAlign = "center";
+		z1.font = "14pt Times, Arial";
+		z1.fillStyle = "#000000";
+		z1.fillText (Gr [L],Ox+j*laca/2,Oy+laca/3);
+		z1.fillText (U[L],Ox+j*laca/2,Oy+laca*2/3);		
+		if (cptr==1) { z1.fillText (D1[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==2) { z1.fillText (R1[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==3) { z1.fillText (D2[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==4) { z1.fillText (R2[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==5) { z1.fillText (D3[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==6) { z1.fillText (R3[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==7) { z1.fillText (D4[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==8) { z1.fillText (R4[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==9) { z1.fillText (D5[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==10) { z1.fillText (R5[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==11) { z1.fillText (D6[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==12) { z1.fillText (R6[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==13) { z1.fillText (D7[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==14) { z1.fillText (R7[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==15) { z1.fillText (D8[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==16) { z1.fillText (R8[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==17) { z1.fillText (D9[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==18) { z1.fillText (R9[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==19) { z1.fillText (D10[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==20) { z1.fillText (R10[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==21) { z1.fillText (D11[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==22) { z1.fillText (R11[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==23) { z1.fillText (D12[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==24) { z1.fillText (R12[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==25) { z1.fillText (D13[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==26) { z1.fillText (R13[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==27) { z1.fillText (D14[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==28) { z1.fillText (R14[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==29) { z1.fillText (D15[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==30) { z1.fillText (R15[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==31) { z1.fillText (D16[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==32) { z1.fillText (R16[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==33) { z1.fillText (D17[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==34) { z1.fillText (R17[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==35) { z1.fillText (D18[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==36) { z1.fillText (R18[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==37) { z1.fillText (D19[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==38) { z1.fillText (R19[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==39) { z1.fillText (D20[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==40) { z1.fillText (R20[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==41) { z1.fillText (D21[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==42) { z1.fillText (R21[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==43) { z1.fillText (D22[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==44) { z1.fillText (R22[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		/*if (cptr==45) { z1.fillText (D23[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==46) { z1.fillText (R23[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==47) { z1.fillText (D24[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==48) { z1.fillText (R24[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==49) { z1.fillText (D25[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==50) { z1.fillText (R25[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==51) { z1.fillText (D26[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==52) { z1.fillText (R26[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==53) { z1.fillText (D27[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==54) { z1.fillText (R27[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==55) { z1.fillText (D28[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==56) { z1.fillText (R28[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==57) { z1.fillText (D29[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==58) { z1.fillText (R29[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==59) { z1.fillText (D30[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==60) { z1.fillText (R30[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==61) { z1.fillText (D31[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==62) { z1.fillText (R31[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==63) { z1.fillText (D32[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==64) { z1.fillText (R32[L],Ox+j*laca/2,Oy+laca +laca/2); }*/
+		L =L+1;
+	}
+ }// fin calcul
+		</script>
+		
+		
+            <dl>
+              <dd><p align="left">avec </p>
+                <ul>
+                  <li><em>P</em><sub>u</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; puissance indiquée sur la
+                    plaquette signalétique </li>
+                  <li><em>U
+				  </em><sub>pl</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; tensions  indiquées sur
+                    la plaquette </li>
+                  <li><em>I </em>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; courant d'alimentation selon
+                    le couplage imposé pas le réseau utilisé </li>
+                  <li>cos <font face="Symbol">phi</font>&nbsp; facteur de puissance </li>
+                  <li><em>Q</em>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Puissance réactive </li>
+                  <li><font face="Symbol">rendement</font> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    rendement du moteur </li>
+                  <li>S&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; glissement en % </li>
+                  <li>n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; vitesse de rotation du rotor en
+                    tour/minute </li>
+                  <li>p&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; nombre de paire de pôle </li>
+                  <li><dl>
+                      <dt><em>U</em><sub></sub>&nbsp;&nbsp;&nbsp; tension du réseau </dt>
+                    </dl>
+                  </li>
+                  <li>couplage&nbsp;&nbsp; à faire selon la tension du réseau </li>
+                </ul>
+              </dd>
+            </dl>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><div align="center"><div align="center"><p>.</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h1 align="center" class="titre"><a name="Mdcs2"><strong>série 2</strong> </a>: moteur triphasé</h1>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left"><small>cliquez&nbsp; sur &quot;suivant&quot;
+            pour voir les réponses ou pour revenir </small></p>
+		
+			  <p align="center">
+<button onClick="cptr=cptr-1; retour3();">retour</button>    <button onClick="cptr = cptr+1; retour3();">suivant</button>
+</p>
+             <canvas width = "1010"; height = "230"; id = "clac3" >
+			Autorise Canvas
+		</canvas>
+
+	<script>
+	var cvs3 = document.getElementById("clac3");
+	var z3 = cvs3.getContext("2d");
+	var Ox=10; // origine x de la zone à traçer
+	var Oy=20; // origine y de la zone à traçer
+	var cptr=1;
+	var nc3=11;  // nombre de carré horizontaux
+	var laca=90; // dimention des carrés en pixel
+	retour3();
+	
+	
+	
+	function dessinetableau3() {
+		z3.clearRect(0,0,1010,230); // efface
+		z3.fillStyle = "#00FFFF";                 // fond
+		z3.fillRect(Ox,Oy+laca,nc3*laca,laca);
+		z3.fillStyle = "#0099FF";
+		z3.fillRect(Ox,Oy,nc3*laca,laca);
+		z3.strokeStyle = "#0000FF";
+		z3.lineWidth   = "2";
+		for (var i=0; i<nc3; i++) {
+			z3.strokeRect(Ox+i*laca,Oy+laca,laca,laca);
+			z3.strokeRect(Ox+i*laca,Oy,laca,laca);
+		}
+	}	
+			//
+function retour3() {	
+	if (cptr<1) {cptr=48;} // mettre la valeur égale au double du nombre de question
+	if (cptr>48) {cptr=1;}
+	Gr =["Pu  ","Pa  "," rendement ","  S  ","nc  ","nr  ","  Upl","  I  ","    Couplage     ","cos phi  ","Pp"];
+	U =["[W]"," [W]"," [-]"," [%] ","[1/min]  ","[1/min]","  [V]  "," [A] ","        ","[-]  ","[-]"];
+	D1 =["2000","  ?  "," 0,8","  5  ","  ?  ","  ?  ","230/400","  ?   "," réseau "," 0,6  ","  2"];
+	R1 =["2000","2500"," 0,8","  5  ","1500","1425","230/400","6,014"," Y "," 0,6  ","  2"];
+	D2 =["  ? ","20kW"," 0,7","  0  ","   ? ","  ?  ","400/690","   ?  "," réseau "," 0,6  ","  4"];
+	R2 =["14kW","20kW"," 0,7"," 0 "," 750"," 750","400/690","48,11"," Tri"," 0,6 "," 4"];
+	D3 =[" "," ","0,65"," ","1500","1450","230/400"," 10 "," réseau "," 0,7 "," "];
+	R3 =["3152","4850","0,65"," 3,3 ","1500","1450","230/400"," 10 "," Y "," 0,7 "," 2"];
+	D4 =["12kW","15kW"," 0,8"," 4 "," ","960 ","230/400","48,9 "," réseau "," "," 3"];
+	R4 =["12kW","15kW"," 0,8"," 4 ","1000","960 ","230/400","48,9 "," Tri"," 0,77 "," 3"];
+	D5 =["3500"," "," "," "," 750"," 740","400/690","10,5 "," réseau "," 0,65 "," "];
+	R5 =["3500","4728","0,74","1,33 "," 750"," 740","400/690","10,5 "," Tri"," 0,65 "," 4"];
+	D6 =[" "," 750","80 %"," 3 "," 600"," ","230/400"," ","3 * 230 "," 0,7 "," "];
+	R6 =[" 600"," 750","80 %"," 3 "," 600"," 582","230/400","2,690"," Tri"," 0,7 "," 5"];
+	D7 =[" "," ","0,81"," "," "," "," ","12,6 "," 3*400 Y "," 0,83 "," "];
+	R7 =["5869","7245","0,81"," 2 "," 750"," 735","230/400"," 12,6"," Y "," 0,83 "," 4"];
+	D8 =["7650","9800"," "," "," ","1500","400/690"," ","3 * 400 "," 0,74 "," "];
+	R8 =["7650","9800","0,78"," 0 ","1500","1500","400/690","19,12"," Tri"," 0,74 "," 2"];
+	D9 =["14500"," ","0,56"," 5 "," "," "," "," ","3 * 230"," 0,65 "," 6"];
+	R9 =["14500","25890","0,56"," 5 "," 500"," 475","132/230","100 ","Y "," 0,65 "," 6"];
+	D10 =[" "," 230","0,7 "," ","3000","2800","400/690","0,415"," réseau "," 0,8 "," "];
+	R10 =[" 161"," 230","0,7 "," 6,7 ","3000","2800","400/690","0,415"," Tri"," 0,8 "," 1"];
+	D11 =[" "," ","80 %"," 4"," "," ","400/690","12,5 ","3*400/60Hz  Tri","0,69","2"];
+	R11 =["4789","5975","80 %"," 4","1800","1692","400/690","12,5 ","3*400/60Hz  Tri","0,69","2"];
+	D12 =["2486"," ","75 %"," "," "," 998","230/400"," 8,7 ","3*400/ Y"," "," 3"];
+	R12 =["2486","3315","75 %"," 0,2 ","1000"," 998","230/400"," 8,7 ","3*400/ Y","0,55"," 3"];
+	D13 =["2000"," "," 0,8"," 5 "," "," ","400/690"," "," 3* 690 "," 0,6 "," 2"];
+	R13 =["2000","2500"," 0,8"," 5 ","1500","1425","400/690","3,487"," Tri"," 0,6 "," 2"];
+	D14 =[" ","40kW"," 0,7"," 0 "," "," ","400/690"," "," réseau "," 0,6 "," 3"];
+	R14 =["28kW","40kW"," 0,7"," 0 ","1000","1000","400/690","96,22"," Tri"," 0,6 "," 3"];
+	D15 =[" "," ","0,65"," ","1800","1500","230/400"," 5 ","3*400/60Hz"," 0,7 "," "];
+	R15 =["1576","2425","0,65","16.7 ","1500","1450","230/400"," 5 "," Y "," 0,7 "," 2"];
+	D16 =["12kW","15kW"," 0,8"," 8 "," ","460 ","230/400","28.23","3*230/40Hz"," "," 4"];
+	R16 =["12kW","15kW"," 0,8"," 8 ","500 ","460 ","230/400","28,23"," Tri"," 0,77 "," 4"];
+	D17 =["3500"," "," "," "," 750"," 740","400/690","10,5 "," réseau "," 0,65 "," "];
+	R17 =["3500","4728","0,74","0,013"," 750"," 740","400/690","10,5 "," Tri"," 0,65 "," 4"];
+	D18 =[" "," 750","80 %"," 3 "," 600"," ","230/400"," ","3 * 230 "," 0,7 "," "];
+	R18 =[" 600"," 750","80 %"," 3 "," 600"," 564","230/400","2,690"," Tri"," 0,7 "," 5"];
+	D19 =[" "," ","0,81"," "," "," "," ","12,6 "," 3*400 Y "," 0,83 "," "];
+	R19 =["5869","7245","0,81"," 2 "," 750"," 735","230/400"," 12,6"," Y "," 0,83 "," 4"];
+	D20 =["7650","9800"," "," "," ","1500","400/690"," ","3 * 400 "," 0,74 "," "];
+	R20 =["7650","9800","0,78"," 0 ","1500","1500","400/690","19,12"," Tri"," 0,74 "," 2"];
+	D21 =["14500"," ","0,56"," 5 "," "," "," "," ","3 * 230"," 0,65 "," 6"];
+	R21 =["14500","25890","0,56"," 5 "," 500"," 475","132/230","100 ","Y "," 0,65 "," 6"];
+	D22 =[" "," 230","0,7 "," ","3000","2800","400/690","0,415"," réseau "," 0,8 "," "];
+	R22 =[" 161"," 230","0,7 "," 6,7 ","3000","2800","400/690","0,415"," Tri"," 0,8 "," 1"];
+	D23 =[" "," ","80 %"," 4"," "," ","400/690","12,5 ","3*400/60Hz  Tri","0,69","2"];
+	R23 =["4789","5975","80 %"," 4","1800","1692","400/690","12,5 ","3*400/60Hz  Tri","0,69","2"];
+	D24 =["2486"," ","75 %"," "," "," 998","230/400"," 8,7 ","3*400/ Y"," "," 3"];
+	R24 =["2486","3315","75 %"," 0,2 ","1000"," 998","230/400"," 8,7 ","3*400/ Y","0,55"," 3"];
+	/*D25 =[""];
+	R25 =[""];
+	D26 =[""];
+	R26 =[""];
+	D27 =[""];
+	R27 =[""];
+	D28 =[""];
+	R28 =[""];
+	D29 =[""];
+	R29 =[""];
+	D30 =[""];
+	R30 =[""];
+	D31 =[""];
+	R31 =[""];
+	D32 =[""];
+	R32 =[""];
+	D33 =[""];
+	R33 =[""];
+	D34 =[""];
+	R34 =[""];
+	D35 =[""];
+	R36 =[""];
+	D37 =[""];
+	R37=[""];
+	D38 =[""];
+	R38 =[""];
+	D39 =[""];
+	R39 =[""];
+	D40 =[""];
+	R40 =[""];*/
+	
+	z3.clearRect(0, 0, cvs3.width, cvs3.height);
+	
+	dessinetableau3();
+	var L=0;
+	for (var j=1; j<2*nc3; j=j+2) {
+		z3.textAlign = "center";
+		z3.font = "14pt Times, Arial";
+		z3.fillStyle = "#000000";
+		z3.fillText (Gr [L],Ox+j*laca/2,Oy+laca/3);
+		z3.fillText (U[L],Ox+j*laca/2,Oy+laca*2/3);		
+		if (cptr==1) { z3.fillText (D1[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==2) { z3.fillText (R1[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==3) { z3.fillText (D2[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==4) { z3.fillText (R2[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==5) { z3.fillText (D3[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==6) { z3.fillText (R3[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==7) { z3.fillText (D4[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==8) { z3.fillText (R4[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==9) { z3.fillText (D5[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==10) { z3.fillText (R5[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==11) { z3.fillText (D6[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==12) { z3.fillText (R6[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==13) { z3.fillText (D7[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==14) { z3.fillText (R7[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==15) { z3.fillText (D8[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==16) { z3.fillText (R8[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==17) { z3.fillText (D9[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==18) { z3.fillText (R9[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==19) { z3.fillText (D10[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==20) { z3.fillText (R10[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==21) { z3.fillText (D11[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==22) { z3.fillText (R11[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==23) { z3.fillText (D12[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==24) { z3.fillText (R12[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==25) { z3.fillText (D13[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==26) { z3.fillText (R13[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==27) { z3.fillText (D14[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==28) { z3.fillText (R14[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==29) { z3.fillText (D15[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==30) { z3.fillText (R15[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==31) { z3.fillText (D16[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==32) { z3.fillText (R16[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==33) { z3.fillText (D17[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==34) { z3.fillText (R17[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==35) { z3.fillText (D18[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==36) { z3.fillText (R18[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==37) { z3.fillText (D19[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==38) { z3.fillText (R19[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==39) { z3.fillText (D20[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==40) { z3.fillText (R20[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==41) { z3.fillText (D21[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==42) { z3.fillText (R21[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==43) { z3.fillText (D22[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==44) { z3.fillText (R22[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==45) { z3.fillText (D23[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==46) { z3.fillText (R23[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==47) { z3.fillText (D24[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==48) { z3.fillText (R24[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		/*if (cptr==49) { z3.fillText (D25[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==50) { z3.fillText (R25[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==51) { z3.fillText (D26[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==52) { z3.fillText (R26[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==53) { z3.fillText (D27[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==54) { z3.fillText (R27[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==55) { z3.fillText (D28[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==56) { z3.fillText (R28[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==57) { z3.fillText (D29[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==58) { z3.fillText (R29[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==59) { z3.fillText (D30[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==60) { z3.fillText (R30[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==61) { z3.fillText (D31[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==62) { z3.fillText (R31[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==63) { z3.fillText (D32[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==64) { z3.fillText (R32[L],Ox+j*laca/2,Oy+laca +laca/2); }*/
+		L =L+1;
+	}
+ }// fin calcul
+		</script>
+            <dl>
+              <dd><p align="left">avec </p>
+                <ul>
+                  <li><em>P</em><sub>u</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; puissance
+                    indiquée sur la plaquette signalétique </li>
+                  <li><em>P</em><sub>a</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; puissance
+                    &nbsp; électrique du moteur</li>
+                </ul>
+                <ul>
+                  <li><font face="Symbol">rendement</font> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    rendement du moteur </li>
+                  <li>S&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; glissement en % </li>
+                  <li>n<sub>c</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; vitesse de rotation
+                    du champ tournant </li>
+                  <li>n<sub>r</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; vitesse de rotation
+                    du rotor</li>
+                  <li><em>U</em><sub>pl</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; tensions
+                    indiquées sur la plaquette</li>
+                  <li><em>I </em>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;courant de ligne du moteur</li>
+                  <li><dl>
+                      <dt>couplage&nbsp; couplage à faire avec un réseau.....</dt>
+                    </dl>
+                  </li>
+                  <li>cos <font face="Symbol">phi</font>&nbsp; facteur de puissance </li>
+             
+                </ul>
+              </dd>
+            </dl>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <p align="center">.</p>
+    <div align="center"><div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><a href="Corpus_jeux.htm" target="_parent"><img src="../Fond/titre.gif" alt="titre.gif (1044 octets)" WIDTH="40" HEIGHT="40"></a></td>
+        <td width="50%"><p align="right"><a href="../../index.htm" target="_parent"><img src="../Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" WIDTH="40" HEIGHT="40"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

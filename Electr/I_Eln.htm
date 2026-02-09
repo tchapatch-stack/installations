@@ -1,0 +1,616 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code11s.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur le triphasé</title>
+<meta NAME="description" CONTENT=" tout savoir sur le triphasé   ">
+<meta NAME="Keywords" CONTENT="MAGNETISME, triphasé, étoile, triangle, puissance, energie,
+ champ tournant">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="DS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20110816">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+</head>
+
+<body><table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><b><a name="DIODE">LES
+            DIODES:</a> </h2>
+            </b></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <b><p>une diode est une jonction P-N <a href="I_Diode.htm" target="_parent"><img height="34" alt="projo.gif (995 octets)" src="../Divers/Fond/projo.gif" width="26"></a> (voir <a href="I_Semic.htm" target="_parent">théorie des semi-conducteurs</a><img height="34" alt="projo.gif (995 octets)" src="../Divers/Fond/projo.gif" width="26">)</p>
+            <p>&nbsp;</p>
+            <p></b>&nbsp;</p>
+            <h3><b>La diode - modèle simplifié</b></h3>
+            <p><br>
+            </p>
+            <p>La diode est un élément qui ne laisse passer le courant que dans un sens (celui de la
+            flèche). Elle peut être comparée à un interrupteur : fermé - sens passant - ou ouvert
+            - sens bloquant.<br>
+            </p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <h3>La diode - modèle réel</h3>
+            <p>En réalité la diode n'a pas un comportement aussi simple que celui décrit ci-dessus.
+            Si la tension à ses bornes est petite ( env. 0,1 V) elle ne laisse passer que très peu
+            de courant. Celui-ci va augmenter légèrement jusqu'à une tension de seuil qui vaut:<br>
+            <ul>
+              <li>pour une diode au silicium : 0,7 [V]</li>
+              <li>pour une diode au germanium : 0,3 [V]</li>
+            </ul>
+            <p><br>
+            Ces valeurs sont fixées arbitrairement. Il ne s'agit que d'une tension à partir de
+            laquelle le courant n'est plus négligeable; il n'y a aucune coupure dans la courbe I =
+            f(U<sub>diode</sub>)<br>
+            </p>
+            <p>courbe I = f(U<sub>diode</sub>) - (selon la manipulation suivante) :<br>
+            </p>
+            <p>La résistance de la diode varie en fonction du courant. Si le courant augmente, R
+            augmente aussi et la tension aux bornes également.<br>
+            </p>
+            <p>Pour les calculs nous admettons une tension de seuil constante.<br>
+            </p>
+            <p><b>Si U</b><sub>d</sub><b> <us>&lt; 0,7 V&nbsp; <font color="#0080ff">I = 0</font></p>
+            <p>Si I &gt; 0 -&gt; U</b><sub>d</sub><b> = U</b><sub>s</sub></p>
+            <p align="center"><img height="276" alt="QUOI" src="Diode.gif" width="411" align="middle" border="4"></p>
+            <p>La diode est souvent utilisée dans des <a href="I_Redre.htm#TITRE" target="_parent">redresseurs</a>.</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><b><a name="DIODZ">LES DIODES
+            ZENER</a></b></h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left"><br>
+            <br>
+            La diode zener est un élément constitué d'un cristal semi-conducteur dont le dopage est
+            supérieur à celui d'une <a href="#DIODE" target="_parent">diode </a>traditionnelle. </p>
+            <p align="left"><br>
+            Alimentée en sens direct, la diode zener a le comportement d'une <a href="#DIODE" target="_parent">diode </a>traditionnelle.<br>
+            Alimentée en sens inverse, la diode zener devient conductrice qu'à partir d'une tension
+            définie à l'avance (tension zener).<br>
+            </p>
+            <p align="center"><img height="301" src="Diodz.gif" width="411" align="middle" border="3"><br>
+            </p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <div align="center"><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="CTP">LES VARISTANCES
+            CTP OU PTC</a></h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center"><br>
+            </p>
+            <p>Les varistances CTP sont aussi appelées thermistances.</p>
+            <p><br>
+            Les thermistances sont des éléments dont la principale caractéristique est de changer
+            fortement de résistance lorsque la température varie (on distingue deux sortes de
+            thermistance : les CTP et les <a href="#CTN" target="_parent">CTN</a> ). <br>
+            </p>
+            <p>Les PTC (ou CTP - coefficient de température positif) ont un coefficient de
+            température a fortement positif. Ce qui implique qu'une augmentation de la température
+            engendre une augmentation de la résistance.<br>
+            </p>
+            <p><img height="115" src="Ctp.gif" width="126" align="middle" border="2"> Dans ce
+            graphique on constate que dans les basses températures la PTC présente d'abord un
+            coefficient de température légèrement négatif. Puis il devient positif. La
+            température mesurée est celle de l'élément donc soit la température ambiante, soit
+            celle due a un échauffement par le passage des électrons.<br>
+            </p>
+            <h3><b>emploi des thermistances </b></h3>
+            <p>Lors de l'emploi des thermistances, il faut faire attention à la quantité de courant
+            qui traverse l'élément. Un grand courant va créer un échauffement de la PTC et
+            provoquer par là-même une variation de sa résistance. On distingue donc 2 modes de
+            fonctionnement :<br>
+            <ul>
+              <li>1) <b>mesure de la température ambiante</b> (petit courant) - mesure de la
+                température, stabilisation de circuit électronique, protection d'appareil, etc.</li>
+              <li>2)<b> mesure du courant </b>(grand courant) - relais retardé statique, temporisation,
+                protection d'appareil, etc.<br>
+              </li>
+            </ul>
+            <p><em><b>Note</b> : la valeur des varistances variant, il faut impérativement avoir une
+            résistance (impédance) en série pour éviter qu'un courant de &quot;court-circuit&quot;
+            - ou simplement trop important pour l'élément - puisse s'établir lorsque la résistance
+            est minimum.</em><br>
+            </p>
+            <p align="center">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><b><a name="CTN">LES VARISTANCES CTN OU NTC</a></b></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center"><br>
+            </p>
+            <p>Les NTC (ou CTN - coefficient de température négatif) ont un coefficient de
+            température a fortement négatif. Ce qui implique qu'une diminution de la température
+            engendre une augmentation de la résistance.<br>
+            </p>
+            <p><img height="116" src="Ctn.gif" width="152" align="middle" border="2"> Dans ce
+            graphique on constate que plus la température augmente, plus la résistance diminue. Le
+            coefficient de température a est donc négatif. Comme pour la PTC, la température
+            mesurée est celle de l'élément donc soit la température ambiante, soit celle due a un
+            échauffement par le passage des électrons.<br>
+            </p>
+            <h3><b>emploi des thermistances </b></h3>
+            <p>Lors de l'emploi des thermistances, il faut faire attention à la quantité de courant
+            qui traverse l'élément. Un grand courant va créer un échauffement de la CTN et
+            provoquer par là-même une variation de sa résistance. On distingue donc 2 modes de
+            fonctionnement :<br>
+            <ul>
+              <li>1) <b>mesure de la température ambiante</b> (petit courant) - mesure de la
+                température, stabilisation de circuit électronique, protection d'appareil, etc.</li>
+              <li>2)<b> mesure du courant </b>(grand courant) - relais retardé statique, temporisation,
+                protection d'appareil, etc.<br>
+              </li>
+            </ul>
+            <p><em><b>Note</b> : la valeur des varistances variant, il faut impérativement avoir une
+            résistance (impédance) en série pour éviter qu'un courant de &quot;court-circuit&quot;
+            - ou simplement trop important pour l'élément - puisse s'établir lorsque la résistance
+            est minimum</em></p>
+            <p align="center"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><b><a name="LDR">Les
+            varistances de LDR</a></b></h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center"><br>
+            </p>
+            <p>Appelée également photorésistante, la LDR (Light Dépendant Resistor) réagit à la
+            lumière. Lorsque la photorésistante est placée à l'abri de la lumière, sa résistance
+            est très grande (quelques Megaohms).Et si on place cet élément sous un éclairement
+            intense, sa résistance diminue fortement (quelques <font face="Symbol">W)</font>.<br>
+            </p>
+            <p><img height="116" src="Ldr.gif" width="156" align="left" border="2"> Une LDR est un
+            cristal semi-conducteur tel que sulfure de cadmium (Cds) ou du sélénure de cadmium
+            (CdSe) ou du tellure de cadmium (CdTe), etc..<br>
+            Les LDR sont utilisée comme commutateur d'obscurcissement- , surveillance de flamme
+            (chauffage), interrupteur sans crachement, barrières lumineuses, etc...<br>
+            </p>
+            <p><em><b>Note</b> : la valeur des varistances variant, il faut impérativement avoir une
+            résistance (impédance) en série pour éviter qu'un courant de &quot;court-circuit&quot;
+            - ou simplement trop important pour l'élément - puisse s'établir lorsque la résistance
+            est minimum.<br>
+            </em></p>
+            <p align="center"><br>
+            </p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="VDR">LES VARISTANCES
+            VDR</a></h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <p>Les VDR (Volt Dépendant Resistor) ont comme particularité de voir leur résistance
+            fortement diminuer lorsque la tension à ses bornes augmente. <br>
+            </p>
+            <p><img height="116" src="Vdr.gif" width="156" align="left" border="2"> Les VDR sont
+            constituée de grains de carbure de silicium. Elles sont utilisées pour la stabilisation
+            de tension, protection d'appareils contre les surtensions, parafoudre HT et BT, extinction
+            d'étincelles, etc...<br>
+            </p>
+            <p>Elles sont souvent utilisées dans des circuit comprenant des relais. Placées en
+            parallèle au relais, elle court-circuitent la surtension qui apparaît&#148;t lors de
+            l'interruption du circuit d'alimentation du relais<br>
+            </p>
+            <p><em><b>Note</b> : la valeur des varistances variant, il faut impérativement avoir une
+            résistance (impédance) en série pour éviter qu'un courant de &quot;court-circuit&quot;
+            - ou simplement trop important pour l'élément - puisse s'établir lorsque la résistance
+            est minimum.</em><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="THYRI">Le thyristor</a></h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><img height="72" src="Thyrt1.gif" width="58" align="right"> <p>Le
+            thyristor est un composant semi-conducteur de type PNPN.</p>
+            <p><br>
+            Il est composé d'une anode (A), d'une cathode (K) et d'une gâchette (G).<br>
+            </p>
+            <p><img height="232" alt="Thyristor" src="Thyr3.gif" width="520" align="left"></p>
+            <p>Le thyristor ne conduit que dans le sens anode - cathode. Il a la particularité de se
+            mettre en conduction seulement après avoir reçu une impulsion de courant sur la
+            gâchette. Il continue de conduire même si le courant de gâchette disparaît. Il ne
+            passe à l'état bloqué qu'après une diminution du courant anode - cathode à une valeur
+            négligeable (env. 2% de I<sub>nom</sub>).<br>
+            </p>
+            <p>Alimenté en alternatif, le thyristor ne fonctionne que pour la polarité positive. Une
+            impulsion de la gâchette lorsque la tension est inverse ne sera d'aucun effet.<br>
+            </p>
+            <p align="center"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="DIAC">LE DIAC</a></h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <p><img height="36" alt="Symbole du diac" src="Diac1.gif" width="44" align="right"> Son
+            symbole est celui de deux <a href="#DIODE" target="_parent">diodes</a> antiparallèles . <br>
+            </p>
+            <table border="0" width="100%">
+              <tr>
+                <td width="50%"><p align="center"><img height="169" alt="mod. simple" src="Diac2.gif" width="321" align="left" border="2"></td>
+                <td width="50%"><h3>modèle simplifié<br>
+                </h3>
+                <p>Le diac fonctionne comme 2 <a href="#DIODZ" target="_parent">diodes zener</a> dans un
+                couplage anti-série. Il conduit dans les deux sens seulement à partir d'une certaine
+                tension à ses bornes.</td>
+              </tr>
+              <tr>
+                <td width="50%">&nbsp;<h3>modèle réel</h3>
+                <p><br>
+                Le diac conduit, quelque soit le sens de la polarité de la tension à ses bornes, à
+                partir d'une tension de seuil.<br>
+                </p>
+                <p>Dès la conduction est établie, le courant augmente et la tension à ses bornes
+                diminue.</td>
+                <td width="50%"><p align="center"><img height="169" alt="mod. juste+I=f(U)" src="Diac3.gif" width="321" align="left" border="2"></td>
+              </tr>
+            </table>
+            <p>&nbsp;</p>
+            <p><b>Utilisation du diac : </b>commutateur de seuil<br>
+            </p>
+            <p align="center"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="TRIAC">LE TRIAC</a></h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left"><br>
+            Son symbole ressemble à celui du <a href="#DIAC" target="_parent">diac </a>avec, en plus,
+            une entrée de commande. </p>
+            <table border="0" width="100%">
+              <tr>
+                <td width="50%"><p align="center"><img height="157" alt="montage" src="Tria.gif" width="305" align="left"></td>
+                <td width="50%"><h3><b>Fonctionnement du triac:</b></h3>
+                <p class="corps"><br>
+                Le Triac peut être comparé à 2 <a href="#THYRI" target="_parent">thyristors</a> dans un
+                couplage antiparallèle <br>
+                La conduction peut se faire dans les deux sens. Avec une impulsion sur la gâchette, on
+                rend le triac conducteur.</td>
+              </tr>
+              <tr>
+                <td width="50%"><img height="232" alt="U=f(T)" src="Thyr2.gif" width="520" align="middle" border="2"></td>
+                <td width="50%">&nbsp;<p><br>
+                </p>
+                <p>Le passage à 0 du courant principal rend le triac bloquant.</p>
+                <p>&nbsp;</td>
+              </tr>
+            </table>
+            <p align="left"><br>
+            </p>
+            <p>&nbsp; <b>Utilisation du triac : </b>graduateur de vitesse, variateur de lumière,
+            etc... </p>
+            <p>&nbsp;</p>
+            <p><em><b>note:</b> le courant à travers un triac n'est plus sinusoïdal. Les lois de
+            l'alternatif ne peuvent plus être utilisées. Les appareils de mesure doivent être de
+            type TRMS. </em></p>
+            <p align="center"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="TRANS">Le transistor</a></h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center"><br>
+            </p>
+            <p><img height="88" alt="SYMBOLE" src="Tran1.gif" width="186" align="right"> </p>
+            <p>Le transistor est constitué d'un cristal semi-conducteur soit de type NPN soit de type
+            PNP. Il peut être comparé à une source de courant (I<sub>c</sub>) commandée par une
+            tension (U<sub>BE</sub>).<br>
+            </p>
+            <p>&nbsp;</p>
+            <h3>Description:</h3>
+            <ul>
+              <li>Dénomination des lettres:<br>
+              </li>
+              <li>C = collecteur - I<sub>c</sub>= b.I<sub>B</sub><br>
+              </li>
+              <li>B = base - I<sub>E</sub>=I<sub>c</sub>+I<sub>B</sub><br>
+              </li>
+              <li>E= Emetteur U<sub>CE</sub>=U<sub>CB</sub>+U<sub>BE</sub><br>
+              </li>
+              <li>b(bêta) indique le gain </li>
+            </ul>
+            <p>&nbsp;</p>
+            <h3>Simplification du Schéma (type NPN)</h3>
+            <p><br>
+            <img height="139" alt="SYMBOLE" src="Tran2.gif" width="160" align="right"> Cette
+            simplification permet de mieux comprendre le fonctionnement du transistor. Nous pouvons
+            représenter les liaisons de type PN par des <a href="#DIODE" target="_parent">diodes</a>
+            et la liaison collecteur-émetteur par une source de courant. Lorsque la tension aux
+            bornes d'une des diodes est plus grande que 0,7 V, elle conduit et un courant b fois plus
+            grand I<sub>B</sub> peut circuler à travers la source.<br>
+            </p>
+            <p>Cette simplification est également valable pour un transistor de type PNB si l'on
+            prend garde d'inverser le sens des <a href="#DIODE" target="_parent">diodes</a>.<br>
+            </p>
+            <p>Lorsque la tension UBE est positive et plus grande que 0,7 V, un courant de base
+            circule de B à E; ainsi qu'un courant de collecteur de C à E.<br>
+            </p>
+            <p>Remarque. Le sens de la flèche sur le symbole du transistor indique le sens du courant
+            de base et celui du courant de émetteur.<br>
+            </p>
+            <h3>Mode de fonctionnement:</h3>
+            <p><br>
+            </p>
+            <p>Il existe 4 possibilités de fonctionnement du transistor:<br>
+            </p>
+            <div align="center"><center><table cellSpacing="4" cellPadding="4" width="100%" border="1">
+<tbody>
+              <tr>
+                <td id="tjau2" width="50%"><h5>a) U<sub>BE</sub>&nbsp;&nbsp;&nbsp;&nbsp;
+                &lt;&nbsp;&nbsp;&nbsp; 0,6 [V]:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (mode
+                bloqué)</h5>
+                <p><br>
+                la tension U<sub>BE</sub> n'est pas assez importante pour permettre le passage du courant
+                de base I<sub>B</sub> donc les courants I<sub>C</sub> et I<sub>E</sub> </td>
+                <td id="tjau1" width="50%"><h5>c)U<sub>BE</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &gt;
+                &nbsp;&nbsp;&nbsp; 0,8[V]: (saturation)</h5>
+                <p><br>
+                Le courant qui peut passer à travers le transistor n'est pas infini. Lorsque l'on
+                augmente trop le courant I<sub>B</sub>, celui-ci n'est plus proportionnellement amplifié
+                car il y a saturation.</td>
+              </tr>
+              <tr>
+                <td id="tjau1" width="50%"><h5>b)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 0,6&nbsp;&nbsp;
+                &lt;&nbsp;&nbsp; U<sub>BE</sub> &nbsp; &lt;&nbsp;&nbsp;&nbsp; 0,8 [v]:(normal direct)</h5>
+                <p><br>
+                Sur le graphe I=f(U) de la diode, nous constatons qu'à une petite variation de tension
+                correspond une grande variation de courant. Dans le transistor, ces variations du courant
+                I<sub>B</sub> sont amplifiées pour engendrer un courant IC b fois plus grand. (b=100 à
+                1000).<br>
+                </td>
+                <td id="tjau2" width="50%"><strong>d) U<sub>BE</sub>&nbsp; &lt;&nbsp; - 0,8[V]: (normal
+                inverse).</strong></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>Il est également possible d'alimenter le transistor avec une tension U<sub>BC</sub>
+            &gt; 0,6[V]. Le courant de collecteur sera alors </p>
+            <p align="center"><big><strong><font color="#FF0000">I<sub>C</sub> = I<sub>B</sub> + I<sub>E</sub>
+            . </font></strong></big></p>
+            <p align="left">Le gain b sera seulement de 1 à 10.<br>
+            </p>
+            <p align="center"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="SOU.U">Les sources
+            de tension</a></h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center"><img height="265" alt="text" src="Sourcu.gif" width="503" align="middle"></p>
+            <p align="center">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="SOU.I">Les sources
+            de courant</a></h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center"><br>
+            </p>
+            <p align="center"><img height="295" alt="text" src="Sourci.gif" width="513" align="middle"></p>
+            <p>&nbsp;</p>
+            <p><em><strong>note</strong>: Lorsqu'il faut annuler une source (voir la <a href="#SUPER">superposition</a>)
+            on supprime le cercle ou le losange de la source. Une <a href="#SOURCU">source de tension
+            (commandée ou pas) </a>sera toujours remplacée par un pont et une source de courant
+            (commandée ou pas) le sera par un circuit ouvert ( attention les résistances internes
+            font encore partie du circuit).</em><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><a name="SUPER">La
+            superposition</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <p align="center"><img height="361" alt="text" src="Supe1.gif" width="502" align="middle">
+            </p>
+            <p align="center"><img height="345" alt="text" src="Supe2.gif" width="510" align="middle"></p>
+            <p align="center"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><a name="THEVE">THEVENIN</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center">&nbsp;</p>
+            <p align="center"><img height="352" alt="text" src="Thev1.gif" width="500" align="middle">
+            <img height="329" alt="text" src="Thev2.gif" width="496" align="middle"></p>
+            <p align="center"><br>
+            </p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre"><a name="NORTO">NORTON</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="center"><img height="344" alt="text" src="Nort1.gif" width="499" align="middle"> <img height="364" alt="text" src="Nort2.gif" width="483" align="middle"></p>
+            <p align="center"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><a href="Corpus_electro.htm" target="_parent"><img src="../Divers/Fond/titre.gif" WIDTH="96" HEIGHT="108" alt="titre.gif (1044 octets)"></a></td>
+         <td width="50%"><p align="right"><a href="../index.htm" target="_parent"><img src="../Divers/Fond/dsdem.gif" WIDTH="96" HEIGHT="108" alt="dsdem.gif (1088 octets)"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

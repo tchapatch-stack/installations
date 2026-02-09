@@ -1,0 +1,212 @@
+<html>
+
+<head><script language="JavaScript">
+
+var In;
+var Imax;
+var If;
+
+function calculIn(form)
+{
+In = form.T1.value;
+voirA3f (In)
+form.T2.value=Amin;// section
+form.T3.value=Imax;// Imax
+form.T4.value=If;//Ifusible
+voirA2f (In)
+form.T22.value=Amin2;// section
+form.T23.value=Imax2;// Imax
+form.T24.value=If2;//Ifusible
+}
+function voirA3f (In)
+{
+if (In <=15.5 )
+	{
+	Amin =1.5;
+	Imax=15.5;
+	If=16;
+	}
+if (In >15.5 && In<= 21 )
+	{
+	Amin =2.5;
+	Imax=21;
+	If=20;
+	}
+if (In >21 && In <= 28 )
+	{
+	Amin =4;
+	Imax=28;
+	If=25;
+	}
+if (In >28 && In<= 36 )
+	{
+	Amin =6;
+	Imax=36;
+	If=32;
+	}
+if (In >36 && In<= 50 )
+	{
+	Amin =10;
+	Imax=50;
+	If=50;
+	}
+if (In >50 && In<= 68 )
+	{
+	Amin =16;
+	Imax=68;
+	If=63;
+	}
+if (In>68 && In<= 89)
+	{
+	Amin =25;
+	Imax=89;
+	If=80;
+	}
+if (In>89 && In<=110 )
+	{
+	Amin =35;
+	Imax=110;
+	If=100;
+	}
+if (In>110 && In<= 134)
+	{
+	Amin =50;
+	Imax=134;
+	If=125;
+	}
+if (In>134 && In<= 171)
+	{
+	Amin =70;
+	Imax=171;
+	If=160;
+	}
+if (In>171 && In<=207 )
+	{
+	Amin =95;
+	Imax=207;
+	If="200";
+	}
+if (In>207 && In<= 239)
+	{
+	Amin =120;
+	Imax=239;
+	If=250;
+	}
+if (In>239 )
+	{
+	Amin="In/2";
+	Imax="-";
+	If="revoir";
+	}
+return Amin;
+return Imax;
+return If;
+}
+function voirA2f (In)
+{
+if (In <=17.5 )
+	{
+	Amin2=1.5;
+	Imax2=17.5;
+	If2=16;
+	}
+if (In >17.5 && In<= 24 )
+	{
+	Amin2=2.5;
+	Imax2=24;
+	If2=20;
+	}
+if (In >24 && In <= 32 )
+	{
+	Amin2=4;
+	Imax2=32;
+	If2=32;
+	}
+if (In >32 && In<= 41 )
+	{
+	Amin2=6;
+	Imax2=41;
+	If2=40;
+	}
+if (In >41 && In<= 57 )
+	{
+	Amin2=10;
+	Imax2=57;
+	If2=50;
+	}
+if (In >57 && In<= 76 )
+	{
+	Amin2=16;
+	Imax2=76;
+	If2=63;
+	}
+if (In >76 && In<= 101 )
+	{
+	Amin2=25;
+	Imax2=101;
+	If2=100;
+	}
+if (In>101 && In<= 125)
+	{
+	Amin2=35;
+	Imax2=125;
+	If2=125;
+	}
+if (In>125 && In<=151 )
+	{
+	Amin2=50;
+	Imax2=151;
+	If2=160;
+	}
+if (In>151 && In<= 192)
+	{
+	Amin2=70;
+	Imax2=192;
+	If2=160;
+	}
+if (In>192 && In<= 232)
+	{
+	Amin2=95;
+	Imax2=232;
+	If2=200;
+	}
+if (In>232 && In<=269 )
+	{
+	Amin2=120;
+	Imax2=269;
+	If2="250";
+	}
+if (In>269 )
+	{
+	Amin2="In/2";
+	Imax2="-";
+	If2="revoir";
+	}
+return Amin2;
+return Imax2;
+return If2;
+}
+
+</script>
+
+<title>calcul de In d'une ligne</title>
+<base target="principal">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body>
+
+<form name="C1">
+  <p>réf. <strong>B,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :</strong> I =<input type="text" name="T1" value="11" size="5" onfocus="this.select()" onchange="calculIn(this.form)"> [A], &nbsp;si <strong>triphasé</strong>
+  :&nbsp; section de la ligne <input type="text" name="T2" value="1.5" size="3"> [mm<span class="exp">2</span>]&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;<em>&nbsp;&nbsp;I</em><span class="ind">adm. max</span><input type="text" name="T3" value="15.5" size="3"> [A]
+  &nbsp;&nbsp;&nbsp;fusible :<input type="text" name="T4" value="13" size="5"> [A] (coupe à
+  1,45<em>I</em><span class="ind">n</span>)<br>
+  isolation<strong> PVC</strong>&nbsp;âme <strong>Cu</strong>, <span class="sym">Q</span> =<strong>30</strong>°C&nbsp;
+  si <strong>mono</strong>&nbsp;&nbsp; section de la ligne <input type="text" name="T22" value="1.5" size="3"> [mm<span class="exp">2</span>]&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;<em>&nbsp;&nbsp;I</em><span class="ind">adm. max</span><input type="text" name="T23" value="17.5" size="3"> [A]
+  &nbsp;&nbsp;&nbsp;fusible <input type="text" name="T24" value="13" size="5"> [A]&nbsp; si
+  surcharge possible)</p>
+</form>
+
+<p>&nbsp;</p>
+</body>
+</html>

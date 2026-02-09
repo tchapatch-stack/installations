@@ -1,0 +1,92 @@
+<html>
+<head>
+ <meta NAME="Generator" CONTENT="dS_de_M sur mac">
+<meta NAME="Author" CONTENT="dS_de_M">
+<meta NAME="description" CONTENT="&#03;questionaire sur les directives pour les installations de t?l?communication - CH">
+<meta NAME="Keywords" CONTENT="DIT, questionnaire, exercice">
+  <title>Question 19</title> 
+ <meta NAME="GENERATOR" CONTENT="dS_de_M"> 
+
+</head>
+<body>
+<IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >
+.
+</IFRAME>
+<IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >
+.
+</IFRAME>
+<script LANGUAGE="JavaScript">
+
+var nombre_faute="0"
+var champ = "Non, c'est pas cela.." + "\r"
+function compare (form1)
+{
+	
+// si la rŽponse est juste :
+	if (form1.reponse.value=="point de coupure" ||form1.reponse.value=="POINT DE COUPURE")
+	{
+		nombre_faute = "0";
+form1.resultat.value = "t'as bien appris"
+nouvel=window.open("Qdit20.htm","_self","status=yes, toolbar=yes,location=yes, directories=yes, menubar=no, scrollbars=no, resizable=yes, width=40,height=40"); 
+	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "voir dans le chapitre 2";
+		form1.resultat.value = champ;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ+ "\r" + "voir art. num  5 ";
+				form1.resultat.value = champ;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ+ "\r" + "tu le fais exprès ?..";
+							form1.resultat.value = champ;
+						}
+						else
+						{		
+			alert("Tu dois tout recommencer, car tu as fait trop de fautes");
+			// window.close();
+	nouvel=window.open("Qdit1.htm","_self","status=yes, toolbar=yes,location=yes, directories=yes, menubar=no, scrollbars=no, resizable=yes, width=40,height=40"); 
+
+						}
+					}						
+				}
+	}
+}
+</script>
+
+<h1> Etablissement des installations intérieures </h1>
+<table>
+<tr>
+<td>
+<form NAME="form1">
+<br>
+Comment s'appelle (précisément) cet élément ?
+<br>
+c'est le
+<input TYPE="text" NAME="reponse" SIZE="17"><p>
+<input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)">
+
+<p>
+Et voilà ce que j'en pense :
+<br>
+<p>
+<textarea NAME="resultat" ROWS="4" COLS="50"></textarea><p>
+
+</form>
+</td>
+<td>
+<img SRC="Qdit19.gif" WIDTH="400" HEIGHT="300">
+</td></tr></table>
+
+
+</body>
+</html>
+

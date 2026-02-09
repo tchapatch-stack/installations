@@ -1,0 +1,85 @@
+<html>
+
+<head>
+<title>Question 16</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"t'as lu le titre ?"+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = form1.nfautes.value;
+	if (nombre_faute >= 10)
+	{window.open ("../Q2nibt2K/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la réponse est juste :
+	if (parseInt(form1.reponse.value)==16 )
+	{
+	window.open ("Qnibt17.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la réponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "conducteur de protection 5.4";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "voir section du PE 5.4.3"+"\n";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "voir PE en commun"+"\n";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "voir E+C 5.4.3.1.5";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body TEXT="black" LINK="white" VLINK="white" ALINK="white" BGCOLOR="white">
+<IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h2>dimensionnement du conducteur de protection</h2>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+      Quelle est la section en mm<sup>2</sup> <br>
+      du conducteur de protection pour le dernier tronÁon <br>
+      en haut 16 mm<sup>2</sup>, au milieu 35 mm<sup>2</sup>et en bas 25 mm<sup>2</sup><br>
+      <input TYPE="text" NAME="reponse" SIZE="10" value="j'attends !" onfocus="this.value=''"> [mm<sup>2</sup>]</p>
+      <p><input TYPE="button" VALUE="ce doit Ítre juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voil‡ ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute ‡ cette question : <textarea NAME="nfautes" ROWS="1" COLS="10"></textarea>
+      </p>
+    </form>
+    </td>
+    <td><img SRC="../q1nibt2k/Qnibt16.gif" WIDTH="439" HEIGHT="190"> </td>
+  </tr>
+</table>
+</body>
+</html>

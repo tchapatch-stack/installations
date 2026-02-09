@@ -1,0 +1,84 @@
+<html>
+
+<head>
+<title>Question 59</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"voir chapitre 5 !!"+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = form1.nfautes.value;
+	if (nombre_faute >= 5)
+	{window.open ("../Q2nibt2K/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if (parseInt(form1.reponse.value)==300 )
+	{
+	window.open ("Qnibt60.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "c'est un câble blindé";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "voir 5.2"+"\n";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "voir 5.2.1"+"\n";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "voir tableau 5.2.1.2.3.4"+"\n";							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h2>Choix et mise en oeuvres des matériels électriques</h2>
+
+<table>
+  <tr>
+   
+    <td><form NAME="form1">
+      <p><br>
+   Quel est le rayon de courbure (en mm) d'un câble
+<br> Tdc-aT 3*10 mm<sup>2</sup> d'un rayon de 1,5 cm ?<br>
+      <input TYPE="text" NAME="reponse" SIZE="10" value="combien ?" onfocus="this.value=''">[mm]</p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>max.: 5 essais, actuellement: <textarea NAME="nfautes" ROWS="1" COLS="10"></textarea>fautes
+      </p>
+    </form>
+    </td>
+ <td><img SRC="../Q1nibt2K/Qnibt59.gif" WIDTH="184" HEIGHT="244"> </td>
+  </tr>
+</table>
+
+</body>
+</html>

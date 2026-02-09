@@ -1,0 +1,50 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+
+
+
+<head>
+<title>Liste de documents NIBT / PDIE / autres</title>
+</head>
+
+  <body>
+  <p><b>Méthode pour déterminer la valeur présumée du courant de court-circuit<b><P>
+
+On distingue :<p>
+
+•	Le courant de court-circuit maximum (IKmax), soit un courant apparaissant en cas de court-circuit aux bornes de sorties du coupe-surintensité qui protège la canalisation. Cette valeur peut être mesurée ou calculée. S’il s’agit d’un circuit triphasé, c’est le courant de court-circuit triphasé Ik3 ( généralement pas utilisée en pratique).
+<br>•	Le courant de court-circuit minimum (IKmin), soit un courant apparaissant en court-circuit à l’extrémité de la canalisation, en bout de ligne.
+<p>
+Pour un circuit monophasé 230 V avec une mesure entre un conducteur polaire et celui de protection, on utilisera un coefficient de 0,66 ( les 2/3) pour calculer la valeur du courant de court-circuit "à chaud" (et prendre en considération les erreurs de l'appareil de mesure – info 2075). En cas de calcul ce coefficient vaut 0,75. Ce coefficient permet de prendre en considération les effets thermiques du courant réel de court-circuit qui n’ont pas lieu lors d’une mesure "à froid" (augmentation de la résistance des conducteurs et donc diminution du courant de court-circuit).
+<p>
+note le coefficient de 0,66 est calculé selon l'info 2075 pour un courant de court-circuit de 2300 A (erreur totale 26%). <br>
+En cas de courant Ik1 plus petit l'erreur diminue (env. 5% pour 200 A) et donc le coefficient peut être corrigé
+<p>
+Note jusqu'en 2009 ce coefficient valait 0,75 (les 3/4) même lors d'une mesure. 
+
+<p>
+En cas de court-circuit entre un conducteur polaire et un conducteur PEN ou PE, ce dernier prend un certain potentiel aussi longtemps que subsiste le défaut. Ce potentiel peut atteindre la moitié de la tension simple de 230 V, selon la section des conducteurs. Ce potentiel sera transmis à toutes les enveloppes d’appareils mis au neutre. Par conséquent, puisque cette tension de défaut peut dépasser 50 V.
+<P>
+Toute tension de défaut > 50 V doit impérativement être éliminée dans un temps = 0,4 seconde pour les circuits terminaux = 32A et 5 secondes pour des intensités de circuits de plus de 32 A,
+<p>
+Il faut également veiller à ce que le courant de courant de court-circuit n’échauffe pas dangereusement les conducteurs.
+<br>
+Pour déterminer le temps maximum que peut supporter la canalisation lorsqu’elle est
+soumise au courant de court-circuit minimum (IKmin), on utilise la formule suivante :
+<p> <b>
+t = (k . A / IKmin)<sup>2</sup>   [s]</b><p>
+t = temps maximum en secondes pendant lequel le conducteur n’est pas endommagé par le courant de court-circuit
+<br>k = coefficient tenant compte du matériau du conducteur et de son isolation. Pour les conducteurs en cuivre isolé au PVC : k = 115
+<br>A = section du conducteur en [mm2]
+<br>IKmin = courant de court-circuit en [A] (valeur minimum).
+ <p>
+ Pour que l’installation soit conforme, il faut qu’en cas de court-circuit le temps de coupure par le coupe-surintensité soit
+<p>
+–	inférieur au temps maximum pendant lequel l'isolation du conducteur n’est pas endommagée par le l'échauffement du au passage du courant de court-circuit
+et
+<br>-      inférieur 0,4 ou 5 secondes selon l'intensité assignée du coupe-surintensité placé en amont
+
+ 
+
+
+</body></html>

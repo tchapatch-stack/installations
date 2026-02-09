@@ -1,0 +1,94 @@
+<html>
+
+<head>
+<title>Question 36</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"ouvres ton classeur "+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = parseInt(form1.nfautes.value);
+	if (nombre_faute >= 3)
+	{window.open ("../Q2nibt2K/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la réponse est juste :
+	if (form1.reponse.selectedIndex==3)
+	{
+
+		form1.nfautes.value = "";
+	window.open ("Qnibt37.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la réponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "je ne sais plus...";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "pas besoin du classeur";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "un petit effort";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "y a pas beaucoup d'autres solutions";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h2>Protection contre les contacts indirects</h2>
+<font COLOR="white">
+
+<table>
+  <tr>
+    <td><img src="introPE.jpg" alt="introPE.jpg (49557 octets)" WIDTH="480" HEIGHT="640"> </td>
+    <td><form NAME="form1">
+      <p><br>
+      Quel est le nom de ce conducteur?<br>
+      <br>
+      <select NAME="reponse" SIZE="5">
+        <option>de terre</option>
+        <option>de mise au neutre</option>
+        <option>de neutre</option>
+        <option>de protection</option>
+        <option>d'Èquipotentiel principal</option>
+        <option>d'Èquipotentiel supplÈmentaire</option>
+        <option>polaire</option>
+      </select></p>
+      <p><input TYPE="button" VALUE="ce doit Ítre juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voil‡ ce que MOI, j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>max. : 3 essais <textarea NAME="nfautes" ROWS="1" COLS="3"></textarea> </p>
+    </form>
+    </td>
+  </tr>
+</table>
+</font>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<html>
+
+<head>
+<title>Question 16</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<script LANGUAGE="JavaScript">
+
+function compare (form1)
+{
+// innitialisation :
+	var champ = "c'n'est pas cela," + "\r"+"t'as lu le titre ?"+"\r"
+	if (form1.nfautes.value == "")
+		{form1.nfautes.value = "0";}
+
+		var nombre_faute = form1.nfautes.value;
+	if (nombre_faute >= 10)
+	{window.open ("../Q2NFC15100/Qnibt1.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");}
+//ligne 10
+
+// si la rŽponse est juste :
+	if ((form1.reponse.value)=="54" || (form1.reponse.value)=="x4" || (form1.reponse.value)=="X4" || (form1.reponse.value)=="IP 54" || (form1.reponse.value)=="IP54" || (form1.reponse.value)== "IPx4" ||(form1.reponse.value)=="IPX4" || (form1.reponse.value)=="IP X4" || (form1.reponse.value)=="IP x4")
+	{
+	window.open ("Qnibt17.htm","_self",scrollbars="auto",statut="no",location="no",toolbar="no",directories="no");
+	}
+	else
+// si la rŽponse est fausse :
+	{	
+	nombre_faute ++;
+	if (nombre_faute == 1)
+		{
+	champ = champ + "Emplacements spéciaux";
+		form1.resultat.value = champ;
+	form1.nfautes.value = nombre_faute;
+	}
+		else
+			{	if (nombre_faute==2)
+				{
+				champ = champ + "voir locaux avec baignoire ou une douche"+"\n";
+				form1.resultat.value = champ;
+				form1.nfautes.value = nombre_faute;
+				}
+					else
+					{	if (nombre_faute==3)
+						{		champ = champ + "voir 701"+"\n";
+							form1.resultat.value = champ;
+							form1.nfautes.value = nombre_faute;
+						}
+						else
+						{		champ = champ + "voir tabelau 701B";
+							form1.resultat.value = champ;
+						form1.nfautes.value = nombre_faute;
+						}
+					}						
+				}
+	}
+}
+</script>
+</head>
+
+<body><IFRAME src="../titre_jeux.htm" name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../../tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<h2>Indice de protection</h2>
+
+<table>
+  <tr>
+    <td><form NAME="form1">
+      <p><br>
+      Quel est le degré protection minimum  volume 1 des salles de bains<br>
+      IP <input TYPE="text" NAME="reponse" SIZE="10" value="j'attends !" onfocus="this.value=''">
+      </p>
+      <p><input TYPE="button" VALUE="ce doit être juste" ONCLICK="compare(this.form)"> </p>
+      <p>Et voilà ce que j'en pense : <br>
+      </p>
+      <p><textarea NAME="resultat" ROWS="4" COLS="26"></textarea></p>
+      <p>nombre de faute à cette question : <textarea NAME="nfautes" ROWS="1" COLS="10"></textarea>
+      </p>
+    </form>
+    </td>
+    <td><img src="../Q1nibt2K/Qnibt16.gif" width="297" height="248" alt="Qnibt16.gif (6018 octets)"> </td>
+  </tr>
+</table>
+</body>
+</html>

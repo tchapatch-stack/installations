@@ -1,0 +1,258 @@
+<html>
+
+<head>
+<meta content="text/html; charset=windows-1252" http-equiv="Content-Type"></meta>
+</head>
+
+	<body>
+		<canvas id ="canvharmo" width ="920" height = "600">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<P>valeur de le 3<sup>ème</sup> harmonique <i>(en % de la fondemmentale)</i> =<input type="text" value=" 60" id="H3" size ="3"> [%], 
+ 5<sup>ème</sup> = <input type="text" value="30" id="H5" size ="3"> [%],
+  7<sup>ème</sup> = <input type="text" value="20" id="H7" size ="3"> [%],
+    9<sup>ème</sup> = <input type="text" value="10" id="H9" size ="3"> [%],</p><p>
+<script>
+// signal carré : 30%, 15%, 7%, 4 %
+var retour;
+var canvharmo = document.getElementById('canvharmo');
+var contextharmo = canvharmo.getContext('2d');
+var angle3=0;
+var angle5=0;
+var angle7=0;
+var angle=0;
+var angle9=0;
+
+window.requestAnimFrame = (function(){
+   return window.requestAnimationFrame || // La forme standardisée
+   window.webkitRequestAnimationFrame || // Pour Chrome et Safari
+   window.mozRequestAnimationFrame || //Pour Firefox 
+   window.oRequestAnimationFrame  || // Pour Opera 
+   window.msRequestAnimationFrame || // Pour Internet Explorer
+   function(callback){ // Dans le cas où le navigateur n'est pas un des précédents.
+     window.setTimeout(callback, 1000 / 60); 
+   };
+})();  
+
+var Ox = 150;
+var Oy = 300;
+var H3; var H5; var H7; var H9;
+function animate(){	
+contextharmo.clearRect(0, 0, canvharmo.width, canvharmo.height);
+contextharmo.beginPath();
+	H3=document.getElementById('H3').value/100;
+	H5=document.getElementById('H5').value/100;
+	H7=document.getElementById('H7').value/100;
+	H9=document.getElementById('H9').value/100;
+	if (H3 < 0)  {H3 = -H3;}
+	if (H5 < 0)  {H5 = -H5;}
+	if (H7 < 0)  {H7 = -H7;}
+	if (H9 < 0)  {H9 = -H9;}
+	contextharmo.lineWidth  = 1;
+	contextharmo.strokeStyle =  "black"; // axe
+	contextharmo.beginPath();
+contextharmo.moveTo( 315, 40);
+contextharmo.lineTo( 310, 30) ;
+contextharmo.lineTo( 305, 40) 
+contextharmo.moveTo( 310, 30);
+contextharmo.lineTo( 310, 460) ;;
+contextharmo.moveTo( 310, Oy);
+contextharmo.lineTo( 900, Oy) ;
+contextharmo.moveTo( 895, Oy+10);
+contextharmo.lineTo( 900, Oy) ;
+contextharmo.lineTo( 895, Oy-10) ;
+
+contextharmo.stroke();	
+contextharmo.fillStyle  = "rgba(0,0,256,1)";
+contextharmo.fillText("I",290,190);
+contextharmo.font = "12pt Times, Arial";
+contextharmo.fillText("Î",Ox-160 * Math.sin(angle-Math.PI/2),Oy - 160 * Math.sin(angle));
+contextharmo.fillStyle  = "rgba(0,0,0,1)";
+contextharmo.font = "12pt	 Times, Arial";
+contextharmo.fillText("T/2",432,320	);
+contextharmo.fillText("t",895,Oy-15	);
+
+contextharmo.fillText("en noir : le courant dans la ligne (la somme de toutes les harmoniques)",100,590	);
+contextharmo.beginPath();
+contextharmo.strokeStyle ="rgba(255,0,0,1)"; // vecteur U3
+contextharmo.moveTo(Ox,Oy);  
+contextharmo.lineTo(Ox-150*H3 * Math.sin(angle3-Math.PI/2),Oy - 150*H3 * Math.sin(angle3));
+contextharmo.lineTo((Ox-150*H3 *Math.sin(angle3-Math.PI/2	))+10*Math.cos(angle3+8*Math.PI/9),(Oy - 150*H3 * Math.sin(angle3))-10*Math.sin(angle3+8*Math.PI/9)); 
+contextharmo.lineTo(Ox-150*H3 * Math.sin(angle3-Math.PI/2),Oy - 150*H3 * Math.sin(angle3));
+contextharmo.lineTo((Ox-150*H3 *Math.sin(angle3-Math.PI/2	))+10*Math.cos(angle3+10*Math.PI/9),(Oy - 150*H3 * Math.sin(angle3))-10*Math.sin(angle3+10*Math.PI/9)); 
+contextharmo.stroke();
+contextharmo.beginPath();
+contextharmo.strokeStyle ="rgba(0,255,0,1)"; // vecteur U5
+contextharmo.moveTo(Ox,Oy);  
+contextharmo.lineTo(Ox-150*H5 * Math.sin(angle5-Math.PI/2),Oy - 150*H5 * Math.sin(angle5));
+contextharmo.lineTo((Ox-150*H5 *Math.sin(angle5-Math.PI/2	))+10*Math.cos(angle5+8*Math.PI/9),(Oy - 150*H5 * Math.sin(angle5))-10*Math.sin(angle5+8*Math.PI/9)); 
+contextharmo.lineTo(Ox-150*H5* Math.sin(angle5-Math.PI/2),Oy - 150*H5 * Math.sin(angle5));
+contextharmo.lineTo((Ox-150*H5 *Math.sin(angle5-Math.PI/2	))+10*Math.cos(angle5+10*Math.PI/9),(Oy - 150*H5 * Math.sin(angle5))-10*Math.sin(angle5+10*Math.PI/9)); 
+contextharmo.stroke();
+contextharmo.beginPath();
+contextharmo.strokeStyle ="rgba(0,255,255,1)"; // vecteur U7
+contextharmo.moveTo(Ox,Oy);  
+contextharmo.lineTo(Ox-150*H7 * Math.sin(angle7-Math.PI/2),Oy - 150*H7 * Math.sin(angle7));
+contextharmo.lineTo((Ox-150*H7 *Math.sin(angle7-Math.PI/2	))+10*Math.cos(angle7+8*Math.PI/9),(Oy - 150*H7 * Math.sin(angle7))-10*Math.sin(angle7+8*Math.PI/9)); 
+contextharmo.lineTo(Ox-150*H7* Math.sin(angle7-Math.PI/2),Oy - 150*H7 * Math.sin(angle7));
+contextharmo.lineTo((Ox-150*H7 *Math.sin(angle7-Math.PI/2	))+10*Math.cos(angle7+10*Math.PI/9),(Oy - 150*H7 * Math.sin(angle7))-10*Math.sin(angle7+10*Math.PI/9)); 
+contextharmo.stroke();
+contextharmo.beginPath();
+contextharmo.strokeStyle ="rgba(255,0,255,1)"; // vecteur U9
+contextharmo.moveTo(Ox,Oy);  
+contextharmo.lineTo(Ox-150*H9 * Math.sin(angle9-Math.PI/2),Oy - 150*H9 * Math.sin(angle9));
+contextharmo.lineTo((Ox-150*H9 *Math.sin(angle9-Math.PI/2	))+10*Math.cos(angle9+8*Math.PI/9),(Oy - 150*H9 * Math.sin(angle9))-10*Math.sin(angle9+8*Math.PI/9)); 
+contextharmo.lineTo(Ox-150*H9* Math.sin(angle9-Math.PI/2),Oy - 150*H9 * Math.sin(angle9));
+contextharmo.lineTo((Ox-150*H9 *Math.sin(angle9-Math.PI/2	))+10*Math.cos(angle9+10*Math.PI/9),(Oy - 150*H9 * Math.sin(angle9))-10*Math.sin(angle9+10*Math.PI/9)); 
+contextharmo.stroke();
+contextharmo.beginPath();
+contextharmo.strokeStyle ="rgba(0,0,200,1)";  // vecteur U
+contextharmo.moveTo(Ox,Oy);  
+contextharmo.lineTo(Ox-150 * Math.sin(angle-Math.PI/2),Oy - 150 * Math.sin(angle));
+contextharmo.lineTo((Ox-150 *Math.sin(angle-Math.PI/2	))+10*Math.cos(angle+8*Math.PI/9),(Oy - 150 * Math.sin(angle))-10*Math.sin(angle+8*Math.PI/9)); 
+contextharmo.lineTo(Ox-150 * Math.sin(angle-Math.PI/2),Oy - 150 * Math.sin(angle));
+contextharmo.lineTo((Ox-150 *Math.sin(angle-Math.PI/2	))+10*Math.cos(angle+10*Math.PI/9),(Oy - 150 * Math.sin(angle))-10*Math.sin(angle+10*Math.PI/9)); 
+contextharmo.stroke();
+var i=0
+var AxeX=310;
+var AxeY=200 ;
+var pasX=AxeX;
+var pasY=AxeY;
+var Y1;var Y3; var Y5;var Y7; var Y9;
+contextharmo.strokeStyle ="rgba(256,0,0,1)"; // sinusiode U3
+contextharmo.beginPath();
+contextharmo.moveTo(pasX,pasY);
+for (i=0;i<37.68;i+=0.09) {
+	pasX +=1.4;
+	pasY = Oy-150*H3* Math.sin(i);
+	contextharmo.lineTo(pasX,pasY);	
+} 
+contextharmo.stroke();
+contextharmo.beginPath();
+pasX=AxeX;
+pasY=AxeY;
+if (angle3> Math.PI*12){
+	angle3=angle3-12*Math.PI;}
+contextharmo.arc(AxeX +3+ angle3/0.0645,Oy - 150*H3 * Math.sin(angle3),3,0,2*Math.PI,0); // valeur instantanée U3
+contextharmo.stroke();
+contextharmo.font = "12pt Times, Arial";
+		contextharmo.textAlign = "left";
+		contextharmo.fillText("i3",AxeX + angle3/0.0645 + 5	,Oy - 150*H3 * Math.sin(angle3) + 10);
+pasX=AxeX;
+pasY=AxeY;
+contextharmo.strokeStyle ="rgba(0,255,0,1)"; // sinusiode U5
+contextharmo.beginPath();
+contextharmo.moveTo(pasX,pasY);
+for (i=0;i<62.83;i+=0.15) {
+	pasX +=1.4;
+	pasY = Oy-150*H5* Math.sin(i);
+	contextharmo.lineTo(pasX,pasY);	
+} 
+contextharmo.stroke();
+contextharmo.beginPath();
+pasX=AxeX;
+pasY=AxeY;
+if (angle5> Math.PI*20){
+	angle5=angle5-20*Math.PI;}
+contextharmo.arc(AxeX +3+ angle5/0.1075	,Oy - 150*H5 * Math.sin(angle5),3,0,2*Math.PI,0); // valeur instantanée U5
+contextharmo.stroke();
+contextharmo.font = "12pt Times, Arial";
+		contextharmo.textAlign = "left";
+		contextharmo.fillText("i5",AxeX + angle5/0.1075 + 5	,Oy - 150*H5 * Math.sin(angle5) + 10);
+pasX=AxeX;
+pasY=AxeY;
+contextharmo.strokeStyle ="rgba(0,255,255,1)"; // sinusiode U7
+contextharmo.beginPath();
+contextharmo.moveTo(pasX,pasY);
+for (i=0;i<87.965;i+=0.21) {
+	pasX +=1.4;
+	pasY = Oy-150*H7* Math.sin(i);
+	contextharmo.lineTo(pasX,pasY);	
+} 
+contextharmo.stroke();
+contextharmo.beginPath();
+
+pasX=AxeX;
+pasY=AxeY;
+if (angle7> Math.PI*28){
+	angle7=angle7-28*Math.PI;}
+contextharmo.arc(AxeX +3+ angle7/0.1505	,Oy - 150*H7 * Math.sin(angle7),3,0,2*Math.PI,0); // valeur instantanée U7
+contextharmo.stroke();
+contextharmo.font = "12pt Times, Arial";
+		contextharmo.textAlign = "left";
+		contextharmo.fillText("i7",AxeX + angle7/0.1505 + 5,Oy - 150*H7 * Math.sin(angle7) + 10);
+pasX=AxeX;
+pasY=AxeY;
+contextharmo.strokeStyle ="rgba(255,0,255,1)"; // sinusiode U9
+contextharmo.beginPath();
+contextharmo.moveTo(pasX,pasY);
+for (i=0;i<113.1;i+=0.27) {
+	pasX +=1.4;
+	pasY = Oy-150*H9* Math.sin(i);
+	contextharmo.lineTo(pasX,pasY);	
+} 
+contextharmo.stroke();
+contextharmo.beginPath();
+
+pasX=AxeX;
+pasY=AxeY;
+if (angle9> Math.PI*36){
+	angle9=angle9-36*Math.PI;}
+contextharmo.arc(AxeX +3+ angle9/0.1935	,Oy - 150*H9 * Math.sin(angle9),3,0,2*Math.PI,0); // valeur instantanée U9
+
+contextharmo.font = "12pt Times, Arial";
+		contextharmo.textAlign = "left";
+		contextharmo.fillText("i9",AxeX + angle9/0.1935 + 5,Oy - 150*H9 * Math.sin(angle9) + 10);
+contextharmo.stroke();
+		//pasX=AxeX;
+//pasY=AxeY;
+contextharmo.strokeStyle ="rgba(0,0,256,1)"; //               sinusiode U
+contextharmo.beginPath();
+contextharmo.moveTo(pasX,pasY);
+for (i=0;i<12.56;i+=0.03) {
+	pasX +=1.4;
+	pasY = Oy-150* Math.sin(i);
+	contextharmo.lineTo(pasX,pasY);	
+} 
+contextharmo.stroke();
+contextharmo.font = "12pt Times, Arial";
+		contextharmo.textAlign = "left";
+		contextharmo.fillText("i",AxeX + angle/0.0215 + 5,Oy - 150 * Math.sin(angle) + 10);	
+contextharmo.beginPath();
+AxeX=310;
+AxeY=200 ;
+pasX=AxeX;
+pasY=AxeY;
+if (angle> Math.PI*4){
+	angle=angle-4*Math.PI;}
+contextharmo.arc(AxeX+3 + angle/0.0215	,Oy - 150 * Math.sin(angle),3,0,2*Math.PI,0);
+contextharmo.stroke();
+contextharmo.beginPath();
+contextharmo.strokeStyle ="rgba(0,0,0,1)";
+for (i=0;i<12.56;i+=0.03) {  // somme des Us
+	pasX +=1.4;
+	Y1=150* Math.sin(i)
+	Y3 = 150*H3* Math.sin(i*3);
+	Y5 = 150*H5* Math.sin(i*5);
+	Y7 = 150*H7* Math.sin(i*7);
+	Y9 = 150*H9* Math.sin(i*9);
+	pasY = Oy-(Y1+Y3+Y5+Y7+Y9);
+	contextharmo.lineTo(pasX,pasY);	
+} 
+contextharmo.stroke();
+angle = angle +0.01;
+angle3 = angle3 +0.03;
+angle5 = angle5 +0.05;
+angle7 = angle7 +0.07;
+angle9 = angle9 +0.09;
+
+ 
+   window.requestAnimFrame(function() {  animate()  });
+ };
+ animate(); 
+      </script>
+			
+			
+			
+	</body>
+</html>

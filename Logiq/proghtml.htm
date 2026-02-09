@@ -1,0 +1,1863 @@
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html>
+<head>
+   
+   <meta name="GENERATOR" content="Mozilla/4.6 [fr] (Win95; I) [Netscape]">
+   <title>Programmation HTML par Eric Larcher</title>
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body><IFRAME src="titre_logique.htm"," name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../Divers/tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+
+<center><a href="http://www.larcher.com/eric/guides/">D'autres ouvrages
+du même auteur sont également disponibles !</a></center>
+
+<center>
+<p><br><b><u><font size="+4">Programmation HTML</font></u></b>
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<p><i><font size="+3">Eric Larcher</font></i>
+<br>&lt; &gt;<font color="#FF0000">ddfffffffffffffffffffff</font>
+<br>&nbsp;
+<p><font size="+3">Mai 1997</font></center>
+
+<p>
+<hr>
+<center><b><u><font size="+2">SOMMAIRE</font></u></b></center>
+
+<br>&nbsp;
+<br>&nbsp;
+<br>
+<p><b><u><font size="+1"><a href="#intro">I - Introduction</a></font></u></b>
+<br>&nbsp;
+<p><b><u><font size="+1"><a href="#rappels">II - Rappels et compléments
+de HTML</a></font></u></b>
+<ol>
+<li>
+<u><font size="+1"><a href="#rappels-quel">Quelques rappels</a></font></u></li>
+
+<li>
+<u><font size="+1"><a href="#rappels-tabl">Tableaux</a></font></u></li>
+
+<li>
+<u><font size="+1"><a href="#rappels-fram">Frames ou cadres</a></font></u></li>
+
+<li>
+<u><font size="+1"><a href="#rappels-form">Formulaires</a></font></u></li>
+</ol>
+
+<p><b><u><font size="+1"><a href="#http">III - Le protocole HTTP</a></font></u></b>
+<ol>
+<li>
+<u><font size="+1"><a href="#http-pres">Présentation</a></font></u></li>
+
+<li>
+<u><font size="+1"><a href="#http-requ">Requêtes et réponses</a></font></u></li>
+
+<li>
+<u><font size="+1"><a href="#http-cook">Les cookies</a></font></u></li>
+</ol>
+
+<p><b><u><font size="+1"><a href="#cgi">IV - Programmation CGI</a></font></u></b>
+<ol>
+<li>
+<u><font size="+1"><a href="#cgi-pres">Présentation</a></font></u></li>
+
+<li>
+<u><font size="+1"><a href="#cgi-es">Gestion des entrées/sorties</a></font></u></li>
+
+<li>
+<u><font size="+1"><a href="#cgi-util">Utilisation</a></font></u></li>
+
+<li>
+<u><font size="+1"><a href="#cgi-appl">Application aux formulaires</a></font></u></li>
+
+<li>
+<u><font size="+1"><a href="#cgi-choi">Choix d'un langage</a></font></u></li>
+
+<li>
+<u><font size="+1"><a href="#cgi-secu">Sécurité et CGI</a></font></u></li>
+</ol>
+
+<p><b><u><font size="+1"><a href="#ssi">V - Server Side Includes</a></font></u></b>
+<ol>
+<li>
+<u><font size="+1"><a href="#ssi-pres">Présentation</a></font></u></li>
+
+<li>
+<u><font size="+1"><a href="#ssi-comm">Commandes SSI</a></font></u></li>
+
+<li>
+<u><font size="+1"><a href="#ssi-secu">Sécurité et SSI</a></font></u></li>
+</ol>
+
+<p><b><u><font size="+1"><a href="#conc">VI - Conclusion</a></font></u></b>
+<p>
+<hr><a NAME="intro"></a><b><u><font size="+2">I - Introduction</font></u></b>
+<br>&nbsp;
+<p><font size="+1">Ce document traite de la programmation d'applications
+permettant à un serveur web de générer des pages HTML
+dynamiquement, en fonction de paramètres définis par un utilisateur
+distant, via un navigateur.</font>
+<p><font size="+1">Le lecteur est supposé avoir quelques connaissances
+concernant le HTML. Si ce n'est pas le cas, la lecture du document &quot; Le
+langage HTML : une introduction &quot;, du même auteur, est vivement conseillée.</font>
+<p><font size="+1">Après un bref rappel concernant le HTML, nous introduirons
+quelques concepts avancés relatifs à ce langage, nous présenterons
+ensuite le protocole HTTP puis nous entrerons dans le c&#156;ur du sujet en
+abordant la programmation CGI et les SSI (Server Side Includes).</font>
+<br>&nbsp;
+<p><font size="+1"><u>Remarque</u> : Ce document n'a nullement la prétention
+d'être un cours complet sur la programmation d'applications liées
+au langage HTML. De plus, l'auteur ne peut assurer le lecteur de la totale
+exactitude des informations contenues dans les lignes qui suivent.</font>
+<p>
+<hr><a NAME="rappels"></a><b><u><font size="+3">II - Rappels et compléments
+de HTML</font></u></b>
+<br>&nbsp;
+<p><a NAME="rappels-quel"></a><u><font size="+1">1. Quelques rappels</font></u>
+<p><font size="+1">Avant d'introduire de nouvelles commandes HTML, faisons
+quelques rappels concernant ce langage et les serveurs webs.</font>
+<p><font size="+1">Le HTML (HyperText Markup Language) est un langage qui
+permet d'indiquer à un logiciel de visualisation, <i>browser</i>
+ou <i>navigateur</i>, comment afficher un texte à l'écran.
+Il s'agit par exemple de spécifier l'apparence des caractères
+(gras, souligné, taille, voire couleur) ou de permettre l'insertion
+d'images au sein d'un texte.</font>
+<p><font size="+1">Mais le HTML n'est pas seulement un langage décrivant
+l'habillage d'une page, il autorise en effet la définition de liens
+dits <i>hypertextes</i> entre des documents locaux ou distants.</font>
+<p><font size="+1">Rappelons également qu'un fichier HTML est un simple
+fichier texte et que les commandes, <i>balises</i> ou
+<i>tags</i> sont
+indiqués entre les caractères &quot; &lt; &quot; et &quot; &gt; &quot;, l'effet
+d'une balise étant limité par une balise fermante, reprenant
+la balise ouvrante, mais précédée d'un &quot; / &quot;.</font>
+<p><font size="+1">Exemple : &lt;B&gt;ceci est en gras&lt;/B&gt; donne à
+l'écran : <b>ceci est en gras</b>.</font>
+<p><font size="+1">Avec un navigateur, comme <i>Netscape</i> ou <i>Internet
+Explorer</i>, on demande à un <i>serveur web</i> l'envoi d'une page
+HTML, via le protocole HTTP (<i>Hypertext Transfer Protocol</i>) que nous
+détaillerons dans le prochain chapitre. Ce serveur, généralement
+appelé <i>serveur</i> ou <i>daemon</i> <i>httpd</i>, est à
+l'écoute des différentes <i>requêtes</i> qu'il peut
+recevoir de la part de plusieurs navigateurs ou <i>clients</i>.</font>
+<p><font size="+1">Nous en avons fini avec ces quelques rappels. Le lecteur
+qui désire en savoir plus pourra se référer aux documents
+&quot; Le langage HTML : une introduction &quot; et &quot; Internet : historique et utilisation
+&quot;, du même auteur (Cf. conclusion).</font>
+<p><font size="+1">Abordons maintenant trois types de balises permettant
+respectivement de définir des tableaux, des <i>frames</i> et des
+formulaires.</font>
+<p><a NAME="rappels-tabl"></a><u><font size="+1">2. Tableaux</font></u>
+<p><font size="+1">Le langage HTML, à partir de sa version 3, permet
+de définir des tableaux composés d'un certain nombres de
+lignes et de colonnes, l'intersection d'une ligne et d'une colonne étant
+appelée &quot; cellule &quot;.</font>
+<p><font size="+1">Nous allons voir, dans ce paragraphe, quelles balises
+sont utilisées pour définir des tableaux.</font>
+<p><font size="+1">Tout d'abord, on commence la définition d'un tableau
+en utilisant la balise <b>&lt;TABLE&gt;</b>. On peut spécifier dans
+cette balise un certain nombre d'attributs optionnels comme
+<b>BORDER</b>
+qui permet d'indiquer la largeur en pixels du cadre entourant le tableau
+ou <b>ALIGN</b> qui est utilisé pour spécifier comment le
+tableau doit être aligné horizontalement par rapport à
+la fenêtre du navigateur.</font>
+<p><font size="+1">Exemple : <b>&lt;TABLE BORDER=2 ALIGN=CENTER&gt;</b> définit
+un tableau dont le contour fait 2 pixels d'épaisseur, centré
+à l'écran.</font>
+<p><font size="+1">Il est ensuite possible de définir un titre au
+tableau, grâce à la balise <b>&lt;CAPTION&gt;</b>titre<b>&lt;/CAPTION&gt;</b>.
+Un attribut <b>ALIGN</b> peut être précisé pour indiquer
+si le titre doit se trouver en haut ou en bas du tableau.</font>
+<p><font size="+1">Exemple : <b>&lt;CAPTION ALIGN=TOP&gt;</b>Titre du tableau<b>&lt;/CAPTION&gt;</b>
+affiche le titre en haut du tableau.</font>
+<p><font size="+1">On définit en réalité le contenu
+du tableau en précisant successivement la structure de chacune de
+ses lignes, puis, pour chaque ligne, la structure des colonnes. La définition
+d'un tableau est alors terminée en précisant la balise de
+fermeture <b>&lt;/TABLE&gt;</b>.</font>
+<p><font size="+1">La balise permettant de définir une ligne est <b>&lt;TR&gt;</b>
+pour &quot; Table Row &quot;. Elle peut comporter un certain nombre d'attributs permettant
+de préciser l'alignement des éléments contenus dans
+la ligne en cours de description. Ces attributs sont <b>ALIGN</b> et <b>VALIGN</b>.
+Le premier définit l'alignement horizontal du contenu de la cellule,
+tandis que le deuxième spécifie l'alignement vertical. Ces
+attributs peuvent prendre une des valeurs classiques comme celles rencontrées
+pour la balise <b>IMG</b>, c'est-à-dire : <b>BOTTOM</b>, <b>TOP</b>,
+<b>MIDDLE</b> pour définir l'alignement vertical et les valeurs
+<b>RIGHT</b>,
+<b>CENTER</b>, <b>LEFT</b> pour l'alignement horizontal du
+contenu d'une cellule.</font>
+<p><font size="+1">On termine la définition d'une ligne grâce
+à la balise de fermeture <b>&lt;/TR&gt;</b>.</font>
+<p><font size="+1">Exemple : <b>&lt;TR ALIGN=CENTER VALIGN=MIDDLE&gt;</b> ...
+<b>&lt;/TR&gt;</b> définit une ligne d'un tableau pour laquelle le
+contenu de chaque cellule sera centré par rapport au contour de
+celle-ci.</font>
+<p><font size="+1">Enfin, on utilise la balise <b>&lt;TD&gt;</b> (&quot; Table Data
+&quot;) pour indiquer le contenu de chaque cellule appartenant à une
+même ligne. Cette balise accepte les mêmes attributs d'alignement
+que ceux présentés ci-dessus pour la balise <b>&lt;TR&gt;</b>.
+Si ces attributs sont omis, ce sont ceux de la balise <b>&lt;TR&gt;</b> correspondante
+qui sont appliqués au contenu de chaque cellule. On peut terminer
+la définition d'une cellule par <b>&lt;/TD&gt;</b> mais cela n'est
+pas obligatoire. De plus, on peut définir une cellule vide en écrivant
+deux balises <b>&lt;TD&gt;</b> consécutives : <b>&lt;TD&gt;&lt;TD&gt;</b>.</font>
+<p><font size="+1">Exemple : <b>&lt;TR&gt;&lt;TD ALIGN=CENTER&gt;</b>je suis centré<b>&lt;TD
+ALIGN=left&gt;</b>je suis aligné à gauche<b>&lt;TD&gt;&lt;/TR&gt;</b>
+définit une ligne pour laquelle le contenu de la première
+cellule est centré, tandis que celui de la deuxième est justifié
+à gauche et la dernière est vide.</font>
+<p><font size="+1">La balise <b>&lt;TD&gt;</b> peut prendre deux autres attributs
+: <b>COLSPAN</b> et <b>ROWSPAN</b>.</font>
+<p><font size="+1">Le premier, <b>COLSPAN</b>, permet d'indiquer le nombre
+de colonnes que doit occuper la cellule dont le contenu suit cette balise,
+le deuxième, <b>ROWSPAN</b>, ayant le même effet sur le nombre
+de lignes occupées. La valeur par défaut est 1.</font>
+<p><font size="+1">Exemple : <b>&lt;TR&gt;&lt;TD&gt;</b>L1C1<b>&lt;TD ROWSPAN=2&gt;</b>L1C2<b>&lt;TD&gt;</b>L1C3<b>&lt;/TR&gt;</b>
+définit trois cellules, celle du milieu faisant le double des deux
+autres.</font>
+<p><font size="+1">A noter qu'il existe également une balise
+<b>&lt;TH&gt;</b>
+pour &quot; Table Header &quot; qui permet de spécifier le titre de chaque
+colonne, en haut du tableau, et qu'on utilise donc sur la première
+ligne. Cette balise fonctionne exactement comme <b>&lt;TD&gt;</b>.</font>
+<p><font size="+1">Avant de voir un exemple concret reprenant toutes les
+balises présentées dans ce paragraphe, résumons la
+structure générale de définition d'un tableau.</font>
+<p><b><font size="+1">&lt;TABLE&gt;</font></b>
+<p><font size="+1"><b>&lt;CAPTION&gt;</b>Titre<b>&lt;/CAPTION&gt;</b></font>
+<p><b><font size="+1">&lt;TR&gt;</font></b>
+<p><font size="+1"><b>&lt;TH&gt;</b>Libellé cellule 1<b>&lt;/TH&gt;</b></font>
+<p><font size="+1"><b>&lt;TH&gt;</b>Libellé cellule 2<b>&lt;/TH&gt;</b></font>
+<p><font size="+1">...</font>
+<p><b><font size="+1">&lt;/TR&gt;</font></b>
+<p><b><font size="+1">&lt;TR&gt;</font></b>
+<p><font size="+1"><b>&lt;TD&gt;</b>texte ligne 1 cellule 1<b>&lt;/TD&gt;</b></font>
+<p><font size="+1"><b>&lt;TD&gt;</b>texte ligne 1 cellule 2<b>&lt;/TD&gt;</b></font>
+<p><font size="+1">...</font>
+<p><b><font size="+1">&lt;/TR&gt;</font></b>
+<p><font size="+1">...</font>
+<p><b><font size="+1">&lt;/TABLE&gt;</font></b>
+<p><font size="+1">Terminons ce paragraphe avec un exemple de tableau défini
+en HTML.</font>
+<p><b><font size="+1">&lt;HTML&gt;</font></b>
+<p><b><font size="+1">&lt;HEAD&gt;</font></b>
+<p><font size="+1"><b>&lt;TITLE&gt;</b>Exemple de tableau en HTML<b>&lt;/TITLE&gt;</b></font>
+<p><b><font size="+1">&lt;/HEAD&gt;</font></b>
+<p><b><font size="+1">&lt;BODY&gt;</font></b>
+<p><b><font size="+1">&lt;TABLE BORDER=2&gt;</font></b>
+<p><font size="+1"><b>&lt;CAPTION ALIGN=TOP&gt;</b>Chiffre d'affaires de 1994
+à 1996<b>&lt;/CAPTION&gt;</b></font>
+<p><b><font size="+1">&lt;TR ALIGN=CENTER&gt;</font></b>
+<p><font size="+1"><b>&lt;TH&gt;</b>Année<b>&lt;TH COLSPAN=2&gt;</b>Chiffre
+d'affaires<b>&lt;TH&gt;</b>Evolution</font>
+<p><b><font size="+1">&lt;/TR&gt;</font></b>
+<p><b><font size="+1">&lt;TR ALIGN=CENTER&gt;</font></b>
+<p><font size="+1"><b>&lt;TD&gt;</b>1994<b>&lt;TD COLSPAN=2&gt;</b>500.000 FF<b>&lt;TD&gt;</b>+10%</font>
+<p><b><font size="+1">&lt;/TR&gt;</font></b>
+<p><b><font size="+1">&lt;TR ALIGN=CENTER&gt;</font></b>
+<p><font size="+1"><b>&lt;TD&gt;</b>1995<b>&lt;TD COLSPAN=2&gt;</b>575.000 FF<b>&lt;TD&gt;</b>+15%</font>
+<p><b><font size="+1">&lt;/TR&gt;</font></b>
+<p><b><font size="+1">&lt;TR ALIGN=CENTER&gt;</font></b>
+<p><font size="+1"><b>&lt;TD&gt;</b>1996<b>&lt;TD COLSPAN=2&gt;</b>690.000 FF<b>&lt;TD&gt;</b>+20%</font>
+<p><b><font size="+1">&lt;/TR&gt;</font></b>
+<p><b><font size="+1">&lt;/TABLE&gt;</font></b>
+<p><b><font size="+1">&lt;/BODY&gt;</font></b>
+<p><b><font size="+1">&lt;/HTML&gt;</font></b>
+<p><font size="+1">On obtient à l'écran du navigateur un tableau
+ayant l'aspect suivant :</font>
+<center>
+<p><img SRC="img00001.gif" WIDTH="603" HEIGHT="452"></center>
+
+<br>&nbsp;
+<p><br>
+<p><font size="+1">Avant d'aborder la technique permettant de diviser la
+fenêtre d'un navigateur en plusieurs zones, signalons qu'il n'est
+pas obligatoire du mettre que du texte dans une cellule : on peut également
+y trouver une image, un lien, une liste etc.</font>
+<br>&nbsp;
+<p><a NAME="rappels-fram"></a><u><font size="+1">3. Frames ou cadres</font></u>
+<p><font size="+1">Les <i>frames</i> ou <i>cadres</i> permettent de définir
+un certain nombre de zones divisant la fenêtre d'un navigateur. En
+général, on affiche dans chaque frame une page HTML différente.</font>
+<p><font size="+1">La division d'une fenêtre en plusieurs frames se
+fait grâce à la balise <b>&lt;FRAMESET&gt;</b>. Cette balise
+admet un certain nombre d'attributs comme <b>ROWS</b> qui permet d'indiquer
+le nombre et la taille respective de chaque frame horizontalement et <b>COLS</b>
+qui est donc utilisé pour spécifier la disposition de frames
+verticales.</font>
+<p><font size="+1">Ces deux attributs, <b>ROWS</b> et <b>COLS</b>, respectent
+la même syntaxe, sous forme d'une liste définissant la taille
+de chaque frame, séparée par une virgule, le tout entre guillemets
+&quot;&quot;.</font>
+<p><font size="+1">La taille de chaque frame peut être indiquée
+de l'une des façons suivantes :</font>
+<ul>
+<li>
+<font size="+1">en pixels, la taille de la frame étant alors toujours
+la même, quelque soit la taille de la fenêtre du navigateur,</font></li>
+
+<li>
+<font size="+1">en pourcentage d'occupation relatif à la taille de
+la fenêtre du navigateur,</font></li>
+
+<li>
+<font size="+1">en proportions, en utilisant le caractère &quot;*&quot;, éventuellement
+précédé d'un facteur multiplicateur entier.</font></li>
+</ul>
+<font size="+1">Exemple : <b>&lt;FRAMESET COLS=&quot;20%,80%&quot;&gt;</b> définit
+deux frames divisant la fenêtre du navigateur dans le sens de la
+largeur, de telle façon que la première occupe 20% de cette
+fenêtre.</font>
+<p><font size="+1">La balise <b>&lt;FRAMESET COLS=&quot;*, 3*&quot;&gt;</b> définit
+la même disposition mais d'une autre façon.</font>
+<p><font size="+1">On termine la définition des différentes
+zones avec la balise de fermeture <b>&lt;/FRAMESET&gt;</b>.</font>
+<p><font size="+1">Une fois la disposition définie, il faut indiquer
+au navigateur le contenu de chaque frame. Il est alors possible de subdiviser
+à nouveau une frame en d'autres frames, en imbriquant des balises
+<b>&lt;FRAMESET&gt;...&lt;/FRAMESET&gt;</b>, ou d'indiquer quel fichier il faut
+afficher dans chaque frame. De plus, on spécifie un nom unique pour
+chacune de ces frames.</font>
+<p><font size="+1">La balise <b>&lt;FRAME&gt;</b> permet donc de définir
+le contenu d'une frame. Cette balise possède un certain nombre d'attributs
+comme <b>SRC</b>, pour spécifier le nom du fichier à afficher
+dans la frame, sous forme d'URL et <b>NAME</b> qui est utilisé pour
+donner un nom à la frame. On utilisera donc une balise <b>&lt;FRAME&gt;</b>
+pour décrire le contenu de chaque frame, de gauche à droite
+ou de haut en bas, suivant la disposition définie dans la balise
+<b>&lt;FRAMESET&gt;</b>.</font>
+<p><font size="+1">Exemple :</font>
+<p><b><font size="+1">&lt;FRAMESET COLS=&quot;20%,80%&quot;&gt;</font></b>
+<p><b><font size="+1">&lt;FRAME SRC=&quot;table.html&quot; NAME=&quot;table&quot;&gt;</font></b>
+<p><b><font size="+1">&lt;FRAME SRC=&quot;news.html&quot; NAME=&quot;contenu&quot;&gt;</font></b>
+<p><b><font size="+1">&lt;/FRAMESET&gt;</font></b>
+<p><font size="+1">Cet exemple définit une disposition classique des
+frames : une à gauche permettant d'afficher une table des matières
+(liste de liens), une autre, prenant 80% de la surface de la fenêtre
+du navigateur, qui permet d'afficher le contenu de la page appelée
+via la frame de gauche.</font>
+<p><font size="+1">La balise <b>&lt;FRAME&gt;</b> accepte d'autres attributs
+que ceux que nous venons de voir, à savoir :
+<b>NORESIZE</b>, utilisé
+pour interdire à l'utilisateur de modifier la disposition des frames,
+<b>SCROLLING=&quot;<i>mode&quot;</i></b>, pour indiquer le mode de gestion des barres
+de défilement (<i>mode</i> valant <i>yes</i> si ces barres doivent
+toujours être visibles, <i>auto</i> pour ne les rendre visibles que
+si besoin est - c'est à dire quand le contenu d'une frame ne peut
+être affiché en entier -, ou enfin <i>no</i> pour ne jamais
+afficher de barres de défilement). Les attributs
+<b>MARGINWIDTH=&quot;marge_h&quot;</b>
+et <b>MARGINHEIGHT=&quot;marge_v&quot;</b> permettent quant à eux d'indiquer
+le nombre de pixels à laisser entre, respectivement, les bords horizontaux
+et verticaux de la frame.</font>
+<p><font size="+1">Notez qu'on utilise pas la balise <b>&lt;/FRAME&gt;</b>.</font>
+<p><font size="+1">Il existe enfin une dernière balise, appelée
+<b>&lt;NOFRAMES&gt;...&lt;/NOFRAMES&gt;</b>
+permettant de spécifier le texte à afficher si le navigateur
+utilisé ne supporte pas les frames (comme <i>Netscape 1.0</i> par
+exemple).</font>
+<p><font size="+1">Nous allons maintenant voir la structure générale
+de définition de frames. Il est important de noter que les balises
+de définition des frames remplacent la balise
+<b>&lt;BODY&gt;</b> généralement
+rencontrée dans un document HTML.</font>
+<br>&nbsp;
+<p><b><font size="+1">&lt;HTML&gt;</font></b>
+<p><b><font size="+1">&lt;HEAD&gt;</font></b>
+<p><b><font size="+1">...</font></b>
+<p><b><font size="+1">&lt;/HEAD&gt;</font></b>
+<p><b><font size="+1">&lt;FRAMESET ...&gt;</font></b>
+<p><b><font size="+1">&lt;FRAME ...&gt;</font></b>
+<p><b><font size="+1">&lt;FRAME ...&gt;</font></b>
+<p><b><font size="+1">...</font></b>
+<p><b><font size="+1">&lt;/FRAMESET ...&gt;</font></b>
+<p><b><font size="+1">&lt;NOFRAMES&gt;</font></b>
+<p><b><font size="+1">...</font></b>
+<p><b><font size="+1">&lt;/NOFRAMES&gt;</font></b>
+<p><b><font size="+1">&lt;/HTML&gt;</font></b>
+<p><font size="+1">Reprenons plus en détail l'exemple dans lequel
+on avait définit une zone &quot;table des matières&quot; et une zone
+&quot;contenu&quot;.</font>
+<p><b><font size="+1">&lt;HTML&gt;</font></b>
+<p><b><font size="+1">&lt;HEAD&gt;</font></b>
+<p><font size="+1"><b>&lt;TITLE&gt;</b>Sommaire du serveur XYZ<b>&lt;/TITLE&gt;</b></font>
+<p><b><font size="+1">&lt;/HEAD&gt;</font></b>
+<p><b><font size="+1">&lt;FRAMESET COLS=&quot;20%,80%&quot; &gt;</font></b>
+<p><b><font size="+1">&lt;FRAME SRC=&quot;table.html&quot; NAME=&quot;table&quot; NORESIZE &gt;</font></b>
+<p><b><font size="+1">&lt;FRAME SRC=&quot;news.html&quot; NAME=&quot;contenu&quot;&gt;</font></b>
+<p><b><font size="+1">&lt;/FRAMESET&gt;</font></b>
+<p><b><font size="+1">&lt;NOFRAMES&gt;</font></b>
+<p><font size="+1"><b>&lt;H1&gt;</b>Votre navigateur ne supporte pas les frames
+!<b> &lt;/H1&gt;</b></font>
+<p><b><font size="+1">...</font></b>
+<p><b><font size="+1">&lt;/NOFRAMES&gt;</font></b>
+<p><b><font size="+1">&lt;/HTML&gt;</font></b>
+<p><font size="+1">Dans cet exemple, le fichier table.html sera affiché
+dans la frame de droite, et news.html, dans celle de gauche.</font>
+<p><font size="+1">Il nous reste un dernier point à voir concernant
+les frames : comment indiquer dans quelle frame doit s'afficher le contenu
+d'une page appelée via une URL ? Il suffit en fait de spécifier,
+dans la balise <b>&lt;A HREF=&quot;URL&quot;&gt;</b> l'attribut <b>TARGET=&quot;nom_frame&quot;</b>,
+permettant d'indiquer le nom de la frame de destination.</font>
+<p><font size="+1">Si nous reprenons l'exemple précédent, chaque
+lien indiqué dans le fichier table.html aura un attribut <b>TARGET</b>
+défini comme suit : <b>TRAGET=&quot;contenu&quot;</b>.</font>
+<p><font size="+1">Si on n'indique pas l'attribut <b>TARGET</b>, le contenu
+du fichier auquel on fait référence s'affichera dans la frame
+dans laquelle apparaît le lien. Précisons enfin qu'il existe
+quatre valeurs prédéfinies pour l'attribut <b>TARGET</b>
+: <i>_top</i>, qui indique que le navigateur doit détruire les frames
+et afficher le document correspondant en occupant toute la fenêtre
+du navigateur, comme lorsqu'il n'existe pas de frames, <i>_blank</i> qui
+demande l'ouverture d'une nouvelle fenêtre pour afficher le document
+appelé,
+<i>_self</i> qui est en fait la valeur par défaut
+lorsque l'attribut n'est pas spécifié et qui permet donc
+l'affichage dans la frame courante. La dernière valeur,
+<i>_parent</i>,
+est un peu plus délicate : elle permet d'ordonner au navigateur
+d'afficher le document associé en occupant toute la surface de la
+frame mère. Cette valeur n'est à utiliser que lorsque des
+frames sont imbriquées.</font>
+<p><font size="+1">Nous allons finir ce chapitre apportant des compléments
+de HTML, en décrivant comment il est possible de définir
+des formulaires. Cette notion nous permettra d'introduire la programmation
+de scripts CGI, abordée dans le chapitre IV.</font>
+<br>&nbsp;
+<p><a NAME="rappels-form"></a><u><font size="+1">4. Formulaires</font></u>
+<p><font size="+1">En HTML, un formulaire est un ensemble éléments
+permettant la saisie d'informations. Une fois renseigné, un formulaire
+pourra être soumis à un programme de traitement, exécuté
+coté serveur.</font>
+<p><font size="+1">Nous ne verrons, dans ce paragraphe, que la partie descriptive
+du formulaire. Son traitement sera en effet abordé lorsque nous
+parlerons de programmation CGI.</font>
+<p><font size="+1">Pour définir un formulaire en HTML, on utilise
+tout d'abord la balise <b>&lt;FORM&gt;</b>.</font>
+<p><font size="+1">Cette balise accepte deux attributs que nous spécifierons
+plus loin. On termine la définition d'un formulaire avec la balise
+<b>&lt;/FORM&gt;</b>.</font>
+<p><font size="+1">Le contenu d'un formulaire est composé d'un certain
+nombre d'éléments d'entrée. Chacun de ces éléments
+est défini par une des trois balises : <b>&lt;INPUT&gt;</b>, <b>&lt;TEXTAREA&gt;</b>
+ou <b>&lt;SELECT&gt;</b>. Nous allons détailler le fonctionnement de
+ces trois balises, en sachant qu'elles ont un attribut <b>NAME=&quot;<i>nom</i>&quot;</b>
+en commun, permettant de les identifier de façon unique.</font>
+<p><font size="+1">Commençons par décrire la balise <b>&lt;INPUT&gt;</b>.
+Cette balise permet de définir une zone de saisie rectangulaire,
+permettant d'entrer quelques mots.</font>
+<p><font size="+1">Si l'on veut définir d'autres éléments
+de saisie qu'une zone de texte, il suffit de spécifier l'attribut
+<b>TYPE=&quot;<i>type_élément</i>&quot;</b>. On peut indiquer sa taille
+en nombre de caractères, via l'attribut <b>SIZE</b>.</font>
+<p><font size="+1">Un autre attribut, nommé <b>VALUE</b>, permet d'apporter
+une information supplémentaire concernant l'élément
+défini par l'attribut <b>TYPE</b> (valeur par défaut ou valeur
+de chaque élément d'une série d'éléments
+de même type).</font>
+<p><font size="+1">Listons les différentes valeurs que peut prendre
+la variable <i>type_élément</i> (<b>TEXT</b> étant
+la valeur par défaut) :</font>
+<ul>
+<li>
+<font size="+1"><b>CHECKBOX</b>, pour définir des cases à cocher,</font></li>
+
+<li>
+<font size="+1"><b>RADIO</b>, pour créer des <i>boutons radios</i>
+mutuellement exclusifs,</font></li>
+
+<li>
+<font size="+1"><b>PASSWORD</b>, permettant de définir une zone de
+saisie similaire à celle obtenue en omettant l'attribut <b>NAME</b>
+mais pour laquelle chaque caractère entré par l'utilisateur
+est remplacé
+<u>à l'écran</u> par une étoile,</font></li>
+
+<li>
+<font size="+1"><b>SUBMIT</b> et <b>RESET</b>, qui sont utilisées
+pour définir des boutons permettant respectivement de valider la
+saisie (et donc d'envoyer le contenu du formulaire au serveur) et de réinitialiser
+son contenu (on peut définir le label de ces boutons avec l'attribut
+<b>VALUE</b>)
+et</font></li>
+
+<li>
+<font size="+1"><b>FILE</b> permettant de choisir un fichier sur le disque
+local via une fenêtre de type <i>sélecteur de fichier</i>.
+On peut de plus spécifier un filtre grâce à l'attribut
+<b>ACCEPT=&quot;<i>filtre</i>&quot;</b>.</font></li>
+</ul>
+<font size="+1"><u>Remarque</u> : Il est également possible de définir
+un élément de type <b>HIDDEN</b>. Ce type est un peu particulier
+car il n'affiche rien à l'écran. Nous verrons plus loin à
+quoi il sert et comment l'utiliser.</font>
+<p><font size="+1">Exemples :</font>
+<p><b><font size="+1">&lt;FORM&gt;</font></b>
+<p><font size="+1">Username : <b>&lt;INPUT NAME=&quot;username&quot;&gt;&lt;BR&gt;</b></font>
+<p><font size="+1">Password : <b>&lt;INPUT NAME=&quot;password&quot; TYPE=&quot;PASSWORD&quot;&gt;&lt;BR&gt;</b></font>
+<p><b><font size="+1">&lt;/FORM&gt;</font></b>
+<p><font size="+1">Ce formulaire contient deux champs : le premier, une zone
+de texte, permet de saisir un nom d'utilisateur, le deuxième étant
+utilisé pour entrer un mot de passe.</font>
+<p><b><font size="+1">&lt;FORM&gt;</font></b>
+<p><b><font size="+1">...</font></b>
+<p><b><font size="+1">&lt;INPUT VALUE=&quot;Valider la saisie&quot; TYPE=&quot;SUBMIT&quot;&gt;&lt;BR&gt;</font></b>
+<p><b><font size="+1">&lt;INPUT VALUE=&quot;Réinitialiser&quot; TYPE=&quot;RESET&quot;&gt;&lt;BR&gt;</font></b>
+<p><b><font size="+1">&lt;/FORM&gt;</font></b>
+<p><font size="+1">Dans ce deuxième exemple, on a défini deux
+boutons. Le premier contient le texte &quot;Valider la saisie&quot; et permet d'envoyer
+le contenu du formulaire au serveur pour traitement, tandis que le deuxième
+s'appelle &quot;Réinitialiser&quot; et remet le formulaire à son état
+initial.</font>
+<p><font size="+1">Voyons maintenant la balise <b>&lt;TEXTAREA&gt;</b>. Comme
+son nom l'indique, elle permet de définir une zone de saisie de
+texte sur plusieurs lignes. Elle admet principalement deux attributs, <b>ROWS=<i>nbre_lignes</i></b>
+et <b>COLS=<i>nbre_colonnes</i></b> qui permettent de définir la
+taille de cette zone. Cette balise accepte d'autres attributs comme <b>ALIGN=&quot;justification&quot;</b>
+permettant d'indiquer le type de justification à utiliser : <b>TOP</b>,
+<b>BOTTOM</b> ou <b>MIDDLE</b>.</font>
+<p><font size="+1">On peut enfin spécifier un texte par défaut
+en l'indiquant entre la balise <b>&lt;TEXTAREA&gt;</b> et sa balise de fermeture
+associée <b>&lt;/TEXTAREA&gt;</b>.</font>
+<p><font size="+1">Exemple :</font>
+<p><b><font size="+1">&lt;FORM&gt;</font></b>
+<p><b><font size="+1">&lt;TEXTAREA NAME=&quot;message&quot; COLS=40 ROWS=5&gt;</font></b>
+<p><font size="+1">Saisissez votre message ici.</font>
+<p><b><font size="+1">&lt;/TEXTAREA&gt;</font></b>
+<p><b><font size="+1">&lt;/FORM&gt;</font></b>
+<p><font size="+1">Dans cet exemple, on a créé une zone de
+saisie identifiée par le nom &quot;message&quot; et prenant pour valeur par
+défaut (i.e. texte écrit dans la zone) : &quot; Saisissez votre
+message ici.&quot;. Bien sûr, dans un exemple complet, on aurait également
+spécifié un bouton de type <b>SUBMIT</b> permettant d'envoyer
+le texte saisi au serveur.</font>
+<p><font size="+1">Il nous reste maintenant à étudier la balise
+<b>&lt;SELECT&gt;</b>. Celle-ci permet de définir des menus ou listes
+de sélection. Elle peut prendre un attribut optionnel nommé
+<b>SIZE</b> et permettant d'indiquer le nombre d'éléments
+à afficher simultanément dans la liste. Si cet attribut est
+spécifié, le navigateur va afficher une liste (avec un éventuel
+ascenseur si besoin est), sinon, il affichera une liste de type <i>option
+menu</i> (ou liste déroulante) où un seul choix n'apparaît
+lorsqu'on ne sélectionne pas la liste. Si on la sélectionne,
+les différents choix sont alors affichés. On termine la définition
+d'une liste de sélection par la balise <b>&lt;/SELECT&gt;</b>.</font>
+<p><font size="+1">Pour définir chaque choix ou <i>item</i> d'une
+liste de type <b>&lt;SELECT&gt;</b>, on utilise la balise
+<b>&lt;OPTION&gt;</b>
+suivie du nom de l'item. On peut définir un item par défaut
+grâce à l'attribut <b>SELECTED</b>. L'item ainsi défini
+sera sélectionné par défaut avant que l'utilisateur
+n'intervienne. Précisons enfin que dans le cas d'une liste de sélection
+avec ascenseur, on peut spécifier l'attribut <b>MULTIPLE</b> afin
+de permettre la sélection de plusieurs items à la fois.</font>
+<p><font size="+1">Exemple :</font>
+<p><b><font size="+1">&lt;FORM&gt;</font></b>
+<p><b><font size="+1">&lt;SELECT NAME=&quot;pays&quot;&gt;</font></b>
+<p><font size="+1"><b>&lt;OPTION&gt;</b>Angleterre</font>
+<p><font size="+1"><b>&lt;OPTION&gt;</b>Allemagne</font>
+<p><font size="+1"><b>&lt;OPTION&gt;</b>Australie</font>
+<p><font size="+1"><b>&lt;OPTION SELECTED&gt;</b>France</font>
+<p><font size="+1"><b>&lt;OPTION&gt;</b>Italie</font>
+<p><font size="+1"><b>&lt;OPTION&gt;</b>Japon</font>
+<p><font size="+1"><b>&lt;OPTION&gt;</b>USA</font>
+<p><b><font size="+1">&lt;/SELECT&gt;</font></b>
+<p><b><font size="+1">&lt;/FORM&gt;</font></b>
+<p><font size="+1">Cet exemple demande au navigateur la création d'une
+liste de type <i>option menu</i> et permettant de choisir un pays parmi
+les 7 proposés, la France étant la valeur par défaut.</font>
+<p><font size="+1">Pour finir ce paragraphe, prenons un exemple récapitulatif.</font>
+<p><b><font size="+1">&lt;HTML&gt;</font></b>
+<p><b><font size="+1">&lt;HEAD&gt;</font></b>
+<p><font size="+1"><b>&lt;TITLE&gt;</b>Exemple de formulaire<b>&lt;/TITLE&gt;</b></font>
+<p><b><font size="+1">&lt;/HEAD&gt;</font></b>
+<p><b><font size="+1">&lt;BODY&gt;</font></b>
+<p><font size="+1"><b>&lt;CENTER&gt;</b>Veuillez saisir vos coordonnées
+dans le formulaire ci-dessous<b>&lt;/CENTER&gt;&lt;BR&gt;</b></font>
+<p><b><font size="+1">&lt;FORM&gt;</font></b>
+<p><font size="+1"><b>&lt;INPUT NAME=&quot;genre&quot; TYPE=&quot;RADIO&quot; VALUE=&quot;M&quot;&gt;</b>M.</font>
+<p><font size="+1"><b>&lt;INPUT NAME=&quot;genre&quot; TYPE=&quot;RADIO&quot; VALUE=&quot;MME&quot;&gt;</b>Mme</font>
+<p><font size="+1"><b>&lt;INPUT NAME=&quot;genre&quot; TYPE=&quot;RADIO&quot; VALUE=&quot;MLLE&quot;&gt;</b>Mlle</font>
+<p><b><font size="+1">&lt;BR&gt;</font></b>
+<p><font size="+1">Nom : <b>&lt;INPUT NAME=&quot;nom&quot;&gt;</b></font>
+<p><font size="+1">Prénom : <b>&lt;INPUT NAME=&quot;prenom&quot;&gt;&lt;BR&gt;&lt;BR&gt;</b></font>
+<p><font size="+1">N° et rue : <b>&lt;INPUT NAME=&quot;adresse&quot; SIZE=&quot;80&quot;&gt;&lt;BR&gt;&lt;BR&gt;</b></font>
+<p><font size="+1">Code Postal : <b>&lt;INPUT NAME=&quot;cp&quot; SIZE=&quot;5&quot;&gt;</b></font>
+<p><font size="+1">Ville : <b>&lt;INPUT NAME=&quot;ville&quot; SIZE=&quot;50&quot;&gt;&lt;BR&gt;&lt;BR&gt;</b></font>
+<p><b><font size="+1">&lt;SELECT NAME=&quot;pays&quot;&gt;</font></b>
+<p><font size="+1"><b>&lt;OPTION&gt;</b> Angleterre</font>
+<p><font size="+1"><b>&lt;OPTION&gt;</b>Allemagne</font>
+<p><font size="+1"><b>&lt;OPTION&gt;</b>Australie</font>
+<p><font size="+1"><b>&lt;OPTION SELECTED&gt;</b>France</font>
+<p><font size="+1"><b>&lt;OPTION&gt;</b>Italie</font>
+<p><font size="+1"><b>&lt;OPTION&gt;</b>Japon</font>
+<p><font size="+1"><b>&lt;OPTION&gt;</b>USA</font>
+<p><font size="+1"><b>&lt;OPTION&gt;</b>Autre</font>
+<p><b><font size="+1">&lt;/SELECT&gt;&lt;BR&gt;&lt;BR&gt;</font></b>
+<p><b><font size="+1">&lt;INPUT VALUE=&quot;Valider&quot; TYPE=&quot;SUBMIT&quot;&gt;</font></b>
+<p><b><font size="+1">&lt;INPUT VALUE=&quot;Effacer&quot; TYPE=&quot;RESET&quot;&gt;</font></b>
+<p><b><font size="+1">&lt;/FORM&gt;</font></b>
+<p><b><font size="+1">&lt;/BODY&gt;</font></b>
+<p><b><font size="+1">&lt;/HTML&gt;</font></b>
+<p><font size="+1">On obtient à l'écran un formulaire ayant
+l'aspect suivant :</font>
+<p><img SRC="img00002.gif" WIDTH="603" HEIGHT="452">
+<br>&nbsp;
+<br>&nbsp;
+<p><font size="+1">Nous avons terminé ce chapitre de rappels et compléments
+sur le HTML. Mais avant de continuer, revenons un instant sur l'exemple
+ci-dessus. Dans une application réelle, vous remarquerez que ce
+formulaire n'a de raison d'être que si l'on peut l'envoyer au serveur
+web l'ayant proposé au navigateur, afin de pouvoir traiter les informations
+ainsi obtenues. Avant de voir comment il est possible d'effectuer un tel
+traitement, nous allons tout d'abord étudier en détail le
+protocole HTTP, permettant le dialogue entre un navigateur et un serveur
+web.</font>
+<p>
+<hr><a NAME="http"></a><b><u><font size="+2">III - Le protocole HTTP</font></u></b>
+<br>&nbsp;
+<p><a NAME="http-pres"></a><u><font size="+1">1. Présentation</font></u>
+<p><font size="+1">Le protocole HTTP (<i>HyperText Transfer Protocol</i>)
+permet, comme nous l'avons déjà dit, à un serveur
+(web) de communiquer avec un ou plusieurs clients (navigateurs web). Ce
+dialogue s'effectue de façon très classique : le client envoie
+une <i>requête</i> au serveur et ce dernier lui renvoie une <i>réponse</i>
+correspondante à sa requête.</font>
+<p><font size="+1">Nous allons maintenant voir en détail la syntaxe
+d'une requête et d'une réponse HTTP 1.0.</font>
+<br>&nbsp;
+<p><a NAME="http-requ"></a><u><font size="+1">2. Requêtes et réponses</font></u>
+<br>&nbsp;
+<p><font size="+1">Le format d'une requête HTTP est le suivant :</font>
+<p><i><font size="+1">Ligne de commande</font></i>
+<br><i><font size="+1">En-tête de la requête</font></i>
+<br><i><font size="+1">[ligne vide]</font></i>
+<br><i><font size="+1">Corps de la requête</font></i>
+<br>&nbsp;
+<p><font size="+1">La <i>ligne de commande</i> possède elle même
+un format précis composé de trois champs : <i>commande URL
+version</i>.</font>
+<p><font size="+1">Le premier champ, <i>commande</i>, contient une des commandes
+définies dans le protocole HTTP. Les principales commandes sont
+les suivantes :</font>
+<ul>
+<li>
+<font size="+1">GET : demande au serveur de renvoyer le contenu de l'information
+pointée par l'URL spécifiée dans la ligne de commande.
+Il peut s'agir d'un simple fichier HTML ou multimédia (image, son,
+...), voire d'un programme CGI.</font></li>
+
+<li>
+<font size="+1">HEAD : cette commande est similaire à la précédente
+mais ne renvoie que l'en-tête associé à la ressource
+demandée (par exemple, la date de dernière modification d'un
+fichier, ...). Nous verrons plus bas le format de cet en-tête de
+réponse.</font></li>
+
+<li>
+<font size="+1">POST : permet au client d'envoyer des données au serveur,
+comme par exemple le contenu d'un formulaire renseigné par l'utilisateur.</font></li>
+</ul>
+<font size="+1">Le deuxième champ de la ligne de commande est une
+URL. Elle désigne en fait la ressource sur laquelle on désire
+appliquer la commande spécifiée dans le champ précédent.
+Comme nous l'avons dit à l'instant, cette URL peut aussi bien désigner
+un fichier statique (HTML, son, ...) ou un programme CGI (Cf. chapitre
+suivant).</font>
+<p><font size="+1">Le dernier champ, <i>version</i>, contient la version
+du protocole HTTP implémenté dans le client considéré.
+La syntaxe est la suivante : HTTP/<i>version</i>.</font>
+<p><font size="+1">Exemple : HTTP/1.0</font>
+<p><font size="+1">Etudions maintenant l'<i>en-tête</i> associé
+à la requête exprimée dans la ligne de commande que
+nous venons de décrire. Il faut tout d'abord savoir que cet en-tête
+est optionnel. D'ailleurs, une simple requête ne contenant qu'une
+commande HTTP et une URL est parfaitement utilisable. L'exemple classique
+permettant de récupérer la page d'accueil d'un serveur est
+le suivant : <b>GET /</b>.</font>
+<p><font size="+1">L'en-tête d'une requête HTTP a une structure
+conforme à celle d'un en-tête SMTP utilisé en messagerie.
+Sa structure est la suivante : chaque ligne ou champ de l'en-tête
+comporte un nom de champ (<i>field name</i>), suivi du caractère
+&quot;:&quot; et d'une valeur (<i>field value</i>). Comme dans tous les protocoles
+de niveau applicatif de la famille <i>TCP/IP</i>, chaque ligne d'un en-tête
+(ou plus généralement d'une requête ou d'une réponse)
+est séparé de la suivante par les caractères CRLF
+correspondant à un retour chariot (ASCII 13) et d'un saut de ligne
+(ASCII 10).</font>
+<p><font size="+1">Voici quelques champs fréquemment utilisés
+dans les requêtes HTTP :</font>
+<ul>
+<li>
+<font size="+1">Content-Encoding : indique l'encodage MIME utilisé
+par le client dans la requête courante,</font></li>
+
+<li>
+<font size="+1">Content-Length : spécifie la longueur du corps de
+la requête, en octets,</font></li>
+
+<li>
+<font size="+1">Content-Type : indique le type d'encodage MIME utilisé
+pour coder le corps de la requête, comme par exemple : text/html,</font></li>
+
+<li>
+<font size="+1">From : permet d'envoyer au serveur l'adresse E-MAIL définie
+dans les préférences du navigateur,</font></li>
+
+<li>
+<font size="+1">If-Modified-Since : est utilisé pour spécifier
+une date. Ce champ permet au navigateur de ne demander au serveur l'envoi
+d'un document que si celui-ci a été modifié depuis
+la date associée à la copie de ce document stockée
+en local dans le cache,</font></li>
+
+<li>
+<font size="+1">MIME-Version : permet d'indiquer la version de MIME utilisée
+par le client,</font></li>
+
+<li>
+<font size="+1">Referer : utilisé pour indiquer l'URL de la page à
+partir de laquelle le client a émis sa requête,</font></li>
+
+<li>
+<font size="+1">User-Agent : permet quant à lui d'indiquer au serveur
+le nom et la version du navigateur utilisé. Cela peut permettre
+d'effectuer des statistiques coté serveur, ou d'adapter la réponse
+du serveur en fonction des caractéristiques du navigateur utilisé.</font></li>
+</ul>
+<font size="+1">Après l'en-tête optionnel, la requête
+peut contenir un corps, lui aussi optionnel, comportant un certain nombre
+d'informations dont le format de codage est précisé dans
+l'en-tête que nous venons de décrire. Le corps ou <i>body</i>,
+séparé de l'en-tête par une ligne vide, n'est en réalité
+utilisé que lorsqu'on envoie une requête de type POST. Nous
+verrons plus loin comment cette particularité peut être exploitée
+dans un programme CGI.</font>
+<p><font size="+1">Avant d'aborder le format d'une réponse, prenons
+un exemple de requête :</font>
+<p><b><font size="+1">GET / HTTP/1.0</font></b>
+<br><b><font size="+1">From : toto@titi.fr</font></b>
+<br><b><font size="+1">If-Modified-Since : Sunday, 11-May-1997 19:33:11 GMT</font></b>
+<br><b><font size="+1">User-Agent : Mozilla/3.0 (Win95; I)</font></b>
+<br>&nbsp;
+<p><font size="+1">Dans ce exemple, on demande l'envoi de la page principale
+du serveur sur lequel on est connecté, en précisant l'adresse
+E-Mail de l'utilisateur et la version de son navigateur (ici Netscape 3.0
+sous Windows 95), à condition que cette page ait été
+modifiée depuis le 11 Mai 1997.</font>
+<p><font size="+1">Etudions maintenant la structure d'une réponse
+HTTP :</font>
+<p><i><font size="+1">ligne de statut</font></i>
+<br><i><font size="+1">en-tête</font></i>
+<br><i><font size="+1">[ligne vide]</font></i>
+<br><i><font size="+1">corps</font></i>
+<br>&nbsp;
+<p><font size="+1">Comme pour la ligne de commande d'une requête, la
+<i>ligne de statut</i> d'une réponse HTTP comprend trois champs
+: <i>version code_réponse texte_réponse</i>.</font>
+<p><font size="+1">Le premier de ces champs est la version du protocole HTTP
+utilisé, comme pour une requête.</font>
+<p><font size="+1">Le deuxième, <i>code_réponse</i>, indique
+si la requête qui a généré cette réponse
+a pu être traitée correctement par le serveur. Comme dans
+d'autres protocoles applicatifs du monde TCP/IP, ce code de réponse
+est composé de trois chiffres, le premier indiquant la classe de
+statut, les deux autres précisant la nature exacte du statut de
+la transaction. Le tableau suivant regroupe les différentes valeurs
+possibles pour ce code de statut.</font>
+<table BORDER BORDERCOLOR="#000000">
+<tr>
+<td WIDTH="99">
+<center><b><font size="+1">Code</font></b></center>
+</td>
+
+<td WIDTH="515"><b>Signification</b></td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>10x</b></center>
+</td>
+
+<td WIDTH="515"><b>Messages d'information. Non utilisé</b></td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>20x</b></center>
+</td>
+
+<td WIDTH="515"><b>Messages indiquant que la requête s'est déroulée
+correctement</b></td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>200</b></center>
+</td>
+
+<td WIDTH="515">Requête OK</td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>201</b></center>
+</td>
+
+<td WIDTH="515">Requête OK. Création d'une nouvelle ressource
+(commande POST)</td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>202</b></center>
+</td>
+
+<td WIDTH="515">Requête OK mais traitement en cours</td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>203</b></center>
+</td>
+
+<td WIDTH="515">Requête OK mais aucune information à renvoyer
+(corps vide)</td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>30x</b></center>
+</td>
+
+<td WIDTH="515"><b>Messages spécifiant une redirection</b></td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>301</b></center>
+</td>
+
+<td WIDTH="515">La ressource demandée a été assignée
+à un nouvelle URL permanente</td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>302</b></center>
+</td>
+
+<td WIDTH="515">La ressource demandée a été assignée
+à un nouvelle URL temporaire</td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>304</b></center>
+</td>
+
+<td WIDTH="515">La ressource demandée n'a pas été
+modifiée (GET If-Modified-Since)</td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>40x</b></center>
+</td>
+
+<td WIDTH="515"><b>Erreur due au client</b></td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>400</b></center>
+</td>
+
+<td WIDTH="515">Erreur de syntaxe dans la requête envoyée
+par le client</td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>401</b></center>
+</td>
+
+<td WIDTH="515">La ressource demandée est protégée
+par une identification</td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>403</b></center>
+</td>
+
+<td WIDTH="515">L'accès à la ressource demandée est
+interdit au client</td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>404</b></center>
+</td>
+
+<td WIDTH="515">La ressource demandée n'existe pas (fichier introuvable
+par exemple)</td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>50x</b></center>
+</td>
+
+<td WIDTH="515"><b>Erreur due au serveur</b></td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>500</b></center>
+</td>
+
+<td WIDTH="515">Erreur interne au serveur</td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>501</b></center>
+</td>
+
+<td WIDTH="515">La commande envoyée par le client n'est pas implémentée
+par le serveur</td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>502</b></center>
+</td>
+
+<td WIDTH="515">Serveur de type passerelle : erreur d'accès à
+une ressource&nbsp;</td>
+</tr>
+
+<tr>
+<td WIDTH="99">
+<center><b>503</b></center>
+</td>
+
+<td WIDTH="515">Serveur momentanément indisponible (surcharge,...)</td>
+</tr>
+</table>
+
+<p>Les codes les plus souvent rencontrés sont : 200, indiquant que
+la requête s'est déroulée correctement, 304, spécifiant
+que la page demandée n'a pas été modifiée depuis
+la dernière consultation et 404, indiquant que la ressource demandée
+n'existe pas.
+<p>Ces codes que nous venons de présenter sont suivis d'une explication
+de quelques mots rappelant la signification de ceux-ci.
+<p>Examinons maintenant l'en-tête d'une réponse. La structure
+de celui-ci est la même que celle d'une requête. Voici quelques
+champs que l'on peut rencontrer dans l'en-tête d'une réponse,
+en sachant que certains de ceux que nous avons vu pour une requête
+restent valables pour l'en-tête d'une réponse :
+<ul>
+<li>
+Date : indique la date de génération de la réponse,</li>
+
+<li>
+Expires : spécifie la date d'expiration de la ressource demandée,</li>
+
+<li>
+Location : contient la nouvelle URL associée au document demandé,
+lors d'une redirection (codes 301 et 302),</li>
+
+<li>
+Server : précise le nom et la version du serveur ayant envoyé
+la réponse.</li>
+</ul>
+Comme pour une requête, le corps de la réponse est séparé
+de l'en-tête par une ligne vide. Le corps ou body contient en fait
+le document demandé. Cela peut être un fichier HTML simple
+ou un fichier binaire quelconque, dont le type sera précisé
+dans l'en-tête par le champ Content-Type.
+<p>Prenons un exemple de réponse :
+<p><b>HTTP/1.0 200 OK</b>
+<br><b>Date : Sunday, 11-May-1997 19:33:14 GMT</b>
+<br><b>Server : Apache/1.1</b>
+<br><b>Content-Type : text/html</b>
+<br><b>Content-Lenght : 465</b>
+<br><b>Last-Modified : Sunday, 11-May-1997 10:54:42 GMT</b>
+<br>&nbsp;
+<p><b>&lt;HTML&gt;</b>
+<p><b>...</b>
+<p>Dans cet exemple, le serveur renvoie une page au format HTML, en précisant
+quelques informations comme la version du logiciel serveur et la date de
+dernière modification du fichier considéré.
+<p>Nous avons terminé l'étude du protocole HTTP. Comme vous
+avez pu le constater, ce protocole est relativement simple. Avant d'aborder
+le c&#156;ur de ce document, à savoir la programmation CGI, nous allons
+dire quelques mots de ce qu'on appelle les <i>cookies</i>.
+<br>&nbsp;
+<p><a NAME="http-cook"></a><u><font size="+1">3. Les cookies</font></u>
+<p><font size="+1">Les cookies, vous en avez certainement déjà
+entendu parler. Vous en avez peut-être même rencontrés
+plusieurs, parfois sans le savoir...Mais de quoi s'agit-il, à quoi
+servent-ils et sont-ils dangereux ?</font>
+<p><font size="+1">Le but de ce paragraphe est de répondre à
+ces questions.</font>
+<p><font size="+1">Avant toute chose, revenons sur le principe de communication
+entre un client et un serveur web. Nous avons vu dans les pages précédentes
+que ces deux entités dialoguaient grâce au protocole HTTP.
+Cependant, il est important de signaler que ce dialogue Client-Serveur
+est <i>sans état</i> ou <i>state-less</i>. Cela signifie que le
+serveur ne stocke aucune information relative à une transaction
+(couple requête/réponse) avec un client.</font>
+<p><font size="+1">Afin de trouver une solution à cette situation,
+Netscape a alors inventé le système des <i>cookies</i>. Un
+cookie est une information envoyée par le serveur, stockée
+coté client et permettant d'établir des transactions
+<i>avec
+état</i>. Ce système peut avoir de nombreuses applications,
+les plus classiques étant la prise de commandes en ligne, via un
+serveur web (les libellés des différents articles sont stockés
+en local sur le client) ou la mémorisation du passage de l'utilisateur
+à un certain endroit d'un serveur web, de façon, par exemple,
+à afficher à l'écran une publicité différente
+à chaque passage...</font>
+<p><font size="+1">Examinons maintenant de plus près le fonctionnement
+des cookies. Netscape introduit un nouveau champ dans l'en-tête d'une
+réponse HTTP, appelé <i>Set-Cookie</i>, dont la syntaxe est
+la suivante :</font>
+<p><font size="+1"><i>Set-Cookie: Nom=Valeur; expires=Date; path=Chemin;
+domain=Domaine; secure</i>.</font>
+<p><font size="+1">La directive Set-Cookie comporte donc cinq champs. Le
+premier permet d'envoyer au client une valeur associée à
+un identifiant afin que ces informations soient stockées en local,
+sous forme d'une chaîne de caractères. Cette chaîne
+peut contenir des caractères spéciaux, comme des espaces
+ou virgules, qui peuvent être reproduits tels quels s'il n'y a pas
+de risque d'ambiguïté ou codés suivant le système
+d'encodage des URL (%Valeur) que nous verrons dans le chapitre suivant.
+Seul ce champ n'est pas facultatif dans une directive Set-Cookie.</font>
+<p><font size="+1">Le deuxième champ, <i>expires</i>, permet d'indiquer
+la date d'expiration du cookie, c'est-à-dire la date à partir
+de laquelle le client peut l'effacer. Si ce champ n'est pas précisé,
+le cookie sera effacé lorsque l'utilisateur quittera le navigateur.
+Une date d'expiration passée permet à un serveur d'effacer
+un cookie, à condition qu'il reproduise exactement les valeurs des
+autres champs, conformément à la syntaxe qui avait été
+utilisée pour positionner le cookie.</font>
+<p><font size="+1"><i>Domain</i>, le troisième champ, spécifie
+le nom de domaine d'application du cookie. La valeur du cookie ne sera
+envoyée qu'aux serveurs appartenant au domaine précisé.</font>
+<p><font size="+1">Exemple : si le domaine est égal à ibm.fr,
+alors les machines research.ibm.fr et sales.ibm.fr (fictives) pourront
+accéder au cookie considéré.</font>
+<p><font size="+1">Si le domaine n'est pas spécifié, la valeur
+par défaut est l'adresse DNS de la machine ayant généré
+le cookie.</font>
+<p><font size="+1">Le quatrième champ, <i>path</i>, est utilisé
+pour désigner un sous-ensemble de ressources auxquelles le cookie
+est accessible. Si le champ <i>Domain</i> est renseigné, on concatène
+la valeur de ce champ à celle du <i>path</i>.</font>
+<p><font size="+1">Exemple : si <i>path=/doc</i>, alors les ressources
+<i>/doc/index.html</i>,
+<i>/documents/toc.html</i>, etc. recevrons le cookie, à condition
+bien sûr que la valeur éventuelle du champ <i>Domain</i> corresponde
+à la machine considérée.</font>
+<p><font size="+1"><u>Remarques</u> : la valeur
+<i>path=/</i> permet de spécifier
+tous les documents d'un serveur. Si <i>path</i> est omis, on suppose que
+sa valeur est celle du chemin d'accès à la ressource ayant
+positionné le cookie.</font>
+<p><font size="+1">Enfin, si la directive se termine par <i>secure</i>, le
+cookie ne sera envoyé que si la transmission s'effectue via une
+version sécurisée du protocole HTTP comme HTTPS (pour HTTP
+on SSL, Secure Socket Layer, une sur-couche définie par Netscape
+et permettant de sécuriser une transaction entre un navigateur et
+un serveur web).</font>
+<p><font size="+1">Nous venons de voir la syntaxe d'envoi d'un cookie mais
+nous n'avons pas dit quand et comment les cookies sont communiqués
+à un serveur. En fait, c'est très simple. Avant d'envoyer
+une requête, le navigateur parcourt la liste des cookies qu'il possède.
+S'il y a occurrence entre l'URL de la ressource contenue dans la requête
+et les différents champs définissant le domaine d'application
+d'un cookie, la valeur de celui-ci est inséré dans la requête.
+Si plusieurs cookies sont applicables, le client les renvoie sur une ligne
+suivant la syntaxe :</font>
+<p><font size="+1"><i>Cookie: Nom1=valeur1; Nom2=valeur2; </i>...</font>
+<p><font size="+1">Examinons maintenant un exemple pratique. Considérons
+la page d'accueil d'un serveur web, sur laquelle des annonceurs peuvent
+afficher une publicité pour leurs produits (sous forme d'image par
+exemple). On désire que les personnes consultant cette page d'accueil
+puissent voir une publicité différente à chaque passage.
+La première fois que le l'utilisateur affiche cette page, le serveur
+envoie la directive suivante :</font>
+<p><b><font size="+1">Set-Cookie: PUB=IBM; path=/</font></b>
+<p><font size="+1">Le client reçoit alors le cookie et le stocke en
+local. Si le navigateur est configuré de telle façon à
+signaler la soumission d'un cookie, on verra s'afficher à l'écran
+une fenêtre du type :</font>
+<center>
+<p><img SRC="img00003.gif" WIDTH="275" HEIGHT="178"></center>
+
+<p><font size="+1">Nous n'avons pas indiqué de date d'expiration,
+ce cookie sera donc effacé automatiquement à la fin de la
+session.</font>
+<p><font size="+1">Quand l'utilisateur accède à nouveau à
+cette page d'accueil, le navigateur va insérer la ligne suivante
+dans la requête envoyée au serveur :</font>
+<p><b><font size="+1">Cookie: PUB=IBM</font></b>
+<p><font size="+1">Le serveur sait donc que la publicité d'IBM a déjà
+été vue par l'utilisateur. Il décide donc d'afficher
+celle de Digital, et demande au client de le mémoriser en envoyant
+dans se réponse la directive :</font>
+<p><b><font size="+1">Set-Cookie: PUB=Digital; path=/</font></b>
+<p><font size="+1">A la troisième consultation de cette page, le client
+enverra la valeur suivante au serveur:</font>
+<p><b><font size="+1">Cookie: PUB=IBM; PUB=Digital</font></b>
+<p><font size="+1">Le serveur pourra alors envoyer une autre publicité
+et ainsi de suite...</font>
+<br>&nbsp;
+<p><font size="+1">Avant de terminer ce paragraphe, précisons quelques
+points :</font>
+<ul>
+<li>
+<font size="+1">Un navigateur ne peut recevoir plus de 300 cookies, de 4Ko
+maximum chacun avec une limite de 20 cookies pour un même domaine.
+Si le client a atteint cette limite de 300 cookies, il pourra effacer le
+cookie le plus ancien afin d'en stocker un nouveau.</font></li>
+
+<li>
+<font size="+1">Il est possible d'effacer à la main le fichier contenant
+les cookies stockés sur un client. Sous Netscape, il suffit pour
+ce faire d'effacer le fichier cookies.txt, se trouvant dans le répertoire
+&quot;Navigator&quot;.</font></li>
+
+<li>
+<font size="+1">A partir de la version 4.0 de Netscape, il est possible d'être
+prévenu quand un cookie est envoyé par un serveur, d'ignorer
+l'envoi de ces cookies ou de les refuser systématiquement et automatiquement.
+Les versions précédentes de Netscape, de même que les
+différentes versions d'<i>Internet Explorer</i>, ne permettent que
+de définir si l'on souhaite être averti quand un cookie est
+envoyé par un serveur. Il n'est donc pas possible de les refuser
+automatiquement.</font></li>
+
+<li>
+<font size="+1">Enfin, le lecteur pourra trouver la spécification
+officielle de Netscape concernant les cookies à l'URL suivante :</font></li>
+
+<br><tt><font face="Courier New"><font size="+1"><a href="http://www.netscape.com/newsref/std/cookie_spec.html">http://www.netscape.com/newsref/std/cookie_spec.html</a></font></font></tt></ul>
+<font size="+1">Nous avons maintenant terminé cette présentation
+du protocole HTTP. Dans le chapitre suivant, nous allons aborder la programmation
+de page HTML dynamique via l'interface CGI.</font>
+<p>
+<hr><a NAME="cgi"></a><b><u><font size="+2">IV - Programmation CGI</font></u></b>
+<br>&nbsp;
+<p><a NAME="cgi-pres"></a><u><font size="+1">1. Présentation</font></u>
+<p><font size="+1">Le langage HTML permet de définir l'habillage de
+pages statiques, sauvées dans des fichiers, et envoyées à
+un client, sur demande de celui-ci, par le serveur HTTP.</font>
+<p><font size="+1">Lorsqu'on désire réaliser des pages dont
+le contenu est amené à changer régulièrement,
+ou que l'on veut permettre au serveur d'envoyer des informations différentes
+en fonction des demandes de différents navigateurs (exemple : moteur
+de recherche dans une base de données), l'utilisation de pages statiques
+n'est plus possible.</font>
+<p><font size="+1">C'est pourquoi on a permis d'utiliser des programmes qui
+seront exécutés par le serveur, sur demande d'un client,
+de façon à générer <i>dynamiquement</i> une
+page HTML en fonction des informations envoyées par ce client. Ces
+programmes sont interfacés avec le serveur suivant un ensemble de
+spécifications définissant une interface CGI (<i>Common Gateway
+Interface</i>).</font>
+<p><font size="+1">Il est important de remarquer qu'une interface CGI définit
+un certain nombre de règles relatives aux entrées/sorties
+entre un programme respectant cette spécification et un serveur
+web. Un programme CGI est donc un programme classique, respectant cette
+interface. D'un point de vue plus technique, on peut dire qu'il n'existe
+pas de librairies spécifiques à une API (<i>Application Programming
+Interface</i>) CGI, il s'agit simplement d'un ensemble de conventions de
+communication.</font>
+<p><font size="+1">Il est donc possible d'écrire des programmes (ou
+scripts) CGI (c'est-à-dire des programmes ou scripts s'exécutant
+via l'interface CGI) dans pratiquement tous les langages, du simple Shell
+UNIX à des langages compilés comme le C ou le C++.</font>
+<p><font size="+1">Avant de voir comment écrire un programme CGI,
+étudions l'environnement CGI, c'est-à-dire la façon
+de gérer les entrées/sorties entre le script et le serveur
+web.</font>
+<br>&nbsp;
+<p><a NAME="cgi-es"></a><u><font size="+1">2. Gestion des entrées/sorties</font></u>
+<p><font size="+1">La communication en entrée peut se faire via des
+variables d'environnement ou directement via l'entrée standard (<i>stdin</i>).
+Nous allons lister un certain nombre de variables d'environnement qui sont
+accessibles par un programme CGI. Sachez qu'il en existe d'autres.</font>
+<ul>
+<li>
+<font size="+1">CONTENT_LENGTH : cette variable contient la longueur en octets
+des données envoyées par un client.</font></li>
+
+<li>
+<font size="+1">CONTENT_TYPE : indique le type de données reçues
+par le serveur.</font></li>
+
+<li>
+<font size="+1">GATEWAY_INTERFACE : version de l'interface CGI reconnue par
+le serveur.</font></li>
+
+<li>
+<font size="+1">PATH_INFO : chemin d'accès au programme CGI, exprimé
+par rapport au répertoire principal du serveur (/).</font></li>
+
+<li>
+<font size="+1">QUERY_STRING : contient les informations envoyées
+par le client lors de l'utilisation de la commande GET du protocole HTTP.
+Nous verrons plus en détail ce que contient cette variable quand
+nous reviendrons sur les formulaires, dans ce chapitre.</font></li>
+
+<li>
+<font size="+1">REMOTE_ADDR : adresse IP de la machine ayant envoyé
+la requête.</font></li>
+
+<li>
+<font size="+1">REMOTE_HOST : adresse DNS correspondante à l'adresse
+IP précédente.</font></li>
+
+<li>
+<font size="+1">REQUEST_METHOD : commande HTTP utilisée pour générer
+la requête. Il peut s'agir de GET, HEAD ou POST (il en existe d'autres
+dans la &quot;norme&quot; définissant le protocole HTTP, mais les serveurs
+webs classiques du Domaine Public ne les reconnaissent pas).</font></li>
+
+<li>
+<font size="+1">SCRIPT_NAME : chemin d'accès et nom du script.</font></li>
+
+<li>
+<font size="+1">SERVER_NAME : nom (ou adresse IP) de la machine hébergeant
+le serveur web.</font></li>
+
+<li>
+<font size="+1">SERVER_PROTOCOL : la version du protocole HTTP utilisé.</font></li>
+
+<li>
+<font size="+1">SERVER_SOFTWARE : nom et version du logiciel serveur web.</font></li>
+</ul>
+<font size="+1">Il existe également des variables spécifiques
+permettant d'obtenir les valeurs des champs définissant l'en-tête
+HTTP créé pour la requête. En voici quelques unes.</font>
+<ul>
+<li>
+<font size="+1">HTTP_FROM : valeur du champ From (adresse E-MAIL de l'utilisateur).</font></li>
+
+<li>
+<font size="+1">HTTP_IF_MODIFIED_SINCE : valeur du champ correspondant d'un
+GET conditionnel.</font></li>
+
+<li>
+<font size="+1">HTTP_REFERER : URL de la page à partir de laquelle
+le programme a été appelé.</font></li>
+
+<li>
+<font size="+1">HTTP_USER_AGENT : nom et version du navigateur utilisé.</font></li>
+</ul>
+<font size="+1">Nous verrons plus loin comment exploiter ces variables dans
+un programme CGI. Les variables d'environnement constituent donc la première
+méthode utilisée par un programme CGI. La deuxième
+est l'entrée standard.</font>
+<p><font size="+1">Lorsqu'un navigateur envoie une requête avec une
+commande POST, un certain nombre d'informations sont envoyées au
+serveur, via le corps ou body de la requête, comme nous l'avons vu
+dans le chapitre précédent. Dans ce cas, le contenu de ce
+body est accessible par un programme CGI via l'entrée standard.
+Il faut par ailleurs noter que les variables d'environnement que nous avons
+listé ci-dessus sont toujours renseignées, et qu'il est conseillé
+d'extraire la valeur de la variable CONTENT_LENGTH afin de savoir le nombre
+de caractères à lire sur l'entrée standard. Cette
+fois encore, nous verrons un exemple un peu plus loin.</font>
+<p><font size="+1">Comme nous venons de le voir, un programme CGI accepte
+des données en entrée via des variables d'environnement et/ou
+l'entrée standard; mais qu'en est-il de la sortie ? En fait, on
+utilise tout simplement la sortie standard. Deux cas peuvent alors se présenter
+: soit le programme envoie le résultat de son exécution au
+serveur, afin que celui-ci crée un en-tête HTTP de réponse
+et envoie le tout au client (on parle alors de <i>Parsed Header Output</i>),
+soit le programme communique directement avec le client, dans ce cas là
+le programme doit créer une réponse HTTP complète
+et le serveur n'intervient plus (<i>Non Parsed Header Output</i>). Les
+scripts ou programmes utilisant la deuxième méthode ont généralement
+un nom préfixé par les caractères <i>nph-</i>.</font>
+<p><font size="+1">Dans la suite, nous n'étudierons que des scripts
+utilisant le serveur comme relais.</font>
+<p><font size="+1">Abordons maintenant la programmation de scripts ou programmes
+CGI.</font>
+<br>&nbsp;
+<p><a NAME="cgi-util"></a><u><font size="+1">3. Utilisation</font></u>
+<p><font size="+1">Prenons un exemple très simple, écrit en
+Bourne Shell, dans lequel le programme considéré renvoie
+toujours la même chose, comme le ferait une page HTML statique.</font>
+<p><tt><font face="Courier New"><font size="+1">#!/bin/sh</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo &quot;Content-Type: text/html&quot;</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo &quot;&quot;</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo &quot;&lt;HTML&gt;&quot;</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo &quot;&lt;HEAD&gt;&lt;TITLE&gt;Exemple
+de script CGI&lt;/TITLE&gt;&lt;/HEAD&gt;&quot;</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo &quot;&lt;BODY&gt;&quot;</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo &quot;&lt;H1&gt;Ceci est un
+exemple de script CGI&lt;/H1&gt;&lt;HR&gt;&quot;</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo &quot;&lt;/BODY&gt;&quot;</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo &quot;&lt;/HTML&gt;&quot;</font></font></tt>
+<p><font size="+1">Avant d'analyser ce script plus en détail, précisons
+quelques points importants.</font>
+<p><font size="+1">Tout d'abord, il faut savoir qu'un serveur web ne permet
+pas d'exécuter n'importe quel programme n'importe où. En
+général, on décide que tous les scripts ou programmes
+CGI doivent se trouver dans un seul et unique répertoire, appelé
+<i>cgi-bin</i>. Il est cependant possible de demander au serveur d'exécuter
+tous les programmes dont le nom se termine par une certaine extension,
+comme par exemple .cgi, quelle que soit leur localisation.</font>
+<p><font size="+1">Ensuite, il faut s'assurer que le programme est exécutable,
+en vérifiant les bits de protection du fichier le contenant, en
+particulier vis à vis de l'utilisateur sous lequel tourne le serveur
+(car c'est le serveur qui lancera le programme).</font>
+<p><font size="+1">Enfin, la façon la plus simple d'appeler un script
+CGI se trouvant dans le répertoire cgi-bin est de taper l'URL de
+celui-ci.</font>
+<p><font size="+1">Exemple : si le serveur considéré s'appelle
+www.abc.com, on pourra appeler le script <i>test</i> en entrant l'URL :
+<b>http://www.abc.com/cgi-bin/test</b>.</font>
+<p><font size="+1">Revenons à notre exemple. Compte tenu de ce que
+nous venons de dire, il suffit de copier ce script dans un fichier, stocké
+dans le répertoire cgi-bin, puis de le rendre exécutable.
+Si on l'appelle via son URL, on voit apparaître à l'écran
+une simple page HTML.</font>
+<p><font size="+1">Cet exemple ne présente aucun intérêt
+en lui même, mais il permet d'étudier la structure d'un script
+ou programme CGI. En effet, vos constaterez que l'exemple en question débute
+par l'envoi de la ligne : <tt><font face="Courier New">Content-Type: text/html.</font></tt></font>
+<p><font size="+1">Cette ligne précise le type de données que
+le script envoie au navigateur. En général, quand on génère
+un fichier HTML, on utilise le type text/html. Dans le cas d'un compteur
+graphique, où l'on génère une image, on utilisera
+plutôt le type image/gif par exemple. A noter également que
+cette ligne est suivie d'une ligne vide. Nous venons de préciser
+la syntaxe que doit adopter toute sortie générée par
+un script ou programme CGI.</font>
+<p><font size="+1">Prenons maintenant un exemple un peu plus intéressant,
+dans lequel on affiche un certain nombre des variables d'environnement
+que nous avons présentées plus haut. Ce script, appelé
+<i>test-cgi</i>, est livré en standard dans la distribution du logiciel
+serveur Apache, disponible dans le domaine public (<a href="http://www.apache.org">http://www.apache.org</a>).</font>
+<p><tt><font face="Courier New"><font size="+1">#!/bin/sh</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo Content-type: text/plain</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo CGI/1.0 test script
+report:</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo argc is $#. argv is
+&quot;$*&quot;.</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo SERVER_SOFTWARE = $SERVER_SOFTWARE</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo SERVER_NAME = $SERVER_NAME</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo GATEWAY_INTERFACE =
+$GATEWAY_INTERFACE</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo SERVER_PROTOCOL = $SERVER_PROTOCOL</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo SERVER_PORT = $SERVER_PORT</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo REQUEST_METHOD = $REQUEST_METHOD</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo HTTP_ACCEPT = &quot;$HTTP_ACCEPT&quot;</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo PATH_INFO = &quot;$PATH_INFO&quot;</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo PATH_TRANSLATED = &quot;$PATH_TRANSLATED&quot;</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo SCRIPT_NAME = &quot;$SCRIPT_NAME&quot;</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo QUERY_STRING = &quot;$QUERY_STRING&quot;</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo REMOTE_HOST = $REMOTE_HOST</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo REMOTE_ADDR = $REMOTE_ADDR</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo REMOTE_USER = $REMOTE_USER</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo AUTH_TYPE = $AUTH_TYPE</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo CONTENT_TYPE = $CONTENT_TYPE</font></font></tt>
+<p><tt><font face="Courier New"><font size="+1">echo CONTENT_LENGTH = $CONTENT_LENGTH</font></font></tt>
+<p><font size="+1">Vous remarquerez que ce script renvoie du texte simple,
+sans balise HTML, c'est pourquoi il est de type <i>text/plain</i>. $# et
+$* sont des variables pré-définies en Bourne Shell qui contiennent
+respectivement le nombre d'arguments passés au script et la liste
+de ceux-ci. Nous verrons au paragraphe suivant comment ce passage d'arguments
+s'effectue.</font>
+<p><font size="+1">Nous avons vu comment il était possible d'appeler
+un script CGI, en spécifiant tout simplement son URL. Il existe
+cependant d'autres technique d'appel, via des balises HTML.</font>
+<p><font size="+1">La première s'effectue via la balise <b>&lt;IMG
+SRC=&quot;<i>URL</i>&quot;&gt;</b>. Il suffit dans ce cas d'indiquer l'URL du script
+comme valeur de l'attribut SRC. Bien sûr, le script ainsi exécuté
+devra renvoyer une image.</font>
+<p><font size="+1">La deuxième méthode consiste tout simplement
+a spécifier un lien vers un script, comme si on tapait son URL dans
+le fenêtre <i>Location</i> du navigateur.</font>
+<p><font size="+1">Exemple : <b>&lt;A HREF=&quot;/cgi-bin/test-cgi&quot;&gt;</b>Cliquez
+ici pour exécuter le script test-cgi<b>&lt;/A&gt;</b>. Dans cet exemple,
+en cliquant sur le texte &quot;Cliquez ici pour exécuter le script test-cgi&quot;,
+on va exécuter le script correspondant.</font>
+<p><font size="+1">Il existe encore deux autres méthodes. L'une d'entre
+elles sera présentée dans le chapitre V, consacré
+au <i>Server Side Includes</i>. L'autre fait l'objet du paragraphe suivant,
+dans lequel nous allons voir comment traiter les informations renvoyées
+via un formulaire HTML.</font>
+<br>&nbsp;
+<p><a NAME="cgi-appl"></a><u><font size="+1">4. Application aux formulaires</font></u>
+<p><font size="+1">Nous avons vu au chapitre II comment étaient définis
+des formulaires en HTML, mais nous n'avons pas dit comment traiter leur
+contenu avec un programme CGI. Nous savons maintenant suffisamment de choses
+pour pouvoir aborder cet aspect.</font>
+<p><font size="+1">Tout d'abord, examinons comment le navigateur encode les
+données qu'il envoie au serveur. Nous avons vu qu'à chaque
+élément d'un formulaire était associé un nom
+unique (via l'attribut <b>NAME</b>), chaque élément pouvant
+avoir une valeur spécifiée par l'utilisateur. En réalité,
+lorsque l'on clique sur un bouton de type submit, permettant d'envoyer
+le contenu du formulaire au serveur, le navigateur va créer une
+liste des valeurs concernées dans ce formulaire de la façon
+suivante :</font>
+<p><font size="+1"><i>nom1=valeur1&amp;nom2=valeur2</i> etc.</font>
+<p><font size="+1">Un couple (nom,valeur) est donc associé à
+chaque champ, et les couples de valeurs définissant un formulaire
+sont séparés par le caractère &quot;&amp;&quot;.</font>
+<p><font size="+1">Un encodage particulier est utilisé dès
+qu'un champ comporte un espace ou un caractère spécial (accent,
+symboles, etc.). Ce codage est défini par un signe &quot;%&quot; suivi de
+la valeur hexadécimale du code ASCII associé au caractère
+à encoder. La seule exception concerne l'espace : il est remplacé
+par un &quot;+&quot;.</font>
+<p><font size="+1">Prenons un exemple : si un champ d'un formulaire est destiné
+à contenir les nom et prénom d'une personne nommée
+René Dupont, et que l'identifiant de ce champ est &quot;identite&quot;. La
+chaîne encodée par le navigateur aura l'allure suivante :</font>
+<p><font size="+1"><i>identite=Ren%E9+Dupont</i>, la valeur hexadécimale
+du code ASCII de la lettre accentuée &quot;é&quot; étant égale
+à E9 (ASCII 233).</font>
+<p><font size="+1">Maintenant que nous savons comment les champs d'un formulaire
+sont encodés, voyons comment les envoyer à un script ou programme
+CGI.</font>
+<p><font size="+1">La balise <b>&lt;FORM&gt;</b> reconnaît deux attributs
+que nous avons ignorés lors de sa présentation au chapitre
+II.</font>
+<p><font size="+1">Le premier, <b>METHOD=<i>methode</i></b>, permet d'indiquer
+l'une des deux méthodes ou commandes HTTP utilisables pour envoyer
+le contenu d'un formulaire à un programme CGI, à savoir GET
+et POST.</font>
+<p><font size="+1">Le deuxième, <b>ACTION=&quot;<i>URL</i>&quot;</b>, permet
+de spécifier l'URL du script à exécuter lors de la
+validation du formulaire (en cliquant sur un bouton de type submit).</font>
+<p><font size="+1">Exemple :</font>
+<p><font size="+1"><b>&lt;FORM METHOD=GET ACTION=&quot;/cgi-bin/form&quot;&gt;</b> indique
+que le formulaire doit être envoyé grâce à la
+commande HTTP GET à un script nommé
+<i>form</i>.</font>
+<p><font size="+1">Voyons comment sont envoyées et traitées
+les données selon qu'on utilise l'une ou l'autre de ces méthodes.</font>
+<p><font size="+1">Avec la méthode GET, le navigateur va appeler le
+script indiqué via l'attribut <b>ACTION</b> en lui ajoutant un point
+d'interrogation &quot;?&quot; suivi de la liste des couples (nom,valeur) encodée
+comme nous l'avons vu tout à l'heure. En reprenant les deux exemples
+précédents, on obtient une URL de la forme :</font>
+<p><font size="+1"><i>/cgi-bin/form?identite=Ren%E9+Dupont</i>.</font>
+<p><font size="+1">Au niveau du programme CGI correspondant (<i>form</i>
+en l'occurrence), on récupère la partie située à
+droite du &quot;?&quot; dans la variable d'environnement QUERY_STRING. Il est alors
+possible de traiter l'information ainsi reçue. Le lecteur peut mettre
+en pratique ce mécanisme en exécutant le script <i>test-cgi</i>
+que nous avons vu au paragraphe précédent, en suivant son
+nom d'un &quot;?&quot; et d'une chaîne quelconque (respectant l'encodage que
+nous avons vu plus haut).</font>
+<p><font size="+1">Exemple :</font>
+<p><font size="+1"><i>/cgi-bin/test-cgi?identite=Ren%E9+Dupont</i>.</font>
+<p><font size="+1">Si on utilise la méthode POST, les données
+du formulaire seront envoyées dans le corps de la requête
+HTTP correspondante, comme nous l'avons vu au chapitre III. Le script ainsi
+exécuté peut alors récupérer ces données
+directement via l'entrée standard, en sachant que la variable CONTENT_LENGTH
+contient le nombre d'octets disponibles.</font>
+<p><font size="+1">Pourquoi existe-il deux méthodes permettant de
+soumettre le contenu d'un formulaire à un script CGI ? Tout simplement
+parce que ces deux méthodes ne sont pas dédiées aux
+mêmes types de scripts.</font>
+<p><font size="+1">Avec la méthode GET, les informations sont stockées
+dans l'URL d'appel du script. Il est alors possible de mémoriser
+cette URL complète dans un <i>bookmark</i> afin de pouvoir exécuter
+ultérieurement le script avec un certain nombre d'arguments, sans
+avoir besoin de renseigner à nouveau le formulaire correspondant.
+Cependant, la longueur des données ainsi transférées
+est limitée par la longueur maximale d'une variable d'environnement
+sur le système hôte du serveur web exécutant le script
+considéré. De plus, il est impossible d'envoyer de cette
+manière des informations sensibles comme un mot de passe, car elles
+apparaîtraient en clair à l'écran, dans l'URL...</font>
+<p><font size="+1">La méthode POST résout les deux problèmes
+évoqués car aucune information n'est passée via l'URL,
+et la longueur maximale des données n'est pas limitée par
+les caractéristiques du système hôte puisque ces informations
+sont communiquées via l'entrée standard. Il n'est cependant
+pas possible de garder l'URL d'un script avec les données associées
+à un formulaire dans un <i>bookmark</i> puisque celles-ci ne sont
+transmises qu'au moment de l'envoi de la requête POST au serveur.</font>
+<p><font size="+1">Nous avions évoqué, au chapitre II, l'existence
+d'un champ de type <b>HIDDEN</b> dans un formulaire. Un tel champ n'apparaît
+pas à l'écran d'un navigateur, mais il est utilisé
+pour permettre de fournir des informations supplémentaires au programme
+CGI associé au formulaire. Le contenu de ce champ sera transmis
+au serveur comme tous les autres champs. Les applications les plus classiques
+sont de permettre par exemple de spécifier une adresse E-MAIL à
+laquelle le script devra envoyer le contenu du formulaire (Cf ci-dessous),
+ou d'autoriser la prise en compte des réponses d'un premier formulaire
+précédemment renseigné par l'utilisateur lors du traitement
+d'un second (cela permet de maintenir une sorte de dialogue <i>avec état</i>
+entre le client et le serveur, un peu comme avec les <i>cookies</i>).</font>
+<p><font size="+1">Terminons ce chapitre en traitant deux dernières
+questions : quel langage utiliser pour écrire des programmes CGI
+et quels sont les risques en matière de sécurité.</font>
+<br>&nbsp;
+<p><a NAME="cgi-choi"></a><u><font size="+1">5. Choix d'un langage</font></u>
+<p><font size="+1">Comme nous l'avons dit au début de ce chapitre,
+il est possible d'écrire un script ou programme CGI avec quasiment
+n'importe quel langage, interprété ou compilé.</font>
+<p><font size="+1">Les deux langages les plus utilisés sont en général
+le C et le Perl.</font>
+<p><font size="+1">Le C, langage compilé, a l'avantage de produire
+des exécutables rapides. Cependant, il est plus difficile de modifier
+un source C que d'éditer un script.</font>
+<p><font size="+1">Le Perl est interprété, sa vitesse d'exécution
+est donc moindre mais il est plus facile de faire évoluer un programme
+Perl. De plus, compte tenu de ses caractéristiques intrinsèques,
+le Perl est particulièrement bien adapté au traitement des
+chaînes renvoyées par un formulaires.</font>
+<p><font size="+1">Le C et le Perl disposent également de bibliothèques
+de fonctions spécialisées qui permettent de traiter très
+facilement les informations reçues via une requête GET ou
+POST. On peut citer par exemple <i>cgi-lib.pl</i> pour le Perl et <i>libcgi</i>
+pour le C.</font>
+<p><font size="+1">Le choix d'un langage dépend en fait de plusieurs
+facteurs. Si vous connaissez le langage C, n'hésitez pas à
+l'utiliser. Si vous êtes sous UNIX et que le C vous est inconnu,
+il sera probablement plus efficace d'apprendre le Perl. Bien sûr,
+si la rapidité d'exécution est importante, mieux vaut utiliser
+le C...En clair, chaque utilisateur doit choisir le langage qui lui paraît
+le plus adapté à son environnement et aux applications qu'il
+désire réaliser.</font>
+<br>&nbsp;
+<p><a NAME="cgi-secu"></a><u><font size="+1">6. Sécurité et
+CGI</font></u>
+<p><font size="+1">L'utilisation de scripts ou programmes CGI amène
+un certain nombre de questions relatives à la sécurité
+du système hôte du serveur web considéré.</font>
+<p><font size="+1">Un programme CGI est en effet un véritable programme
+qui s'exécute sur demande d'un serveur web, sous l'identification
+d'un <i>utilisateur</i> du système. Généralement,
+cet utilisateur n'a que des droits très limités. Sous UNIX,
+par exemple, on utilise généralement le login <i>nobody</i>
+comme utilisateur sous lequel s'exécute le serveur et les éventuels
+scripts ou programmes CGI qu'il peut appeler. Cependant, même sous
+cette identité, il est possible d'avoir accès à certains
+fichiers sensibles comme par exemple le célèbre <i>/etc/passwd</i>.
+Un script ou programme CGI mal écrit pourrait permettre à
+un utilisateur mal intentionné de récupérer ce dit
+fichier en vue d'y extraire les mots de passe de certains utilisateurs...</font>
+<p><font size="+1">Prenons l'exemple <b>très</b> classique d'un script
+sous UNIX qui envoie le contenu d'un formulaire par mail, en utilisant
+le programme <i>sendmail</i>. A un moment du script, on exécute
+la commande suivante, via un <i>pipe</i> :</font>
+<p><tt><font face="Courier New"><font size="+1">sendmail $DESTINATAIRE.</font></font></tt>
+<p><font size="+1">La variable DESTINATAIRE contiendrait dans cet exemple
+l'adresse E-MAIL à laquelle on désire envoyer les données
+du formulaire. La valeur de cette variable est récupérée
+via un champ caché du formulaire et vaut par exemple <i>webmaster@abc.com</i>.</font>
+<p><font size="+1">Si maintenant on récupère la page web contenant
+le formulaire considéré et qu'on l'édite en local
+en ajoutant à l'adresse précédente l'expression :
+&quot;<i>; mail root@x.com &lt;/etc/passwd</i>. On obtient alors, après
+évaluation de la valeur de la varible DESTINATION :</font>
+<p><font size="+1"><tt><font face="Courier New">sendmail webmaster@abc.com;
+mail root@x.com &lt;/etc/passwd</font></tt>. Observons ce qu'il va se passer.
+Dans un script shell, le point-virgule est un séparateur de commandes.
+Le système va donc tout d'abord exécuter normalement l'envoi
+du formulaire à l'adresse prévue. Cependant, il va ensuite
+exécuter la commande <i>mail</i> permettant d'envoyer le fameux
+fichier /etc/passwd à l'adresse indiquée...</font>
+<p><font size="+1">Comment éviter ce genre de problème ? Tout
+simplement en s'assurant de la validité des informations reçues
+du client. Dans cet exemple, il n'aurait pas été difficile
+de refuser les données saisies, sachant qu'une adresse E-MAIL ne
+peut contenir le caractère point-virgule...</font>
+<p><font size="+1">L'exemple précédent est un cas d'école.
+Parfois, un script ou programme CGI peut être beaucoup plus compliqué.
+Il devient alors délicat de repérer des éventuels
+risques en matière de sécurité. En général,
+il faut faire très attention à chaque fois que l'on fait
+un appel à une commande du système (via la fonction <i>system()</i>
+du C par exemple). L'écriture d'un script Shell implique donc une
+parfaite connaissance de la syntaxe des commandes utilisées.</font>
+<p><font size="+1">Il existe d'autres pièges en matière de
+sécurité. Par exemple, il est important de s'assurer que
+les sources d'un programmes CGI ne sont pas accessibles de l'extérieur.
+Un utilisateur mal intentionné pourrait en effet les étudier
+afin de déceler la présence d'un trou de sécurité.
+Il ne faut donc jamais les mettre dans l'arborescence des pages web du
+serveur, ni même dans le répertoire <i>cgi-bin</i>.</font>
+<p><font size="+1">Enfin, il faut toujours s'assurer, dans la mesure du possible,
+qu'un programme CGI ne puisse pas planter, quoi qu'il reçoive d'un
+client. Un autre exemple classique est d'envoyer plus de données
+que prévues dans un programme. Un plantage peut en effet remettre
+en cause l'intégrité du système hôte.</font>
+<p><font size="+1">Pour conclure ce chapitre, signalons au lecteur qu'il
+existe sur Internet d'importantes bases de scripts ou programmes CGI, souvent
+gratuits, permettant d'ajouter de nombreuses fonctionnalités à
+un serveur web comme les compteurs, les moteurs de recherche, les <i>Bulletin
+Boards</i> (espaces de discussion à plusieurs, via une page web
+générée par un programme CGI), etc.</font>
+<p>
+<hr><a NAME="ssi"></a><b><u><font size="+2">V - Server Side Includes</font></u></b>
+<br>&nbsp;
+<p><a NAME="ssi-pres"></a><u><font size="+1">1. Présentation</font></u>
+<br>&nbsp;
+<p><font size="+1">Nous avons vu au chapitre précédent les
+différentes façons d'appeler un script ou programme CGI :</font>
+<ul>
+<li>
+<font size="+1">via son URL, le programme devant alors générer
+une page HTML complète,</font></li>
+
+<li>
+<font size="+1">via une balise HTML comme <b>&lt;A HREF=&quot;<i>URL</i>&quot;&gt;</b>,
+<b>&lt;IMG
+SRC=&quot;<i>URL</i>&quot;&gt;</b> ou <b>&lt;FORM ACTION=&quot;<i>URL</i>&quot;&gt;</b>.</font></li>
+</ul>
+<font size="+1">Il est donc impossible de faire en sorte qu'un script ou
+programme CGI insère des informations directement dans une page
+HTML statique (sauf pour une image).</font>
+<p><font size="+1">Les <i>Server Side Includes</i> (<i>SSI</i>) ou
+<i>Server
+Parsed HTML</i> apportent une solution à ce problème. En
+effet, avec les SSI, on peut directement faire appel à un ou plusieurs
+scripts CGI, au c&#156;ur d'une page HTML classique. Lorsque l'on veut utiliser
+les SSI, on insère des commandes spécifiques dans des commentaires
+HTML (<b>&lt;!-- --&gt;</b>) et on renomme la page HTML avec l'extension <i>.shtml</i>.</font>
+<p><font size="+1">A chaque fois que le serveur rencontre une page avec cette
+extension, il va analyser son contenu afin de rechercher et exécuter
+les éventuelles commandes SSI qui s'y trouvent. Bien sûr,
+ce mécanisme entraîne naturellement une sur-charge de travail
+pour le serveur. Voyons maintenant comment s'utilisent les SSI.</font>
+<br>&nbsp;
+<p><a NAME="ssi-comm"></a><u><font size="+1">2. Commandes SSI</font></u>
+<p><font size="+1">Avant toute chose, précisons la syntaxe d'appel
+d'une commande SSI :</font>
+<p><font size="+1"><i>&lt;!--#commande arg1=val1 arg2=val2 ... --&gt;</i>.</font>
+<p><font size="+1">Chaque commande est donc insérée dans un
+commentaire HTML, tout en étant précédée du
+caractère &quot;#&quot;.</font>
+<p><font size="+1">Les principales commandes reconnues sont les suivantes
+:</font>
+<ul>
+<li>
+<font size="+1"><i>config</i> : cette commande permet de définir un
+certain nombre de paramètres relatifs à l'utilisation des
+SSI, comme le format de la date et de l'heure renvoyées par d'autres
+commandes. L'argument correspondant à la spécification de
+ce format s'appelle
+<i>timefmt</i>. Il a pour valeur une chaîne de
+format entre guillemets (&quot;&quot;) pouvant contenir un certain nombre de codes
+de champs précédés du caractère &quot;%&quot;.</font></li>
+
+<br><font size="+1">Exemple:</font>
+<br><font size="+1"><b>&lt;!--#config timefmt=&quot;%d/%m/%y %H:%M:%S&quot;--&gt;</b>
+définit un format de date tel que : 12/01/97 16:02:43.</font>
+<li>
+<font size="+1"><i>echo</i> : cette commande affiche la valeur de n'importe
+quelle des variables d'environnement reconnues par les SSI, à savoir
+: DATE_GMT (date courante par rapport au GMT), DATE_LOCAL (date locale),
+DOCUMENT_NAME (nom du fichier HTML courant), DOCUMENT_URI (le chemin d'accès
+au document courant) et LAST_MODIFIED (date de dernière modification
+du document courant).</font></li>
+
+<br><font size="+1">Exemple:</font>
+<br><font size="+1"><b>&lt;!--#echo var=&quot;LAST_MODIFIED&quot;--&gt;</b> affiche la
+date de dernière modification du document courant.</font>
+<li>
+<font size="+1"><i>exec</i> : permet d'exécuter soit un script (ou
+programme) CGI (argument <i>cgi=&quot;/cgi-bin/nom_script&quot;</i>), soit une commande
+quelconque du système (<i>cmd=&quot;commande&quot;</i>), la sortie de ce script
+ou de cette commande étant insérée à l'emplacement
+où <i>exec</i> a été appelé. Cette commande
+est <b>très</b> dangereuse, bien qu'elle soit l'un des principaux
+avantages des SSI. Il est en effet possible d'exécuter n'importe
+quelle commande système...</font></li>
+
+<br><font size="+1">Exemple:</font>
+<br><font size="+1"><b>&lt;!--#exec cmd=&quot;date&quot;--&gt;</b> affiche la date système
+à l'emplacement de la directive SSI.</font>
+<li>
+<font size="+1"><i>fsize</i> : renvoie la taille d'un fichier dont le chemin
+est indiqué via l'argument
+<i>file</i> ou <i>virtual</i> (suivant
+que le chemin est exprimé par rapport au répertoire / du
+serveur ou non).</font></li>
+
+<br><font size="+1">Exemple:</font>
+<br><font size="+1"><b>&lt;!--#fsize file=&quot;index.html&quot;--&gt;</b> renvoie la
+taille du fichier index.html contenu dans le répertoire courant.</font>
+<li>
+<font size="+1"><i>flastmod</i> : indique la date de dernière modification
+d'un fichier. Cette commande admet les mêmes arguments que la commande
+précédente.</font></li>
+
+<br><font size="+1">Exemple:</font>
+<br><font size="+1"><b>&lt;!--#flastmod file=&quot;index.html&quot;--&gt;</b> renvoie
+la date de dernière modification du fichier index.html contenu dans
+le répertoire courant.</font>
+<li>
+<font size="+1"><i>include</i> : cette dernière commande permet d'insérer
+le contenu d'un fichier dont on indique le chemin avec les mêmes
+arguments que pour les deux dernières commandes.</font></li>
+
+<br><font size="+1">Exemple:</font>
+<br><font size="+1"><b>&lt;!--#include file=&quot;index.html&quot;--&gt;</b> affiche le
+contenu du fichier index.html se trouvant dans le répertoire courant.</font></ul>
+<font size="+1">Voyons maintenant un exemple très simple mais particulièrement
+utile : l'affichage automatique de la date de dernière modification
+d'un fichier HTML. Il nous suffit en fait de reprendre deux commandes vues
+plus haut comme exemples.</font>
+<br>&nbsp;
+<p><b><font size="+1">&lt;HTML&gt;</font></b>
+<p><b><font size="+1">&lt;HEAD&gt;</font></b>
+<p><font size="+1"><b>&lt;TITLE&gt;</b>Exemple d'utilisation des SSI<b>&lt;/TITLE&gt;</b></font>
+<p><b><font size="+1">&lt;/HEAD&gt;</font></b>
+<p><b><font size="+1">&lt;BODY&gt;</font></b>
+<p><b><font size="+1">...</font></b>
+<p><font size="+1">Date de dernière modification :</font>
+<p><b><font size="+1">&lt;!--#config timefmt=&quot;%d/%m/%y %H:%M:%S&quot;--&gt;</font></b>
+<p><b><font size="+1">&lt;!--#echo var=&quot;LAST_MODIFIED&quot;--&gt;</font></b><font size="+1">.</font>
+<p><b><font size="+1">&lt;/BODY&gt;</font></b>
+<p><b><font size="+1">&lt;/HTML&gt;</font></b>
+<p><font size="+1">Dans cet exemple, on définit tout d'abord le format
+d'affichage de la date, comme nous l'avons vu tout à l'heure. Ensuite,
+on insère la date de dernière modification du fichier considéré,
+en renvoyant la valeur de la variable d'environnement LAST_MODIFIED.</font>
+<p><font size="+1">A noter que pour rendre cet exemple utilisable, il faut
+que l'extension du nom de fichier soit <i>.shtml</i> (en général),
+et que le serveur web considéré reconnaisse les SSI.</font>
+<br>&nbsp;
+<p><a NAME="ssi-secu"></a><u><font size="+1">3. Sécurité et
+SSI</font></u>
+<p><font size="+1">Terminons ce chapitre en abordant les problèmes
+de sécurité introduits par l'utilisation des <i>Server Side
+Includes</i>.</font>
+<p><font size="+1">Comme nous l'avons dit, la commande <i>exec</i> permet
+non seulement d'exécuter un script ou programme CGI, mais aussi
+n'importe quelle commande du système hébergeant le serveur
+web. Il y a donc d'importants risques en matière de sécurité.
+De même, la commande <i>include</i> peut permettre d'insérer
+un fichier sensible comme <i>/etc/passwd</i>...C'est pourquoi il est généralement
+possible de désactiver ces options dans la configuration d'un serveur
+web, de façon à supprimer tout risque en matière de
+sécurité. Malheureusement, le fait de désactiver ces
+commandes limite beaucoup l'intérêt des SSI, bien que certaines
+applications restent intéressantes (comme celle que nous venons
+de voir à titre d'exemple).</font>
+<br>&nbsp;
+<p>
+<hr><a NAME="conc"></a><b><u><font size="+2">VI - Conclusion</font></u></b>
+<br>&nbsp;
+<p><font size="+1">Les programmes CGI ont permis, comme nous l'avons vu,
+de passer d'un stockage passif d'informations via des pages HTML <i>statiques</i>
+à un contenu actif, généré
+<i>dynamiquement</i>
+par ces programmes.</font>
+<p><font size="+1">Aujourd'hui, de très nombreux serveurs web utilisent
+des scripts ou programmes CGI, du simple compteur d'accès aux plus
+puissants moteurs de recherche, en passant par la gestion de formulaire
+et l'accès à des bases de données via un navigateur
+web.</font>
+<p><font size="+1">L'utilisation massive des programmes CGI entraîne
+cependant dans certains cas de grave problèmes en termes de performance,
+le système hôte du serveur web devant exécuter en mémoire
+autant de copies de chaque programme CGI qu'il y a de demandes. L'utilisateur
+est alors contraint d'attendre que le serveur puisse répondre à
+ses requêtes.</font>
+<p><font size="+1">Plusieurs alternatives aux programmes CGI sont disponibles
+aujourd'hui. En effet, il est de plus en plus fréquent de rencontrer
+des serveurs utilisant du <i>Javascript</i> ou des
+<i>applets Java</i>
+pour améliorer la présentation de leurs pages ou les performances
+de leur service.</font>
+<p><font size="+1">Prenons un exemple encore une fois très classique
+: la gestion d'un formulaire. Dans un environnement CGI, l'utilisateur
+remplit le formulaire puis l'envoie au serveur. Le programme CGI appelé
+vérifie alors la cohérence des données reçues,
+avant de les traiter. Si ces données sont incorrectes, le formulaire
+est renvoyé à l'utilisateur pour qu'il le corrige et le renvoie
+à nouveau. Il peut donc se produire de nombreux échanges
+de données sur le réseau, avec tous les éventuels
+problèmes en termes de temps de réponse que cela implique,
+avant que le formulaire ne puisse être traité par le programme.</font>
+<p><font size="+1">Un langage comme Javascript apporte une solution à
+ce problème : au lieu d'envoyer le contenu du formulaire dès
+sa validation par l'utilisateur, on va insérer quelques lignes de
+code Javascript permettant de vérifier,
+<b>en local</b> et donc
+<b>sans aucun dialogue avec le serveur</b>, si les informations fournies
+sont correctes. Les avantages sont nombreux : on libère ainsi le
+serveur d'une partie de la charge entraînée par la vérification
+du formulaire et on améliore l'interactivité de l'utilisateur
+avec ce formulaire puisque le script Javascript est exécuté
+directement par le navigateur.</font>
+<p><font size="+1">Cependant, certaines applications, telles que les moteurs
+de recherche, ne pourront jamais être exclusivement traitées
+coté client. C'est pourquoi les programmes CGI ont encore un bel
+avenir devant eux...</font>
+<p><font size="+1">Le lecteur désirant utiliser des scripts ou programmes
+CGI sur un serveur web pourra consulter avec profit la catégorie
+<i>&quot;CGI - Common Gateway Interface&quot;</i> du serveur <i>Yahoo</i>, accessible
+à l'URL :</font>
+<p><b><font size="+1"><a href="http://www.yahoo.com/Computers_and_Internet/Internet/World_Wide_Web/CGI___Common_Gateway_Interface/">http://www.yahoo.com/Computers_and_Internet/Internet/World_Wide_Web/CGI___Common_Gateway_Interface/</a></font></b>
+<br>&nbsp;
+<p><font size="+1">Pour toute remarque, question, suggestion, concernant
+ce texte, envoyez un message à l'adresse suivante :</font>
+<center>
+<p><b><font size="+1"><a href="mailto:web@larcher.com.pasdespam">web@larcher.com.pasdespam</a></font></b></center>
+
+<p><font size="+1">La dernière version de ce document, ainsi que d'autres
+textes du même auteur concernant Internet, sont disponibles à
+l'URL :</font>
+<center>
+<p><b><font size="+1"><a href="http://www.larcher.com" TARGET="_top">http://www.larcher.com</a></font></b>
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<p><i><font size="+1">&quot;Programmation HTML&quot;, Première Edition au 15/05/97.</font></i></center>
+
+<p><i><font size="+1">© Eric Larcher. Tous droits réservés.
+Distribution commerciale ou publication strictement interdites sans autorisation
+écrite.</font></i>
+<p><i><font size="+1">La diffusion de ce document sur Internet ou des serveurs
+BBS est autorisée, à condition qu'il le soit<b> dans son
+intégralité et sans aucune modification</b>. La diffusion
+sur des services en ligne commerciaux doit faire l'objet d'une autorisation
+de la part de l'auteur.</font></i>
+<p><i><font size="+1">&quot;Les marques citées sont déposées
+par leurs propriétaires respectifs&quot;.</font></i>
+<p><i><font size="+1">&quot;L'auteur dégage toute responsabilité
+en cas de dommages directs, indirects, accidentels ou consécutifs
+provenant d'informations erronées, et ce, même si l'auteur
+a été prévenu de la possibilité de tels dommages.&quot;</font></i>
+</body>
+</html>

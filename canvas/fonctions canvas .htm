@@ -1,0 +1,85 @@
+<html>
+champ text = <input type="text" value="100" id="E1" size ="5" onChange="voircase()"> . </P><P>
+// case avant canvas
+
+<canvas id ="canvliss" width ="860" height ="600" onclick="voirsouris(event)">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<P><script>
+
+
+var canvliss = document.getElementById('canvliss');
+var contextliss = canvliss.getContext('2d')
+
+
+	
+
+var canvliss = document.getElementById('canvliss');
+var contextliss = canvliss.getContext('2d');
+
+function voircase() {   //   ***************************** champ text extérieur
+  var1 =  document.getElementById('E1').value; // transfert la valeur au format text dans la variable var1
+ // instruction
+	functionprincipale(); // appeller la fonction principale
+}
+
+
+var sourisX; var sourisY; // pour la fonction voirsouris() *****  souris
+function voirsouris(event) {
+	var XYrect = canvliss.getBoundingClientRect(); //**
+	sourisX = Math.round(event.clientX- XYrect.left);
+	sourisY = Math.round(event.clientY - XYrect.top);
+	if (sourisX > 180 && sourisX < 199 && sourisY < 11 )
+	{Ual = Ual * 2;}
+	// instruction
+	functionprincipale(); // appeller la fonction principale
+}
+
+function functionprincipale(){
+contextliss.clearRect(0, 0, canvliss.width, canvliss.height);
+}
+
+var Fx; var Fy // variable nécessaire pour fleche()  ************    flèche
+Fx= 500; Fy=10; // pour faire une flèche
+flecheh(); // appel de la fonction
+flechev();
+function flechev () { // flèche verti
+	contextliss.moveTo( Fx-5,Fy+10);
+	contextliss.lineTo( Fx, Fy) ;
+	contextliss.lineTo( Fx+5, Fy+10) ;
+} // fin fleche verticale
+
+function flecheh () { // flèche hori
+	contextliss.moveTo( Fx-10,Fy-5);
+	contextliss.lineTo( Fx, Fy) ;
+	contextliss.lineTo( Fx-10, Fy+5) ;
+} // fin fleche hori
+
+var CaCY, var CaCY, var nomCaC, var OF
+function caseacocher (CaCX,CACY,nomCaC,OF) { //         ****************  case à cocher  
+// paramètres (position X, position Y, texte, coché=1 ou pas =1)
+contextTV.beginPath()
+contextTV.lineWidth  = 1;
+contextTV.fillStyle  = "rgba(0,0,0,1)";
+contextTV.font = "12pt Times, Arial";
+contextTV.textAlign = "left";
+contextTV.fillText(nomCaC,CaCX + 10,CACY); 
+contextTV.arc( CaCX, CaCY-3,5, 0, 2*Math.PI); // trace un cerlce vide
+contextTV.stroke()
+if (OF==1){
+	contextTV.beginPath();
+	contextTV.fillStyle  = "rgba(0,0,0,1)";
+	contextTV.arc( CaCX, CaCY-3,3, 0, 2*Math.PI);// trace un cerlce plein
+	contextTV.fill();
+	contextTV.stroke()
+}
+functionprincipale();
+}
+
+
+      </script>
+			
+			
+			
+	</body>
+</html>

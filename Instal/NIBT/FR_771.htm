@@ -1,0 +1,1214 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur les normes électriques françaises </title>
+<meta NAME="description" CONTENT="norme électrique française ">
+<meta NAME="Keywords" CONTENT="norme électriques, dimensionnement, chute, tension">
+<meta NAME="AUTHOR" CONTENT="ds_de_M">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20060702">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<meta NAME="revisit-after" CONTENT="days">
+<script language="JavaScript">
+
+function voirIK(form)
+{
+form.LM.value = form.U1.value * form.AL.value*form.UC.value/(1.75*form.In.value*2);// rho*2l/a +
+form.LM3.value = form.U13.value * form.AL3.value*form.UC3.value/(3.0275*form.In3.value);
+}
+function voirIK4(form) {
+angle= Math.acos(form.phi4.value); 
+form.UC43.value = 100*form.In4.value*form.LM4.value*((form.rho4.value * Math.cos(angle)/form.AL4.value) + (form.XL4.value*Math.sin(angle)/1000))/form.UL4.value;
+form.UC41.value = form.UC43.value * 2;
+}
+</script>
+</head>
+
+<body>
+<IFRAME src="titre_normeFR.htm" name="zone1" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >
+.
+</IFRAME>
+<IFRAME src="../../Divers/tdm.htm" name="zone2" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >
+.
+</IFRAME>
+<!--webbot BOT="HTMLMarkup" endspan -->
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="20%" align="left" valign="top"><table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">courant fort</td>
+          </tr>
+          <tr>
+            <td class="tbl2"><ul>
+              <li><a href="#Dimensionnement" target="_parent">habitat</a> </li>
+            </ul>
+            <ul>
+              <li><a href="#chute" target="_self">chute de tension</a> en ligne (longueur max.)</li>
+            </ul>
+            <ul>
+              <li><a href="#admissible" target="_self">coefficients</a> température, groupement, etc.. </li>
+            </ul>
+            <p>industrie : courant admissible<ul>
+              <li><a href="#monophase" target="_self">monophasé</a></li>
+              <li><a href="#triphase" target="_self">triphasé</a></li>
+            </ul>
+            <ul>
+              <li><a href="image/Iadm.htm" target="_self">Voir calcul général </a>(inclus aluminium)</li>
+            </ul>
+            <hr width="80%" color="#0000FF">
+            <p>normes :<ul>
+              <li><a href="FR_gener.htm" target="_parent">NF-C 15-100</a></li>
+            </ul>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">thèmes associés</td>
+          </tr>
+          <tr>
+            <td class="tbl2" width="10%">&nbsp;<p>testez vos compétences sur la NF-C 15-100<ul>
+              <li><a href="../../Divers/Questions/Q1NFC15100/Qnibt1P.htm" target="_blank">1</a></li>
+              <li><a href="../../Divers/Questions/Q2NFC15100/Qnibt1P.htm" target="_blank">2</a></li>
+            </ul>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <p><a href="BE_norme.htm" target="_parent">norme</a> BE</p>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p>CH :</p>
+            <p>&nbsp;<ul>
+              <li><a href="Nibtfra.htm" target="_parent">norme</a></li>
+              <li><a href="../../Instal\PDIE/Pdie.htm" target="_parent">PDIE</a> </li>
+              <li><a href="OIBT.htm" target="_parent">OIBT</a></li>
+            </ul>
+            <p>&nbsp;</p>
+            <hr width="80%" color="#0000FF">
+            <p><a href="Normes_index.htm" target="_parent">normes</a> TV</p>
+            <a href="../TV/Bande.htm" target="_parent"><p></a>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    <p>&nbsp;</p>
+    <div align="center"><!-- cadre 2 NEWS//-->
+<table class="bordure" border="0" cellspacing="0" cellpadding="1" width="100%">
+      <tr>
+        <td><div align="center"><center><table border="0" cellspacing="1" cellPadding="5" width="100%">
+          <tr>
+            <td span class="tbl1"><p align="center" span class="titre">liens sur le web</td>
+          </tr>
+          <tr>
+            <td class="tbl2" width="10%">France : <ul>
+              <li><a title="www.schneider-electric.fr/reglementation-M167-R321.html" href="http://www.schneider-electric.fr/reglementation-M167-R321.html" target="_blank"></a><a href="http://www.schneider-electric.fr/reglement" target="_blank">schneider-electric</a> </li>
+              <li><a title="www.guyane-education.org/sti/IMG/pdf/promotelecfiches.pdf" href="http://www.guyane-education.org/sti/IMG/pdf/promotelecfiches.pdf" target="_blank">guyane-education</a>
+              </li>
+              <li><a title="perso.orange.fr/jose.simoes/" href="http://perso.orange.fr/jose.simoes/" target="_blank">jose.simoes</a></li>
+              <li><a title="www.repereelec.com/index.php" href="http://www.repereelec.com/index.php" target="_blank">repereelec.com</a></li>
+              <li><a title="perso.orange.fr/help-me/index.html" href="http://perso.orange.fr/help-me/index.html" target="_blank">help-me</a><br>
+              </li>
+            </ul>
+            <p><a href="http://www.ute-fr.com/FR/" target="_blank">UTE</a> (FR)</p>
+            <p><a href="http://www.bec-ceb.be/" target="_blank">BEC-CEB</a> ( BE)</p>
+            <p><a href="http://www.aib-vincotte.com/Frontmodules/FR/home.asp?lang=FR" target="_blank">Vinçotte</a>
+            (BE)</p>
+            <p>&nbsp;</p>
+            <p><a href="http://www.iec.ch/tiss/directives.htm" target="_blank">CEI</a> :</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </div><hr width="50%" color="#0000FF" size="1">
+    </div><!--webbot bot="HTMLMarkup" TAG="XBOT1" endspan-- StartSpan -->
+<IFRAME src="../../Divers/menu_index.htm" name="zone1" frameborder="0" scrolling="no" width="160" height="1700" >
+cette page n'est pas optimisée pour votre navigateur
+</IFRAME>
+<!--webbot BOT="HTMLMarkup" endspan -->
+<p>&nbsp;. </p>
+    <hr width="50%" color="#0000FF" size="1">
+    <p align="center"><a href="../TV/TV_index.htm" target="_parent"><img src="../../Divers/Fond/titre.gif" alt="titre.gif (1044 octets)" WIDTH="40" HEIGHT="40"></a></td>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="Dimensionnement">Dimensionnement</a>
+            des conducteurs dans l'habitat</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<table border="1">
+<tbody>
+              <tr>
+                <th colSpan="4" class="tbl1"><span class="corps">Dimensionnement des conducteurs polaires</span></th>
+                <th rowSpan="2" class="tbl1"><span class="corps">Dimensionnement des conducteurs de terre
+                / protection<br>
+                (section minimum )</span></th>
+              </tr>
+              <tr>
+                <th class="tbl1"><span class="corps">types de circuit de l'habitat</span></th>
+                <th align="center" class="tbl1"><span class="corps">A<sub>min</sub><br>
+                [mm<sup>2</sup>]</span></th>
+                <th align="center" class="tbl1"><span class="corps">disjoncteur<br>
+                I<sub>n</sub> [A]</span></th>
+                <th align="center" class="tbl1"><span class="corps">Fusible<br>
+                I<sub>n </sub>[A]</span></th>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle"><span class="corps">éclairage, prises commandées, volets </span></td>
+                <td id="tjau1" align="center"><span class="corps">1,5</span></td>
+                <td id="tjau1" align="center"><span class="corps">16</span></td>
+                <td id="tjau1" align="center"><span class="corps">10</span></td>
+                <td id="tjau1" align="middle" rowSpan="7"><table width="100%" border="0">
+<tbody>
+                  <tr>
+                    <th align="middle" width="50%"><span class="corps">conducteur polaires</span></th>
+                    <th align="middle" width="50%"><span class="corps">conducteur de protection</span></th>
+                  </tr>
+                  <tr>
+                    <td align="middle" width="50%"><span class="corps">jusqu'à 16 </span></td>
+                    <td align="middle" width="50%"><span class="corps">idem conducteur polaire</span></td>
+                  </tr>
+                  <tr>
+                    <td id="tjau2" align="middle" width="50%"><span class="corps">&nbsp; 25&nbsp; ou 35 mm<sup>2</sup></span></td>
+                    <td id="tjau2" align="middle" width="50%"><span class="corps">16 mm<sup>2</sup></span></td>
+                  </tr>
+                  <tr>
+                    <td align="middle" width="50%"><span class="corps">50 mm<sup>2</sup>&nbsp; et plus</span></td>
+                    <td align="middle" width="50%"><span class="corps">la moitié des conducteurs polaires
+                    (arrondi au supérieur)</span></td>
+                  </tr>
+</tbody>
+                </table>
+                <p>&nbsp;</p>
+                <table width="100%" border="0">
+<tbody>
+                  <tr>
+                    <th width="100%"><span class="corps">conducteur neutre</span></th>
+                  </tr>
+                  <tr>
+                    <td width="100%"><span class="corps">lors du dimensionnement du conducteur neutre, il faut
+                    tenir compte que le neutre peut conduire parfois plus de courant que les conducteurs
+                    polaires (par exemple en présence d'harmoniques)</span></td>
+                  </tr>
+</tbody>
+                </table>
+                </td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="middle"><span class="corps">VMC</span></td>
+                <td id="tjau2" align="center"><span class="corps">1,5</span></td>
+                <td id="tjau2" align="center"><span class="corps">2</span></td>
+                <td id="tjau2" align="center"><span class="corps">-</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle"><span class="corps">fil pilote, fil de tarification, gestion
+                de l'énergie</span></td>
+                <td id="tjau1" align="center"><span class="corps">1,5</span></td>
+                <td id="tjau1" align="center"><span class="corps">2</span></td>
+                <td id="tjau1" align="center"><span class="corps">-</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="middle"><span class="corps">Prise de courant 16 A maxi 5 socles<br>
+                Prise de courant 16 A maxi 8 socles</span></td>
+                <td id="tjau2" align="center"><span class="corps">1,5<br>
+                2,5</span></td>
+                <td id="tjau2" align="center"><span class="corps">16<br>
+                20</span></td>
+                <td id="tjau2" align="center"><span class="corps">-<br>
+                16</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle"><span class="corps">Prise 16 A pour appareil (L.-L,
+                séchoir, four, etc..)</span></td>
+                <td id="tjau1" align="center"><span class="corps">2,5</span></td>
+                <td id="tjau1" align="center"><span class="corps">20</span></td>
+                <td id="tjau1" align="center"><span class="corps">16</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="middle"><span class="corps">chauffe-eau (non-instantané)</span></td>
+                <td id="tjau2" align="center"><span class="corps">2,5</span></td>
+                <td id="tjau2" align="center"><span class="corps">20</span></td>
+                <td id="tjau2" align="center"><span class="corps">16</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle"><span class="corps">Cuisinière, plaque de cuisson :&nbsp;
+                monophasée<br>
+                Cuisinière, plaque de cuisson :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; triphasée</span></td>
+                <td id="tjau1" align="center"><span class="corps">6<br>
+                2,5</span></td>
+                <td id="tjau1" align="center"><span class="corps">32<br>
+                20</span></td>
+                <td id="tjau1" align="center"><span class="corps">32<br>
+                16</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="middle"><span class="corps">Volets roulants</span></td>
+                <td id="tjau2" align="center"><span class="corps">1,5</span></td>
+                <td id="tjau2" align="center"><span class="corps">16</span></td>
+                <td id="tjau2" align="center"><span class="corps">10</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle"><span class="corps">Autres circuits </span><p><span class="corps">température ambiante 30 °C<br>
+                fils dans gaine (p.e. ICTA)<br>
+                hors isolation thermique<br>
+                sans groupement de circuit</span></td>
+                <td id="tjau1" align="center"><span class="corps">1,5<br>
+                2,5<br>
+                4<br>
+                6<br>
+                10<br>
+                16<br>
+                25<br>
+                35</span></td>
+                <td id="tjau1" align="center"><span class="corps">16<br>
+                20<br>
+                25<br>
+                32<br>
+                40<br>
+                63<br>
+                80<br>
+                90/100</span></td>
+                <td id="tjau1" align="center"><span class="corps">10<br>
+                16<br>
+                20<br>
+                32<br>
+                <br>
+                <br>
+                <br>
+                </span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="middle" colSpan="4"><span class="corps"><em>les valeurs indiquées
+                ne tiennent pas compte des chutes de tension en ligne.</em> </span><p><span class="corps"><em>Il
+                s'agit de section minimum et d'intensité maximum.</em></span></p>
+                <p><span class="corps"><em>exemple : il est autorisé de tirer un circuit de 3 prises en
+                3*2,5mm<sup>2</sup> et de mettre un disjoncteur de 10A</em></span></td>
+              </tr>
+</tbody>
+            </table>
+            <p>(<a href="../../Apelm/Mater/courbefusible_disjon.htm" target="_parent">voir explication</a>
+            de l'intensité différente admise selon le type de coupe-surintensité)</p>
+            <p>Les fils conducteurs seront dimensionnés pour que la&nbsp; chute de tension en ligne
+            ne dépasse pas <strong><font color="#ff0000">3 %</font></strong> pour les circuits
+            d'éclairage et<strong><font color="#ff0000"> 5%</font></strong> pour les autres circuits
+            (sans tenir compte des courants de démarrage des moteurs ou des autres appels courant
+            créer par d'autres appareils).</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre"><a name="chute">chute</a> de
+            tension et longueur max.</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><form name="C1">
+              <h4>Longueur maximum de canalisation&nbsp; en fonction de la chute de tension de la
+              section de la ligne et du courant </h4>
+              <div align="center"><center><table cellPadding="2" border="1">
+<tbody>
+                <tr>
+                  <th class="tbl1"><font color="#FFFFFF"><span class="corps">en monophasé :</span></font></th>
+                  <th class="tbl1"><span class="corps"><font color="#ff0000">en triphasé :</font></span></th>
+                </tr>
+                <tr>
+                  <td><span class="corps"><font color="#0000ff"><em>U</em><sub>alim</sub> :<input onfocus="this.select()" onchange="voirIK(this.form)" size="5" value="230" name="U1"> [V]
+                  &nbsp;chute de tension max. <input onfocus="this.select()" onchange="voirIK(this.form)" size="4" value="4" name="UC">[%]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+                  &nbsp; <em>A</em><sub>ligne</sub> <input onfocus="this.select()" onchange="voirIK(this.form)" size="4" value="1.5" name="AL">[mm<sup>2</sup>]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I
+                  =<input onfocus="this.select()" onchange="voirIK(this.form)" size="3" value="16" name="In">[A]<br>
+                  <strong>longueur maximum &nbsp; <input size="4" value="24.6" name="LM">[m]&nbsp; </strong>&nbsp;(de
+                  la canalisation)</font></span></td>
+                  <td><span class="corps"><font color="#ff0000">U<sub>alim</sub> :3*<input onfocus="this.select()" onchange="voirIK(this.form)" size="5" value="400" name="U13"> [V]
+                  &nbsp;&nbsp; chute de tension max.&nbsp;&nbsp; <input onfocus="this.select()" onchange="voirIK(this.form)" size="4" value="4" name="UC3">[%]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+                  &nbsp; <em>A</em><sub>ligne</sub> <input onfocus="this.select()" onchange="voirIK(this.form)" size="4" value="1.5" name="AL3">[mm<sup>2</sup>]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I
+                  = <input onfocus="this.select()" onchange="voirIK(this.form)" size="3" value="16" name="In3">[A]<br>
+                  <strong>longueur maximum &nbsp; <input size="4" value="49.54" name="LM3">[m]&nbsp; &nbsp;</strong></font></span></td>
+                </tr>
+</tbody>
+              </table>
+              </center></div><p><em>Vous pouvez modifier la tension, la chute de tension admissible la
+              section (attention mettre un point décimal) ou l'intensité . Il s'agit d'une formule
+              simplifiée qui ne tient pas compte du cos phi.&nbsp;La valeur de la résistivité est de
+              0,0175.</em></p>
+              <p>&nbsp;</p>
+              <h4>Calcul de la chute de tension en fonction de la longueur de la ligne, du courant et de
+              l'angle de déphasage :</h4>
+              <div align="center"><center><table cellPadding="2" width="686" border="1">
+<tbody>
+                <tr>
+                  <th width="402" class="tbl1"><span class="corps">caractéristique de la ligne :</span></th>
+                  <th width="268" class="tbl1"><span class="corps"><font color="#FFFFFF">en monophasé&nbsp;
+                  et</font><font color="#0000ff"> </font><font color="#ff0000">en triphasé :</font></span></th>
+                </tr>
+                <tr>
+                  <td width="402"><span class="corps"><font color="#0000ff"><em>U</em><sub>alim</sub> : <input onfocus="this.select()" onchange="voirIK4(this.form)" size="5" value="230" name="UL4"> [V]
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; <em>A</em><sub>ligne</sub>
+                  <input onfocus="this.select()" onchange="voirIK4(this.form)" size="4" value="1.5" name="AL4">[mm<sup>2</sup>]&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I = <input onfocus="this.select()" onchange="voirIK4(this.form)" size="4" value="16" name="In4">[A]<br>
+                  longueur maximum de la canalisation <input onfocus="this.select()" onchange="voirIK4(this.form)" size="4" value="24" name="LM4">[m],
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; cos phi <input onfocus="this.select()" onchange="voirIK4(this.form)" size="4" value="0.8" name="phi4">
+                  [-]<br>
+                  résistivité: <input onfocus="this.select()" onchange="voirIK4(this.form)" size="6" value="0.023" name="rho4"> [ohmsmm<sup>2</sup>/m]
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; réactance linéique <input onfocus="this.select()" onchange="voirIK4(this.form)" size="5" value="0.08" name="XL4">[m</font><font color="#0000ff" face="Symbol">W</font><font color="#0000ff">/m]<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font></span></td>
+                  <td width="268"><span class="corps"><font color="#0000ff">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>chute
+                  de tension max. <input size="4" value="4.11" name="UC41">[%]&nbsp;&nbsp;&nbsp;&nbsp;</strong></font>
+                  </span><p><span class="corps"><font color="#ff0000">&nbsp;&nbsp;<strong>&nbsp; chute de
+                  tension max.&nbsp;<input size="4" value="2.06" name="UC43">[%]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</strong></font></span></td>
+                </tr>
+</tbody>
+              </table>
+              </center></div><p><em>Vous pouvez modifier la tension, les paramètres de gauche. la
+              résistivité par défaut est celle du cuivre en charge, En cas de doute ne pas modifier
+              ces valeurs. Lors de l'emploi de conducteur en aluminium,il faut mettre une résistivité
+              de 0,037 [<font color="#000000">ohmsmm<sup>2</sup>/m</font>] . La
+              valeur de la chute de tension triphasée concerne des circuits équilibré, en cas de fort
+              déséquilibre on prend la valeur monophasée . La tension d'alimentation est la tension
+              mesurée entre phase et neutre.</em></p>
+              <p>&nbsp;</p>
+            </form>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre">Courant <a name="admissible">admissible</a>
+            :</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>le courant admissible&nbsp; dans un conducteur dépend de
+            différents facteurs : </p>
+            <blockquote>
+              <ul>
+                <li>selon la méthode de référence et si <a href="#monophase" target="_self">monophasé</a>
+                  ou <a href="#triphase" target="_self">triphasé</a> </li>
+                <li>type de réseau (1 ou si triphasé déséquilibré :0,84) (f1) </li>
+                <li>risque d'explosion (1 ou si risque d'explosion : 0,85) (f2) </li>
+                <li><a href="image/temperature.htm" target="_self">température ambiante et type de câble</a>
+                  (f3) </li>
+                <li><a href="image/T10.htm" target="_self">mode de pose / méthode de référence et son </a>coefficient
+                  (f4) </li>
+                <li><a href="#joints" target="_self">coefficient pour pose sous conduits et conduits joints</a>
+                  (f5) </li>
+                <li><a href="#groupement" target="_self">groupement de circuits ou câbles multiconducteurs
+                  sur une couche</a> (f6) </li>
+                <li><a href="#couches" target="_self" name="couches">groupements de circuits ou de câbles
+                  multiconducteurs sur plusieurs couches:</a>(f7) </li>
+              </ul>
+              <p>&nbsp;</p>
+            </blockquote>
+            <p>Le coefficient d'installation (f) est égal au produit de chacun de tous les facteurs
+            concernés.</p>
+            <p align="center"><strong><font color="#FF0000">f = f1 * f2 * f3 * f4 * f5 * f6 * f7</font></strong></p>
+            <p align="center">&nbsp;</p>
+            <p>&nbsp; Une installation est protégée contre les surcharges si :</p>
+            <table width="688" border="1">
+<tbody>
+              <tr>
+                <td align="middle" width="188"><font color="#FF0000"><strong><em>I</em><sub>adm </sub>&nbsp;
+                &gt;= &nbsp; K * I<sub>n</sub> / f</strong></font></td>
+                <td align="middle" width="173"><p align="left">Le courant admissible (I<font color="#000000"><sub>adm </sub></font>)&nbsp; dans le conducteur doit être plus grand ou
+                égale&nbsp; au courant nominal du dispositif de protection&nbsp;&nbsp; (I<font color="#000000"><sub>n </sub></font>)&nbsp; ou&nbsp; du courant de réglage d'un relais
+                thermique&nbsp; (I<sub><font color="#000000">th </font></sub>)&nbsp;&nbsp; - multiplié
+                par le facteur K&nbsp; et&nbsp; divisé par le coefficient d'installation (f).</td>
+                <td width="172"><font color="#FF0000"><strong><em>I</em><sub>adm </sub>&gt;=&nbsp; K * I<sub>th</sub>
+                / f</strong></font></td>
+                <td width="131"><p align="left"><font color="#000000"><strong>si :</strong></font></p>
+                <p align="center"><font color="#000000"><strong>disjoncteur</strong></font></p>
+                <p align="center"><font color="#000000"><strong>K=1</strong></font></p>
+                <p align="left">&nbsp;</p>
+                <p align="center"><font color="#000000"><strong>fusible &lt; 16A</strong></font></p>
+                <p align="center"><font color="#000000"><strong>K = 1,31</strong></font></p>
+                <p><font color="#000000"><strong><br>
+                fusible &gt; 10A</strong></font></p>
+                <p align="center"><font color="#000000"><strong>K = 1,1</strong></font></td>
+              </tr>
+</tbody>
+            </table>
+            <p>note&nbsp; le courant de réglage du thermique (<em>I</em><sub><font color="#000000">th
+            </font></sub>)&nbsp; ne doit pas être : <ul>
+              <li>plus petit que le courant d'emploi (du circuit)&nbsp;&nbsp; </li>
+              <li>plus grand que le courant admissible dans la canalisation (<em>I</em><sub><font color="#000000">adm </font></sub>) </li>
+            </ul>
+            <p>&nbsp;</p>
+            <p>exemple :&nbsp; Un appareil tire 250 A. Le courant de réglage peut être de 10%
+            supérieur soit 275 A. Les modes de pose de cette installation sont caractérisé par deux
+            coefficient différent de 1 soit 0,7 et 0,85.&nbsp; L'effet thermique de ce courant avec
+            ces modes de pose correspond&nbsp;&nbsp; à 275 /(0,7 * 0,85) = 462 A. La section du
+            câble doit donc être adaptée à cette intensité (fictive) soit être de 240 mm<sup>2</sup>
+            à la place de 95 mm<sup>2</sup> (sans augmenter la valeur du courant nominal des fusible
+            gG).</p>
+            <p>&nbsp;</p>
+            <p>Il y a lieu de vérifier ensuite si la <a href="#chute" target="_self">chute de tension
+            en ligne</a> est admissible.</p>
+            <p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre">coefficient</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p>coefficient pour pose sous conduits et conduits <a name="joints">joints</a> _&nbsp;&nbsp; (f5)</p>
+            <table width="100%" border="1">
+<tbody>
+              <tr>
+                <th align="middle" width="16%" colSpan="2" rowSpan="2" class="tbl1"><span class="corps"><a href="image/T10.htm" target="_self">mode de pose</a></span></th>
+                <th align="middle" width="84%" colSpan="12" class="tbl1"><span class="corps">nombre de
+                conduits disposés horizontalement</span></th>
+              </tr>
+              <tr>
+                <th id="tjau1" align="middle" width="40%" colSpan="6"><p align="center"><span class="corps"><a href="image/T521311.htm" target="_self">1, 2, 3, 3A, 4, 4A, 22, 22A, 23,
+                23A, 41, 42</a></span></th>
+                <th id="tjau2" align="middle" width="44%" colSpan="6"><p align="center"><span class="corps"><a href="image/T521311.htm" target="_self">5, 5A, 24, 24A</a></span></th>
+              </tr>
+              <tr>
+                <td align="middle" width="7%" class="tbl1"><span class="corps">vertical</span></td>
+                <td align="middle" width="9%" class="tbl1"><span class="corps">n. conduits </span></td>
+                <td id="tjau1" align="center" width="5%"><span class="corps">1</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">2</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">3</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">4</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">5</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">6</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">1</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">2</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">3</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">4</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">5</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">6</span></td>
+              </tr>
+              <tr>
+                <td align="middle" width="7%" class="tbl1"><span class="corps">1</span></td>
+                <td align="middle" width="9%" class="tbl1">&nbsp;</td>
+                <td id="tjau1" align="center" width="5%"><span class="corps">1</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,94</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,91</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,88</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,87</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,86</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">1</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,87</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,77</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,72</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">0,68</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">0,65</span></td>
+              </tr>
+              <tr>
+                <td align="middle" width="7%" class="tbl1"><span class="corps">2</span></td>
+                <td align="middle" width="9%" class="tbl1">&nbsp;</td>
+                <td id="tjau1" align="center" width="5%"><span class="corps">0,92</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,87</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,84</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,81</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,80</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,79</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,87</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,71</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,62</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,57</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">0,53</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">0,50</span></td>
+              </tr>
+              <tr>
+                <td align="middle" width="7%" class="tbl1"><span class="corps">3</span></td>
+                <td align="middle" width="9%" class="tbl1">&nbsp;</td>
+                <td id="tjau1" align="center" width="5%"><span class="corps">0,85</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,81</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,78</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,76</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,75</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,74</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,77</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,62</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,53</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,48</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">0,45</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">0,42</span></td>
+              </tr>
+              <tr>
+                <td align="middle" width="7%" class="tbl1"><span class="corps">4</span></td>
+                <td align="middle" width="9%" class="tbl1">&nbsp;</td>
+                <td id="tjau1" align="center" width="5%"><span class="corps">0,82</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,78</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,74</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,73</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,72</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,72</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,72</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,57</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,48</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,44</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">0,40</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">0,38</span></td>
+              </tr>
+              <tr>
+                <td align="middle" width="7%" class="tbl1"><span class="corps">5</span></td>
+                <td align="middle" width="9%" class="tbl1">&nbsp;</td>
+                <td id="tjau1" align="center" width="5%"><span class="corps">0,80</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,76</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,72</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,71</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,70</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,70</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,68</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,53</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,45</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0.40</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">0,37</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">0,35</span></td>
+              </tr>
+              <tr>
+                <td align="middle" width="7%" class="tbl1"><span class="corps">6</span></td>
+                <td align="middle" width="9%" class="tbl1">&nbsp;</td>
+                <td id="tjau1" align="center" width="5%"><span class="corps">0,79</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,75</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,71</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,70</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,69</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,68</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,65</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,50</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,42</span></td>
+                <td id="tjau2" align="center" width="7%"><span class="corps">0,38</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">0,35</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">0,32</span></td>
+              </tr>
+</tbody>
+            </table>
+            <p>&nbsp;</p>
+            <p>coefficient pour <a name="groupement">groupement</a> de circuits ou câbles
+            multiconducteurs sur une couche : (f6)</p>
+            <table width="100%" border="1">
+<tbody>
+              <tr>
+                <th align="center" width="11%" rowSpan="2"><span class="corps"><a href="image/T10.htm" target="_self">mode de pose</a></span></th>
+                <th align="middle" width="89%" colSpan="12" class="tbl1"><span class="corps">nombre de
+                circuits ou de câbles multiconducteurs</span></th>
+              </tr>
+              <tr>
+                <th align="center" width="4%" class="tbl1"><span class="corps">1</span></th>
+                <th align="center" width="6%" class="tbl1"><span class="corps">2</span></th>
+                <th align="center" width="7%" class="tbl1"><span class="corps">3</span></th>
+                <th align="center" width="8%" class="tbl1"><span class="corps">4</span></th>
+                <th align="center" width="8%" class="tbl1"><span class="corps">5</span></th>
+                <th align="center" width="8%" class="tbl1"><span class="corps">6</span></th>
+                <th align="center" width="8%" class="tbl1"><span class="corps">7</span></th>
+                <th align="center" width="8%" class="tbl1"><span class="corps">8</span></th>
+                <th align="center" width="8%" class="tbl1"><span class="corps">9</span></th>
+                <th align="center" width="8%" class="tbl1"><span class="corps">12</span></th>
+                <th align="center" width="8%" class="tbl1"><span class="corps">16</span></th>
+                <th align="center" width="8%" class="tbl1"><span class="corps">20</span></th>
+              </tr>
+              <tr>
+                <th align="center" width="11%"><span class="corps"><a href="image/T521311.htm" target="_self">1 à 5A + 21 à 43 + 71</a></span></th>
+                <td id="tjau1" align="center" width="4%"><span class="corps">1</span></td>
+                <td id="tjau1" align="center" width="6%"><span class="corps">0,80</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,70</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,65</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,60</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,55</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,55</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,50</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,50</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,54</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,40</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,40</span></td>
+              </tr>
+              <tr>
+                <th align="center" width="11%"><span class="corps"><a href="image/T521311.htm" target="_self">11, 12</a></span></th>
+                <td id="tjau1" align="center" width="4%"><span class="corps">1</span></td>
+                <td id="tjau1" align="center" width="6%"><span class="corps">0,85</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,79</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,75</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,73</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,72</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,72</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,71</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,70</span></td>
+                <td id="tjau1" align="center" width="24%" colSpan="3" rowSpan="4"><span class="corps">pas
+                de facteur de réduction supplémentaire pour plus de 9 circuits</span></td>
+              </tr>
+              <tr>
+                <th align="center" width="11%"><span class="corps"><a href="image/T521311.htm" target="_self">11A</a></span></th>
+                <td id="tjau1" align="center" width="4%"><span class="corps">1</span></td>
+                <td id="tjau1" align="center" width="6%"><span class="corps">0,85</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,76</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,72</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,72</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,67</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,66</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,65</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,64</span></td>
+              </tr>
+              <tr>
+                <th align="center" width="11%"><span class="corps"><a href="image/T521311.htm" target="_self">13</a></span></th>
+                <td id="tjau1" align="center" width="4%"><span class="corps">1</span></td>
+                <td id="tjau1" align="center" width="6%"><span class="corps">0,88</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,82</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,77</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,77</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,73</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,73</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,72</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,72</span></td>
+              </tr>
+              <tr>
+                <th align="center" width="11%"><span class="corps"><a href="image/T521311.htm" target="_self">14, 15, 16, 17</a></span></th>
+                <td id="tjau1" align="center" width="4%"><span class="corps">1</span></td>
+                <td id="tjau1" align="center" width="6%"><span class="corps">0,88</span></td>
+                <td id="tjau1" align="center" width="7%"><span class="corps">0,82</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,80</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,80</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,79</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,79</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,78</span></td>
+                <td id="tjau1" align="center" width="8%"><span class="corps">0,78</span></td>
+              </tr>
+</tbody>
+            </table>
+            <p>&nbsp;</p>
+            <p>coefficient pour groupements de circuits ou de câbles multiconducteurs sur plusieurs <a name="couches">couches</a>: (f7)</p>
+            <div align="center"><center><table width="80%" border="1">
+<tbody>
+              <tr>
+                <th align="center" width="50%" class="tbl1"><span class="corps">nombre de couches</span></th>
+                <th align="center" width="50%" class="tbl1"><span class="corps">facteur de correction</span></th>
+              </tr>
+              <tr>
+                <td id="tjau1" align="center" width="50%"><span class="corps">2</span></td>
+                <td id="tjau2" align="center" width="50%"><span class="corps">0,80</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="center" width="50%"><span class="corps">3</span></td>
+                <td id="tjau2" align="center" width="50%"><span class="corps">0,73</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="center" width="50%"><span class="corps">4 ou 5</span></td>
+                <td id="tjau2" align="center" width="50%"><span class="corps">0,70</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="center" width="50%"><span class="corps">6, 7 ou 8</span></td>
+                <td id="tjau2" align="center" width="50%"><span class="corps">0,68</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="center" width="50%"><span class="corps">9 et plus</span></td>
+                <td id="tjau2" align="center" width="50%"><span class="corps">0,66</span></td>
+              </tr>
+</tbody>
+            </table>
+            </center></div><p>&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><h2 class="titre">Intensité admissible en
+            régime permanent pour des installations en BT.</h2>
+            </td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">&nbsp;<p><strong><font color="#ff0000">En <a name="triphase">triphasé</a>
+            &nbsp; conducteur en cuivre</font></strong></p>
+            <table width="100%" border="1">
+<tbody>
+              <tr>
+                <th align="middle" width="9%" class="tbl1">&nbsp;</th>
+                <th align="middle" width="64%" colSpan="7" class="tbl1"><p align="center"><span class="corps">type de câble</span></th>
+              </tr>
+              <tr>
+                <th align="middle" width="9%" class="tbl1"><p align="left"><span class="corps">sections</span></th>
+                <th align="middle" width="27%" colSpan="3" class="tbl1"><p align="center"><span class="corps">PVC</span></th>
+                <th align="middle" width="9%" rowSpan="2" class="tbl1"><span class="corps"><font color="#FFFFFF"><a href="image/T10.htm" target="_self">F</a></font> en&nbsp; PVC<br>
+                <font color="#FFFFFF"><a href="image/T10.htm" target="_self">B</a> </font>en PR</span></th>
+                <th align="middle" width="27%" colSpan="3" class="tbl1"><p align="center"><span class="corps">PR</span></th>
+              </tr>
+              <tr>
+                <th align="middle" width="9%" class="tbl1">&nbsp;</th>
+                <th align="center" width="9%" class="tbl1"><u><a href="image/T10.htm" target="_self"><font color="#FFFFFF"><span class="corps">B</span></font></a></u></th>
+                <th align="center" width="9%" class="tbl1"><font color="#FFFFFF"><span class="corps"><a href="image/T10.htm" target="_self">C</a></span></font></th>
+                <th align="center" width="9%" class="tbl1"><font color="#FFFFFF"><span class="corps"><a href="image/T10.htm" target="_self">E</a></span></font></th>
+                <th align="center" width="9%" class="tbl1"><font color="#FFFFFF"><span class="corps"><a href="image/T10.htm" target="_self">C</a></span></font></th>
+                <th align="center" width="9%" class="tbl1"><font color="#FFFFFF"><span class="corps"><a href="image/T10.htm" target="_self">E</a></span></font></th>
+                <th align="center" width="9%" class="tbl1"><font color="#FFFFFF"><span class="corps"><a href="image/T10.htm" target="_self">F</a></span></font></th>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">1,5 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">15,5</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">17,5</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">18,5</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">19,5</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">22</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">23</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">24</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">2,5 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">21</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">24</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">25</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">27</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">30</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">31</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">33</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">4 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">28</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">32</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">34</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">36</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">40</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">42</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">45</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">6 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">36</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">41</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">43</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">48</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">51</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">54</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">58</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">10 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">50</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">57</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">60</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">63</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">70</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">75</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">80</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="middle" width="9%"><span class="corps">16 mm<sup>2</sup></span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">68</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">76</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">80</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">85</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">94</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">100</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">107</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">25 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">89</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">96</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">101</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">112</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">119</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">127</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">138</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">35 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">110</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">119</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">126</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">138</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">147</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">158</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">169</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">50 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">134</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">144</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">153</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">168</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">179</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">192</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">207</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">70 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">171</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">184</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">196</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">213</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">229</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">246</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">168</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">90 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">207</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">223</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">238</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">258</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">278</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">298</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">328</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">120 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">239</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">259</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">276</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">299</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">322</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">346</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">382</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="middle" width="9%"><span class="corps">150 mm<sup>2</sup></span></td>
+                <td id="tjau2" align="center" width="9%">&nbsp;</td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">299</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">319</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">344</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">371</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">395</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">441</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">185 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">341</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">364</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">392</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">424</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">450</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">506</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">240 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">403</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">430</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">461</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">500</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">538</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">599</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">300 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">464</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">497</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">530</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">576</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">621</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">693</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">400 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">(656)</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">656</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">754</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">825</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">500 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">(749)</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">749</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">868</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">946</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">630 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">(855)</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">855</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">1005</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">1033</span></td>
+              </tr>
+</tbody>
+            </table>
+            <p><a href="image/Iadm.htm" target="_self">Voir calcul général </a>(inclus aluminium)</p>
+            <p>&nbsp;</p>
+            <p><font color="#0000ff"><strong>En <a name="monophase">monophasé</a> &nbsp;&nbsp;
+            conducteur en cuivre</strong></font></p>
+            <table width="100%" border="1">
+<tbody>
+              <tr>
+                <th align="middle" width="9%" class="tbl1">&nbsp;</th>
+                <th align="middle" width="27%" colSpan="3" class="tbl1"><p align="center"><span class="corps">PVC</span></th>
+                <th align="middle" width="8%" rowSpan="2" class="tbl1"><p align="center"><span class="corps"><font color="#FFFFFF"><a href="image/T10.htm" target="_self">F</a></font> en
+                PVC<br>
+                <font color="#FFFFFF"><a href="image/T10.htm" target="_self">B</a></font> en PR</span></th>
+                <th align="middle" width="28%" colSpan="3" class="tbl1"><p align="center"><span class="corps">PR</span></th>
+              </tr>
+              <tr>
+                <th align="middle" width="9%" class="tbl1">&nbsp;</th>
+                <th align="center" width="9%" class="tbl1"><font color="#FFFFFF"><span class="corps"><a href="image/T10.htm" target="_self">B</a></span></font></th>
+                <th align="center" width="9%" class="tbl1"><font color="#FFFFFF"><span class="corps"><a href="image/T10.htm" target="_self">C</a></span></font></th>
+                <th align="center" width="9%" class="tbl1"><font color="#FFFFFF"><span class="corps"><a href="image/T10.htm" target="_self">E</a></span></font></th>
+                <th align="center" width="10%" class="tbl1"><font color="#FFFFFF"><span class="corps"><a href="image/T10.htm" target="_self">C</a></span></font></th>
+                <th align="center" width="9%" class="tbl1"><font color="#FFFFFF"><span class="corps"><a href="image/T10.htm" target="_self">E</a></span></font></th>
+                <th align="center" width="9%" class="tbl1"><font color="#FFFFFF"><span class="corps"><a href="image/T10.htm" target="_self">F</a></span></font></th>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">1,5 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">17,5</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">19,5</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">22</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">23</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">24</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">26</span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">2,5 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">24</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">27</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">30</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">31</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">33</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">36</span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">4 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">32</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">36</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">40</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">42</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">45</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">49</span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">6 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">41</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">48</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">51</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">54</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">58</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">63</span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">10 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">57</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">63</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">70</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">75</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">80</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">86</span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="middle" width="9%"><span class="corps">16 mm<sup>2</sup></span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">76</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">85</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">94</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">100</span></td>
+                <td id="tjau2" align="center" width="10%"><span class="corps">107</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">115</span></td>
+                <td id="tjau2" align="center" width="9%">&nbsp;</td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">25 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">96</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">112</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">119</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">127</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">138</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">149</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">161</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">35 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">119</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">138</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">147</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">158</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">169</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">185</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">200</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">50 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">144</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">168</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">179</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">192</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">207</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">225</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">242</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">70 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">184</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">213</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">229</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">246</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">168</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">289</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">310</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">90 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">223</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">258</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">278</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">298</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">328</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">352</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">377</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">120 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">259</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">299</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">322</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">346</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">382</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">410</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">437</span></td>
+              </tr>
+              <tr>
+                <td id="tjau2" align="middle" width="9%"><span class="corps">150 mm<sup>2</sup></span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">299</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">344</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">371</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">395</span></td>
+                <td id="tjau2" align="center" width="10%"><span class="corps">441</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">473</span></td>
+                <td id="tjau2" align="center" width="9%"><span class="corps">504</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">185 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">341</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">392</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">424</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">450</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">506</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">542</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">575</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">240 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">403</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">461</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">500</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">538</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">599</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">641</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">679</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">300 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">464</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">530</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">576</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">621</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">693</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">741</span></td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">783</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">400 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">656</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">754</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">825</span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">940</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">500 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">749</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">868</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">946</span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">1083</span></td>
+              </tr>
+              <tr>
+                <td id="tjau1" align="middle" width="9%"><span class="corps">630 mm<sup>2</sup></span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">855</span></td>
+                <td id="tjau2" align="center" width="8%"><span class="corps">1005</span></td>
+                <td id="tjau1" align="center" width="10%"><span class="corps">1033</span></td>
+                <td id="tjau1" align="center" width="9%">&nbsp;</td>
+                <td id="tjau1" align="center" width="9%"><span class="corps">1254</span></td>
+              </tr>
+</tbody>
+            </table>
+            <p><a href="image/Iadm.htm" target="_self">Voir calcul général </a>(inclus aluminium)</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    </div><div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><a href="../TV/TV_index.htm" target="_parent"><img src="../../Divers/Fond/titre.gif" alt="titre.gif (1044 octets)" WIDTH="40" HEIGHT="40"></a></td>
+        <td width="50%"><p align="right"><a href="../../index.htm" target="_parent"><img src="../../Divers/Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" WIDTH="40" HEIGHT="40"></a></td>
+      </tr>
+    </table>
+    </center></div></td>
+  </tr>
+</table>
+</body>
+<script language="JavaScript"> <!--
+function click()
+{
+if (event.button==2)
+{
+alert('dS_de_M vous remercie pour votre visite');
+}
+}
+document.onmousedown=click
+//-->
+</script>
+
+</html>

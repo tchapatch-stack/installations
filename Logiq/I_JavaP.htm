@@ -1,0 +1,1505 @@
+<html>
+
+<head>
+<title>Javadoc</title>
+<meta NAME="GENERATOR" CONTENT="dS_de_Mo">
+<meta NAME="description" CONTENT="description du langage Java application 1.0.2 avec exemples, 
+cours Java pour t&#142;l&#142;maticiens">
+<meta NAME="Keywords" CONTENT="description,langage, Java application 1.0.2 ">
+<link rel="stylesheet" Type="Text/css" href="../Electr/Code11s.css">
+<style type="text/css">
+.auto-style1 {
+	text-align: center;
+}
+</style>
+</head>
+
+<body>
+<h1 ALIGN="CENTER"><a NAME="TITRE"></a>Java - Application (java 1.0.2) </h1>
+
+<p>Une application Java est un programme de gestion de donn�es comme tant d'autre. Elle
+doit pouvoir faire appel � d'autres classes de la bibliot�que fournie.</p>
+
+<p>Une classe doit �tre �crite avec un traitement de texte (document.java) puis
+compil�e - Mac : tirer le fichier sur l'ic�ne du compilateur; PC : ex�cuter la commande
+<i>javac document.java </i>depuis le r�pertoir contenant Javac . Le document compil�
+portera le m�me nom que le fichier source mais avec l'extension <b>.CLASS</b>.Pour cr�er
+des classes, il faut avoir un compilateur, alors que les bibloth�ques sont fournies avec
+le quit de d�velloppemet.</p>
+
+<p>Pour lancer l'application, il s'uffit de faire un double clic sur son ic�ne (
+�ventuellement mettre � jour l'Autoexe).</p>
+
+<p>&nbsp;</p>
+
+<blockquote>
+  <table BORDER="0" CELLPADDING="1" WIDTH="100%">
+    <tr>
+      <td><ul>
+        <li><a HREF="#INTRO">Introduction</a> <p>&nbsp;</p>
+        </li>
+        <li><a HREF="#VARA">les variables</a> </li>
+      </ul>
+      <h5>textes:</h5>
+      <ul>
+        <li><a HREF="#TEXTE">inscrire du texte</a> ( dessiner du texte) <ul>
+            <li><a HREF="#FONT">fontes</a> </li>
+            <li><a HREF="#COUL">couleur</a> <p>&nbsp;</p>
+            </li>
+          </ul>
+        </li>
+        <li><a HREF="#PARAM">passage de param�tres</a> </li>
+        <li><a HREF="#COMMENT">commentaires</a> </li>
+      </ul>
+      </td>
+      <td><h4>dessins</h4>
+      <ul>
+        <li><a HREF="#LIGN">dessine des lignes :</a> <p>&nbsp;</p>
+        </li>
+        <li>formes: <ul>
+            <li><a HREF="#RECT">rectangle</a> </li>
+            <li><a HREF="#RECTR">rectangle</a> � coin arrondi </li>
+            <li><a HREF="#DRECTV">rectangle</a> en relief </li>
+            <li><a HREF="#DRECT">rectangle</a> plein en relief <p>&nbsp;</p>
+            </li>
+          </ul>
+        </li>
+        <li><a HREF="#COUR">dessine des polygones (courbes - sinus)</a> </li>
+        <li><a HREF="#OVAL">divers</a> - oval, arc -(exemples) <p>&nbsp;</p>
+        </li>
+        <li><a HREF="#RAFR">rafra�chissement</a> du graphique </li>
+      </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><h4>cr�ation de conr�les</h4>
+      <ul>
+        <li><a HREF="#LABE">Etiquettes</a> - texte sur une ligne - (Label) </li>
+        <li><a HREF="#CHAM">Champs texte</a> - un rectangle pour entrer un texte - (TextField) </li>
+        <li><a HREF="#ZONE1">zone de texte</a> - idem champ texte mais sur plusieurs lignes -
+          (TextArea) </li>
+        <li><a HREF="#CASE">cases � cocher</a> - bouton radio - (Checkbox) </li>
+        <li><a HREF="#BOUT">boutons d'option</a> - bouton radio mais un seul actif par groupe -
+          (CheckboxGroup) </li>
+        <li><a HREF="#LISTD">Listes d�roulantes</a> - choix d'une option parmis plusieurs dont une
+          seule est visible &quot;au repos&quot; (Choice) </li>
+        <li><a HREF="../index.htm#ZLIST">zones de listes</a> -choix d'optio </li>
+        <li>ns parmis plusieurs dont plusieurs sont visibles &quot;au repos&quot; (List) </li>
+        <li><a HREF="../index.htm#BOUTC">Boutons de commande</a> - (Button) </li>
+      </ul>
+      </td>
+      <td><h4>gestion des �v�nements de contr�les </h4>
+      <blockquote>
+        <p>&nbsp;</p>
+      </blockquote>
+      <ul>
+        <li><a HREF="#ECASE">case � cocher</a> - s�lection de boutons radio </li>
+        <li><a HREF="#EBOUT">bouton d'option</a> - s�lection d'un bouton radio </li>
+        <li><a HREF="#ELISTD">liste d�roulante</a> - s�lection d'une option dans une liste dont
+          seul la premi�re option est visible </li>
+        <li><a HREF="#ELISTD">Zone de liste</a>s - s�lection d'options dans une liste dont
+          plusieurs options sont visibles </li>
+        <li><a HREF="#EBOUTC">bouton de commande</a> </li>
+      </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><h4>Souris</h4>
+      <ul>
+        <li><a HREF="#SOUR1">enfoncement du bouton de la souris</a> </li>
+        <li><a HREF="#SOUR2">rel�chement de la souris</a> </li>
+        <li><a HREF="#SOUR3">entr�e dans la zone graphique</a> </li>
+        <li><a HREF="#SOUR4">Sortie de la zone graphique</a> </li>
+        <li><a HREF="#SOUR5">d�placement de la souris</a> </li>
+        <li><a HREF="#SOUR6">d�placement avec bouton de gauche enfonc�</a> </li>
+      </ul>
+      </td>
+      <td><h4>Application dans une fen�tre</h4>
+      <ul>
+        <li><a HREF="#AINTRO">introduction</a> </li>
+        <li><a HREF="#GESTION">gestion de la fen�tre</a> </li>
+        <li><a HREF="../index.htm#MENU">menu</a> - affichage </li>
+        <li><a HREF="#GMENU">menu</a> - gestion des commandes </li>
+      </ul>
+      <p>&nbsp; </td>
+    </tr>
+  </table>
+</blockquote>
+
+<hr>
+
+<p><b><i><font COLOR="#000000"><a NAME="INTRO"></a></p>
+</font></i>
+
+<p>Introduction :</b> </p>
+
+<p>Pour cr�er une Application, il faut un �diteur de texte (m�me rudimentaire). Il faut
+une compilateur et un peu de patience.</p>
+
+<p>Le document initial doit avoir l'expention <font COLOR="#AF0000">.java </font></p>
+
+<p><font COLOR="#000000">Pour le compiler :</font></p>
+
+<blockquote>
+  <p><font COLOR="#000000">Sur mac: tirer l'ic�ne du document xxx.java sur celle du
+  compilateur est c'est d�j� fini.</font></p>
+  <p>&nbsp;</p>
+  <p><font COLOR="#000000">Pour Windows: faire appel aux commande dos, trouver le fichier
+  dans lequel se trouve le compilateur</font></p>
+  <p><font COLOR="#000000">(par exemple : </font><font COLOR="#00AF00">c:\Javadoc\jdk102\</font><font COLOR="#AF0000">bin</font><font COLOR="#000000"> )</font></p>
+  <p><font COLOR="#000000">depuis cet endroit, s'il vous reste du temps, envoyer la commande
+  suivant (il est pr�f�rable de mettre le document </font><font COLOR="#AF0000">.java</font><font COLOR="#000000"> dans le bin, sinon il faut entrer son adresse compl�te et prier - puis
+  eventuellement quand m�me mettre le document dans le bin...)</font></p>
+  <p><font COLOR="#AF0000">javac</font><font COLOR="#000000"> </font><font COLOR="#00AF00">nom_doc</font><font COLOR="#AF0000">.java</font> </p>
+  <p>&nbsp;</p>
+</blockquote>
+
+<p><font COLOR="#000000">Apr�s cette op�ration, il y deux possibilit�s:</font></p>
+
+<blockquote>
+  <p><font COLOR="#000000">a) Il y a quelque(s) erreur(s) de programmations (cas le plus
+  fr�quent) : corriger les premi�res erreurs (inutile de vouloir toutes les rechercher) et
+  recommencer la tentative de compilation.</font></p>
+  <p>&nbsp;</p>
+  <p><font COLOR="#000000">b) Il arrive parfois que le compilateur vous informe que tout
+  c'est bien pass� ( ce qui veut dire qu'il n'y pas d'erreur de syntaxe, mais pas que votre
+  programme est juste ...). Dans ce cas vous trouverez un nouveau document </font><font COLOR="#00AF00">nom_doc</font><font COLOR="#AF0000">.class</font> </p>
+</blockquote>
+
+<p><font COLOR="#000000">C'est ce fichier qui sera utile pour l'execution de votre
+programme. Mais ne jeter pas le </font><font COLOR="#AF0000">.java</font><font COLOR="#000000"> trop vite, car il se peut que vous vouliez une fois faire une
+modification de votre programme.</font></p>
+
+<p>&nbsp;</p>
+
+<p><font COLOR="#000000">Les classes auront la structure suivante:</font></p>
+
+<p><font COLOR="#AF0000">public class </font><font COLOR="#00AF00">NOM_JUSTE</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">{</font></p>
+  <p><font COLOR="#AF0000">public static void main (String args[])</font><font COLOR="#000000"> // il faut une fonction &quot;main&quot; pour d�marrer l'application</font></p>
+  <blockquote>
+    <p><font COLOR="#AF0000">{</font></p>
+    <p><font COLOR="#AF0000">bla,bla;</font></p>
+    <p><font COLOR="#AF0000">}</font></p>
+  </blockquote>
+  <p><font COLOR="#AF0000">fonctions et instructions</font></p>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td>d�finition d'une classe avec ou sans passage de param�tres </td>
+    <td><p ALIGN="CENTER">commentaires : </td>
+  </tr>
+  <tr>
+    <td><font COLOR="#AF0000">public class </font><font COLOR="#00AF00">Courant</font><p><font COLOR="#AF0000">{</font></p>
+    <p><font COLOR="#AF0000">double</font><font COLOR="#00AF00"> tension</font><font COLOR="#AF0000">;</font></p>
+    <p><font COLOR="#AF0000">double</font><font COLOR="#00AF00"> impedance;</font></p>
+    <p><font COLOR="#AF0000">public</font><font COLOR="#00AF00"> Courant</font><font COLOR="#AF0000">()</font></p>
+    <blockquote>
+      <p><font COLOR="#AF0000">{</font></p>
+      <p><b><font COLOR="#00AF00">tension</font></b><font COLOR="#AF0000"> = </font><font COLOR="#00AF00">230</font><font COLOR="#AF0000">;</font> </p>
+      <p><b><font COLOR="#00AF00">impedance</font></b><font COLOR="#AF0000"> = </font><font COLOR="#00AF00">23</font><font COLOR="#AF0000">;</font> </p>
+      <p><font COLOR="#AF0000">}</font></p>
+    </blockquote>
+    <p><font COLOR="#AF0000">public</font><font COLOR="#00AF00"> Courant</font><font COLOR="#AF0000">(double </font><font COLOR="#00AF00">t</font><font COLOR="#AF0000">,
+    double </font><font COLOR="#00AF00">i</font><font COLOR="#AF0000">)</font> </p>
+    <blockquote>
+      <p><font COLOR="#AF0000">{</font></p>
+      <p><b><font COLOR="#00AF00">tension</font></b><font COLOR="#AF0000"> =<b> </font><font COLOR="#00AF00">t</font></b><font COLOR="#AF0000">;</font> </p>
+      <p><b><font COLOR="#00AF00">impedance</font></b><font COLOR="#AF0000"> = </font><b><font COLOR="#00AF00">i</font></b><font COLOR="#AF0000">;</font> </p>
+      <p><font COLOR="#AF0000">}</font></p>
+    </blockquote>
+    <p><font COLOR="#AF0000">static public </font><font COLOR="#00AF00"><b>double</b> CalculI</font><font COLOR="#AF0000">()</font></p>
+    <blockquote>
+      <p><font COLOR="#AF0000">{</font></p>
+      <p><font COLOR="#AF0000">return </font><b><font COLOR="#00AF00">tension</font></b><font COLOR="#AF0000"> / </font><b><font COLOR="#00AF00">impedance</font></b><font COLOR="#AF0000">;</font> </p>
+      <p><font COLOR="#AF0000">}</font></p>
+    </blockquote>
+    <p><font COLOR="#AF0000">}</font> </td>
+    <td>nom de la classe<p>marque le d�but de la classe</p>
+    <p><font COLOR="#000000">d�clare une variable double : tension</font></p>
+    <p><font COLOR="#000000">d�clare une variable double : impedance</font></p>
+    <p><font COLOR="#000000">d�fini une fonction sans param�tre : Courant()</font></p>
+    <p><font COLOR="#000000">ouvre la fonction Courant()</font> </p>
+    <p><font COLOR="#000000">initiale la valeur de la variable tension � 230</font></p>
+    <p><font COLOR="#000000">initiale la valeur de la variable impedance � 23</font></p>
+    <p><font COLOR="#000000">ferme la fonction Courant()</font> </p>
+    <p><font COLOR="#000000">d�fini une fonction avec param�tre -double: Courant(t,i)</font></p>
+    <p><font COLOR="#000000">ouvre la fonction Courant(t,i)</font></p>
+    <p><font COLOR="#000000">initiale la valeur de la variable tension � la valeur de t</font></p>
+    <p><font COLOR="#000000">initiale la valeur de la variable impedance � la valeur de i</font></p>
+    <p><font COLOR="#000000">ferme la fonction Courant(t,i)</font></p>
+    <p><font COLOR="#000000">d�fini la fonction de calcul : CalculI()</font></p>
+    <p><font COLOR="#000000">ouvre la fonction CalculI()</font> </p>
+    <p><font COLOR="#000000">calcul la valeur � retourner</font></p>
+    <p><font COLOR="#000000">ferme la foction CalculI()</font> </p>
+    <p><font COLOR="#000000">ferme la classe Courant</font> </td>
+  </tr>
+</table>
+
+<p>&nbsp;</p>
+
+<p>Le programme appellant serait :</p>
+
+<p><font COLOR="#AF0000">import java.awt.*;</font></p>
+
+<p><font COLOR="#AF0000">import </font><b><font COLOR="#00AF00">Courant</font></b><font COLOR="#AF0000">;</font> </p>
+
+<p><font COLOR="#AF0000">public class </font><font COLOR="#00AF00">Pour_voir</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">{</font></p>
+  <p><font COLOR="#00AF00"><b>Courant</b> Circuit1</font><font COLOR="#AF0000"> = new </font><b><font COLOR="#00AF00">Courant </font></b><font COLOR="#AF0000">(); </font><font COLOR="#000000">//
+  d�finit un objet Courant (sans param�tre) de la classe Courant</font></p>
+  <p><font COLOR="#00AF00">double reponse1</font><font COLOR="#AF0000">= </font><b><font COLOR="#00AF00">Circuit1</font></b><font COLOR="#AF0000">.</font><b><font COLOR="#00AF00">CalculI</font></b><font COLOR="#AF0000">();</font><font COLOR="#000000">// re�oit en retour la valeur 230/23 soit
+  reponse1 contient le double 10</font></p>
+  <p><font COLOR="#00AF00"><b>Courant</b> Circuit2</font><font COLOR="#AF0000"> = new </font><b><font COLOR="#00AF00">Courant </font></b><font COLOR="#AF0000">(</font><font COLOR="#00AF00">111</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">37</font><font COLOR="#AF0000">); </font><font COLOR="#000000">// d�finit un objet Courant (avec param�tre) de la classe Courant</font></p>
+  <p><font COLOR="#00AF00">double reponse2</font><font COLOR="#AF0000">= </font><b><font COLOR="#00AF00">Circuit2</font></b><font COLOR="#AF0000">.</font><b><font COLOR="#00AF00">CalculI</font></b><font COLOR="#AF0000">();</font><font COLOR="#000000">// re�oit en retour la valeur 111/37 soit
+  reponse2 contient le double 3</font></p>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<hr>
+
+<p><b><i><font COLOR="#000000"><a NAME="VARG"></a></p>
+</font></i>
+
+<p>Les variables :</b> </p>
+
+<p>Les variables seront d�clar�es diff�remment si elle sont employ�es dans une Applet
+ou un script. Le nom d'une variable doit toujours commencer par une lettre (toutefois il
+peut contenir des chiffres, des $ ou des _ dans la site de son nom, </p>
+
+<p>ex. <font COLOR="#00AF00">c_est_mon_nom_24 </font>est juste ma<font COLOR="#000000">is
+pas</font><font COLOR="#00AF00"> c'est mon nom</font>)</p>
+
+<p>Pour le d�tail de diff�rent type de variable, voir &quot;variables&quot; dans le
+document JAVA.</p>
+
+<p><b>Dur�e de vie :</b> la dur�e de vie d'une variable est celle de la partie de
+programme dans laquelle elle est d�clar�e :</p>
+
+<blockquote>
+  <table BORDER="0" CELLPADDING="1" WIDTH="100%">
+    <tr>
+      <td width="4">1) </td>
+      <td>si elle est d�clar�e dans une classe : elle contient la m�me valeur (si inchang�e
+      par le programme) durant toute l'utilisation de cette classe. </td>
+    </tr>
+    <tr>
+      <td>2) </td>
+      <td>si elle est d�clar�e dans une fonction : elle contient la m�me valeur (si
+      inchang�e par une instruction) durant toute l'utilisation de cette fonction. </td>
+    </tr>
+    <tr>
+      <td>3) </td>
+      <td>si elle est d�clar�e dans une boucle : elle contient la m�me valeur (si inchang�e
+      par une instruction) durant toute l'utilisation de cette boucle ( par exemple un compteur
+      n'a pas besoin d'�tre d�fini dans la fonction). </td>
+    </tr>
+    <tr>
+      <td>4) </td>
+      <td>si elle est d�clar�e dans une ligne d'instruction : elle contient la m�me valeur
+      (si inchang�e par l' instruction) durant toute l'utilisation de cette ligne ( dans ce
+      cas, il s'agit surtout d'une erreur de programmation). </td>
+    </tr>
+  </table>
+</blockquote>
+
+<p>Donc des variables diff�rentes de nom identique peuvent coexister sans probl�me dans
+une m�me classe ou une m�me fonction.</p>
+
+<p><b>D�clarartions des variables: </b>pour d�clarer une variable, il faut indiquer son
+type avant son nom (il existe quelques exeptions, mais il reste plus clair de quand m�me
+les d�clarer par leur type)</p>
+
+<p>exemples:</p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">type</font> <font COLOR="#00AF00">nom_variable</font> <font COLOR="#AF0000">=</font> <font COLOR="#00AF00">valeur</font> </p>
+  <p><font COLOR="#AF0000">long</font> <font COLOR="#00AF00">nombre_long_en_octal</font> <font COLOR="#AF0000">=</font> <font COLOR="#00AF00">0634</font><font COLOR="#AF0000">;</font><font COLOR="#00AF00"> //</font><i> nombre entier exprim� en octal </i></p>
+  <p><font COLOR="#AF0000">double</font> <font COLOR="#00AF00">Nombre64bits</font> <font COLOR="#AF0000">= </font><font COLOR="#00AF00">34.6788</font><font COLOR="#AF0000">;</font>
+  </p>
+  <p><font COLOR="#AF0000">float</font> <font COLOR="#00AF00">nombre32bits</font> <font COLOR="#AF0000">=</font><font COLOR="#00AF00">123.56</font><font COLOR="#AF0000">f; </font><font COLOR="#00AF00">// </font><i>Si l'on ne repr�cise pas qu'il est float il y aura une
+  erreur car Java suppose que le nombre avec virgule est en double</i></p>
+  <p><font COLOR="#AF0000">for (var </font><font COLOR="#00AF00">compteur</font> <font COLOR="#AF0000">=</font><font COLOR="#00AF00"> 0</font><font COLOR="#AF0000">; </font><b><font COLOR="#00AF00">compteur</font></b> <font COLOR="#00AF00">&lt;10</font><font COLOR="#AF0000">;</font> <font COLOR="#00AF00"><b>compteur</b>++</font><font COLOR="#AF0000">)</font><i><font COLOR="#000000"> // compteur n'existe que dans cette
+  boucle</font></i></p>
+  <p><font COLOR="#AF0000">char </font><font COLOR="#00AF00">caract$</font><font COLOR="#AF0000"> ; //</font> <i>d�finit une variable contenant un caract�re sans
+  affectation de valeur</i></p>
+  <p><font COLOR="#AF0000">char</font> <font COLOR="#00AF00">return$</font><font COLOR="#AF0000"> ='</font><font COLOR="#00AF00"> \r</font><font COLOR="#AF0000">'; //</font>
+  <i>d�finit une variable contenant un caract�re avec affectation d'un code</i></p>
+  <p><font COLOR="#AF0000">char </font><font COLOR="#00AF00">tabulation$</font> <font COLOR="#AF0000">='</font><font COLOR="#00AF00"> \u0009</font><font COLOR="#AF0000">'; //</font><i>d�finit
+  un caract�re UNicode (avec JDK 1.1)</i></p>
+  <p><font COLOR="#AF0000">int</font> <font COLOR="#00AF00">valeur1</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">valeur2</font><font COLOR="#AF0000">;</font>
+  </p>
+  <p><font COLOR="#AF0000">string </font><font COLOR="#00AF00">Tableauchaine</font> <font COLOR="#AF0000">[]; //</font> <i>tableau de cha�nes</i> </p>
+  <p><font COLOR="#AF0000">double [] </font><font COLOR="#00AF00">tableau1</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">tableau2</font><font COLOR="#AF0000">; //</font>
+  <i>les [] peuvent �tre plac�s avant ou apr�s le nom de la variable</i></p>
+</blockquote>
+
+<hr>
+
+<p><b><i><font COLOR="#000000"><a NAME="TEXTE"></a></p>
+</font></i>
+
+<p>Les textes :</b> </p>
+
+<p>Dans les Applet les textes sont des dessins de lettres. Nous avons besoin de la
+m�thode<b> drawString()</b>:</p>
+
+<p ALIGN="CENTER"><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.drawString(&quot;</font><font COLOR="#00AF00">texte</font><font COLOR="#AF0000">&quot;</font><font COLOR="#000000">ou</font><font COLOR="#AF0000"> string </font><font COLOR="#00AF00">chaine</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">int X</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">int Y</font><font COLOR="#AF0000">);</font></p>
+
+<p>exemple :</p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">import java.awt.*;</font></p>
+  <p><font COLOR="#AF0000">public class </font><font COLOR="#00AF00">VOIRTEXTE</font></p>
+  <p><font COLOR="#AF0000">{</font></p>
+  <blockquote>
+    <p><font COLOR="#AF0000">public void paint (graphics </font><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">)</font> </p>
+    <p><font COLOR="#AF0000">{</font></p>
+    <blockquote>
+      <p><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.drawString(&quot;</font><font COLOR="#00AF00">ouf, �a marche</font><font COLOR="#AF0000">&quot;,</font><font COLOR="#00AF00">10</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">20</font><font COLOR="#AF0000">); </font><font COLOR="#000000">// affiche le &quot;texte&quot; � 10 du
+      bord G et � 20 du haut</font></p>
+    </blockquote>
+    <p><font COLOR="#AF0000">}</font></p>
+  </blockquote>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<hr>
+
+<p><a NAME="FONT"></a>Gestion des <b>Fontes</b></p>
+
+<p>constructeur (m�thode de la classe java.awt.Font) de l'objet Font:</p>
+
+<p><font COLOR="#AF0000">public <b>Font</b> (String nom, Font.style, int taille)</font></p>
+
+<p><font SIZE="2">note : style =&gt; .BOLD, .ITALIC, . PLAIN</font> </p>
+
+<blockquote>
+  <p><i><font COLOR="#AF0000">F<b>ont </b></font><font COLOR="#00AF00">police12 = </font><font COLOR="#AF0000"><b>new Font </b>(&quot;</font><font COLOR="#00AF00">Helvetica&quot;</font><font COLOR="#AF0000">, </font><font COLOR="#00AF00">Font.BOLD</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00"> 36</font><font COLOR="#AF0000">); </font>// initialise une fonte appell�
+  Police12</i></p>
+  <p><i><font COLOR="#AF0000"><b>g.setFont </b>(</font><font COLOR="#00AF00">police12</font><font COLOR="#AF0000">);</i> </font><i>// affecte la fonte police12 � la m�thode drawString()</i></p>
+  <hr>
+</blockquote>
+
+<p><a NAME="COUL"></a>Gestion des <b>Couleurs d'affichage</b></p>
+
+<p>constructeur (m�thode de la classe java.awt.Color) de l'objet Color</p>
+
+<p><font COLOR="#AF0000">public <b>Color</b> (int r, int g, int b) </font><font COLOR="#000000">// (valeur de 1 � 256 pour le rouge, vert, bleu)</font></p>
+
+<p><font COLOR="#AF0000">public <b>Color</b> (int rgb) </font></p>
+
+<p><font COLOR="#AF0000">public <b>Color</b> (sting </font><font COLOR="#00AF00">nom_couleur</font><font COLOR="#AF0000">) </font></p>
+
+<p>exemples :</p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">import java.awt.*;</font></p>
+  <p><font COLOR="#AF0000">public class </font><font COLOR="#00AF00">choixcouler</font></p>
+  <p><font COLOR="#AF0000">{</font></p>
+  <blockquote>
+    <p><font COLOR="#AF0000">public void paint (graphics </font><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">)</font> </p>
+    <p><font COLOR="#AF0000">{</font></p>
+    <blockquote>
+      <p><b><font COLOR="#00AF00">g</font><font COLOR="#AF0000">.</b>setFont (new Font<b> </b>(</font><font COLOR="#00AF00">&quot;Courier&quot;</font><font COLOR="#AF0000">, </font><font COLOR="#00AF00">Font.ITALIC</font><font COLOR="#AF0000">, </font><font COLOR="#00AF00">10</font><font COLOR="#AF0000">));</font><font COLOR="#00AF00"> </font>// choix de la police</p>
+      <p><font COLOR="#00AF00">g</font><font COLOR="#AF0000">.setColor (Color.</font><font COLOR="#00AF00">blue</font><font COLOR="#AF0000">);</font><font COLOR="#00AF00"> </font>//
+      couleur d'affichage bleu</p>
+      <p><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.drawString(&quot;</font><font COLOR="#00AF00">�a �crit en bleu</font><font COLOR="#AF0000">&quot;,</font><font COLOR="#00AF00">20</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">50</font><font COLOR="#AF0000">); </font><font COLOR="#000000">// affiche le &quot;texte&quot; � 20 du
+      bord G et � 50 du haut</font></p>
+      <p><font COLOR="#00AF00">g</font><font COLOR="#AF0000">.setColor (new Color(</font><font COLOR="#00AF00">0,0,255</font><font COLOR="#AF0000">);</font><font COLOR="#00AF00"> </font>//
+      couleur d'affichage bleu</p>
+      <p><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.drawString(&quot;</font><font COLOR="#00AF00">�a �crit aussi en bleu</font><font COLOR="#AF0000">&quot;,</font><font COLOR="#00AF00">20</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">50</font><font COLOR="#AF0000">);</font> </p>
+    </blockquote>
+    <p><font COLOR="#AF0000">}</font></p>
+  </blockquote>
+</blockquote>
+
+<p><font COLOR="#AF0000">}</font></p>
+
+<p><font SIZE="2" COLOR="#000000">note : cette commande est aussi valable pour des lignes</font></p>
+<b><i><font COLOR="#000000">
+
+<hr>
+</font></i></b>
+
+<p><b><i><font COLOR="#000000"><a NAME="PARAM"></a></font></i>Passage de param�tres</b></p>
+
+<p>Avec Java on peut passer des param�tres depuis DOS</p>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td><p ALIGN="CENTER">commande DOS </td>
+    <td><p ALIGN="CENTER">r�cup�ration dans l'application </td>
+  </tr>
+  <tr>
+    <td><font COLOR="#AF0000">java </font><font COLOR="#00AF00">blut 3 trucs suivent </font><p><font COLOR="#000000">- passage de 3 param�tres : </font></p>
+    <p><font COLOR="#000000">args[0]=&quot;3&quot;, args[1]= &quot;trucs&quot;, args[3]=
+    &quot;suivent&quot;</font></p>
+    <p>&nbsp;</p>
+    <p><font COLOR="#AF0000">java </font><font COLOR="#00AF00">blut 2.1 &quot;trucs
+    suivent&quot;</font> </p>
+    <p><font COLOR="#000000">- passage de 2 param�tres : </font></p>
+    <p><font COLOR="#000000">args[0]= &quot;2&quot;,args[1]=&quot;trucs suivent&quot;</font> </td>
+    <td><font COLOR="#AF0000">public class </font><font COLOR="#00AF00">blut</font><p><font COLOR="#AF0000">{</font></p>
+    <blockquote>
+      <p><font COLOR="#AF0000">public static void main (String args[])</font></p>
+      <p><font COLOR="#AF0000">{</font></p>
+      <p><font COLOR="#AF0000">double </font><font COLOR="#00AF00">recept1</font><font COLOR="#AF0000">=Double.valueOf(args[</font><font COLOR="#00AF00">0</font><font COLOR="#AF0000">]).doubleValue();</font> </p>
+      <p><font COLOR="#AF0000">String </font><font COLOR="#00AF00">recept2</font><font COLOR="#AF0000">=args[</font><font COLOR="#00AF00">1</font><font COLOR="#AF0000">];</font>
+      </p>
+      <p><font COLOR="#000000">suite</font><font COLOR="#AF0000">;</font> </p>
+      <p><font COLOR="#AF0000">}</font></p>
+    </blockquote>
+    <p><font COLOR="#AF0000">}</font> </td>
+  </tr>
+</table>
+<i>
+
+<p>note: <font COLOR="#000000">Dans cet exemple, la param�tre cha�ne 1 est converti en
+double</font></i> </p>
+
+<p>&nbsp;</p>
+<b><i><font COLOR="#000000">
+
+<hr>
+</font></i></b>
+
+<p><b><i><font COLOR="#000000"><a NAME="COMMENT"></a></font></i>Les commentaires :</b></p>
+
+<p>Il est possible et m�me indispensable de documenter les classes que vous cr�ez. Pour
+cela il y a plusieurs mani�res diff�rentes:</p>
+
+<blockquote>
+  <p>&nbsp;</p>
+</blockquote>
+
+<ul>
+  <li><font COLOR="#00AF00">instruction </font><font COLOR="#AF0000">//</font> <i>commentaire
+    sur une ligne</i> <p>&nbsp;</p>
+  </li>
+</ul>
+
+<table BORDER="1" CELLPADDING="1" WIDTH="100%">
+  <tr>
+    <td><ul>
+      <li><font COLOR="#AF0000">/* </font><i>commentaire sur</i> <p><i>plusieurs lignes </i><font COLOR="#AF0000">*/</font> </p>
+      </li>
+    </ul>
+    </td>
+    <td><ul>
+      <li><font COLOR="#00AF00">d�but de l'instruction</font><font COLOR="#AF0000">/* </font><i>commentaire
+        </i><font COLOR="#AF0000">*/ </font><font COLOR="#00AF00">fin de l'instruction</font> </li>
+    </ul>
+    </td>
+  </tr>
+</table>
+
+<hr>
+
+<h3>Les graphiques</h3>
+
+<h4><a NAME="LIGN"></a>tra�age d'une ligne :</h4>
+
+<p>m�thodes de la classe java.awt.Graphics<font COLOR="#AF0000"> : Public absttract void <b>drawLine</b>
+(int x1, int y1, int x2, int y2)</font></p>
+
+<p>exemples d'instuctions dans une fonction :</p>
+
+<blockquote>
+  <blockquote>
+    <blockquote>
+      <p><font COLOR="#AF0000">int plus = 2;</font></p>
+      <p><font COLOR="#00AF00">g</font><font COLOR="#AF0000">.setColor (Color.</font><font COLOR="#00AF00">red</font><font COLOR="#AF0000">);</font><font COLOR="#00AF00"> </font>//
+      couleur d'affichage rouge</p>
+      <p><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.drawLine(10,10,</font><font COLOR="#00AF00">10+plus</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">10+plus</font><font COLOR="#AF0000">); </font><font COLOR="#000000">//trace une ligne du point (10 de G et 10
+      du H) au point (12,12)</font></p>
+    </blockquote>
+  </blockquote>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<h4><a NAME="RECT"></a>tra�age d'un rectangle</h4>
+
+<p>m�thodes de la classe java.awt.Graphics<font COLOR="#AF0000"> : Public absttract void <b>drawRect</b>
+(int x1, int y1, int largeur, int hauteur)</font></p>
+
+<p>exemples d'instuctions dans une fonction :</p>
+
+<blockquote>
+  <blockquote>
+    <blockquote>
+      <p><font COLOR="#AF0000">int base = 10;</font></p>
+      <p><font COLOR="#00AF00">g</font><font COLOR="#AF0000">.setColor (Color.</font><font COLOR="#00AF00">yellow</font><font COLOR="#AF0000">);</font><font COLOR="#00AF00"> </font>//
+      couleur d'affichage jane</p>
+      <p><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.drawRect(</font><font COLOR="#00AF00">base</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">base</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">base*3</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">base*3</font><font COLOR="#AF0000">); </font><font COLOR="#000000">//trace
+      un carr� de 20/20 dont le coin sup. G est � (10,10)</font></p>
+    </blockquote>
+  </blockquote>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<h4><a NAME="RECTR"></a>tra�age d'un rectangle � coins arondis</h4>
+
+<p>m�thodes de la classe java.awt.Graphics<font COLOR="#AF0000"> </font></p>
+
+<p><font COLOR="#AF0000">Public absttract void <b>drawRoundRect</b> (int x1, int y1, int
+largeur, int hauteur, int diamelipshori, int diamelipseverti)</font></p>
+
+<p>exemples d'instuctions dans une fonction :</p>
+
+<blockquote>
+  <blockquote>
+    <blockquote>
+      <h4><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.drawRoundRect(</font><font COLOR="#00AF00">0</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">0</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">27</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">80,5,5</font><font COLOR="#AF0000">);</font> </h4>
+    </blockquote>
+  </blockquote>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<h4><a NAME="DRECTV"></a>tra�age d'un rectangle en relief </h4>
+
+<p>m�thodes de la classe java.awt.Graphics<font COLOR="#AF0000"> </font></p>
+
+<p><font COLOR="#AF0000">Public absttract void <b>3DRect</b> (int x1, int y1, int largeur,
+int hauteur, boolean relev�)</font></p>
+
+<p>exemples d'instuctions dans une fonction :</p>
+
+<blockquote>
+  <blockquote>
+    <blockquote>
+      <p><font COLOR="#AF0000">boolean </font><font COLOR="#00AF00">presse</font><font COLOR="#AF0000"> = false</font><font COLOR="#000000"> </font></p>
+      <p><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.draw3DRect(</font><font COLOR="#00AF00">10</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">90</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">50</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">40, <b>presse</b></font><font COLOR="#AF0000">);</font><font COLOR="#000000">// trace un bouton enfon��</font></p>
+    </blockquote>
+  </blockquote>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<h4><a NAME="DRECT"></a>tra�age d'un rectangle plein en relief </h4>
+
+<p>m�thodes de la classe java.awt.Graphics<font COLOR="#AF0000"> </font></p>
+
+<p><font COLOR="#AF0000">Public absttract void <b>fill3DRect</b> (int x1, int y1, int
+largeur, int hauteur, boolean relev�)</font></p>
+
+<p>exemples d'instuctions dans une fonction :</p>
+
+<blockquote>
+  <blockquote>
+    <blockquote>
+      <p><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.setColor (</font><font COLOR="#00AF00">Color.pink</font><font COLOR="#AF0000">);</font><font COLOR="#000000">//couleur
+      de remplissage</font></p>
+      <p><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.drawfill3DRect(</font><font COLOR="#00AF00">10</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">90</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">50</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">40, true</font><font COLOR="#AF0000">);</font><font COLOR="#000000">//
+      trace un bouton relev�</font></p>
+    </blockquote>
+  </blockquote>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<h4><a NAME="COUR"></a>Tra�age de Polygone ou de courbe variable</h4>
+
+<p>m�thode de la classe java.awt.Graphics<font COLOR="#AF0000"> public absttract void <b>drawPolygon</b>
+(int xpoints[], int ypoints[], int nombre_de_point)</font></p>
+
+<p><font SIZE="2">note : mettre d'abord les coordonn�e (x,y) dans des tableaux</font></p>
+
+<blockquote>
+  <p><font COLOR="#00AF00"><b>g.drawPolygon </b>(tableau_x, tableau_y,100); </font><i>//
+  trace un trait qui relie les 100 points contenu dans les tableaux X et Y</i></p>
+</blockquote>
+
+<p><font COLOR="#AF0000">public void <b>drawPolygon</b> (Polygon objet_polygone)</font></p>
+
+<p>&nbsp;</p>
+
+<p>exemples d'instuctions dans une fonction :</p>
+
+<blockquote>
+  <blockquote>
+    <blockquote>
+      <p><font COLOR="#AF0000">int</font><font COLOR="#00AF00"> i</font><font COLOR="#AF0000">;</font><font COLOR="#00AF00"> </font><font COLOR="#000000">//valeur des X</font></p>
+      <p><font COLOR="#AF0000">int</font><font COLOR="#00AF00"> compteur</font><font COLOR="#AF0000"> =</font><font COLOR="#00AF00"> 0</font><font COLOR="#AF0000">;</font></p>
+      <p><font COLOR="#AF0000">double </font><font COLOR="#00AF00">angle</font><font COLOR="#AF0000">=</font><font COLOR="#00AF00">0</font><font COLOR="#AF0000">;</font> </p>
+      <p><font COLOR="#AF0000">int </font><font COLOR="#00AF00">pos_x</font><font COLOR="#AF0000">[] = new int [</font><font COLOR="#00AF00">50</font><font COLOR="#AF0000">];</font><font COLOR="#000000">// cr�e un tableau de 51 valeurs .</font></p>
+      <p><font COLOR="#AF0000">int</font><font COLOR="#00AF00"> pos_y</font><font COLOR="#AF0000">[] = new int [</font><font COLOR="#00AF00">50</font><font COLOR="#AF0000">];</font><font COLOR="#00AF00"> </font><font COLOR="#000000">// cr�e un tableau de 51 valeurs.</font></p>
+      <p><font COLOR="#AF0000">for (</font><font COLOR="#00AF00">i=10;i&lt;=110;i=i+2</font><font COLOR="#AF0000">)</font> </p>
+      <blockquote>
+        <p><font COLOR="#AF0000">{</font></p>
+        <p><font COLOR="#00AF00">pos_x</font><font COLOR="#AF0000">[</font><font COLOR="#00AF00">compteur</font><font COLOR="#AF0000">] = </font><font COLOR="#00AF00">i </font><b><font COLOR="#AF0000">;</font></b></p>
+        <p><font COLOR="#00AF00">pos_y</font><font COLOR="#AF0000">[</font><font COLOR="#00AF00">compteur</font><font COLOR="#AF0000">]=(int)(</font><font COLOR="#00AF00">150-100</font><font COLOR="#AF0000">*Math.sin(angle));</font><font COLOR="#000000">//valeur enti�re</font></p>
+        <p><font COLOR="#00AF00">compteur</font><font COLOR="#AF0000">++; </font><font COLOR="#000000">// incr�mente le compteur du tableau</font></p>
+        <p><font COLOR="#00AF00">angle</font><font COLOR="#000000"> </font><font COLOR="#AF0000">+=</font><font COLOR="#00AF00">0.2</font><font COLOR="#AF0000">;</font><font COLOR="#000000"> //
+        incr�mente l'angle de 0.2 radian</font></p>
+        <p><font COLOR="#000000">}</font></p>
+      </blockquote>
+      <p><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.drawPolygon (</font><font COLOR="#00AF00">pos_x</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">pos_y</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">50</font><font COLOR="#AF0000">);</font><font COLOR="#000000">//trace une sinuso�de de 100 d'amplitude</font></p>
+      <p><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.drawLine ( </font><font COLOR="#00AF00">10</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">150</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">110</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">150</font><font COLOR="#AF0000">);</font><font COLOR="#000000">//trace
+      l'axe des X</font></p>
+    </blockquote>
+  </blockquote>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<h4><a NAME="OVAL"></a>tra�age d'un arc</h4>
+
+<p>exemple d'instuction dans une fonction :</p>
+
+<p><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.drawArc (</font><font COLOR="#00AF00">val_int_x</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">val_int_y</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00"> int_largeur</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00"> int_hauteur</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">
+int_debut_angle</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">
+int_angle_en_plus</font><font COLOR="#AF0000">);</font><font COLOR="#000000">//angle en
+degr�</font></p>
+
+<h4>tra�age d'un arc de cercle plein</h4>
+
+<p>exemple d'instuction dans une fonction :</p>
+
+<p><font COLOR="#00AF00">g</font>.<font COLOR="#AF0000">setColor(Color.</font><font COLOR="#00AF00">magenta</font><font COLOR="#AF0000">);</font> </p>
+
+<p><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.fillArc (</font><font COLOR="#00AF00">val_int_x</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">val_int_y</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00"> int_largeur</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00"> int_hauteur</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">
+int_debut_angle</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">
+int_angle_en_plus</font><font COLOR="#AF0000">);</font><font COLOR="#000000">//angle en
+degr�</font></p>
+
+<h4>tra�age d'un oval</h4>
+
+<p>exemple d'instuction dans une fonction :</p>
+
+<p><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.drawOval (</font><font COLOR="#00AF00">int_sup_GaucheX</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">int_sup_GaucheY</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00"> int_largeur</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00"> int_hauteur</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00"> </font><font COLOR="#AF0000">);</font><font COLOR="#000000">//trace l'oval dans le rectangle ainsi
+d�fini</font></p>
+
+<h4>tra�age d'un oval plein</h4>
+
+<p>exemple d'instuction dans une fonction :</p>
+
+<p><font COLOR="#00AF00">g</font>.<font COLOR="#AF0000">setColor(Color.</font><font COLOR="#00AF00">cyan</font><font COLOR="#AF0000">);</font> </p>
+
+<p><b><font COLOR="#00AF00">g</font></b><font COLOR="#AF0000">.fillOval (</font><font COLOR="#00AF00">int_sup_GaucheX</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">int_sup_GaucheY</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00"> int_largeur</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00"> int_hauteur</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00"> </font><font COLOR="#AF0000">);</font><font COLOR="#000000">//trace l'oval dans le rectangle ainsi
+d�fini</font></p>
+
+<p>&nbsp;</p>
+<b><i><font COLOR="#000000">
+
+<hr>
+</font></i></b>
+
+<p><a NAME="RAFR"></a></p>
+<b>
+
+<p>rafra�chissement du gaphique</b></p>
+
+<p>Pour faire op�ration, il faut faire un nouvel appel � la fonction Paint() avec un
+appel <font COLOR="#AF0000">repaint()</font>:</p>
+
+<p>exemple:</p>
+
+<p><font COLOR="#AF0000">import java.awt.*;</font><font COLOR="#000000"><b> </b>//
+contient les m�thodes graphiqes</font></p>
+
+<p><font COLOR="#AF0000">public class </font><font COLOR="#00AF00">affiche</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">{</font></p>
+  <p><font COLOR="#AF0000">fonctions et instructions</font></p>
+  <p><font COLOR="#AF0000">public void </font><font COLOR="#00AF00">XYZ</font><font COLOR="#AF0000">()</font> </p>
+  <blockquote>
+    <p><font COLOR="#AF0000">{</font></p>
+    <p><font COLOR="#000000">instructions...</font></p>
+    <p><font COLOR="#AF0000">repaint();</font></p>
+    <p><font COLOR="#AF0000">}</font></p>
+  </blockquote>
+  <p><font COLOR="#AF0000">public void paint (graphics </font><font COLOR="#00AF00">g</font><font COLOR="#AF0000">)</font> </p>
+  <blockquote>
+    <p><font COLOR="#AF0000">{</font></p>
+    <p><font COLOR="#00AF00">g</font><font COLOR="#AF0000">. drawSting(</font><font COLOR="#00AF00">blut</font><font COLOR="#AF0000">, </font><font COLOR="#00AF00">nouveau_x</font><font COLOR="#AF0000">, </font><font COLOR="#00AF00">nouveau_y</font><font COLOR="#AF0000">);</font>
+    </p>
+    <p><font COLOR="#000000">instructions...</font></p>
+    <p><font COLOR="#AF0000">}</font></p>
+  </blockquote>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+<b><i><font COLOR="#000000">
+
+<hr>
+</font></i></b>
+
+<p><a NAME="SOUR1"></a></p>
+
+<p>bouton de la<b> souris enfonc�</b></p>
+
+<p>constructeur (m�thode de la classe java.awt.Event)<font COLOR="#AF0000"> : public
+booleen <b>mouseDown</b> (Event evt, int x, int y)</font></p>
+
+<p><font SIZE="2">note : evt = �venement g�n�r�; les entier x et y =&gt;coordon�es de
+la souris pass� � la fonction</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">public booleen <b>mouseDown </b>(Event evt, int x, int y)</font><font COLOR="#00AF00">/</font>/ <i>exc�cute la suite si la souris a �t� enfonc�e</i></p>
+  <p><font COLOR="#AF0000">{</font></p>
+  <p><font COLOR="#000000">instructions...</font></p>
+  <p><font COLOR="#AF0000">return true;</font><font COLOR="#00AF00"> </font><font COLOR="#000000">// cas trait�</font></p>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<p><a NAME="SOUR2"></a>bouton de la<b> souris rel�ch�</b></p>
+
+<p>constructeur (m�thode de la classe java.awt.Event)<font COLOR="#AF0000"> :public
+booleen <b>mouseUp</b> (Event evt, int x, int y)</font></p>
+
+<p><font SIZE="2">note : sevt = �venement g�n�r�; les entier x et y =&gt;coordon�es
+de la souris</font></p>
+
+<blockquote>
+  <p><font COLOR="#00AF00">public booleen <b>mouseUp</b> (Event evt, int x, int y</font><font COLOR="#000000">)<i>// exc�c</font>ute la suite si la souris a �t� rel�ch�e</i></p>
+  <p><font COLOR="#AF0000">{</font></p>
+  <p><font COLOR="#000000">instructions...</font></p>
+  <p><font COLOR="#AF0000">return true;</font><font COLOR="#00AF00"> </font><font COLOR="#000000">// cas trait�</font></p>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<p><a NAME="SOUR3"></a>la <b>souris entre </b>dans la zone graphique </p>
+
+<p>constructeur (m�thode de la classe java.awt.Event)<font COLOR="#AF0000"> : public
+booleen <b>mouseEnter</b> (Event evt, int x, int y)</font></p>
+
+<p><font SIZE="2">note : sevt = �venement g�n�r�; les entier x et y =&gt;coordon�es
+de la souris</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">public booleen <b>mouseEnter</b>(Event evt, int x, int y)/</font>/<i>
+  exc�cute la suite si la souris entre dans le graphic (zone de l'applet)</i></p>
+  <p><font COLOR="#AF0000">{</font></p>
+  <p><font COLOR="#000000">instructions...</font></p>
+  <p><font COLOR="#AF0000">return true;</font><font COLOR="#00AF00"> </font><font COLOR="#000000">// cas trait�</font></p>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<p><a NAME="SOUR4"></a>la <b>souris sort </b>de la zone graphique </p>
+
+<p>constructeur (m�thode de la classe java.awt.Event)<font COLOR="#AF0000"> : public
+booleen <b>mouseExit</b> (Event evt, int x, int y)</font></p>
+
+<p><font SIZE="2">note : sevt = �venement g�n�r�; les entier x et y =&gt;coordon�es
+de la souris</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">public booleen <b>mouseExit </b>(Event evt, int x, int y)/</font>/<i>
+  exc�cute la suite si la souris sort dans ls graphique</i></p>
+  <p><font COLOR="#AF0000">{</font></p>
+  <p><font COLOR="#000000">instructions...</font></p>
+  <p><font COLOR="#AF0000">return true;</font><font COLOR="#00AF00"> </font><font COLOR="#000000">// cas trait�</font></p>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<p><a NAME="SOUR5"></a>la <b>souris se d�place</b></p>
+
+<p>constructeur (m�thode de la classe java.awt.Event)<font COLOR="#AF0000"> : public
+booleen <b>mouseMove</b> (Event evt, int x, int y)</font></p>
+
+<p><font SIZE="2">note : sevt = �venement g�n�r�; les entier x et y =&gt;coordon�es
+de la souris</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">public booleen <b>mouseMove </b>(Event evt, int x, int y)/</font><i>/
+  exc�cute la suite si la souris se d�place</i></p>
+  <p><font COLOR="#AF0000">{</font></p>
+  <p><font COLOR="#000000">instructions...</font></p>
+  <p><font COLOR="#AF0000">return true;</font><font COLOR="#00AF00"> </font><font COLOR="#000000">// cas trait�</font></p>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<p>&nbsp;</p>
+
+<p><a NAME="SOUR6"></a>la <b>souris se d�place bouton enfonc�</b></p>
+
+<p>constructeur (m�thode de la classe java.awt.Event)<font COLOR="#AF0000"> : public
+booleen <b>mouseDrag</b> (Event evt, int x, int y)</font></p>
+
+<p><font SIZE="2">note : sevt = �venement g�n�r�; les entier x et y =&gt;coordon�es
+de la souris</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">public booleen <b>mouseDrag </b>(Event evt, int x, int y)/</font>/<i>
+  exc�cute la suite si la souris se d�place avec le bouton enfonc�</i></p>
+  <p><font COLOR="#AF0000">{</font></p>
+  <p><font COLOR="#000000">instructions...</font></p>
+  <p><font COLOR="#AF0000">return true;</font><font COLOR="#00AF00"> </font><font COLOR="#000000">// cas trait�</font></p>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<hr>
+
+<p>&nbsp;</p>
+
+<p><a NAME="LABE"></a>constructeurs ( classe java.awt.Label) de l'objet <b>Label</b></p>
+
+<p><font COLOR="#AF0000">public <b>Label</b> (String cha�ne _�_afficher)</font></p>
+
+<p><font COLOR="#AF0000">public <b>Label</b> ( String cha�ne _�_afficher, int align)</font></p>
+
+<p><font SIZE="2">note : align =&gt; Label.LEFT, Label.CENTER, Label.Right</font></p>
+
+<blockquote>
+  <p><b><font COLOR="#AF0000">Label</font><font COLOR="#00AF00"> </b>texte1</font><font COLOR="#AF0000"> = <b>new Label </b>(&quot;</font><font COLOR="#00AF00">ceci est un texte
+  �crit sur une ligne</font><font COLOR="#AF0000">&quot;);</font></p>
+  <p><font COLOR="#AF0000">public void init()</font></p>
+  <p><font COLOR="#AF0000">{<b>add</b> (</font><font COLOR="#00AF00">texte1</font><font COLOR="#AF0000">);}</font> </p>
+</blockquote>
+
+<p>m�thode de la classe <b>Label</b> :</p>
+
+<p><font COLOR="#00AF88">Label.<b>setAlignment </b>()</font> -&gt; (int) d�finit la
+valeur de l'alignement : 0=LEFT, 1= CENTER, 2=RIGHT</p>
+
+<p><font COLOR="#00AF88">Label.<b>getAlignment</b> ()</font> -&gt; (int) renvoie la valeur
+de l'alignement : 0=LEFT, 1= CENTER, 2=RIGHT</p>
+
+<p ALIGN="CENTER"><font COLOR="#000000">exemple :</font><font COLOR="#00AF00"> variable </font><font COLOR="#AF0000">=</font><font COLOR="#00AF00"> Texte1.</font><b><font COLOR="#AF0000">getAlignment()</font><font COLOR="#00AF00">;</font></b> </p>
+
+<p><font COLOR="#00AF88">Label.<b>setText </b>()</font> -&gt; (String) d�finit le texte
+de l'�tiquette</p>
+
+<p><font COLOR="#00AF88">Label.<b>getText</b> ()</font> -&gt; (String) renvoie le texte de
+l'�tiquette</p>
+
+<p ALIGN="CENTER"><font COLOR="#000000">exemple :</font><font COLOR="#00AF00"> Cha�ne$</font><font COLOR="#AF0000">= </font><font COLOR="#00AF00">Texte1</font><font COLOR="#AF0000">.<b>getText();
+</b>/ /</font><font COLOR="#000000">renvoi le texte contenu dans l'�tiquette 'Texte1'</font></p>
+
+<hr>
+
+<p><a NAME="CHAM"></a>constructeurs ( classe java.awt.TextField) de l'objet <b>TextField </b>(Champ
+texte)</p>
+
+<p><font COLOR="#AF0000">public <b>TextField</b> (int nombre_de caract�res)</font></p>
+
+<p><font COLOR="#AF0000">public <b>TextField</b> ( String cha�ne _�_afficher)</font></p>
+
+<p><font COLOR="#AF0000">public <b>TextField</b> (int nombre_de caract�res, String
+cha�ne _�_afficher )</font></p>
+
+<p><font COLOR="#000000">exemple :</font></p>
+
+<blockquote>
+  <p><b><font COLOR="#AF0000">TextField</font><font COLOR="#00AF00"> </b>Champ1 </font><font COLOR="#AF0000">= <b>new TextField </b>(&quot;</font><font COLOR="#00AF00">ceci est un
+  texte contenu dans un champ</font><font COLOR="#AF0000">&quot;);</font></p>
+  <p><font COLOR="#AF0000">public void init()</font></p>
+  <p><font COLOR="#AF0000">{<b>add</b> (</font><font COLOR="#00AF00">Champ1</font><font COLOR="#AF0000">);}</font> </p>
+</blockquote>
+
+<p>m�thode de la classe <b>TextField</b> :</p>
+
+<p><font COLOR="#00AF88">TextField.<b>echoCharIsSet </b>()</font> -&gt; (boolean) true si
+le texte est cach� sinon false</p>
+
+<p ALIGN="CENTER"><font COLOR="#000000">exemple : </font><font COLOR="#00AF00">variable_booleen
+</font><font COLOR="#AF0000">=</font><font COLOR="#00AF00"> Champ1</font><font COLOR="#AF0000">.<b>echoCharIsSet</b>();</font> </p>
+
+<p><font COLOR="#00AF88">TextField.<b>getColumns </b>()</font> -&gt; (int) renvoie le
+nombre de caract�re du champ</p>
+
+<p ALIGN="CENTER"><font COLOR="#000000">exemple : </font><font COLOR="#00AF00">variable_int
+</font><font COLOR="#AF0000">= </font><font COLOR="#00AF00">Champ1</font><font COLOR="#AF0000">.<b>getColumns</b>();</font> </p>
+
+<p><font COLOR="#00AF88">TextField.<b>minimumSize </b>()</font> -&gt; (objet Dimension)
+renvoie la taille minimale pour le texte du champ</p>
+
+<p><font COLOR="#00AF88">TextField.<b>preferredSize </b>()</font> -&gt; (objet Dimension)
+renvoie la taille optimale pour le texte du champ</p>
+
+<p><font COLOR="#00AF88">TextField.<b>getEchoChar </b>()</font> -&gt; (char) renvoie le
+caract�re de masquage</p>
+
+<p><font COLOR="#00AF88">TextField.<b>setEchoCharacter </b>(char caract�re_de_masquage)</font>
+-&gt; (char)d�fini le caract�re de masquage</p>
+
+<p ALIGN="CENTER"><font COLOR="#000000">exemple : </font><font COLOR="#00AF00">Champ1</font><font COLOR="#AF0000">.<b>setEchoCharacter </b>('</font><font COLOR="#00AF00">*</font><font COLOR="#AF0000">');</font> </p>
+
+<p><font COLOR="#00AF88">TextField.<b>paramString </b>()</font> -&gt; (String) renvoie le
+texte du champ</p>
+
+<p><font COLOR="#00AF88">TextField.<b>getText </b>()</font> -&gt; (String) renvoie le
+texte du champ</p>
+
+<p><font COLOR="#00AF88">TextField.<b>setText </b>()</font> -&gt; (String) modifie le
+texte du champ</p>
+
+<hr>
+
+<p><a NAME="ZONE1"></a>constructeurs ( classe java.awt.TextFArea) de l'objet <b>TextArea </b>(Zone
+de texte)</p>
+
+<p><font COLOR="#AF0000">public <b>TextArea</b> (int nombre_de_ligne, int
+nombre_de_colonnes)</font></p>
+
+<p><font COLOR="#AF0000">public <b>TextArea</b> ( String cha�ne _�_afficher)</font></p>
+
+<p><font COLOR="#AF0000">public <b>TextArea</b> (String cha�ne _�_afficher, int
+nombre_de_ligne, int nombre_de_colonnes)</font></p>
+
+<p><font COLOR="#000000">exemple : </font></p>
+
+<blockquote>
+  <p><b><font COLOR="#AF0000">TextArea</font><font COLOR="#00AF00"> </b>Zone1 </font><font COLOR="#AF0000">= <b>new TextArea </b>(&quot;</font><font COLOR="#00AF00">ceci est un
+  texte contenu dans Zone1</font><font COLOR="#AF0000">&quot;, </font><font COLOR="#00AF00">4</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00"> 30</font><font COLOR="#AF0000"> );</font></p>
+  <p><font COLOR="#AF0000">public void init()</font></p>
+  <p><font COLOR="#AF0000">{<b>add</b> (</font><font COLOR="#00AF00">Zone1</font><font COLOR="#AF0000">);}</font> </p>
+</blockquote>
+
+<p>m�thode de la classe <b>TextArea</b> :</p>
+
+<p><font COLOR="#00AF88">TextArea.<b>getRows </b>()</font> -&gt; (int) renvoie le nombre
+de ligne de la zone</p>
+
+<blockquote>
+  <p><font COLOR="#000000">exemple : </font><font COLOR="#00AF00">variable_enti�re </font><font COLOR="#AF0000">= </font><font COLOR="#00AF00">Zone1</font><font COLOR="#AF0000">.<b>getRows
+  </b>();</font></p>
+</blockquote>
+
+<p><font COLOR="#00AF88">TextArea.<b>getColumns </b>()</font> -&gt; (int) renvoie le
+nombre de colonnes de la zone</p>
+
+<blockquote>
+  <p><font COLOR="#000000">exemple : </font><font COLOR="#00AF00">variable_int</font><font COLOR="#AF0000"> =</font><font COLOR="#00AF00"> Zone1</font><font COLOR="#AF0000">.<b>getColumns</b>();</font>
+  </p>
+</blockquote>
+
+<p><font COLOR="#00AF88">TextArea.<b>insertText </b>(String cha�ne, int position)</font>
+-&gt; insert la 'cha�ne' dans la zone � 'position'</p>
+
+<p><font COLOR="#00AF88">TextArea.<b>minimumSize </b>()</font> -&gt; (objet Dimension)
+renvoie la taille optimale pour le texte de la zone</p>
+
+<blockquote>
+  <p><font COLOR="#000000">exemple : </font><font COLOR="#00AF00">variable_int </font><font COLOR="#AF0000">= <b>Integger</b>.<b>toString</b>(</font><font COLOR="#00AF00">Zone1</font><font COLOR="#AF0000">.<b>minimumSize</b>().<b>height</b>,</font><font COLOR="#00AF00">10</font><font COLOR="#AF0000">);</font> </p>
+</blockquote>
+
+<p><font COLOR="#00AF88">TextArea.<b>preferredSize </b>()</font> -&gt; (objet Dimension)
+renvoie la taille optimale pour le texte du champ</p>
+
+<p><font COLOR="#00AF88">TextArea.<b>paramString </b>()</font> -&gt; (String) renvoie la
+valeur de la zone text</p>
+
+<p><font COLOR="#00AF88">TextArea.<b>getText </b>()</font> -&gt; (String) renvoie le texte
+du champ</p>
+
+<p><font COLOR="#00AF88">TextArea.<b>replaceText </b>(String cha�ne, int d�part, int
+fin)</font> -&gt; (String) modifie le texte du champ par 'cha�ne' de 'd�but' � 'fin'</p>
+
+<hr>
+
+<p><a NAME="ZONE1"></a>constructeurs ( classe java.awt.Checkbox) de l'objet <b>Checkbox </b>(Case
+� cocher)</p>
+
+<p><font COLOR="#AF0000">public <b>Checkbox</b> (String label _�_afficher, Checkboxgroup
+nom_du_groupe, Boolean etat)</font></p>
+
+<p><font COLOR="#AF0000">public <b>Checkbox</b> ( String label _�_afficher)</font></p>
+
+<p><font SIZE="2">note : �tat =&gt;true = coch�, false = d�coch�</font></p>
+
+<p><font COLOR="#000000">exemple : </font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">Label</font><font COLOR="#00AF00"> texte1</font><font COLOR="#AF0000"> = new Label (&quot;</font><font COLOR="#00AF00">voulez-vous ce bouton</font><font COLOR="#AF0000">&quot;);</font></p>
+  <p><font COLOR="#AF0000">Label</font><font COLOR="#00AF00"> texte2</font><font COLOR="#AF0000"> = new Label (&quot;</font><font COLOR="#00AF00">ou peut-�tre cbouton</font><font COLOR="#AF0000">&quot;);</font></p>
+  <p><font COLOR="#AF0000">Checkbox</font><font COLOR="#00AF00"> variante1</font><font COLOR="#AF0000"> = new Checkbox (</font><font COLOR="#00AF00">&quot;1er texte � choix</font><font COLOR="#AF0000">&quot;);</font></p>
+  <p><font COLOR="#AF0000">Checkbox</font><font COLOR="#00AF00"> variante2 </font><font COLOR="#AF0000">= new Checkbox (&quot;</font><font COLOR="#00AF00">2�me texte � choix</font><font COLOR="#AF0000">&quot;);</font></p>
+  <p><font COLOR="#AF0000">public void init()</font></p>
+  <blockquote>
+    <p><font COLOR="#AF0000">{</font></p>
+    <p><font COLOR="#AF0000">add (</font><font COLOR="#00AF00">texte1</font><font COLOR="#AF0000">);</font> </p>
+    <p><font COLOR="#AF0000">add (</font><font COLOR="#00AF00">variante1</font><font COLOR="#AF0000">);</font> </p>
+    <p><font COLOR="#AF0000">add(</font><font COLOR="#00AF00">texte2</font><font COLOR="#AF0000">);</font> </p>
+    <p><font COLOR="#AF0000">add (</font><font COLOR="#00AF00">variante2</font><font COLOR="#AF0000">);</font> </p>
+    <p><font COLOR="#AF0000">}</font></p>
+  </blockquote>
+</blockquote>
+
+<p>m�thode de la classe <b>Checkbox</b> :</p>
+
+<p><font COLOR="#00AF88">TextArea.<b>setLabel </b>(String �tiquette)</font> -&gt;
+(String) d�fini l'�tiquette de la case � cocher</p>
+
+<p><font COLOR="#00AF88">TextArea.<b>getLabel </b>()</font> -&gt; (String) renvoie
+l'�tiquette de la case � cocher</p>
+
+<p ALIGN="CENTER"><font COLOR="#000000">exemple : </font><font COLOR="#00AF00">variable_Cha�ne
+</font><font COLOR="#AF0000">= </font><font COLOR="#00AF00">variante1</font><font COLOR="#AF0000">.<b>getLabel ()</b>;</font><font COLOR="#00AF00"> </font><font COLOR="#000000">// retourne '1er texte � choix'</font></p>
+
+<p><font COLOR="#00AF88">TextArea.<b>setState </b>(boolean �tat)</font> -&gt; (boolean)
+d�fini l'�tat true (coch�) ou false (d�coch�)</p>
+
+<p><font COLOR="#00AF88">TextArea.<b>getState </b>()</font> -&gt; (boolean) renvoie
+l'�tat true (coch�) ou false (d�coch�) </p>
+
+<p ALIGN="CENTER"><font COLOR="#000000">exemple : </font><font COLOR="#00AF00">variable_boolean
+</font><font COLOR="#AF0000">=</font><font COLOR="#00AF00"> variante2</font><font COLOR="#AF0000">.<b>getState</b>();</font> </p>
+
+<hr>
+
+<p><a NAME="BOUT"></a>constructeurs ( classe java.awt.CheckboxGroup) de l'objet <b>CheckboxGroup
+</b>(Case � cocher)</p>
+
+<p><font COLOR="#AF0000">public <b>CheckboxGroup</b> ()</font></p>
+
+<p><font COLOR="#000000">exemple : </font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">CheckboxGroup</font><font COLOR="#00AF00"> groupe1 </font><font COLOR="#AF0000">= new CheckboxGroup ();</font> </p>
+  <p><font COLOR="#AF0000">Checkbox</font><font COLOR="#00AF00"> variante1</font><font COLOR="#AF0000"> = new Checkbox (&quot;</font><font COLOR="#00AF00">1er texte � choix</font><font COLOR="#AF0000">&quot;, </font><font COLOR="#00AF00">groupe1</font><font COLOR="#AF0000">,
+  </font><font COLOR="#00AF00">false</font><font COLOR="#AF0000">);</font> </p>
+  <p><font COLOR="#AF0000">public void init()</font></p>
+  <p><font COLOR="#AF0000">{add (</font><font COLOR="#00AF00">variante1</font><font COLOR="#AF0000">);}</font> </p>
+</blockquote>
+
+<p>m�thode de la classe <b>Checkbox</b> :</p>
+
+<p><font COLOR="#00AF88">Checkbox.<b>setCurrent </b>(Checkbox nom)</font> -&gt; (objet)
+s�lectionne un objet du groupe</p>
+
+<p><font COLOR="#00AF88">Checkbox.<b>getCurrent </b>()</font> -&gt; (String) renvoie
+l'objet s�lectionn�</p>
+
+<p ALIGN="CENTER"><font COLOR="#000000">exemple : </font><font COLOR="#00AF00">variable_Cha�ne
+</font><font COLOR="#AF0000">= </font><font COLOR="#00AF00">groupe1</font><font COLOR="#AF0000">.<b>getCurrent</b>().<b>getLabel</b>()</font><font COLOR="#00AF00"> </font><font COLOR="#000000">// retourne le texte s�lectionn� dans groupe1</font></p>
+
+<p><font COLOR="#00AF88">String.<b>toString </b>()</font> -&gt; renvoie une cha�ne qui
+repr�sente les valeurs du groupe d'option. </p>
+
+<hr>
+
+<p><a NAME="LISTD"></a></p>
+
+<p>constructeurs ( classe java.awt.Choice) de l'objet <b>Choice </b>(Liste d�roulante)</p>
+
+<p><font COLOR="#AF0000">public <b>Choice</b> ()</font></p>
+
+<p><font COLOR="#000000">exemple : </font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">Choice</font><font COLOR="#00AF00"> Liste1</font><font COLOR="#AF0000"> = new Choice ();</font></p>
+  <p><font COLOR="#AF0000">public void init()</font></p>
+  <p><font COLOR="#AF0000">{add (</font><font COLOR="#00AF00">Liste1</font><font COLOR="#AF0000">);}</font> </p>
+</blockquote>
+
+<p>m�thode de la classe <b>Choice</b> :</p>
+
+<p><font COLOR="#00AF88">Choice.<b>addItem </b>(String texte)</font> -&gt; d�fini une
+entr�e dans la liste</p>
+
+<p ALIGN="CENTER"><font COLOR="#000000">exemple : </font><font COLOR="#00AF00">Liste1</font><font COLOR="#AF0000">.addItem (&quot;</font><font COLOR="#00AF00">mon premier choix</font><font COLOR="#AF0000">&quot;);</font></p>
+
+<p ALIGN="CENTER"><font COLOR="#000000">exemple : </font><font COLOR="#00AF00">Liste1</font><font COLOR="#AF0000">.addItem (&quot;</font><font COLOR="#00AF00">mon second choix</font><font COLOR="#AF0000">&quot;);</font></p>
+
+<p><font COLOR="#00AF88">Choice.<b>CountItems </b>()</font> -&gt; (int) renvoie le nombre
+d'entr�e de la liste</p>
+
+<p ALIGN="CENTER"><font COLOR="#000000">exemple : </font><font COLOR="#00AF00">variable_Enti�re</font><font COLOR="#AF0000">=</font><font COLOR="#00AF00"> Liste1</font><font COLOR="#AF0000">.CountItems();</font></p>
+
+<p><font COLOR="#00AF88">Choice.<b>getItems </b>(int num�ro_de_ligne-1)</font> -&gt;
+(String) renvoie la cha�ne de la ligne +1 est indiqu�e.</p>
+
+<p><font COLOR="#00AF88">Choice.<b>getSelectedItems </b>()</font> -&gt; (String) renvoie
+la cha�ne s�lectionn�e.</p>
+
+<p><font COLOR="#00AF88">Choice.<b>getSelectedIndex </b>()</font> -&gt; (int) renvoie le
+num�ro de la ligne -1 s�lectionn�e.</p>
+
+<p><font COLOR="#00AF88">Choice.<b>Select </b>( int num�ro_de_ligne-1 )</font> -&gt;
+S�lectionne la ligne +1 .</p>
+
+<hr>
+
+<p><a NAME="ZLIST"></a></p>
+
+<p>constructeurs ( classe java.awt.List) de l'objet <b>Liste </b>(Liste d�roulante)</p>
+
+<p><font COLOR="#AF0000">public <b>List</b> (int nombre_de_ligne_visible, boolean
+selection_multiple)</font></p>
+
+<p><font SIZE="2" COLOR="#000000">note : boolean selection_multiple =&gt; true = plusieurs
+s�lections possible, false = une seule s�lection</font></p>
+
+<p><font COLOR="#000000">exemple : </font></p>
+
+<blockquote>
+  <p><b><font COLOR="#AF0000">List </font></b><font COLOR="#00AF00">Liste1</font><font COLOR="#AF0000"> = <b>new List </b>(</font><font COLOR="#00AF00">2</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00"> fasle</font><font COLOR="#AF0000">);</font></p>
+  <p><font COLOR="#AF0000">public void init()</font></p>
+  <p><font COLOR="#AF0000">{{<b>add</b> (</font><font COLOR="#00AF00">Liste1</font><font COLOR="#AF0000">);}</font> </p>
+</blockquote>
+
+<p>m�thode de la classe <b>List</b> :</p>
+
+<p><font COLOR="#00AF88">List.<b>addItem </b>(String texte)</font> -&gt; ajoute une
+entr�e dans la liste</p>
+
+<p ALIGN="CENTER"><font COLOR="#000000">exemple : </font><font COLOR="#00AF00">Liste1</font><font COLOR="#AF0000">.<b>addItem</b> (&quot;</font><font COLOR="#00AF00">mon premier choix</font><font COLOR="#AF0000">&quot;);</font></p>
+
+<p ALIGN="CENTER"><font COLOR="#00AF00">Liste1</font><font COLOR="#AF0000">.<b>addItem</b>
+(&quot;</font><font COLOR="#00AF00">mon second choix</font><font COLOR="#AF0000">&quot;);</font></p>
+
+<p><font COLOR="#00AF88">List.<b>CountItems </b>()</font> -&gt; (int) renvoie le nombre
+d'entr�e de la liste</p>
+
+<p ALIGN="CENTER"><font COLOR="#000000">exemple : </font><font COLOR="#00AF00">variable_Enti�re
+</font><font COLOR="#AF0000">=</font><font COLOR="#00AF00">Liste1</font><font COLOR="#AF0000">.<b>CountItems</b>();</font> </p>
+
+<p><font COLOR="#00AF88">List.<b>allowsMultipleSelection </b>()</font> -&gt; (boolean)
+renvoie true si la s�lection multiple est possible</p>
+
+<p><font COLOR="#00AF88">List.<b>clear </b>()</font> -&gt;supprime les entr�es d�finies
+dans la zone de liste</p>
+
+<p><font COLOR="#00AF88">List.<b>delItem </b>(int position)</font> -&gt; supprime
+l'entr�e position num�ro 'position'</p>
+
+<p><font COLOR="#00AF88">List.<b>delItems </b>(int de, int �)</font> -&gt; supprime les
+entr�es de position num�ro 'de' � position num�ro '�'</p>
+
+<p ALIGN="CENTER"><font COLOR="#000000">exemple : </font><font COLOR="#00AF00">Liste1</font><font COLOR="#AF0000">.<b>delItems</b>(</font><font COLOR="#00AF00">2</font><font COLOR="#AF0000">,</font><font COLOR="#00AF00">5</font><font COLOR="#AF0000">);</font> </p>
+
+<p><font COLOR="#00AF88">List.<b>deselect </b>(int position)</font> -&gt;d�s�lectionne
+l'entr�e � la position num�ro 'position'</p>
+
+<p><font COLOR="#00AF88">List.<b>getItem </b>(int position)</font> -&gt; (String) renvoie
+la cha�ne s�lectionn�e de la position 'position' .</p>
+
+<p><font COLOR="#00AF88">List.<b>getRows </b>()</font> -&gt; (int) renvoie le nombre
+d'entr�es de la liste</p>
+
+<p><font COLOR="#00AF88">List.<b>getSelectedIndex </b>( )</font> -&gt; (int) renvoie la
+valeur de la position de l'entr�e s�lectionn�e </p>
+
+<p><font COLOR="#00AF88">List.<b>getSelectedItem </b>( )</font> -&gt; (String) renvoie la
+cha�ne de l'entr�e s�lectionn�e</p>
+
+<p><font COLOR="#00AF88">List.<b>getSelectedItems </b>( )</font> -&gt; (String []) renvoie
+dans un tableau les cha�nes des entr�es s�lectionn�e</p>
+
+<p><font COLOR="#00AF88">List.<b>isSelected </b>(int position )</font> -&gt; (boolean)
+renvoie true si l'entr�e de la 'position' est s�lectionn�e</p>
+
+<p><font COLOR="#00AF88">List.<b>Select </b>(int position )</font> -&gt; s�lectionne
+l'entr�e 'position'</p>
+
+<p><font COLOR="#00AF88">List.<b>setMultipleSelection </b>(boolean multple )</font> -&gt;
+autorise la s�lection multiple si 'multiple' vaut true</p>
+
+<hr>
+
+<p><a NAME="BOUT"></a>constructeurs ( classe java.awt.Button) de l'objet <b>Button </b>(Bouton)</p>
+
+<p><font COLOR="#AF0000">public <b>Button</b> (String Nom_de_l'�tiquette_dans_le_bouton)</font></p>
+
+<p><font COLOR="#000000">exemple : </font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">Button</font><font COLOR="#00AF00"> BoutonOK</font><font COLOR="#AF0000"> = new Button (&quot;</font><font COLOR="#00AF00">OK</font><font COLOR="#AF0000">&quot;);</font> </p>
+  <p><font COLOR="#AF0000">....</font></p>
+  <p><font COLOR="#AF0000">add(</font><font COLOR="#00AF00">BoutonOK</font><font COLOR="#AF0000">);</font> </p>
+</blockquote>
+
+<p>m�thode de la classe <b>Button</b> :</p>
+
+<p><font COLOR="#00AF88">Button.<b>setLabel </b>(String nom_de_l'�tiquette)</font> -&gt;
+(String) modifie la cha�ne dans le bouton</p>
+
+<p><font COLOR="#00AF88">Button.<b>getLabel </b>()</font> -&gt; (String) renvoie la
+cha�ne du bouton</p>
+
+<p ALIGN="CENTER"><font COLOR="#000000">exemple : </font><font COLOR="#00AF00">variable_Cha�ne</font><font COLOR="#AF0000"> = </font><font COLOR="#00AF00">groupe1</font><font COLOR="#AF0000">.<b>getCurrent</b>().<b>getLabel</b>()</font><font COLOR="#00AF00"> </font><font COLOR="#000000">// retourne le texte s�lectionn� dans
+groupe1</font></p>
+
+<p><font COLOR="#00AF88">String.<b>toString </b>()</font> -&gt; renvoie une cha�ne qui
+repr�sente les valeurs du groupe d'option. </p>
+
+<hr>
+
+<h4><a NAME="ECASE"></a>�v�nement case � cocher </h4>
+
+<p><font COLOR="#AF0000">public boolean action (Event evt, Objet arg)</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">{ </font></p>
+  <p><font COLOR="#AF0000">if (evt.target instanceof Checkbox)</font> </p>
+  <blockquote>
+    <p><font COLOR="#00AF00">traitement...</font></p>
+    <p><font COLOR="#AF0000">return true;</font><font COLOR="#00AF00"> </font><font COLOR="#000000">// �v�nement trait�</font></p>
+  </blockquote>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<hr>
+
+<h4><a NAME="EBOUT"></a>�v�nement bouton d'option</h4>
+
+<p><font COLOR="#AF0000">public boolean action (Event evt, Objet arg)</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">{ </font></p>
+  <p><font COLOR="#AF0000">if (evt.target instanceof Checkbox)</font> </p>
+  <blockquote>
+    <p><font COLOR="#00AF00">traitement...</font></p>
+    <p><font COLOR="#AF0000">return true;</font><font COLOR="#00AF00"> </font><font COLOR="#000000">// �v�nement trait�</font></p>
+  </blockquote>
+</blockquote>
+
+<p><font COLOR="#AF0000">}</font></p>
+
+<hr>
+
+<h4><a NAME="EBOUTC"></a>�v�nement bouton de commande </h4>
+
+<p><font COLOR="#AF0000">public boolean action (Event evt, Objet arg)</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">if (evt.target ==</font><font COLOR="#00AF00"> OK</font><font COLOR="#AF0000">) </font><font COLOR="#000000">// OK est le nom du bouton</font></p>
+  <p><font COLOR="#AF0000">{</font></p>
+  <blockquote>
+    <p><font COLOR="#00AF00">traitement...</font></p>
+    <p><font COLOR="#AF0000">return true;</font><font COLOR="#00AF00"> </font><font COLOR="#000000">// �v�nement trait�</font></p>
+  </blockquote>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<hr>
+
+<p><a NAME="ELISTD"></a></p>
+
+<p>�v�nement Liste d�roulante </p>
+
+<p><font COLOR="#AF0000">public boolean action (Event evt, Objet arg)</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">if (evt.target ==</font><font COLOR="#00AF00"> Liste1</font><font COLOR="#AF0000">)</font><font COLOR="#00AF00"> </font><font COLOR="#000000">// Liste1 est
+  le nom de la liste </font></p>
+  <p><font COLOR="#AF0000">{</font></p>
+  <blockquote>
+    <p><font COLOR="#00AF00">traitement...</font></p>
+    <p><font COLOR="#AF0000">return true;</font><font COLOR="#00AF00"> </font><font COLOR="#000000">// �v�nement trait�</font></p>
+  </blockquote>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<hr>
+
+<p><a NAME="AINTRO"></a></p>
+
+<p>Introduction aux applications dans des fen�tres: </p>
+
+<p>Pour utiliser Java non pas dans une fen�tre DOS, mais dans une qui resemble aux
+habituelles que l'on trouve dans les mondes Windows, Solaris ou m�me dans le paradis
+Macintosh, il faut utiliser une classe d�riv�e de la classe Frame (java.awt.frame).</p>
+
+<p>donc vous aurez les codes suivant � entrer :</p>
+
+<p><font COLOR="#AF0000">import java.awt.*;</font></p>
+
+<p><font COLOR="#AF0000">public class </font><font COLOR="#00AF00">Fenetre</font><font COLOR="#AF0000"> <b>extends Frame</b></font><font COLOR="#000000">// constructeur</font></p>
+
+<p><font COLOR="#AF0000">{}</font></p>
+
+<p><font COLOR="#AF0000">public static void main (String args[]) </font><font COLOR="#000000">// proc�dure principale</font> </p>
+
+<p><font COLOR="#AF0000">{</font></p>
+
+<p><font COLOR="#AF0000">Fenetre </font><font COLOR="#00AF00">Fenster</font><font COLOR="#AF0000">=new Fenetre();// </font><font COLOR="#000000">fen�tre sans titre -
+Untitled</font></p>
+
+<p><font COLOR="#00AF00">Fenster</font><font COLOR="#AF0000">.show();// </font><font COLOR="#000000">affiche l'objet fen�tre</font> </p>
+
+<p><font COLOR="#AF0000">...</font></p>
+
+<h3><a NAME="GESTION"></a>Gestion de la fen�tre</h3>
+
+<p><b>case fermeture</b> :</p>
+
+<p><font COLOR="#AF0000">public boolean handleEvent (Event evt) //</font><font COLOR="#000000"> gestion de l'�venement</font> </p>
+
+<p><font COLOR="#AF0000">{</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">if (evt.id == Event.WINDOW_DESTROY) // </font><font COLOR="#000000">si <b>case de fermeture </b></font></p>
+  <p><font COLOR="#AF0000">{</font></p>
+  <blockquote>
+    <p><font COLOR="#AF0000">System.exit(0); // </font><font COLOR="#000000">ferme la fen�tre</font></p>
+    <p><font COLOR="#AF0000">return (tue);</font></p>
+  </blockquote>
+  <p><font COLOR="#AF0000">}</font></p>
+  <p><font COLOR="#AF0000">return super.handleEvent (evt);</font></p>
+</blockquote>
+
+<p><font COLOR="#AF0000">}</font></p>
+
+<p>m�thode de la classe <b>Frame</b> :</p>
+
+<p><font COLOR="#00AF88">Frame.<b>dispose </b>()</font> -&gt; lib�re les resources
+utilis�e par l'oblet frame</p>
+
+<p><font COLOR="#00AF88">Frame.<b>getIconImage </b>()</font> -&gt; renvoie une image
+(l'ic�ne de l'application)</p>
+
+<p><font COLOR="#00AF88">Frame.<b>getTitle </b>()</font> -&gt; renvoie le titre (dans la
+barre de titre)</p>
+
+<p><font COLOR="#00AF88">Frame.<b>setTitle </b>()</font> -&gt; d�finit le titre (dans la
+barre de titre)</p>
+
+<p ALIGN="CENTER"><font COLOR="#00AF00">Fenster</font><font COLOR="#AF0000">.<b>setTitle</b>
+(&quot;</font><font COLOR="#00AF00">super blabla</font><font COLOR="#AF0000">&quot;);</font></p>
+
+<p><font COLOR="#00AF88">Frame.<b>resize </b>(int largeur, int hauteur)</font> -&gt;
+renvoie true si la fen�tre peut �tre redimensionn�e</p>
+
+<p ALIGN="CENTER"><font COLOR="#00AF00">Fenster</font><font COLOR="#AF0000">.<b>resize</b>
+(</font><font COLOR="#00AF00">350,240</font><font COLOR="#AF0000">);</font> </p>
+
+<p><font COLOR="#00AF88">Frame.<b>isResizable </b>()</font> -&gt; renvoie true si la
+fen�tre peut �tre redimensionn�e</p>
+
+<p><font COLOR="#00AF88">Frame.<b>setResizable </b>(boolean redim)</font> -&gt;
+redimensionnable si redim=true</p>
+
+<p ALIGN="CENTER"><font COLOR="#00AF00">Fenster</font><font COLOR="#AF0000">.<b>setResizable</b>
+(</font><font COLOR="#00AF00">false</font><font COLOR="#AF0000">);</font> </p>
+
+<p><font COLOR="#00AF88">Frame<b>.setCursor </b>(Image image_curseur)</font> -&gt; definit
+l'apparence du curseur</p>
+
+<p><font COLOR="#00AF88">Frame.<b>setIconImage </b>(Image image_icone)</font> -&gt;
+definit l'ic�ne de l'application</p>
+
+<hr>
+
+<p><a NAME="MENU"></a></p>
+
+<p>ajouter des menus c'est facile ! </p>
+
+<p>Ce sera plus simple avec un exemple.</p>
+
+<p><font COLOR="#AF0000">import java.awt.*;</font></p>
+
+<p><font COLOR="#AF0000">public class </font><font COLOR="#00AF00">Fenetre</font><font COLOR="#AF0000"> extends Frame</font></p>
+
+<p><font COLOR="#AF0000">{</font></p>
+
+<blockquote>
+  <p><font COLOR="#AF0000">public </font><font COLOR="#00AF00">fenetre</font></p>
+  <p><font COLOR="#AF0000">{</font></p>
+  <blockquote>
+    <p><font COLOR="#AF0000">MenuBar </font><font COLOR="#00AF00">menu1</font><font COLOR="#AF0000"> = new MenuBar(); // </font><font COLOR="#000000">d�fini une nouvelle
+    barre de menu</font></p>
+    <p><font COLOR="#AF0000">Menu </font><font COLOR="#00AF00">menFich</font><font COLOR="#AF0000"> = new Menu (&quot;&amp;</font><font COLOR="#00AF00">Fichier</font><font COLOR="#AF0000">&quot;); //</font><font COLOR="#000000"> d�fini un titre de menu :Fichier</font></p>
+    <p><font COLOR="#AF0000">Menu </font><font COLOR="#00AF00">menCou</font><font COLOR="#AF0000"> = new Menu(&quot;&amp;</font><font COLOR="#00AF00">Couleur</font><font COLOR="#AF0000">&quot;); // </font><font COLOR="#000000">d�fini un titre de menu :
+    Couleur</font></p>
+    <p><font COLOR="#00AF00">menu1</font><font COLOR="#AF0000">.add (</font><font COLOR="#00AF00">menFich</font><font COLOR="#AF0000">);// </font><font COLOR="#000000">met
+    le titre dans la barre</font></p>
+    <p><font COLOR="#00AF00">menu1</font><font COLOR="#AF0000">.add (</font><font COLOR="#00AF00">menCou</font><font COLOR="#AF0000">); //</font><font COLOR="#000000">met
+    le titre dans la barre</font></p>
+    <p><font COLOR="#AF0000">MenuItem </font><font COLOR="#00AF00">F1</font><font COLOR="#AF0000"> = new MenuItem (&quot;&amp;</font><font COLOR="#00AF00">Quitter</font><font COLOR="#AF0000">&quot;) //</font><font COLOR="#000000"> d�finit une commande </font></p>
+    <p><font COLOR="#AF0000">MenuItem </font><font COLOR="#00AF00">C1</font><font COLOR="#AF0000"> = new MenuItem (&quot;&amp;</font><font COLOR="#00AF00">Noir</font><font COLOR="#AF0000">&quot;) //</font><font COLOR="#000000"> d�finit une commande </font></p>
+    <p><font COLOR="#AF0000">MenuItem </font><font COLOR="#00AF00">C2</font><font COLOR="#AF0000"> = new MenuItem (&quot;&amp;</font><font COLOR="#00AF00">Rouge</font><font COLOR="#AF0000">&quot;) //</font><font COLOR="#000000"> d�finit une commande </font></p>
+    <p><font COLOR="#00AF00">menFich</font><font COLOR="#AF0000">.add (</font><font COLOR="#00AF00">F1</font><font COLOR="#AF0000">); //</font><font COLOR="#000000"> met la
+    commande dans le menu</font> </p>
+    <p><font COLOR="#00AF00">menFich</font><font COLOR="#AF0000">.add (</font><font COLOR="#00AF00">C1</font><font COLOR="#AF0000">); //</font><font COLOR="#000000"> met la
+    commande dans le menu</font> </p>
+    <p><font COLOR="#00AF00">menuCou</font><font COLOR="#AF0000">.add (</font><font COLOR="#00AF00">C2</font><font COLOR="#AF0000">); //</font><font COLOR="#000000"> met la
+    commande dans le menu</font> </p>
+    <p><font COLOR="#AF0000">setMenuBar (</font><font COLOR="#00AF00">menu1</font><font COLOR="#AF0000">); </font></p>
+  </blockquote>
+  <p><font COLOR="#AF0000">}</font></p>
+  <p><font COLOR="#AF0000">public boolean handleEvent (Event evt)</font></p>
+  <p><font COLOR="#AF0000">{</font></p>
+  <blockquote>
+    <p><font COLOR="#000000">gestion des ev�nements </font></p>
+  </blockquote>
+  <p><font COLOR="#AF0000">}</font></p>
+  <p><font COLOR="#AF0000">public static void main (String args[])</font></p>
+  <p><font COLOR="#AF0000">{</font></p>
+  <blockquote>
+    <p><font COLOR="#000000">cr�ation et affichage de la fen�tre </font></p>
+  </blockquote>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+<p><font COLOR="#AF0000">}</font></p>
+
+<h3><a NAME="GMENU"></a>Gerer les commandes pass�es par un menu</h3>
+
+<p>Ce sera plus simple avec un exemple en rapport avec l'exemple pr�c�dent:</p>
+
+<p><font COLOR="#AF0000">import java.awt.*;</font></p>
+
+<p><font COLOR="#AF0000">public class </font><font COLOR="#00AF00">Fenetre</font><font COLOR="#AF0000"> extends Frame</font></p>
+
+<p><font COLOR="#AF0000">{</font></p>
+
+<blockquote class="auto-style1">
+  <p><font COLOR="#AF0000">int </font><font COLOR="#00AF00">couleur</font><font COLOR="#AF0000">;</font> </p>
+  <p><font COLOR="#AF0000">public </font><font COLOR="#00AF00">Fenetre</font><font COLOR="#AF0000"> ()</font></p>
+  <p><font COLOR="#AF0000">{ </font><font COLOR="#000000">mise en place des menus</font><font COLOR="#AF0000"> }</font></p>
+  <p><font COLOR="#AF0000">public boolean action (Event evt, Object arg) // </font><font COLOR="#000000">�v�nement li�s au menu</font></p>
+  <p><font COLOR="#AF0000">{</font></p>
+  <blockquote>
+    <p><font COLOR="#AF0000">if (evt.target instanceof MenuItem)</font></p>
+    <p><font COLOR="#AF0000">{</font></p>
+    <blockquote>
+      <p><font COLOR="#AF0000">String </font><font COLOR="#00AF00">commande</font><font COLOR="#AF0000"> = (String) arg;</font></p>
+      <p><font COLOR="#AF0000">if (</font><font COLOR="#00AF00">commande</font><font COLOR="#AF0000">.equals(&quot;&amp;Quitter&quot;))</font> </p>
+      <blockquote>
+        <p><font COLOR="#AF0000">System.exit (0);</font></p>
+      </blockquote>
+      <p><font COLOR="#AF0000">if (</font><font COLOR="#00AF00">commande</font><font COLOR="#AF0000"> == &quot;&amp;</font><font COLOR="#00AF00">Noir</font><font COLOR="#AF0000">&quot;)</font> </p>
+      <blockquote>
+        <p><font COLOR="#AF0000">couleur = </font><font COLOR="#00AF00">1</font><font COLOR="#AF0000">;</font> </p>
+      </blockquote>
+      <p><font COLOR="#AF0000">if (</font><font COLOR="#00AF00">commande</font><font COLOR="#AF0000"> == &quot;&amp;</font><font COLOR="#00AF00">Rouge</font><font COLOR="#AF0000">&quot;)</font> </p>
+      <blockquote>
+        <p><font COLOR="#AF0000">couleur = </font><font COLOR="#00AF00">2</font><font COLOR="#AF0000">;</font> </p>
+      </blockquote>
+    </blockquote>
+    <p><font COLOR="#AF0000">}</font></p>
+    <p><font COLOR="#AF0000">return true;</font></p>
+  </blockquote>
+  <p><font COLOR="#AF0000">}</font></p>
+</blockquote>
+
+
+<p class="auto-style1"><a href="../I_index.htm">
+<img src="Java/dsdem.gif"
+    alt="dsdem.gif (1088 octets)" WIDTH="96" HEIGHT="108"></a></p>
+</body>
+</html>

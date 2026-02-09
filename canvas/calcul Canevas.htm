@@ -1,0 +1,243 @@
+<html>
+
+<head>
+
+</head>
+<body>
+
+            <p align="left"><small>cliquez sur &quot;suivant&quot; pour voir apparaître la donnée puis
+            à nouveau sur &quot;suivant&quot; pour voir les réponses et ainsi de suite</small></p>
+            <p align="center">
+		DE LA :
+		
+		
+		
+			  <p align="center">
+<button onClick="cptr=cptr-1; retour();">retour</button>    <button onClick="cptr = cptr+1; retour();">suivant</button>
+</p>
+             <canvas width = "940"; height = "230"; id = "clac" >
+			Autorise Canvas
+		</canvas>
+
+	<script>
+	var cvs1 = document.getElementById("clac");
+	var z1 = cvs1.getContext("2d");
+	var Ox=10; // origine x de la zone à traçer
+	var Oy=20; // origine y de la zone à traçer
+	var cptr=1;
+	var nc1=9;  // nombre de carré horizontaux
+	var laca=90; // dimention des carrés en pixel
+	retour();
+	
+	
+	
+	function dessinetableau() {
+		z1.clearRect(0,0,940,230); // efface
+		z1.fillStyle = "#00FFFF";                 // fond
+		z1.fillRect(Ox,Oy+laca,nc1*laca,laca);
+		z1.fillStyle = "#0099FF";
+		z1.fillRect(Ox,Oy,nc1*laca,laca);
+		z1.strokeStyle = "#0000FF";
+		z1.lineWidth   = "2";
+		for (var i=0; i<nc1; i++) {
+			z1.strokeRect(Ox+i*laca,Oy+laca,laca,laca);
+			z1.strokeRect(Ox+i*laca,Oy,laca,laca);
+		}
+	}	
+			//
+function retour() {	
+	if (cptr<1) {cptr=60;} // mettre la valeur égale au double du nombre de question
+	if (cptr>60) {cptr=1;}
+	Gr =[""];
+	U =[""];
+	D1 =[""];
+	R1 =[""];
+	D2 =[""];
+	R2 =[""];
+	D3 =[""];
+	R3 =[""];
+	D4 =[""];
+	R4 =[""];
+	D5 =[""];
+	R5 =[""];
+	D6 =[""];
+	R6 =[""];
+	D7 =[""];
+	R7 =[""];
+	D8 =[""];
+	R8 =[""];
+	D9 =[""];
+	R9 =[""];
+	D10 =[""];
+	R10 =[""];
+	D11 =[""];
+	R11 =[""];
+	D12 =[""];
+	R12 =[""];
+	D13 =[""];
+	R13 =[""];
+	D14 =[""];
+	R14 =[""];
+	D15 =[""];
+	R15 =[""];
+	D16 =[""];
+	R16 =[""];
+	D17 =[""];
+	R17 =[""];
+	D18 =[""];
+	R18 =[""];
+	D19 =[""];
+	R19 =[""];
+	D20 =[""];
+	R20 =[""];
+	D21 =[""];
+	R21 =[""];
+	D22 =[""];
+	R22 =[""];
+	D23 =[""];
+	R23 =[""];
+	D24 =[""];
+	R24 =[""];
+	D25 =[""];
+	R25 =[""];
+	D26 =[""];
+	R26 =[""];
+	D27 =[""];
+	R27 =[""];
+	D28 =[""];
+	R28 =[""];
+	D29 =[""];
+	R29 =[""];
+	D30 =[""];
+	R30 =[""];
+	/*D31 =[""];
+	R31 =[""];
+	D32 =[""];
+	R32 =[""];
+	D33 =[""];
+	R33 =[""];
+	D34 =[""];
+	R34 =[""];
+	D35 =[""];
+	R36 =[""];
+	D37 =[""];
+	R37=[""];
+	D38 =[""];
+	R38 =[""];
+	D39 =[""];
+	R39 =[""];
+	D40 =[""];
+	R40 =[""];*/
+	
+	z1.clearRect(0, 0, cvs1.width, cvs1.height);
+	dessinetableau();
+	var L=0;
+	for (var j=1; j<2*nc1; j=j+2) {
+		z1.textAlign = "center";
+		z1.font = "14pt Times, Arial";
+		z1.fillStyle = "#000000";
+		z1.fillText (Gr [L],Ox+j*laca/2,Oy+laca/3);
+		z1.fillText (U[L],Ox+j*laca/2,Oy+laca*2/3);		
+		if (cptr==1) { z1.fillText (D1[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==2) { z1.fillText (R1[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==3) { z1.fillText (D2[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==4) { z1.fillText (R2[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==5) { z1.fillText (D3[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==6) { z1.fillText (R3[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==7) { z1.fillText (D4[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==8) { z1.fillText (R4[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==9) { z1.fillText (D5[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==10) { z1.fillText (R5[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==11) { z1.fillText (D6[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==12) { z1.fillText (R6[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==13) { z1.fillText (D7[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==14) { z1.fillText (R7[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==15) { z1.fillText (D8[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==16) { z1.fillText (R8[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==17) { z1.fillText (D9[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==18) { z1.fillText (R9[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==19) { z1.fillText (D10[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==20) { z1.fillText (R10[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==21) { z1.fillText (D11[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==22) { z1.fillText (R11[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==23) { z1.fillText (D12[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==24) { z1.fillText (R12[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==25) { z1.fillText (D13[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==26) { z1.fillText (R13[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==27) { z1.fillText (D14[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==28) { z1.fillText (R14[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==29) { z1.fillText (D15[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==30) { z1.fillText (R15[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==31) { z1.fillText (D16[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==32) { z1.fillText (R16[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==33) { z1.fillText (D17[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==34) { z1.fillText (R17[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==35) { z1.fillText (D18[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==36) { z1.fillText (R18[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==37) { z1.fillText (D19[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==38) { z1.fillText (R19[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==39) { z1.fillText (D20[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==40) { z1.fillText (R20[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==41) { z1.fillText (D21[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==42) { z1.fillText (R21[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==43) { z1.fillText (D22[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==44) { z1.fillText (R22[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==45) { z1.fillText (D23[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==46) { z1.fillText (R23[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==47) { z1.fillText (D24[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==48) { z1.fillText (R24[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==49) { z1.fillText (D25[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==50) { z1.fillText (R25[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==51) { z1.fillText (D26[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==52) { z1.fillText (R26[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==53) { z1.fillText (D27[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==54) { z1.fillText (R27[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==55) { z1.fillText (D28[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==56) { z1.fillText (R28[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==57) { z1.fillText (D29[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==58) { z1.fillText (R29[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==59) { z1.fillText (D30[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==60) { z1.fillText (R30[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		/*if (cptr==61) { z1.fillText (D31[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==62) { z1.fillText (R31[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==63) { z1.fillText (D32[L],Ox+j*laca/2,Oy+laca +laca/2); }
+		if (cptr==64) { z1.fillText (R32[L],Ox+j*laca/2,Oy+laca +laca/2); }*/
+		L =L+1;
+	}
+ }// fin calcul
+		</script>
+		
+		
+		à LA
+		
+		
+		
+              </dd>
+            </dl>
+           </td></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><div align="center"><p align="center">&nbsp;</p>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="33%"><a href="Corpus_jeux.htm" target="_parent"><img src="../Fond/titre.gif" alt="titre.gif (1044 octets)" width="40" height="40"></a></td>
+        <td width="33%">
+</td>
+        <td width="33%"><p align="right"><a href="../../index.htm" target="_parent"><img src="../Fond/dsdem.gif" alt="dsdem.gif (1088 octets)" width="40" height="40"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    <p align="center"><!-- ******  3ème colonne du tableau princ1ipal //--> </p>
+    <p align="center">&nbsp;</p>
+    <p align="center">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>

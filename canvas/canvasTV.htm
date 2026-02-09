@@ -1,0 +1,322 @@
+<html>
+
+<head>
+<meta content="text/html; charset=windows-1252" http-equiv="Content-Type"></meta>
+</head>
+	<body>
+	
+	
+	<canvas id ="canvTV" width ="860" height ="600" onclick="voirsouris(event)">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<P><script>
+
+
+var canvTV = document.getElementById('canvTV');
+var contextTV = canvTV.getContext('2d');
+var choixc1=1; var choixc2=0;var choixc3=0;var choixc4=0;     // cable
+var choixp11=1; var choixp12=0;var choixp13=0;var choixp14=0; // prise 1
+var choixp21=1; var choixp22=0;var choixp23=0;var choixp24=0; // prise 2
+var choixp31=1; var choixp32=0;var choixp33=0;var choixp34=0; // prise 3
+var Ac200;var Ac500;var Ac800;
+var Ap1c=6;var Ap1p=7;var Ap2c;var Ap2p;var Ap3c;var Ap3p;
+var P200=80;var P500=80; var P800=80;	// puissance entrée
+var Ls1=30;Ls2=15;Ls3=10
+var Ox = 200;
+var Oy = 100;
+var val;
+
+var sourisX; var sourisY;
+
+
+var CaCX; // position X de la case à cocher
+var CaCY; // position Y de la case à cocher
+var OF=0; // valeur => décocher, 1 => coché
+var nomCaC ; // texte de la case à cocher
+
+
+
+
+function voirsouris(event) {
+	var XYrect = canvTV.getBoundingClientRect(); //**
+	sourisX = Math.round(event.clientX- XYrect.left);
+	sourisY = Math.round(event.clientY - XYrect.top);
+	
+	if (sourisX > 15 && sourisX < 25 && sourisY > 25 && sourisY < 35 ) {
+		choixc1=1;choixc2=0;choixc3=0;choixc4=0;}
+	if (sourisX>15 && sourisX < 25 && sourisY >40 && sourisY < 50) { // clic sur câble
+		choixc1=0;choixc2=1;choixc3=0;choixc4=0;}
+	if (sourisX > 15 && sourisX < 25 && sourisY >55 && sourisY < 65) {
+	choixc1=0;choixc2=0;choixc3=1;choixc4=0;}
+	if (sourisX > 15 && sourisX < 25 && sourisY >70 && sourisY < 80) {
+		choixc1=0;choixc2=0;choixc3=0;choixc4=1;}
+	if (sourisX > 15 && sourisX < 25 && sourisY >140 && sourisY < 150) { // clic su prise 1
+		choixp11=1;choixp12=0;choixp13=0;choixp14=0;}
+	if (sourisX > 15 && sourisX < 25 && sourisY >155 && sourisY < 165) {
+		choixp11=0;choixp12=1;choixp13=0;choixp14=0;}
+	if (sourisX > 15 && sourisX < 25 && sourisY >170 && sourisY < 180) {
+		choixp11=0;choixp12=0;choixp13=1;choixp14=0;}
+	if (sourisX > 15 && sourisX < 25 && sourisY >185 && sourisY < 195) {
+		choixp11=0;choixp12=0;choixp13=0;choixp14=1;}
+	if (sourisX > 15 && sourisX < 25 && sourisY >255 && sourisY < 265) { // clic su prise 2
+		choixp21=1;choixp22=0;choixp23=0;choixp24=0;}
+	if (sourisX > 15 && sourisX < 25 && sourisY >270 && sourisY < 280) {
+		choixp21=0;choixp22=1;choixp23=0;choixp24=0;}
+	if (sourisX > 15 && sourisX < 25 && sourisY >285 && sourisY < 295) {
+		choixp21=0;choixp22=0;choixp23=1;choixp24=0;}
+	if (sourisX > 15 && sourisX < 25 && sourisY >300 && sourisY < 310) {
+		choixp21=0;choixp22=0;choixp23=0;choixp24=1;}
+	if (sourisX > 15 && sourisX < 25 && sourisY >370 && sourisY < 380) { // clic su prise 3
+		choixp31=1;choixp32=0;choixp33=0;choixp34=0;}
+	if (sourisX > 15 && sourisX < 25 && sourisY >385 && sourisY < 395) {
+		choixp31=0;choixp32=1;choixp33=0;choixp34=0;}
+	if (sourisX > 15 && sourisX < 25 && sourisY >400 && sourisY < 410) {
+		choixp31=0;choixp32=0;choixp33=1;choixp34=0;}
+	if (sourisX > 15 && sourisX < 25 && sourisY >415 && sourisY < 425) {
+		choixp31=0;choixp32=0;choixp33=0;choixp34=1;}
+	if (sourisX > 600 && sourisX < 610 && sourisY >105 && sourisY < 115) { // change dB
+		P200 +=1;}
+	if (sourisX > 585 && sourisX < 595 && sourisY >105 && sourisY < 115) {
+		P200 -=1;}
+	if (sourisX > 700 && sourisX < 710 && sourisY >105 && sourisY < 115) { 
+		P500 +=1;}
+	if (sourisX > 685 && sourisX < 695 && sourisY >105 && sourisY < 115) {
+		P500 -=1;}
+	if (sourisX > 800 && sourisX < 810 && sourisY >105 && sourisY < 115) { 
+		P800 +=1;}
+	if (sourisX > 785 && sourisX < 795 && sourisY >105 && sourisY < 115) {
+		P800 -=1;}
+	if (sourisX > 500 && sourisX < 510 && sourisY >150 && sourisY < 160) { // change longeur 390
+		Ls1 +=1;}
+	if (sourisX > 485 && sourisX < 495 && sourisY >150 && sourisY < 160) { 
+		Ls1 -=1;}
+	if (sourisX > 500 && sourisX < 510 && sourisY >265 && sourisY < 275) { 
+		Ls2 +=1;}
+	if (sourisX > 485 && sourisX < 495 && sourisY >265 && sourisY < 275) { 
+		Ls2 -=1;}
+	if (sourisX > 500 && sourisX < 510 && sourisY >380 && sourisY < 390) { 
+		Ls3 +=1;}
+	if (sourisX > 485 && sourisX < 495 && sourisY >380 && sourisY < 390) { 
+		Ls3 -=1;}
+	traceTV();		
+}
+
+function traceTV(){
+	contextTV.clearRect(0, 0, canvTV.width, canvTV.height);
+	caseacocher (20,30,"Bedea",choixc1); // choix câble
+	caseacocher (20,45,"MK-04",choixc2);
+	caseacocher (20,60,"FS-480",choixc3);
+	caseacocher (20,75,"RK-90",choixc4);
+	caseacocher (20,145,"RDS-646/9",choixp11); // choix prise 1
+	caseacocher (20,160,"RDS-646/11",choixp12);
+	caseacocher (20,175,"RDS-646/15",choixp13);
+	caseacocher (20,190,"RDS-646/18",choixp14);
+	caseacocher (20,260,"RDS-646/9",choixp21); // choix prise 2
+	caseacocher (20,275,"RDS-646/11",choixp22);
+	caseacocher (20,290,"RDS-646/15",choixp23);
+	caseacocher (20,305,"RDS-646/18",choixp24);
+	caseacocher (20,375,"RDS-646/9",choixp31); // choix prise 3
+	caseacocher (20,390,"RDS-646/11",choixp32);
+	caseacocher (20,405,"RDS-646/15",choixp33);
+	caseacocher (20,420,"RDS-646/19",choixp34);
+	contextTV.beginPath()
+	contextTV.lineWidth  = 1;
+	contextTV.fillStyle  = "rgba(170,65,65,1)";
+	contextTV.font = "12pt Times, Arial";
+	contextTV.textAlign = "left";
+	contextTV.fillText("choix du câble:",10,15); 
+	contextTV.fillText("choix prise 1:",10,130); 
+	contextTV.fillText("choix prise 2:",10,245); 
+	contextTV.fillText("choix prise 3:",10,360);
+	contextTV.stroke()
+	voirchoix();
+	contextTV.beginPath() // affichage des choix actuels de câbles et prises
+	contextTV.fillStyle  = "rgba(65,170,65,1)";
+	contextTV.fillText("choix actuels:",150,30);  
+	contextTV.fillText("atténuation à 200 MHz "+ Ac200+ " [dB/hm]",160,45);
+	contextTV.fillText("atténuation à 500 MHz "+ Ac500+ " [dB/hm]",160,60);
+	contextTV.fillText("atténuation à 800 MHz "+ Ac800+ " [dB/hm]",160,75);
+	contextTV.fillText("atténuation de passage   "+ Ap1p + " [dB]" ,160,160);
+	contextTV.fillText("atténuation de couplage "+ Ap1c + " [dB]",160,175);
+	contextTV.fillText("atténuation de passage   "+ Ap2p + " [dB]",160,275);
+	contextTV.fillText("atténuation de couplage "+ Ap2c + " [dB]",160,290);
+	contextTV.fillText("atténuation de passage   "+ Ap3p + " [dB]",160,390);
+	contextTV.fillText("atténuation de couplage "+ Ap3c + " [dB]",160,405);
+	contextTV.stroke()
+	
+	contextTV.beginPath()              // affichage de fréquences d'entrée
+	contextTV.fillStyle  = "rgba(0,0,0,1)";
+	contextTV.textAlign = "center";
+	contextTV.font = "10pt Times, Arial";
+	contextTV.fillText("féquence 1",600,30); 
+	contextTV.fillText("féquence 2",700,30);
+	contextTV.fillText("féquence 3",800,30);	
+	contextTV.fillText("puissance d'entrée en [dB] :",500,100);// puissance entrée
+	contextTV.fillText("ligne 1 :",500,127);
+	contextTV.fillText("ligne 2 :",500,242);	
+	contextTV.fillText("ligne 3 :",500,357);	
+	contextTV.font = "12pt Times, Arial";
+	contextTV.fillText("200 [MHz]",600,45); 
+	contextTV.fillText("500 [MHz]",700,45);	
+	contextTV.fillText("800 [MHz]",800,45);
+	contextTV.fillText(P200,600,100); 
+	contextTV.fillText(P500,700,100);	
+	contextTV.fillText(P800,800,100);
+	contextTV.fillText("-  +",600,115); 
+	contextTV.fillText("-  +",700,115);	
+	contextTV.fillText("-  +",800,115); 
+	contextTV.fillText(Ls1+"[m]",500,145);	// segment 1
+	contextTV.fillText(Ls2+"[m]",500,260);
+	contextTV.fillText(Ls3+"[m]",500,375);
+	contextTV.fillText("-  +",500,160);	// segment 1
+	contextTV.fillText("-  +",500,275);
+	contextTV.fillText("-  +",500,390);
+	contextTV.stroke()
+	contextTV.beginPath() // affichage de fréquences en sorties
+	contextTV.fillStyle  = "rgba(65,65,170,1)";
+	contextTV.font = "12pt Times, Arial";
+	contextTV.textAlign = "left";
+	contextTV.fillText("niveaux en sortie en [dB]:",650,150);
+	contextTV.stroke()
+	contextTV.beginPath() // affichage de fréquences en sorties
+	contextTV.font = "12pt Times, Arial";
+	contextTV.textAlign = "center";
+	
+	val = Math.round ((P200-Ac200*Ls1/100-Ap1c)*100)/100;
+	if (val > 63 && val < 71){
+		contextTV.fillStyle  = "rgba(65,65,170,1)";}
+	else {contextTV.fillStyle  = "rgba(255,0,0,1)";
+	}
+	contextTV.fillText(val,600,200);
+	val = Math.round ((P500-Ac500*Ls1/100-Ap1c)*100)/100;
+	if (val > 63 && val < 71){
+		contextTV.fillStyle  = "rgba(65,65,170,1)";}
+	else {contextTV.fillStyle  = "rgba(255,0,0,1)";
+	}
+	contextTV.fillText(val,700,200);
+	val = Math.round ((P800-Ac800*Ls1/100-Ap1c)*100)/100;
+	if (val > 63 && val < 71){
+		contextTV.fillStyle  = "rgba(65,65,170,1)";}
+	else {contextTV.fillStyle  = "rgba(255,0,0,1)";
+	}
+	contextTV.fillText(val,800,200);
+	
+	
+	val = Math.round ((P200-Ac200*(Ls1+Ls2)/100-Ap1p-Ap2c)*100)/100;
+	if (val > 63 && val < 71){
+		contextTV.fillStyle  = "rgba(65,65,170,1)";}
+	else {contextTV.fillStyle  = "rgba(255,0,0,1)";
+	}
+	contextTV.fillText(val,600,300);
+	val = Math.round ((P500-Ac500*(Ls1+Ls2)/100-Ap1p-Ap2c)*100)/100;
+	if (val > 63 && val < 71){
+		contextTV.fillStyle  = "rgba(65,65,170,1)";}
+	else {contextTV.fillStyle  = "rgba(255,0,0,1)";
+	}
+	contextTV.fillText(val,700,300);
+	val = Math.round ((P800-Ac800*(Ls1+Ls2)/100-Ap1p-Ap2c)*100)/100;
+	if (val > 63 && val < 71){
+		contextTV.fillStyle  = "rgba(65,65,170,1)";}
+	else {contextTV.fillStyle  = "rgba(255,0,0,1)";
+	}
+	contextTV.fillText(val,800,300);
+	
+	val = Math.round ((P200-Ac200*(Ls1+Ls2+Ls3)/100-Ap1p-Ap2p-Ap3c)*100)/100;
+	if (val > 63 && val < 71){
+		contextTV.fillStyle  = "rgba(65,65,170,1)";}
+	else {contextTV.fillStyle  = "rgba(255,0,0,1)";
+	}
+	contextTV.fillText(val,600,400);
+	val = Math.round ((P500-Ac500*(Ls1+Ls2+Ls3)/100-Ap1p-Ap2p-Ap3c)*100)/100;
+	if (val > 63 && val < 71){
+		contextTV.fillStyle  = "rgba(65,65,170,1)";}
+	else {contextTV.fillStyle  = "rgba(255,0,0,1)";
+	}
+	contextTV.fillText(val,700,400);
+	val = Math.round ((P800-Ac800*(Ls1+Ls2+Ls3)/100-Ap1p-Ap2p-Ap3c)*100)/100;
+	if (val > 63 && val < 71){
+		contextTV.fillStyle  = "rgba(65,65,170,1)";}
+	else {contextTV.fillStyle  = "rgba(255,0,0,1)";
+	}
+	contextTV.fillText(val,800,400);
+	contextTV.stroke()
+	
+var ox = 500;var oy=105;init =1;
+	schemaTV(ox,oy);
+	init=0;
+	oy=oy+105;
+	schemaTV(ox,oy)
+	oy=oy+105;
+	schemaTV(ox,oy)
+} // fin traceTV
+
+function schemaTV(ox,oy) {
+	contextTV.beginPath();
+	contextTV.strokeStyle   = "rgba(0,0,200,1)";
+	
+	if (init==1){
+		contextTV.moveTo( ox-50, oy+5);
+	}else {
+		contextTV.moveTo( ox, oy);
+	}
+	contextTV.lineTo( ox-50,oy+20);
+	contextTV.lineTo( ox-50,oy+80);
+	contextTV.lineTo( ox,oy+105);
+	contextTV.lineTo( ox+10,oy+105);
+	contextTV.moveTo( ox+30, oy+95);
+	contextTV.lineTo( ox+10, oy+95);
+	contextTV.lineTo( ox+10, oy+115);
+	contextTV.lineTo( ox+30, oy+115);
+	
+	contextTV.moveTo( ox+30, oy+100);
+	contextTV.lineTo( ox+15, oy+100);
+	contextTV.lineTo( ox+15, oy+110);
+	contextTV.lineTo( ox+30, oy+110);
+	contextTV.stroke()	;
+}
+traceTV();
+function voirchoix(){
+if (choixc1 ==1){Ac200=13;Ac500=32;Ac800=42;}
+if (choixc2 ==1){Ac200=16.5;Ac500=34.5;Ac800=45;}
+if (choixc3 ==1){Ac200=6.3;Ac500=13.7;Ac800=18;}
+if (choixc4 ==1){Ac200=6;Ac500=13;Ac800=18;}
+if (choixp11 ==1){Ap1p=3;Ap1c=9;}
+if (choixp12 ==1){Ap1p=2.5;Ap1c=11;}
+if (choixp13 ==1){Ap1p=1.5;Ap1c=15;}
+if (choixp14 ==1){Ap1p=1;Ap1c=19;}
+if (choixp21 ==1){Ap2p=3;Ap2c=9;}
+if (choixp22 ==1){Ap2p=2.5;Ap2c=11;}
+if (choixp23 ==1){Ap2p=1.5;Ap2c=15;}
+if (choixp24 ==1){Ap2p=1;Ap2c=19;}
+if (choixp31 ==1){Ap3p=3;Ap3c=9;}
+if (choixp32 ==1){Ap3p=2.5;Ap3c=11;}
+if (choixp33 ==1){Ap3p=1.5;Ap3c=15;}
+if (choixp34 ==1){Ap3p=1;Ap3c=19;}
+
+}
+
+function caseacocher (CaCX,CaCY,nomCaC,OF) { // case à cocher : paramètre position X, position Y, texte, coché=1 ou pas =1
+contextTV.beginPath()
+contextTV.lineWidth  = 1;
+contextTV.fillStyle  = "rgba(0,0,0,1)";
+contextTV.font = "10pt Times, Arial";
+contextTV.textAlign = "left";
+contextTV.fillText(nomCaC,CaCX + 10,CaCY); 
+contextTV.arc( CaCX, CaCY-3,5, 0, 2*Math.PI);
+contextTV.stroke()
+if (OF==1){
+	contextTV.beginPath();
+	contextTV.fillStyle  = "rgba(0,0,0,1)";
+	//contextTV.strokeStyle = "rgba(0,0,0,1)";
+	contextTV.arc( CaCX, CaCY-3,3, 0, 2*Math.PI);
+	contextTV.fill();
+	contextTV.stroke()
+}
+contextTV.beginPath()
+}
+      </script>
+			
+			
+			
+	</body>
+</html>

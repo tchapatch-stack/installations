@@ -1,0 +1,353 @@
+<html>
+
+<head>
+<meta content="text/html; charset=windows-1252" http-equiv="Content-Type"></meta>
+</head>
+	<body>
+	<table>
+	<TR>
+	<TD>
+	I<sub>1</sub> = <input type="text" value="10" id="I1" size ="5" onChange="MAJ()"> [A];
+	phi<sub>1</sub> = <input type="text" value="0" id="phi1" size ="5" onChange="MAJ()"> [°]; <i> (angle positif =inductif, angle négatif = capacitif)</i>	</P><P>
+	I<sub>2</sub> = <input type="text" value="10" id="I2" size ="5" onChange="MAJ()"> [A];
+	phi<sub>2</sub> = <input type="text" value="10" id="phi2" size ="5" onChange="MAJ()"> [°];	<i> (angle positif =inductif, angle négatif = capacitif)</i></P><P>
+	I<sub>3</sub> = <input type="text" value="10" id="I3" size ="5" onChange="MAJ()"> [A];
+	phi<sub>3</sub> = <input type="text" value="-10" id="phi3" size ="5" onChange="MAJ()"> [°];<i> (angle positif =inductif, angle négatif = capacitif)</i>	</P><P><TD>
+	</TR>
+	<TR>
+	<TD>
+	
+	<canvas id ="canvETOILE" width ="450" height ="450">
+      votre navigateur n'accepte pas Canvas 
+</canvas>
+<P><script>
+
+
+var canvETOILE = document.getElementById('canvETOILE');
+var ETOILE = canvETOILE.getContext('2d');
+
+
+var Ox = 225;
+var Oy = 225;
+var I1 = 10;
+var phi1 = 0;
+var I2 = 10;
+var phi2 = 10;
+var I3 = 10;
+var phi3 = -10;
+var IN=10;
+var U1 = 400;
+var Uph1=230;
+var Ech = 0.5; // Echelle (max 400)
+var EchI = 5; // Echelle courant (max 130)
+var Px;
+var Qy;
+var phi1rad;
+var phi2rad;
+var phi3rad;
+var angle;
+var AU1 = 0; // 0
+var AU2 =2.09;//120
+var AU3 = 4.18; // 240
+var AUph1 = 0.523; // 30
+var AUph2 = 2.62;  // 150
+var AUph3 = 4.71; // 270
+var EA=0;
+
+function MAJ(){
+I1=document.getElementById('I1').value;
+phi1=document.getElementById('phi1').value;
+I2=document.getElementById('I2').value;
+phi2=document.getElementById('phi2').value;
+I3=document.getElementById('I3').value;
+phi3=document.getElementById('phi3').value;
+EA=0;
+if (phi1 > 90 || phi1 <-90) {
+	phi1=0;I1=0; I2=0;I3=0;EA+=1;
+	
+}
+if (phi2 > 90 || phi2 <-90) {
+	phi2=0;I1=0; I2=0;I3=0;EA+=1;
+	
+}
+if (phi3 > 90 || phi3 <-90) {
+	phi3=0;I1=0; I2=0;I3=0;EA1+=1;
+}
+trace();
+} // fin MAJ
+
+function trace(){
+EchI=300/(1*I1+1*I2+1*I3);
+phi1rad =  phi1*Math.PI/180;
+phi2rad =  phi2*Math.PI/180;
+phi3rad =  phi3*Math.PI/180;
+ETOILE.clearRect(0, 0, canvETOILE.width, canvETOILE.height);
+if (EA>0) {
+	ETOILE.beginPath(); // erreur d'angle
+	ETOILE.fillStyle  = "rgba(0,200,0,1)";
+	ETOILE.font = "16pt Times, Arial";
+	ETOILE.textAlign = "center";
+	ETOILE.fillText("il y a " + EA,Ox, Oy-150);
+	ETOILE.fillText("angle(s) impossible(s) !!",Ox, Oy-100);
+	ETOILE.fillText(" max 90°, min -90°",Ox, Oy-50);
+	ETOILE.stroke();
+}	
+
+ETOILE.beginPath();  //Dessine Uph1 
+	ETOILE.lineWidth  = 2;
+	ETOILE.strokeStyle   = "rgba(0,0,250,1)"
+	angle = AUph1;// 30°
+	ETOILE.moveTo( Ox, Oy);
+	ETOILE.lineTo( Ox + Uph1*Ech*Math.cos(angle), Oy+ Uph1*Ech*Math.sin(angle)) ;
+	ETOILE.lineTo(Ox + Uph1*Ech*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ Uph1*Ech*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	ETOILE.lineTo(Ox + Uph1*Ech*Math.cos(angle), Oy+ Uph1*Ech*Math.sin(angle));
+	ETOILE.lineTo(Ox + Uph1*Ech*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ Uph1*Ech*Math.sin(angle)+10*Math.sin(angle+3.49));
+ETOILE.stroke();
+ETOILE.beginPath(); // note les valeurs Uph1 en bleu foncé
+	ETOILE.fillStyle  = "rgba(0,0,250,1)";
+	ETOILE.font = "12pt Times, Arial";
+	ETOILE.textAlign = "center";
+	//ETOILE.textBaseline = "middle";;	
+	ETOILE.fillText("Uph1",Ox + Uph1*Ech*Math.cos(angle)+16, Oy+ Uph1*Ech*Math.sin(angle)+16);
+ETOILE.stroke();
+
+ETOILE.beginPath();  //Dessine Uph2 
+	ETOILE.lineWidth  = 2;
+	ETOILE.strokeStyle   = "rgba(0,0,250,1)"
+	angle = AUph2; // 150°
+	ETOILE.moveTo( Ox, Oy);
+	ETOILE.lineTo( Ox + Uph1*Ech*Math.cos(angle), Oy+ Uph1*Ech*Math.sin(angle)) ;
+	ETOILE.lineTo(Ox + Uph1*Ech*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ Uph1*Ech*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	ETOILE.lineTo(Ox + Uph1*Ech*Math.cos(angle), Oy+ Uph1*Ech*Math.sin(angle));
+	ETOILE.lineTo(Ox + Uph1*Ech*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ Uph1*Ech*Math.sin(angle)+10*Math.sin(angle+3.49));
+ETOILE.stroke();
+ETOILE.beginPath(); // note les valeurs U2 en bleu clair
+	ETOILE.fillStyle  = "rgba(0,0,255,1)";
+	ETOILE.font = "12pt Times, Arial";
+	ETOILE.textAlign = "center";
+	ETOILE.fillText("Uph2",Ox + Uph1*Ech*Math.cos(angle)-16, Oy+ Uph1*Ech*Math.sin(angle)+16);
+ETOILE.stroke();
+
+ETOILE.beginPath();  //Dessine Uph3 
+	ETOILE.lineWidth  = 2;
+	ETOILE.strokeStyle   = "rgba(0,0,250,1)"
+	angle = AUph3;//270°
+	ETOILE.moveTo( Ox, Oy);
+	ETOILE.lineTo( Ox + Uph1*Ech*Math.cos(angle), Oy+ Uph1*Ech*Math.sin(angle)) ;
+	ETOILE.lineTo(Ox + Uph1*Ech*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ Uph1*Ech*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	ETOILE.lineTo(Ox + Uph1*Ech*Math.cos(angle), Oy+ Uph1*Ech*Math.sin(angle));
+	ETOILE.lineTo(Ox + Uph1*Ech*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ Uph1*Ech*Math.sin(angle)+10*Math.sin(angle+3.49));
+ETOILE.stroke();
+ETOILE.beginPath(); // note les valeurs U2 en bleu clair
+	ETOILE.fillStyle  = "rgba(0,0,255,1)";
+	ETOILE.font = "12pt Times, Arial";
+	ETOILE.textAlign = "center";
+	ETOILE.fillText("Uph3",Ox + Uph1*Ech*Math.cos(angle), Oy+ Uph1*Ech*Math.sin(angle)-16);
+ETOILE.stroke();
+
+ETOILE.beginPath();  //Dessine U1 
+	ETOILE.lineWidth  = 2;
+	ETOILE.strokeStyle   = "rgba(95,197,222,1)"
+	ETOILE.moveTo( Ox, Oy);
+	ETOILE.lineTo( Ox + U1*Ech, Oy) ;
+	angle = AU1;
+	ETOILE.lineTo(Ox+U1*Ech+10*Math.cos(angle+2.79),Oy-10*Math.sin(angle+2.79)); 
+ETOILE.lineTo(Ox + U1*Ech, Oy)
+ETOILE.lineTo(Ox + U1*Ech+10*Math.cos(angle+3.49),Oy-10*Math.sin(angle+3.49));
+ETOILE.stroke();
+ETOILE.beginPath(); // note les valeurs U1 en bleu clair
+	ETOILE.fillStyle  = "rgba(95,197,222,1)";
+	ETOILE.font = "12pt Times, Arial";
+	ETOILE.textAlign = "center";
+	//ETOILE.textBaseline = "middle";;	
+	ETOILE.fillText("U1",Ox + U1*Ech+15, Oy+7);
+ETOILE.stroke();
+
+ETOILE.beginPath();  //Dessine U2 
+	ETOILE.lineWidth  = 2;
+	ETOILE.strokeStyle   = "rgba(95,197,222,1)"
+	angle = AU2;
+	ETOILE.moveTo( Ox, Oy);
+	ETOILE.lineTo( Ox + U1*Ech*Math.cos(angle), Oy+ U1*Ech*Math.sin(angle)) ;
+	ETOILE.lineTo(Ox + U1*Ech*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ U1*Ech*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	ETOILE.lineTo(Ox + U1*Ech*Math.cos(angle), Oy+ U1*Ech*Math.sin(angle));
+	ETOILE.lineTo(Ox + U1*Ech*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ U1*Ech*Math.sin(angle)+10*Math.sin(angle+3.49));
+ETOILE.stroke();
+ETOILE.beginPath(); // note les valeurs U2 en bleu clair
+	ETOILE.fillStyle  = "rgba(95,197,222,1)";
+	ETOILE.font = "12pt Times, Arial";
+	ETOILE.textAlign = "center";
+	ETOILE.fillText("U2",Ox + U1*Ech*Math.cos(angle)-7, Oy+ U1*Ech*Math.sin(angle)+16);
+ETOILE.stroke();
+
+ETOILE.beginPath();  //Dessine U3 
+	ETOILE.lineWidth  = 2;
+	ETOILE.strokeStyle   = "rgba(95,197,222,1)"
+	angle = AU3;
+	ETOILE.moveTo( Ox, Oy);
+	ETOILE.lineTo( Ox + U1*Ech*Math.cos(angle), Oy+ U1*Ech*Math.sin(angle)) ;
+	ETOILE.lineTo(Ox + U1*Ech*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ U1*Ech*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	ETOILE.lineTo(Ox + U1*Ech*Math.cos(angle), Oy+ U1*Ech*Math.sin(angle));
+	ETOILE.lineTo(Ox + U1*Ech*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ U1*Ech*Math.sin(angle)+10*Math.sin(angle+3.49));
+ETOILE.stroke();
+ETOILE.beginPath(); // note les valeurs U2 en bleu clair
+	ETOILE.fillStyle  = "rgba(95,197,222,1)";
+	ETOILE.font = "12pt Times, Arial";
+	ETOILE.textAlign = "center";
+	ETOILE.fillText("U3",Ox + U1*Ech*Math.cos(angle)-7, Oy+ U1*Ech*Math.sin(angle)-16);
+ETOILE.stroke();
+ 
+ ETOILE.beginPath();  //Dessine U2-3 
+	ETOILE.lineWidth  = 2;
+	ETOILE.strokeStyle   = "rgba(128,64,0,0.5)"
+	angle = AUph3+3.14; // 330° ( - Uph2)
+	ETOILE.moveTo( Ox + Uph1*Ech*Math.cos(AUph2), Oy+ Uph1*Ech*Math.sin(AUph2));
+	ETOILE.lineTo( Ox + U1*Ech*Math.cos(AU2), Oy+ U1*Ech*Math.sin(AU2)) ;
+	ETOILE.lineTo(Ox + U1*Ech*Math.cos(AU2)+10*Math.cos(angle+2.79), Oy+ U1*Ech*Math.sin(AU2)+10*Math.sin(angle+2.79)); 
+	ETOILE.lineTo( Ox + U1*Ech*Math.cos(AU2), Oy+ U1*Ech*Math.sin(AU2)); 
+	ETOILE.lineTo(Ox + U1*Ech*Math.cos(AU2)+10*Math.cos(angle+3.49), Oy+ U1*Ech*Math.sin(AU2)+10*Math.sin(angle+3.49));
+ETOILE.stroke();
+ETOILE.beginPath(); // note les valeurs U2 en bleu clair
+	ETOILE.fillStyle  = "rgba(128,64,0,0.5)";
+	ETOILE.font = "12pt Times, Arial";
+	ETOILE.textAlign = "center";
+	ETOILE.fillText("-Uph3",Ox + U1*Ech*Math.cos(AU2)-30, Oy+ U1*Ech*Math.sin(AU2)-20);
+ETOILE.stroke();
+ETOILE.beginPath();  //Dessine U1-2 
+	ETOILE.lineWidth  = 2;
+	ETOILE.strokeStyle   = "rgba(128,64,0,0.5)"
+	angle = 5.76; // 330° ( - Uph2)
+	ETOILE.moveTo( Ox + Uph1*Ech*Math.cos(AUph1), Oy+ Uph1*Ech*Math.sin(AUph1));
+	ETOILE.lineTo( Ox + U1*Ech*Math.cos(AU1), Oy+ U1*Ech*Math.sin(AU1)) ;
+	ETOILE.lineTo(Ox + U1*Ech*Math.cos(AU1)+10*Math.cos(angle+2.79), Oy+ U1*Ech*Math.sin(AU1)+10*Math.sin(angle+2.79)); 
+	ETOILE.lineTo( Ox + U1*Ech*Math.cos(AU1), Oy+ U1*Ech*Math.sin(AU1)); 
+	ETOILE.lineTo(Ox + U1*Ech*Math.cos(AU1)+10*Math.cos(angle+3.49), Oy+ U1*Ech*Math.sin(AU1)+10*Math.sin(angle+3.49));
+ETOILE.stroke();
+ETOILE.beginPath(); // note les valeurs U2 en bleu clair
+	ETOILE.fillStyle  = "rgba(128,64,0,0.5)";
+	ETOILE.font = "12pt Times, Arial";
+	ETOILE.textAlign = "center";
+	ETOILE.fillText("-Uph2",Ox + U1*Ech*Math.cos(AU1)-30, Oy+ U1*Ech*Math.sin(AU1)+40);
+ETOILE.stroke();
+
+ ETOILE.beginPath();  //Dessine U3-1 
+	ETOILE.lineWidth  = 2;
+	ETOILE.strokeStyle   = "rgba(128,64,0,0.5)"
+	angle = 3.66; // 210° ( - Uph1)
+	ETOILE.moveTo( Ox + Uph1*Ech*Math.cos(4.70), Oy+ Uph1*Ech*Math.sin(4.70));
+	ETOILE.lineTo( Ox + U1*Ech*Math.cos(AU3), Oy+ U1*Ech*Math.sin(AU3)) ;
+	ETOILE.lineTo(Ox + U1*Ech*Math.cos(AU3)+10*Math.cos(angle+2.79), Oy+ U1*Ech*Math.sin(AU3)+10*Math.sin(angle+2.79)); 
+	ETOILE.lineTo( Ox + U1*Ech*Math.cos(AU3), Oy+ U1*Ech*Math.sin(AU3)); 
+	ETOILE.lineTo(Ox + U1*Ech*Math.cos(AU3)+10*Math.cos(angle+3.49), Oy+ U1*Ech*Math.sin(AU3)+10*Math.sin(angle+3.49));
+ETOILE.stroke();
+ETOILE.beginPath(); // note les valeurs U2 en bleu clair
+	ETOILE.fillStyle  = "rgba(128,64,0,0.5)";
+	ETOILE.font = "12pt Times, Arial";
+	ETOILE.textAlign = "center";
+	ETOILE.fillText("-Uph1",Ox + U1*Ech*Math.cos(AU3)+50, Oy+ U1*Ech*Math.sin(AU3)+10);
+ETOILE.stroke();
+ 
+
+ETOILE.beginPath();  //Dessine Iph1 
+	ETOILE.lineWidth  = 2;
+	ETOILE.strokeStyle   = "rgba(250,0,0,1)"
+	angle = AUph1+phi1rad; //
+	ETOILE.moveTo( Ox, Oy);
+	ETOILE.lineTo( Ox + I1*EchI*Math.cos(angle), Oy+ I1*EchI*Math.sin(angle)) ;  // Iph1
+	ETOILE.lineTo(Ox + I1*EchI*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ I1*EchI*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	ETOILE.lineTo(Ox + I1*EchI*Math.cos(angle), Oy+ I1*EchI*Math.sin(angle));
+	ETOILE.lineTo(Ox + I1*EchI*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ I1*EchI*Math.sin(angle)+10*Math.sin(angle+3.49));
+ETOILE.stroke();
+ETOILE.beginPath(); // note les valeurs I1 en rouge
+	ETOILE.fillStyle  = "rgba(255,0,0,1)";
+	ETOILE.font = "12pt Times, Arial";
+	ETOILE.textAlign = "center";
+	ETOILE.fillText("I1",Ox + I1*EchI*Math.cos(angle)-16, Oy+ I1*EchI*Math.sin(angle)+16);
+ETOILE.stroke();
+
+
+
+ETOILE.beginPath();  //Dessine Iph2
+	ETOILE.lineWidth  = 2;
+	ETOILE.strokeStyle   = "rgba(250,0,0,1)"
+	angle = AUph2+phi2rad; 
+	ETOILE.moveTo( Ox, Oy);
+	ETOILE.lineTo( Ox + I2*EchI*Math.cos(angle), Oy+ I2*EchI*Math.sin(angle)) ;  // Iph2
+	ETOILE.lineTo(Ox + I2*EchI*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ I2*EchI*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	ETOILE.lineTo(Ox + I2*EchI*Math.cos(angle), Oy+ I2*EchI*Math.sin(angle));
+	ETOILE.lineTo(Ox + I2*EchI*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ I2*EchI*Math.sin(angle)+10*Math.sin(angle+3.49));
+ETOILE.stroke();
+
+ETOILE.beginPath(); // note les valeurs I2 en rouge
+	ETOILE.fillStyle  = "rgba(255,0,0,1)";
+	ETOILE.font = "12pt Times, Arial";
+	ETOILE.textAlign = "center";
+	ETOILE.fillText("I2",Ox + I2*EchI*Math.cos(angle)-16, Oy+ I2*EchI*Math.sin(angle)+16);
+ETOILE.stroke();
+
+ETOILE.beginPath();  //Dessine Iph1-Iph2
+	ETOILE.lineWidth  = 2;
+	ETOILE.strokeStyle   = "rgba(180,250,100,1)"
+	angle = AUph1+phi1rad; 
+	ETOILE.moveTo( Ox + I1*EchI*Math.cos(angle), Oy+ I1*EchI*Math.sin(angle));
+	angle = AUph2+phi2rad;
+	ETOILE.lineTo( Ox + I1*EchI*Math.cos(AUph1+phi1rad)+ I2*EchI*Math.cos(angle), Oy+ I1*EchI*Math.sin(AUph1+phi1rad)+ I2*EchI*Math.sin(angle)) ;  // Iph2
+ETOILE.stroke();
+
+
+ETOILE.beginPath();  //Dessine Iph3
+	ETOILE.lineWidth  = 2;
+	ETOILE.strokeStyle   = "rgba(250,0,0,1)"
+	angle = AUph3+phi3rad; //
+	ETOILE.moveTo( Ox, Oy);
+	ETOILE.lineTo( Ox + I3*EchI*Math.cos(angle), Oy+ I3*EchI*Math.sin(angle)) ;  // Iph3
+	ETOILE.lineTo(Ox + I3*EchI*Math.cos(angle)+10*Math.cos(angle+2.79),Oy+ I3*EchI*Math.sin(angle)+10*Math.sin(angle+2.79)); 
+	ETOILE.lineTo(Ox + I3*EchI*Math.cos(angle), Oy+ I3*EchI*Math.sin(angle));
+	ETOILE.lineTo(Ox + I3*EchI*Math.cos(angle)+10*Math.cos(angle+3.49),Oy+ I3*EchI*Math.sin(angle)+10*Math.sin(angle+3.49));
+ETOILE.stroke();
+ETOILE.beginPath(); // note les valeurs I3 en rouge
+	ETOILE.fillStyle  = "rgba(255,0,0,1)";
+	ETOILE.font = "12pt Times, Arial";
+	ETOILE.textAlign = "center";
+	ETOILE.fillText("I3",Ox + I3*EchI*Math.cos(angle)-16, Oy+ I3*EchI*Math.sin(angle)-16);
+ETOILE.stroke();
+
+ETOILE.beginPath();  //Dessine Iph1-Iph2-Iph3
+	ETOILE.lineWidth  = 2;
+	ETOILE.strokeStyle   = "rgba(180,250,100,1)"
+	angle = AUph2+phi2rad; 
+	ETOILE.moveTo(Ox + I1*EchI*Math.cos(AUph1+phi1rad)+ I2*EchI*Math.cos(angle), Oy+ I1*EchI*Math.sin(AUph1+phi1rad)+ I2*EchI*Math.sin(angle));
+	angle = AUph3+phi3rad;
+	ETOILE.lineTo(Ox + I1*EchI*Math.cos(AUph1+phi1rad)+ I2*EchI*Math.cos(AUph2+phi2rad) + I3*EchI*Math.cos(angle), Oy+ I1*EchI*Math.sin(AUph1+phi1rad)+ I2*EchI*Math.sin(AUph2+phi2rad)+ I3*EchI*Math.sin(angle)) ;  // Iph2
+	ETOILE.stroke();
+var ONx = Ox + I1*EchI*Math.cos(AUph1+phi1rad)+ I2*EchI*Math.cos(AUph2+phi2rad) + I3*EchI*Math.cos(angle) ;
+var ONy = Oy + I1*EchI*Math.sin(AUph1+phi1rad)+ I2*EchI*Math.sin(AUph2+phi2rad)+ I3*EchI*Math.sin(angle);
+ETOILE.beginPath();  //Dessine Ineutre
+	ETOILE.lineWidth  = 2;
+	ETOILE.strokeStyle   = "rgba(250,0,250,1)"
+	ETOILE.moveTo( ONx, ONy);
+	ETOILE.lineTo( Ox , Oy ) ;  // Ineutre
+ETOILE.stroke();
+
+IN = (Math.pow(Math.pow((ONx-Ox),2)+Math.pow((ONy-Oy),2),0.5))/EchI;
+//IN = Math.pow(Math.pow((I1*Math.sin(phi1rad)+I2*Math.sin(phi2rad)+I3*Math.sin(phi3rad)),2)+Math.pow((I1*Math.cos(phi1rad)+I2*Math.cos(phi2rad)+I3*Math.cos(phi3rad)),2),0.5);
+ETOILE.beginPath(); // note les valeurs IN en rose
+	ETOILE.fillStyle  = "rgba(255,0,250,1)";
+	ETOILE.font = "12pt Times, Arial";
+	ETOILE.textAlign = "left";
+	ETOILE.fillText("In",ONx-16, ONy-16);
+	ETOILE.fillText("In = (env.) " + Math.round(IN*100)/100 + "[A]",10, 20);
+ETOILE.stroke();
+
+
+
+}
+trace();
+      </script>
+		</TD>
+</TR>
+</table>			
+			
+			
+	</body>
+</html>

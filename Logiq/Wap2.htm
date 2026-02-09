@@ -1,0 +1,153 @@
+<html>
+
+<head>
+<title>programmation WML</title>
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<meta NAME="description" CONTENT="Tout ce que vous voulez savoir sur WAP sans oser le demander">
+<meta NAME="Keywords" CONTENT="WAP, Wap,wap, wml,protocoles,OSI">
+<link rel="stylesheet" Type="Text/css" href="Code.css">
+</head>
+
+<body><IFRAME src="titre_logique.htm"," name="zoneA" frameborder="0" scrolling="no" width="100%" height="50" target="sommaire" >.</IFRAME><IFRAME src="../Divers/tdm.htm" name="zoneB" frameborder="0" scrolling="no" width="100%" height="72" target="sommaire" >.</IFRAME>
+<h2 align="center">Le WAP</h2>
+
+<p>Lorsqu'on parle de WAP ( Wirless Application Protocol) on parle d'un système utilisé
+par les téléphones cellulaires (terminaux) pour obtenir des informations de la part de
+serveurs.&nbsp; </p>
+
+<p>Le langage utilisé est le <a href="Wap.htm">WML</a>. Il s'agit d'un langage
+très proche du HTML pour les pages Internet. Toutefois le nombre de TAGs (instructions)
+est très limité. Les images (de type .wbmp) sont - comme le texte - monochrome, et
+souvent peu atractives.</p>
+
+<p>Le fichier contenant des données se nomme un <em>deck</em> et contient une ou
+plusieurs <em>card</em> . Une <em>card</em> est une partie visible du deck. Une seule <em>card</em>
+peut être visible à la fois.</p>
+
+<p>La vitesse de transmission est de 9,6 kbp/s ce qui est très lent. Toutefois le
+protocole WAP sera compatible avec les protocoles à venir soit 
+
+<ul>
+  <li><strong>GSM</strong> 9,6 kbp/s (puis 14,4 kps -&nbsp; 2001)</li>
+  <li><a href="../telec/Hscsd.htm"><strong>HSCSD</strong></a> 56 kbp/s ( 2000)</li>
+  <li><a href="../telec/Gprs.htm"><strong>GPRS</strong></a> 112 kbp/s (&nbsp; 2000 -2001)</li>
+  <li><strong>CDCE</strong> 300 kbp/s (2003)</li>
+  <li><strong>UMTS</strong> 2Mbp/s&nbsp; (2002 ?)</li>
+</ul>
+
+<p>&nbsp;</p>
+
+<h3 align="center">protocole WAP</h3>
+<div align="center"><div align="center"><center>
+
+<table border="0" cellpadding="2" width="100%">
+  <tr>
+    <td width="15%"><p align="center"><a href="../telec/Telecom.htm"><img src="../Divers/Fond/titre.gif" alt="titre.gif (1036 octets)" WIDTH="40" HEIGHT="40"></a></td>
+    <td width="35%"><p align="center">modèle OSI</td>
+    <td width="25%"><p align="center">Programmation <a href="Wap.htm">wml</a></td>
+    <td width="25%"><p align="center"><a href="../index.htm"><img src="../Divers/Fond/dsdem.gif" alt="dsdem.gif (1080 octets)" WIDTH="40" HEIGHT="40"></a></td>
+  </tr>
+</table>
+</center></div>
+<li><p align="left">&nbsp;</p>
+</li>
+</div>
+
+<p>&nbsp;</p>
+
+<p>Le protocole de communication des serveurs wap est basé sur le modèle normalisé OSI
+(<small><em>Open System Interconnection - interconnexion des systèmes ouverts</em></small>).
+Celui pour le Wap est protocole à 5 couches :</p>
+<div align="center"><center>
+
+<table border="1" cellpadding="2" width="100%">
+  <tr>
+    <td width="19%" align="center" bgcolor="#FFFF00"><strong>W A E</strong></td>
+    <td width="81%" align="center" rowspan="2"><p align="left">Couche 1 : permet l'utilisation
+    de différentes applications sur les terminaux et comprend:</p>
+    <ul>
+      <li><p align="left">modèle d'adressage (URL + URI)</p>
+      </li>
+      <li><p align="left">langage <a href="Wap.htm">WML</a> ( comme le HTML pour
+        Internet)</p>
+      </li>
+      <li><p align="left">langage WMLScript&nbsp; (comme JavaScript pour une page HTML)</p>
+      </li>
+    </ul>
+    <p class="MsoNormal"><strong>&nbsp;&nbsp; </strong></td>
+  </tr>
+  <tr>
+    <td width="19%" align="center"><em>Wireless Application Environment</em></td>
+  </tr>
+  <tr>
+    <td width="19%" align="center" bgcolor="#FFFF00"><strong>W S P</strong></td>
+    <td width="81%" align="center" rowspan="2"><p align="left">couche 2:&nbsp; 2 type de
+    service de transfert </p>
+    <ul>
+      <li><p align="left">connecté : transport (WTP) service de session, pull, push</p>
+      </li>
+      <li><p align="left">non connecté : service pull et push (au-dessus&nbsp; de la couche
+        Datagram -WDP)</p>
+      </li>
+    </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="19%" align="center"><em>Wireless Session Protocol</em></td>
+  </tr>
+  <tr>
+    <td width="19%" align="center" bgcolor="#FFFF00"><strong>W T P</strong></td>
+    <td width="81%" align="center" rowspan="2"><p align="left">couche 3 : 3 services de
+    fiabilisation de transaction</p>
+    <ul>
+      <li><p align="left">niveau 0, invocation non fiabilisé sans message de résultat</p>
+      </li>
+      <li><p align="left">niveau 1, invocation fiabilisé sans message de résultat</p>
+      </li>
+      <li><p align="left">niveau 2, invocation fiabilisé avec message de résultat.</p>
+      </li>
+    </ul>
+    <p align="left">Ainsi que des servcices tels que :</p>
+    <ul>
+      <li><p align="left">confirmation optionnelle de chaque message reçu</p>
+      </li>
+      <li><p align="left">transactions asynchrones</p>
+      </li>
+      <li><p align="left">concaténation des PDU et acquittement différé (réduction du nombre
+        de messages échangés).</p>
+      </li>
+    </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="19%" align="center"><em>Wireless Transport Protocol</em></td>
+  </tr>
+  <tr>
+    <td width="19%" align="center" bgcolor="#FFFF00"><strong>W T L S</strong></td>
+    <td width="81%" align="left" rowspan="2">couche 4 :couche de transport qui assure le
+    contrôle de fiabilité<ul>
+      <li>intégrité de l'information transmise</li>
+      <li>non violabilité du contenu (codé)</li>
+      <li>l'authentification du terminal qui reçoit les données</li>
+      <li>protection (recherche et rejet des données déjà envoyées et non authentifiée)</li>
+    </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="19%" align="center">Wireless Transport Layer Security<br>
+    </td>
+  </tr>
+  <tr>
+    <td width="19%" align="center" bgcolor="#FFFF00"><strong>WDP / UDP</strong></td>
+    <td width="81%" align="left" rowspan="2">couche 5 : Gère l'échange de données entre les
+    applications et assure l'indépendence des autres couches du modèle Wap vis à vis des
+    divers types de réseaux mobiles existants (GSM Data, GPRS, UMTS, ...)</td>
+  </tr>
+  <tr>
+    <td width="19%" align="center">Wireless Datagram Protocol<br>
+    User Datagram Protocol</td>
+  </tr>
+</table>
+</center></div>
+</body>
+</html>

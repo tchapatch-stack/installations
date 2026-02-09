@@ -1,0 +1,27 @@
+	#topset {position:absolute; z-index:0; left: 0px; top: 0px;}
+	#tabellespanner {position:absolute; z-index:1; left: 0px; top: 0px;}
+	#bgborder {position:absolute; z-index:0; left: 5px; top: 20px; height:20px; background-color:red;}
+	#bgheader {position:absolute; z-index:0; left: 0px; top: 17px;}
+	#bgbottom {position:absolute; z-index:0; left: 5px; top: 0px;}
+	#searchdiv {position:absolute; z-index:2; left: 5px; top: 25px;}
+	#body {position:absolute; z-index:2; width:357; left: 30px; top: 0;}
+	#Home {position:absolute; width:126; height:19; z-index:2; left:0px; top: 0; visibility: visible;}
+	#navigationhome {position:absolute; width:126; z-index:2; left:0px; top: -170; visibility: visible;}	
+
+	.blacktext { font-family: arial,sans-serif,helvetica; color: black; font-size:9pt; text-decoration: none; font-weight:normal;}
+	.blacktextsmall { font-family: arial,sans-serif,helvetica; color: black; font-size:8pt; text-decoration: none; font-weight:normal;}
+	.greytextbold { font-family: arial,sans-serif,helvetica; color: #8D8A8A; font-size:8pt; text-decoration: none; font-weight:bold;}
+	.blacktextbold { font-family: arial,sans-serif,helvetica; color: #000000; font-size:8pt; text-decoration: none; font-weight:bold;}
+	.redtextbold { font-family: arial,sans-serif,helvetica; color: #FF0000; font-size:8pt; text-decoration: none; font-weight:bold;}
+	a.1:hover { font-family: arial,sans-serif,helvetica; color: #CB3502; font-size:8pt; text-decoration: none; font-weight:bold; text-decoration:underline}
+	a.1{ font-family: arial,sans-serif,helvetica; color: black; font-size:8pt; text-decoration: none; font-weight:bold;text-decoration:underline}
+	a.2:Hover { font-family: arial,sans-serif,helvetica; color: #CB3502; font-size:8pt; text-decoration: none; font-weight:normal;text-decoration:underline}
+	a.2{ font-family: arial,sans-serif,helvetica; color: black; font-size:8pt; text-decoration: none; font-weight:normal;text-decoration:underline}
+	a.3 {color:black;text-decoration : underline;}
+	a.3:Hover {color:black;text-decoration : underline;}
+	td.2 {font-family : Arial, Helvetica, sans-serif;font-size: 10px;text-align: left;text-decoration : none;}
+	h1  { font-family: arial,sans-serif,helvetica; color: #C63F00; font-size:10pt; text-decoration: none; font-weight:bold;}
+	a {font-family: arial,sans-serif,helvetica; color: black; font-size:9pt;  font-weight:normal;text-decoration : underline;}
+	b {font-family: arial,sans-serif,helvetica; color: black; font-size:9pt; text-decoration: none; font-weight:normal;}
+	.forward {font-family : Arial, Helvetica, sans-serif;font-size: 7pt; color:#FFCC33;text-decoration : none;}
+	td.blacktext { font-family: arial,sans-serif,helvetica; color: black; font-size:9pt; text-decoration: none; font-weight:normal;}

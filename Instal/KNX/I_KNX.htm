@@ -1,0 +1,793 @@
+<html>
+
+<head>
+<link rel="stylesheet" type="Text/css" href="code06.css">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="fr">
+<title> tout savoir sur les bus KNX</title>
+<meta NAME="AUTHOR" CONTENT="ds_de_Mo">
+<meta NAME="GENERATOR" CONTENT="DS_de_Mo">
+<meta HTTP-EQUIV="CONTENT-LANGAGE" CONTENT="francais">
+<meta NAME="CREATION_DATE" CONTENT="20120202">
+<meta NAME="Identifier-URL" CONTENT="http://www.installations-electriques.net/">
+<meta NAME="revisit-after" CONTENT="days">
+<base target="principal">
+<style type="text/css">
+.auto-style2 {
+	font-family: "Times New Roman", Times, serif;
+	font-size: small;
+}
+.auto-style4 {
+	font-family: "Times New Roman", Times, serif;
+}
+.auto-style5 {
+	background-color: #D9ECFF;
+	text-align: center;
+}
+.auto-style6 {
+	text-align: left;
+}
+.auto-style7 {
+	font-family: "Times New Roman", Times, serif;
+	font-size: xx-large;
+	text-align: left;
+}
+.auto-style8 {
+	text-align: center;
+}
+.auto-style9 {
+	color: #FF0000;
+	font-size: xx-large;
+}
+.auto-style10 {
+	border-collapse: collapse;
+	font-size: 10.0pt;
+	font-family: "Times New Roman", serif;
+	border: 1.0pt solid windowtext;
+}
+.auto-style11 {
+	border-width: 0px;
+}
+.auto-style12 {
+	font-size: xx-large;
+}
+.auto-style13 {
+	border-width: 0px;
+	font-size: xx-large;
+}
+.auto-style14 {
+	font-family: "Times New Roman", Times, serif;
+	font-size: xx-large;
+}
+.auto-style15 {
+	margin: 5px;
+	font-size: xx-large;
+	font-weight: bolder;
+	font-family: Verdana, sans-serif;
+	color: #FFFFFF;
+}
+.auto-style16 {
+	text-align: center;
+	font-size: xx-large;
+}
+.auto-style17 {
+	text-align: left;
+	font-size: xx-large;
+}
+.auto-style18 {
+	font-family: "Times New Roman", serif;
+	font-size: xx-large;
+}
+.auto-style19 {
+	text-align: left;
+	font-family: "Times New Roman", serif;
+	font-size: xx-large;
+}
+</style>
+</head>
+
+<body>
+
+<table cellSpacing="0" cellPadding="1" width="100%" align="left" border="0">
+  <tr>
+    <td width="80%" valign="top"><div align="center"><!-- ******  1er moteur asynchrone //-->
+<div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top">
+			<p align="center" class="auto-style15">
+			<a name="generalite">Généralité</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left" class="auto-style12">&nbsp;</p>
+			<p class="auto-style14" style="mso-fareast-font-family: &quot;Times New Roman&quot;; mso-bidi-font-family: &quot;Times New Roman&quot;; mso-font-kerning: 0pt; mso-fareast-language: FR-CH; mso-bidi-language: AR-SA">
+			Le Bus <b>EIB </b>(European Installation Bus) était un standard 
+			européen, normalisé <b>ISO </b>(International Standardisation 
+			Organisation). Il a été créé en 1987,&nbsp;par quelques constructeurs 
+			européens&nbsp;d'appareils électriques. C'est un système ouvert (non 
+			propriétaire); c'est-à-dire que le système n'est pas dépendant d'un 
+			fournisseur, on peut sans problème utiliser des appareils de marques 
+			différentes dans une seule installation. Il utilisé par plus d'une 
+			centaine de fabricants, sur des milliers de produits. En 1999 cette 
+			association crée de l'association Konnex (<b>KNX</b>) qui devient 
+			l'appellation &quot;normale&quot;.<o:p></o:p></p>
+			<p class="auto-style14" style="mso-fareast-font-family: &quot;Times New Roman&quot;; mso-bidi-font-family: &quot;Times New Roman&quot;; mso-font-kerning: 0pt; mso-fareast-language: FR-CH; mso-bidi-language: AR-SA"><o:p>
+			&nbsp;</o:p></p>
+			<span class="auto-style14" style="mso-fareast-font-family: &quot;Times New Roman&quot;; mso-ansi-language: FR-CH; mso-fareast-language: FR-CH; mso-bidi-language: AR-SA">
+			Ce système, contrairement aux automates programmables qui ont une 
+			&quot;intelligence&quot; centralisée dans un seul module ou éventuellement 
+			répartie sur plusieurs modules déportés, est basé sur une 
+			&quot;intelligence répartie&quot;. </span>
+			<span class="auto-style14" style="mso-fareast-font-family: SimSun; mso-bidi-font-family: Mangal; mso-font-kerning: .5pt; mso-ansi-language: FR-CH; mso-fareast-language: HI; mso-bidi-language: HI">
+			Chaque point communiquant connecté au bus dispose de son propre 
+			microprocesseur qui gère la communication sur le réseau et qui est 
+			capable d'émettre ou de recevoir des messages. Le prix de chaque 
+			composant est donc relativement élevé.</span><p align="left" class="auto-style12">
+			&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div></div><p class="auto-style12">&nbsp;</p>
+    <p class="auto-style12">&nbsp;</p>
+    <div align="center"><div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top">
+			<p align="center" class="auto-style15">
+			<a name="bus">le bus KNX</a></td>
+          </tr>
+          <tr>
+            <td width="100%" class="auto-style5">&nbsp;<p class="auto-style7" style="mso-fareast-font-family: &quot;Times New Roman&quot;; mso-bidi-font-family: &quot;Times New Roman&quot;">
+			La communication entre les différents appareils raccordés se fait en 
+			général pas une liaison à 2 fils appelée ligne pilote séparée. (<b style="mso-bidi-font-weight:normal">PL</b> 
+			: power line)<o:p></o:p></p>
+			<p class="auto-style7" style="mso-fareast-font-family: &quot;Times New Roman&quot;; mso-bidi-font-family: &quot;Times New Roman&quot;">
+			Il est cependant possible de communiquer soir <o:p></o:p></p>
+			<ul>
+				<li>
+				<p class="auto-style6"><span class="auto-style4">
+				<span class="auto-style12">par une paire torsadée (<strong><span style="mso-bidi-font-family:Mangal">TP</span></strong> 
+				: Twisted Pair)</span></span><span style="font-size:11.0pt;mso-fareast-font-family:
+&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;"><o:p></o:p></span></p>
+				</li>
+				<li>
+				<p class="auto-style7" style="mso-fareast-font-family: &quot;Times New Roman&quot;; mso-bidi-font-family: &quot;Times New Roman&quot;">
+				par courant porteur (les signaux transitent par le réseau 230 V)<o:p></o:p></p>
+				</li>
+				<li>
+				<p class="auto-style6"><span class="auto-style4">
+				<span class="auto-style12" style="mso-fareast-font-family: &quot;Times New Roman&quot;; mso-bidi-font-family: &quot;Times New Roman&quot;">
+				par radio fréquence </span><span class="auto-style12">(</span><strong><span class="auto-style12" style="mso-bidi-font-family:Mangal">RF</span></strong><span style="font-size:11.0pt"><span class="auto-style12"> 
+				: Radio Frequency)</span></span></span><span style="font-size:11.0pt;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:
+&quot;Times New Roman&quot;"><o:p></o:p></span></p>
+				</li>
+				<li>
+				<p class="auto-style7" style="mso-fareast-font-family: &quot;Times New Roman&quot;; mso-bidi-font-family: &quot;Times New Roman&quot;">
+				par infrarouge (<b style="mso-bidi-font-weight:normal">IR</b> : 
+				InfraRed)<o:p></o:p></p>
+				</li>
+				<li>
+				<p class="auto-style7" style="mso-fareast-font-family: &quot;Times New Roman&quot;; mso-bidi-font-family: &quot;Times New Roman&quot;">
+				Ethernet (KNX sur IP)</p>
+				</li>
+			</ul>
+			<div class="auto-style6">
+				<span class="auto-style14" style="mso-fareast-font-family: SimSun; mso-bidi-font-family: Mangal; mso-font-kerning: .5pt; mso-ansi-language: FR-CH; mso-fareast-language: HI; mso-bidi-language: HI">
+				Le circuit de puissance est alimenté en 230 V ou 400 V / 50 Hz.</span><span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:SimSun;
+mso-bidi-font-family:Mangal;mso-font-kerning:.5pt;mso-ansi-language:FR-CH;
+mso-fareast-language:HI;mso-bidi-language:HI" class="auto-style12"> </span>
+				<span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:SimSun;
+mso-bidi-font-family:Mangal;mso-font-kerning:.5pt;mso-ansi-language:FR-CH;
+mso-fareast-language:HI;mso-bidi-language:HI" class="auto-style12"> <br><br>
+				<img alt="bus KNX" height="158" src="bus%202%20KNX.jpg" width="622"><br>
+			</div>
+			</span><span style="font-size:12.0pt;
+font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:SimSun;
+mso-bidi-font-family:Mangal;mso-font-kerning:.5pt;mso-ansi-language:FR-CH;
+mso-fareast-language:HI;mso-bidi-language:HI"> 
+			<p class="auto-style7">Le circuit de puissance n'alimente que les 
+			acteurs (récepteur : éclairage, prises, chauffage, etc..)<o:p></o:p></p>
+			<p class="auto-style14">Le bus KNX relie les différents capteurs 
+			(donneurs d'ordre : interrupteurs, poussoirs, détecteurs, etc…), 
+			C'est en général un câble 2*2* 0,8 mm dont seuls 2 fils sont 
+			utilisés.<o:p></o:p></p>
+			<p class="auto-style14"><o:p>&nbsp;</o:p></p>
+			<p class="auto-style7">Le bus <strong>KNX </strong>
+			<b style="mso-bidi-font-weight:
+normal">est</b> alimenté avec une tension continue de <strong>29V</strong>. La 
+			plupart des composants soutirent directement au bus, l'énergie 
+			nécessaire à leur fonctionnement. La limite inférieure de la tension 
+			d'alimentation est de 21V DC. Il ne faut jamais boucler (liaison 
+			entre deux lignes) des bus KNX. Les autres topologies (étoile, bus, 
+			arborescente) peuvent être utilisées et mélangée.<o:p></o:p></p>
+			<p class="auto-style14"><o:p>&nbsp;</o:p></p>
+			<div class="auto-style6">
+				<span class="auto-style14" style="mso-fareast-font-family: SimSun; mso-bidi-font-family: Mangal; mso-font-kerning: .5pt; mso-ansi-language: FR-CH; mso-fareast-language: HI; mso-bidi-language: HI">
+				La consommation d'un composant <strong>
+				<span style="mso-bidi-font-family:Mangal">KNX </span></strong>
+				est normalisée à <span style="mso-bidi-font-family:Mangal">
+				<strong>10 mA. </strong>Il existe des fabricants qui propose du 
+				matériel qui ne consomme que 5 mA. Dans ce cas, lors de la 
+				planification, il est nécessaire de dimensionner l'alimentation 
+				comme si ces appareils consommaient 10 mA afin de ne pas avoir 
+				de surcharge de la source lors d'un éventuel échange de ce 
+				matériel par du matériel à consommation standard.</span></span></span></div>
+			<p align="left" class="auto-style12">&nbsp;</p>
+            <p align="left" class="auto-style12">&nbsp;</td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center" class="auto-style12">&nbsp;</p>
+    <p align="center" class="auto-style12"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center" class="auto-style12">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top">
+			<p align="center" class="auto-style15">
+			les <a name="symboles">symboles</a> KNX</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">
+			<p align="left" class="auto-style18" style="mso-fareast-font-family: &quot;Times New Roman&quot;; mso-font-kerning: .5pt; mso-ansi-language: FR-CH; mso-fareast-language: HI; mso-bidi-language: HI">
+			Pour désigner les différents 
+			éléments raccordés sur un bus KNX, on utilise des symboles dont 
+			voici quelques exemples:</p>
+			<table style="width: 90%">
+				<tr>
+					<td>
+					<img alt="symbole alimentation KNX" height="89" src="symbalim.jpg" width="118" class="auto-style12"></td>
+					<td>
+					<p class="auto-style14">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					Alimentation de bus:<o:p></o:p></span></p>
+					<p class="auto-style4">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					<span class="auto-style12">alimentation par le réseau 230 V 
+					AC et transformation en 29 V DC </span> <o:p></o:p></span>
+					</p>
+					<span class="auto-style14" style="mso-fareast-font-family: &quot;Times New Roman&quot;; mso-font-kerning: .5pt; mso-ansi-language: FR-CH; mso-fareast-language: HI; mso-bidi-language: HI">
+					On peut mettre au maximum deux alimentation par ligne 
+					distante au maximum de 200 m l'une de l'autre</span></td>
+				</tr>
+				<tr>
+					<td>
+					<img alt="symbole capteur KNX" height="97" src="symbcapt.jpg" width="112" class="auto-style12"></td>
+					<td>
+					<p class="auto-style14">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					Capteur analogique (dimer) ou tout-ou-rien (interrupteur)</span></p>
+					<p class="auto-style14">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					alimentation que par le bus KNX.<o:p></o:p></span></p>
+					<span class="auto-style14" style="mso-fareast-font-family: &quot;Times New Roman&quot;; mso-font-kerning: .5pt; mso-ansi-language: FR-CH; mso-fareast-language: HI; mso-bidi-language: HI">
+					dans cet exemple commande par poussoir</span></td>
+				</tr>
+				<tr>
+					<td>
+					<img alt="symbole acteur KNX" height="94" src="symbacteur.jpg" width="120" class="auto-style12"></td>
+					<td>
+					<p class="auto-style14">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					Acteur<o:p></o:p></span></p>
+					<span class="auto-style14" style="mso-fareast-font-family: &quot;Times New Roman&quot;; mso-font-kerning: .5pt; mso-ansi-language: FR-CH; mso-fareast-language: HI; mso-bidi-language: HI">
+					alimentation par le bus pour recevoir les ordres et par le 
+					réseau 230 V AC pour alimenter le récepteur souvent dessiner 
+					sur la droite</span></td>
+				</tr>
+				<tr>
+					<td>
+					<img alt="symbole coupleur de ligne KNX" height="113" src="symbcoupleur.jpg" width="99" class="auto-style12"></td>
+					<td class="auto-style2">
+					<p class="auto-style12">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					Coupleur de ligne / coupleur de zone<o:p></o:p></span></p>
+					<span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:
+&quot;Times New Roman&quot;;mso-font-kerning:.5pt;mso-ansi-language:FR-CH;mso-fareast-language:
+HI;mso-bidi-language:HI" class="auto-style12">Sert à augmenter le nombre de ligne</span></td>
+				</tr>
+			</table>
+            <p><br class="auto-style12">
+            <span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;
+mso-fareast-font-family:&quot;Times New Roman&quot;;mso-font-kerning:.5pt;mso-ansi-language:
+FR-CH;mso-fareast-language:HI;mso-bidi-language:HI" class="auto-style12">On désigne souvent les 
+			acteurs et les capteurs sous la désignation PRT (participant au bus) 
+			lorsqu'il n'est pas utile de différencier leur fonction.</span></td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center" class="auto-style12">&nbsp;</p>
+    <p align="center" class="auto-style12">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top"><p align="center" class="titre">
+			<a name="Architecture"><span class="auto-style12">Architecture</span></a><span class="auto-style12"> KNX</span></td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p class="auto-style17">L'architecture 
+			peut être de différentes topologies :</p>
+			<ul>
+				<li>
+				<p class="auto-style17">bus</p>
+				</li>
+				<li>
+				<p class="auto-style17">étoile</p>
+				</li>
+				<li>
+				<p class="auto-style17">arborescente</p>
+				</li>
+				<li>
+				<p class="auto-style17">un mélange de ces différentes topologies</p>
+				</li>
+							</ul>
+							<p class="auto-style9"> En aucun cas la topologie ne 
+							peut être en anneau. Il ne faut aucune boucle ou 
+							liaison entre des lignes.</p>
+			<p class="auto-style16">
+			<img alt="topologie / architecture KNX" height="440" src="topologie%201.jpg" width="690"></p>
+			<p class="auto-style19" style="mso-fareast-font-family: SimSun; mso-bidi-font-family: Mangal; mso-font-kerning: .5pt; mso-ansi-language: FR-CH; mso-fareast-language: HI; mso-bidi-language: HI">
+			Le 
+			Système KNX permet d'avoir des passerelles avec des API ou/et 
+			l'internet. Dans ce site nous n'étudions que le système à bus 2 
+			fils.</p>
+            <p align="left" class="auto-style12">&nbsp;</p>
+            <p class="auto-style12"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div>
+    <p align="center" class="auto-style12">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top">
+			<p align="center" class="auto-style15">
+			notion de &quot;<a name="ligne0">ligne</a>&quot; KNX</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">
+			<table style="width: 90%">
+				<tr>
+					<td>
+					<p class="auto-style14">Une ligne est composée </p>
+					<p class="auto-style4">
+					<span class="auto-style12" style="mso-spacerun:yes">&nbsp;</span><span class="auto-style12">- 
+					d'une alimentation<span style="mso-spacerun:yes">&nbsp;
+					</span>et </span></p>
+					<p class="auto-style4">
+					<span class="auto-style12" style="mso-spacerun:yes">&nbsp;</span><span class="auto-style12">- 
+					de participants (numérotés de 0 à 63)</span></p>
+					<p class="auto-style14"><o:p>&nbsp;</o:p></p>
+					<p class="auto-style14">En principe on choisit des 
+					alimentations 320mA ou 640 mA ce qui correspond à 32 ou 64 
+					participants de 10 mA chacun.</p>
+					<p class="auto-style14"><o:p>&nbsp;</o:p></p>
+					<p class="auto-style14">Les participants peuvent être 
+					indifféremment des acteurs ou des capteurs.</p>
+					<p class="auto-style14">La longueur maximum entre 
+					l'alimentation et le participant le plus éloigné est de 350 
+					m</p>
+					<p class="auto-style14"><o:p>&nbsp;</o:p></p>
+					<i style="mso-bidi-font-style:normal">
+					<span class="auto-style14" style="mso-fareast-font-family: SimSun; mso-bidi-font-family: Mangal; mso-font-kerning: .5pt; mso-ansi-language: FR-CH; mso-fareast-language: HI; mso-bidi-language: HI">
+					notes : il n'est pas rare de parler également de module à la 
+					place de PRT</span></i></td>
+					<td class="auto-style8">
+					&nbsp;</td>
+				</tr>
+			</table>
+            <p align="left" class="auto-style12">&nbsp;</p>
+            <p class="auto-style12">
+					<img height="404" src="ligne.jpg" width="354" class="auto-style12"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div>
+    <p align="center" class="auto-style12">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top">
+			<p align="center" class="auto-style15">
+			&nbsp;les <a name="repeteurs">répéteurs</a> KNX</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left" class="auto-style12">&nbsp;</p>
+            <table align="center" style="width: 90%">
+				<tr>
+					<td>
+					<p class="auto-style14">Il est techniquement possible 
+					d'ajouter des répéteurs afin d'augmenter le nombre de 
+					participant.</p>
+					<p class="auto-style14">On peut ajouter jusqu'à un maximum de 
+					3 répéteur par ligne ce qui porte le nombre de participants 
+					par ligne à<span style="mso-spacerun:yes">&nbsp; </span></p>
+					<p class="auto-style14"><o:p>&nbsp;</o:p></p>
+					<p class="auto-style14">64 + 3* 64 = 256 participants</p>
+					<p class="auto-style14"><o:p>&nbsp;</o:p></p>
+					<span class="auto-style14" style="mso-fareast-font-family: SimSun; mso-bidi-font-family: Mangal; mso-font-kerning: .5pt; mso-ansi-language: FR-CH; mso-fareast-language: HI; mso-bidi-language: HI">
+					Toutefois il est préférable de structurer une installation 
+					avec plusieurs lignes et non en installant des répéteurs de 
+					ligne RL</span></td>
+					<td>
+					&nbsp;</td>
+				</tr>
+			</table>
+            <p align="left" class="auto-style12">
+					<img height="394" src="repeteur.jpg" width="354" class="auto-style12"></p>
+            <p class="auto-style12"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div>
+    <p align="center" class="auto-style12">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top">
+			<p align="center" class="auto-style15">
+			les <a name="zones">zones</a> KNX</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">
+			<table align="center" style="width: 100%">
+				<tr>
+					<td>
+					<p class="auto-style14">Pour augmenter le nombre de 
+					participants, il faut créer plusieurs lignes</p>
+					<p class="auto-style14"><o:p>&nbsp;</o:p></p>
+					<p class="auto-style14">On peut créer des zones de 15 lignes 
+					au maximum</p>
+					<p class="auto-style14">Le coupleur de ligne portera le 
+					numéro de module 0</p>
+					<p class="auto-style14">le nombre maximum de participant est 
+					donc de </p>
+					<p class="auto-style12">
+					<span class="auto-style4" style="mso-spacerun:yes">&nbsp;</span><span class="auto-style4">15 
+					* (64-1) = 945 participants</span></p>
+					<p class="auto-style14"><o:p>&nbsp;</o:p></p>
+					<p class="auto-style14">Chaque ligne a sa propre alimentation</p>
+					<span class="auto-style14" style="mso-fareast-font-family: SimSun; mso-bidi-font-family: Mangal; mso-font-kerning: .5pt; mso-ansi-language: FR-CH; mso-fareast-language: HI; mso-bidi-language: HI">
+					Il faut également une alimentation pour la ligne principale</span></td>
+					<td>
+					&nbsp;</td>
+				</tr>
+			</table>
+            <p align="left" class="auto-style12">
+					<img height="404" src="zone.jpg" width="354" class="auto-style12"></p>
+            <p class="auto-style12"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center" class="auto-style12">&nbsp;</p>
+    <p align="center" class="auto-style12">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top">
+			<p align="center" class="auto-style15">
+			la <a name="dorsale">dorsale</a> KNX</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">
+			<table align="center" style="width: 90%">
+				<tr>
+					<td>
+					<p class="auto-style14">Pour des installations dépassant 945 
+					participants (ou 3780 participants si l'on emploie des 
+					répéteurs de ligne), on peut faire une liaison entre les 
+					zones avec une ligne &quot;dorsale&quot;.</p>
+					<p class="auto-style14"><o:p>&nbsp;</o:p></p>
+					<p class="auto-style14">Cette liaison peut regrouper 15 zones 
+					au maximum ce qui porte le nombre maximum de participants à 
+					57600.</p>
+					<p class="auto-style14">note : dans ce nombre sont inclus les 
+					coupleurs de zone ( CZ -15), les coupleurs de ligne (CL – 
+					225) et les répéteur de ligne ( RL – 675)</p>
+					<p class="auto-style14"><o:p>&nbsp;</o:p></p>
+					<p class="auto-style14">La distance max. entre deux modules 
+					est de 700 m</p>
+					<p class="auto-style14"><o:p>&nbsp;</o:p></p>
+					<span class="auto-style14" style="mso-fareast-font-family: SimSun; mso-bidi-font-family: Mangal; mso-font-kerning: .5pt; mso-ansi-language: FR-CH; mso-fareast-language: HI; mso-bidi-language: HI">
+					La longueur max. du bus : 1 km</span></td>
+					<td>
+					&nbsp;</td>
+				</tr>
+			</table>
+            <p align="left" class="auto-style12">
+					<img height="486" src="dorsale.jpg" width="449" class="auto-style12"></p>
+            <p class="auto-style12"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center" class="auto-style12">&nbsp;</p>
+    <p align="center" class="auto-style12">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top">
+			<p align="center" class="auto-style15">
+			le système <a name="adressage">d'adressage</a> KNX</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2">
+			<p class="auto-style14">Chaque élément connecté au bus <strong>
+			<span style="mso-bidi-font-family:Mangal">EIB/KNX </span></strong>
+			est indépendant des autres éléments. Il est capable d'envoyer un 
+			message appelé <b style="mso-bidi-font-weight:normal">télégramme</b> 
+			qui sera &quot;entendu&quot; par les autres éléments, mais traité uniquement 
+			par l'acteur concerné.</p>
+			<p class="auto-style14"><o:p>&nbsp;</o:p></p>
+			<p class="auto-style14">Chaque module a une adresse dite adresse 
+			physique.</p>
+			<p class="auto-style14"><o:p>&nbsp;</o:p></p>
+			<p class="auto-style14">La structure de l'adresse physique comporte 3 
+			numéros séparés par un point :<span style="mso-spacerun:yes">&nbsp;
+			</span><b style="mso-bidi-font-weight:normal">Z . L . P<o:p></o:p></b></p>
+			<p class="auto-style14"><o:p>&nbsp;</o:p></p>
+			<p class="MsoNormal"><![if !supportLists]>
+			<span style="font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
+Symbol"><span style="mso-list:Ignore">·<span class="auto-style14" style="font-style: normal; font-variant: normal; font-weight: normal; line-height: normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</span></span></span><![endif]><span class="auto-style14">Z - numéro 
+			de la zone, valeur de 1 à 15. Un coupleur de zone a obligatoirement 
+			une adresse<span style="mso-spacerun:yes">&nbsp; </span>Z.0.0</span><span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:
+&quot;Times New Roman&quot;"><o:p></o:p></span></p>
+			<p class="auto-style14">
+			<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;"><o:p>
+			&nbsp;</o:p></span></p>
+			<p class="MsoNormal"><![if !supportLists]>
+			<span style="font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
+Symbol"><span style="mso-list:Ignore">·<span class="auto-style14" style="font-style: normal; font-variant: normal; font-weight: normal; line-height: normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</span></span></span><![endif]><span class="auto-style14">L – numéro 
+			de la ligne, valeur de 1 à 15. Un coupleur de ligne a 
+			obligatoirement une adresse<span style="mso-spacerun:yes">&nbsp;
+			</span>Z.L.0 </span>
+			<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:
+&quot;Times New Roman&quot;"><o:p></o:p></span></p>
+			<p class="auto-style4"><i style="mso-bidi-font-style:normal">
+			<span class="auto-style12" style="mso-spacerun:yes">&nbsp;</span><span class="auto-style12">note 
+			L=0 est attribué au coupleur de zone</span><o:p></o:p></i></p>
+			<p class="auto-style14">
+			<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;"><o:p>
+			&nbsp;</o:p></span></p>
+			<p class="MsoNormal"><![if !supportLists]>
+			<span style="font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
+Symbol"><span style="mso-list:Ignore">·<span class="auto-style14" style="font-style: normal; font-variant: normal; font-weight: normal; line-height: normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</span></span></span><![endif]><span class="auto-style14">P – numéro 
+			du participant, valeur de 1 à 255. Un participant a obligatoirement 
+			une adresse<span style="mso-spacerun:yes">&nbsp; </span>Z.L.P </span>
+			<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:
+&quot;Times New Roman&quot;"><o:p></o:p></span></p>
+			<p class="auto-style14"><i style="mso-bidi-font-style:normal">note 
+			P=0 est attribué au coupleur de ligne<o:p></o:p></i></p>
+			<p class="auto-style14"><i style="mso-bidi-font-style:normal"><o:p>&nbsp;</o:p></i></p>
+			<span class="auto-style14" style="mso-fareast-font-family: SimSun; mso-bidi-font-family: Mangal; mso-font-kerning: .5pt; mso-ansi-language: FR-CH; mso-fareast-language: HI; mso-bidi-language: HI">
+			Les répéteurs de ligne ont une adresse physique du même type que les 
+			participants<span style="mso-spacerun:yes">&nbsp; </span>Z.L.P.</span><p align="left" class="auto-style12">
+			&nbsp;</p>
+            <p align="left" class="auto-style12"><img height="430" src="adressage.jpg" width="722"></p>
+			<p class="auto-style12">
+			<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+			L'adressage physique se faisant en binaire, la structure de 
+			l'adresse binaire est :<o:p></o:p></span></p>
+			<p class="auto-style12">
+			<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+			<span style="mso-spacerun:yes">&nbsp; </span><o:p></o:p></span></p>
+			<p align="center" class="auto-style12">
+			<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+			ZZZZ. LLLL. PPPPPPP<o:p></o:p></span></p>
+			<p class="auto-style12">
+			<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;"><o:p>
+			&nbsp;</o:p></span></p>
+			<p class="MsoNormal">
+			<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+			<span style="mso-spacerun:yes" class="auto-style12">&nbsp;</span><span class="auto-style12">Une lettre représente un bit 
+			à 0 ou à 1. Il faut 4 bits pour numéroter de 0 à 15 et 8 bit pour 
+			numéroter de 0 à 255.<span style="mso-spacerun:yes">&nbsp; </span>Il 
+			faut donc 16 bits pour définir une adresse de module.</span><o:p></o:p></span></p>
+			<p class="auto-style12">
+			<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;"><o:p>
+			&nbsp;</o:p></span></p>
+			<span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;mso-fareast-font-family:
+&quot;Times New Roman&quot;;mso-font-kerning:.5pt;mso-ansi-language:FR-CH;mso-fareast-language:
+HI;mso-bidi-language:HI" class="auto-style12">Exemple : l'adresse 03.07.011<span style="mso-spacerun:yes">&nbsp;
+			</span>se code en binaire ainsi :<span style="mso-spacerun:yes">&nbsp;&nbsp;
+			</span>0011.0111.00001011</span><p align="left" class="auto-style12">
+			&nbsp;</p>
+            <p class="auto-style12"><br>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center" class="auto-style12">&nbsp;</p>
+    <p align="center" class="auto-style12">&nbsp;</p>
+    <div align="center"><center><table class="bordure" border="0" cellspacing="1" width="100%" cellpadding="0">
+      <tr>
+        <td width="100%"><div align="center"><center><table border="0" cellpadding="5" cellspacing="1" width="100%">
+          <tr>
+            <td width="100%" class="tbl1" valign="top">
+			<p align="center" class="auto-style15">
+			les <a name="telegrammes">télégrammes</a> KNX</td>
+          </tr>
+          <tr>
+            <td width="100%" class="tbl2"><p align="left" class="auto-style12">&nbsp;</p>
+            <p class="auto-style14">
+			<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+			Lorsqu'un participant doit communiquer avec un autre participant ou 
+			a un groupe de participants, il le fait en envoyant un télégramme 
+			sur le bus. Le télégramme n'est envoyé que s'il n'y a pas d'autre 
+			activité sur le bus à cet instant, sinon le télégramme est envoyé un 
+			peu plus tard. En cas d'envoi simultané de différents télégrammes 
+			par des participants différents, le droit d'émettre est donné en 
+			fonction d'une pré-programmation de niveaux de priorités des 
+			participants. Quand le télégramme est lu par le destinataire, ce 
+			dernier envoie immédiatement un accusé de réception. La durée totale 
+			du télégramme, y compris la quittance, varie entre 20 et 40 ms.<o:p></o:p></span></p>
+			<p class="auto-style14">
+			<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;"><o:p>
+			&nbsp;</o:p></span></p>
+			<p class="auto-style14">
+			<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+			Un télégramme formé de quelque octets contient les informations 
+			suivantes :<o:p></o:p></span></p>
+			<p class="auto-style12">
+			<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;"><o:p>
+			&nbsp;</o:p></span></p>
+			<p class="auto-style12">
+			<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;"><o:p>
+			&nbsp;</o:p></span></p>
+			<table border="1" cellpadding="0" cellspacing="0" class="auto-style10" style="mso-table-layout-alt: fixed; mso-border-alt: solid windowtext .5pt; mso-yfti-tbllook: 1184; mso-padding-alt: 0cm 5.4pt 0cm 5.4pt" width="650">
+				<tr style="mso-yfti-irow:0;mso-yfti-firstrow:yes;height:32.65pt">
+					<td style="width: 55.05pt; border: solid windowtext 1.0pt; mso-border-alt: solid windowtext .5pt; background: yellow; padding: 0cm 5.4pt 0cm 5.4pt; height: 32.65pt" valign="top" width="73">
+					<p align="center" class="auto-style12">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					contrôle<o:p></o:p></span></p>
+					</td>
+					<td style="width: 77.95pt; border: solid windowtext 1.0pt; border-left: none; mso-border-left-alt: solid windowtext .5pt; mso-border-alt: solid windowtext .5pt; background: #FFC000; padding: 0cm 5.4pt 0cm 5.4pt; height: 32.65pt" valign="top" width="104">
+					<p align="center" class="auto-style12">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					adresse source<o:p></o:p></span></p>
+					</td>
+					<td style="width: 86.1pt; border: solid windowtext 1.0pt; border-left: none; mso-border-left-alt: solid windowtext .5pt; mso-border-alt: solid windowtext .5pt; background: #FDE9D9; mso-background-themecolor: accent6; mso-background-themetint: 51; padding: 0cm 5.4pt 0cm 5.4pt; height: 32.65pt" valign="top" width="115">
+					<p align="center" class="auto-style12">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					adresse cible<o:p></o:p></span></p>
+					</td>
+					<td style="width: 48.55pt; border: solid windowtext 1.0pt; border-left: none; mso-border-left-alt: solid windowtext .5pt; mso-border-alt: solid windowtext .5pt; background: #C2D69B; mso-background-themecolor: accent3; mso-background-themetint: 153; padding: 0cm 5.4pt 0cm 5.4pt; height: 32.65pt" valign="top" width="65">
+					<p align="center" class="auto-style12">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					routage<o:p></o:p></span></p>
+					</td>
+					<td style="width: 2.0cm; border: solid windowtext 1.0pt; border-left: none; mso-border-left-alt: solid windowtext .5pt; mso-border-alt: solid windowtext .5pt; background: #C6D9F1; mso-background-themecolor: text2; mso-background-themetint: 51; padding: 0cm 5.4pt 0cm 5.4pt; height: 32.65pt" valign="top" width="76">
+					<p align="center" class="auto-style12">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					longueur<o:p></o:p></span></p>
+					</td>
+					<td style="width: 106.35pt; border: solid windowtext 1.0pt; border-left: none; mso-border-left-alt: solid windowtext .5pt; mso-border-alt: solid windowtext .5pt; background: #C4BC96; mso-background-themecolor: background2; mso-background-themeshade: 191; padding: 0cm 5.4pt 0cm 5.4pt; height: 32.65pt" valign="top" width="142">
+					<p align="center" class="MsoNormal">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;" class="auto-style12">
+					information </span>
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;
+  mso-bidi-font-family:&quot;Times New Roman&quot;" class="auto-style12">max 16 * 8 bits</span><span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;"><o:p></o:p></span></p>
+					</td>
+					<td style="width: 56.65pt; border: solid windowtext 1.0pt; border-left: none; mso-border-left-alt: solid windowtext .5pt; mso-border-alt: solid windowtext .5pt; background: #D9D9D9; mso-background-themecolor: background1; mso-background-themeshade: 217; padding: 0cm 5.4pt 0cm 5.4pt; height: 32.65pt" valign="top" width="76">
+					<p align="center" class="auto-style12">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					sécurité<o:p></o:p></span></p>
+					</td>
+				</tr>
+				<tr style="mso-yfti-irow:1;mso-yfti-lastrow:yes">
+					<td style="width: 55.05pt; border: solid windowtext 1.0pt; border-top: none; mso-border-top-alt: solid windowtext .5pt; mso-border-alt: solid windowtext .5pt; background: yellow; padding: 0cm 5.4pt 0cm 5.4pt" valign="top" width="73">
+					<p align="center" class="auto-style12">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					8 bits<o:p></o:p></span></p>
+					</td>
+					<td style="width: 77.95pt; border-top: none; border-left: none; border-bottom: solid windowtext 1.0pt; border-right: solid windowtext 1.0pt; mso-border-top-alt: solid windowtext .5pt; mso-border-left-alt: solid windowtext .5pt; mso-border-alt: solid windowtext .5pt; background: #FFC000; padding: 0cm 5.4pt 0cm 5.4pt" valign="top" width="104">
+					<p align="center" class="auto-style12">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					2 * 8 = 16<o:p></o:p></span></p>
+					</td>
+					<td style="width: 86.1pt; border-top: none; border-left: none; border-bottom: solid windowtext 1.0pt; border-right: solid windowtext 1.0pt; mso-border-top-alt: solid windowtext .5pt; mso-border-left-alt: solid windowtext .5pt; mso-border-alt: solid windowtext .5pt; background: #FDE9D9; mso-background-themecolor: accent6; mso-background-themetint: 51; padding: 0cm 5.4pt 0cm 5.4pt" valign="top" width="115">
+					<p align="center" class="auto-style12">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					2 * 8 + 1 =17<o:p></o:p></span></p>
+					</td>
+					<td style="width: 48.55pt; border-top: none; border-left: none; border-bottom: solid windowtext 1.0pt; border-right: solid windowtext 1.0pt; mso-border-top-alt: solid windowtext .5pt; mso-border-left-alt: solid windowtext .5pt; mso-border-alt: solid windowtext .5pt; background: #C2D69B; mso-background-themecolor: accent3; mso-background-themetint: 153; padding: 0cm 5.4pt 0cm 5.4pt" valign="top" width="65">
+					<p align="center" class="MsoNormal">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					3<o:p></o:p></span></p>
+					</td>
+					<td style="width: 2.0cm; border-top: none; border-left: none; border-bottom: solid windowtext 1.0pt; border-right: solid windowtext 1.0pt; mso-border-top-alt: solid windowtext .5pt; mso-border-left-alt: solid windowtext .5pt; mso-border-alt: solid windowtext .5pt; background: #C6D9F1; mso-background-themecolor: text2; mso-background-themetint: 51; padding: 0cm 5.4pt 0cm 5.4pt" valign="top" width="76">
+					<p align="center" class="MsoNormal">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					4<o:p></o:p></span></p>
+					</td>
+					<td style="width: 106.35pt; border-top: none; border-left: none; border-bottom: solid windowtext 1.0pt; border-right: solid windowtext 1.0pt; mso-border-top-alt: solid windowtext .5pt; mso-border-left-alt: solid windowtext .5pt; mso-border-alt: solid windowtext .5pt; background: #C4BC96; mso-background-themecolor: background2; mso-background-themeshade: 191; padding: 0cm 5.4pt 0cm 5.4pt" valign="top" width="142">
+					<p align="center" class="auto-style12">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					n * 8<o:p></o:p></span></p>
+					</td>
+					<td style="width: 56.65pt; border-top: none; border-left: none; border-bottom: solid windowtext 1.0pt; border-right: solid windowtext 1.0pt; mso-border-top-alt: solid windowtext .5pt; mso-border-left-alt: solid windowtext .5pt; mso-border-alt: solid windowtext .5pt; background: #D9D9D9; mso-background-themecolor: background1; mso-background-themeshade: 217; padding: 0cm 5.4pt 0cm 5.4pt" valign="top" width="76">
+					<p align="center" class="MsoNormal">
+					<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;">
+					8<o:p></o:p></span></p>
+					</td>
+				</tr>
+			</table>
+			<p class="auto-style12">
+			<span style="mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;"><o:p>
+			&nbsp;</o:p></span></p>
+			<span class="auto-style14" style="mso-fareast-font-family: &quot;Times New Roman&quot;; mso-font-kerning: .5pt; mso-ansi-language: FR-CH; mso-fareast-language: HI; mso-bidi-language: HI">
+			Le débit binaire est de 9600 bits/s, c'est-à-dire 104 </span>
+			<span class="auto-style14" style="mso-fareast-font-family: &quot;Times New Roman&quot;; mso-bidi-font-family: &quot;Times New Roman&quot;; mso-font-kerning: .5pt; mso-ansi-language: FR-CH; mso-fareast-language: HI; mso-bidi-language: HI">
+			m</span><span class="auto-style14" style="mso-fareast-font-family: &quot;Times New Roman&quot;; mso-font-kerning: .5pt; mso-ansi-language: FR-CH; mso-fareast-language: HI; mso-bidi-language: HI">s 
+			par bit. La longueur du télégramme varie entre 8 et 23
+			<i style="mso-bidi-font-style:normal">mots</i>. Un mot comprend 8 
+			bits auxquels on ajoute 3 bits et une pause d'une durée de 2 bits, 
+			soit une durée de transmission de 1,35 ms par mot de 13 bits (et non 
+			de 8 bits).</span><h3 align="left">&nbsp;<br class="auto-style12">
+            </h3>
+            </td>
+          </tr>
+        </table>
+        </center></div></td>
+      </tr>
+    </table>
+    </center></div><p align="center" class="auto-style12">&nbsp;</p>
+    	<p align="center" class="auto-style12">&nbsp;</p>
+    	<p align="center" class="auto-style12">&nbsp;</p>
+    	</div>
+    <div align="center"><center><table border="0" cellspacing="5" width="100%">
+      <tr>
+        <td width="50%"><a href="../I_installation_menu.htm" target="_parent">
+		<img src="../../Divers/Fond/titre.gif" width="96" height="108" alt="titre.gif (1044 octets)" class="auto-style13"></a></td>
+        <td width="50%"><p align="right" class="auto-style12">
+		<a href="../../I_index.htm" target="_parent">
+		<img src="../../Divers/Fond/dsdem.gif" width="96" height="108" alt="dsdem.gif (1088 octets)" class="auto-style11"></a></td>
+      </tr>
+    </table>
+    </center></div><p align="center" class="auto-style12">&nbsp;</p>
+    <p align="center" class="auto-style12">&nbsp;</p>
+    <p align="center" class="auto-style12"><!-- ******  3ème colonne du tableau principal //--> </p>
+    <p align="center" class="auto-style12">&nbsp;</p>
+    <p align="center" class="auto-style12">&nbsp;</p>
+    </div></td>
+  </tr>
+</table>
+</body>
+
+
+</html>
